@@ -235,7 +235,8 @@
     "2026-11-28-network-meta-analysis-all-six-asthma-biologics-cut-exacerbations-versu": "pharma/pharma-12.jpg",
     "2026-11-28-air-pollution-linked-to-more-than-2-million-deaths-in-india-in-2023-re": "pollution/pollution-02.jpg",
     "2026-11-28-doctorspeak-air-pollution-poses-particular-risks-to-children-s-develop": "pollution/pollution-03.jpg",
-    "2026-11-28-network-meta-analysis-finds-cbt-based-interventions-linked-to-higher-q": "tobacco/tobacco-03.jpg"
+    "2026-11-28-network-meta-analysis-finds-cbt-based-interventions-linked-to-higher-q": "tobacco/tobacco-03.jpg",
+    "2026-11-28-study-links-g-csf-surge-during-rhinovirus-infection-to-asthma-flare-up": "cells/cells-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -432,7 +433,8 @@
     "city/city-04.jpg": 223,
     "cells/cells-04.jpg": 227,
     "globe/globe-22.jpg": 231,
-    "tobacco/tobacco-03.jpg": 236
+    "tobacco/tobacco-03.jpg": 236,
+    "cells/cells-10.jpg": 237
   },
-  "counter": 236
+  "counter": 237
 }
