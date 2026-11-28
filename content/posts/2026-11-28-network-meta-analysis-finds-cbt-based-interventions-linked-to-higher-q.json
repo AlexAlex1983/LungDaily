@@ -1,0 +1,57 @@
+{
+  "slug": "2026-11-28-network-meta-analysis-finds-cbt-based-interventions-linked-to-higher-q",
+  "headline": "CBT-based interventions linked to higher quit rates in chronic respiratory disease, but evidence is low certainty",
+  "dek": "A systematic review of 24 randomised trials found cognitive behavioural therapy, with or without nicotine replacement, was associated with higher smoking cessation than usual care, though certainty was low to very low.",
+  "body": "A systematic review and network meta-analysis has examined which interventions help smokers with chronic respiratory diseases (CRDs) to quit, finding the strongest signals for cognitive behavioural therapy (CBT). The study, by Guoqing Li, Yuhuan Wang, Yifei Meng and colleagues, was published in Frontiers in Public Health.\n\nThe authors searched six databases (PubMed, Embase, Web of Science, Cochrane Library, CINAHL and PsycINFO) from inception to 3 June 2026 for English-language randomised controlled trials of any cessation intervention in smokers with confirmed CRDs. They said no earlier network meta-analysis had examined whether combining COPD and non-COPD CRDs changes effect estimates compared with a COPD-only analysis. The primary outcome was smoking cessation at follow-up of six months or more. They used a frequentist random-effects model, assessed risk of bias with RoB 2.0 and rated certainty of evidence with CINeMA.\n\nTwenty-four trials (26 publications) covering 14 interventions were included. Compared with usual care, CBT (OR 5.54, 95% CI 2.07 to 14.86), CBT plus nicotine replacement therapy (OR 5.43, 95% CI 1.61 to 18.35) and combined interventions (OR 3.09, 95% CI 1.02 to 9.34) were associated with significantly higher cessation rates in the primary analysis. Cytisine had a high point estimate versus usual care (OR 4.33, 95% CI 0.26 to 72.27) but did not reach statistical significance, as it was supported by a single trial. CBT and CBT plus NRT showed the most consistent signals across time points, particularly for abstinence beyond six months.\n\nIn a multivariable meta-regression, lower national income was associated with larger effects (β = -0.32, p = 0.018). The authors said this should be regarded as exploratory because it is an ecological association.\n\nThe certainty of evidence was low to very low for all comparisons. The authors concluded that the findings should be considered preliminary and that large, high-quality randomised trials are needed to confirm them. The review was registered with PROSPERO (CRD420261429820).",
+  "key_quote": "CBT alone and CBT + NRT both show promising signals for smoking cessation in patients with CRDs.",
+  "tags": [
+    "tobacco",
+    "copd",
+    "therapeutics",
+    "guidelines"
+  ],
+  "people": [
+    "Guoqing Li",
+    "Yuhuan Wang",
+    "Yifei Meng"
+  ],
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-11-28T17:09:13+00:00",
+  "checker": {
+    "pass": false,
+    "issues": [
+      "headline missing or too long"
+    ]
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105529/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43105529",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105529/",
+    "title": "Effects of different interventions on smoking cessation in patients with chronic respiratory diseases: a systematic review and network meta-analysis.",
+    "author_name": "Guoqing Li, Yuhuan Wang, Yifei Meng et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-13T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in public health",
+      "doi": "10.3389/fpubh.2026.1968967",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis"
+      ],
+      "first_author": "Guoqing Li"
+    }
+  },
+  "status": "published",
+  "published_at": "2026-11-28T18:51:02+00:00",
+  "shared": {
+    "x": "2126751992114459096"
+  }
+}
