@@ -1,0 +1,40 @@
+{
+  "slug": "2026-11-28-study-links-g-csf-surge-during-rhinovirus-infection-to-asthma-flare-up",
+  "headline": "Study links G-CSF surge during rhinovirus infection to asthma flare-ups in people with asthma",
+  "dek": "Researchers report that the protein G-CSF rose sharply in asthma patients infected with a cold virus and, in mice, fuelled both neutrophilic and allergic inflammation.",
+  "body": "A study published in Science Translational Medicine has examined how the protein G-CSF (granulocyte colony-stimulating factor) may drive lung inflammation during viral asthma flare-ups.\n\nThe researchers tracked daily respiratory symptoms, lung capacity and G-CSF levels in 28 people with asthma and 11 healthy controls, then experimentally inoculated them with rhinovirus A16. Asthma patients showed a sharp rise in G-CSF that was absent in healthy participants. This was accompanied by stronger inflammatory responses and higher amounts of virus. Greater G-CSF gene activity was also associated with more severe lower-airway symptoms, although not with larger declines in lung function.\n\nG-CSF is known to regulate the production and survival of neutrophils. In experiments in allergen-sensitised female mice infected with rhinovirus, the team found that it can also directly fuel type 2 allergic inflammation by activating immune cells including ILC2s, dendritic cells and CD4+ TH2 cells. This boosted allergic cytokines and eosinophils. Giving recombinant G-CSF to allergic mice was enough on its own to trigger a full-blown asthma flare-up.\n\nMice treated with a G-CSF-blocking antibody had fewer neutrophils and allergic immune cells in their lungs and airways, and showed reduced airway stiffness and breathing resistance.\n\nThe study was prompted by the observation that oral corticosteroids, the standard treatment for acute flare-ups, suppress type 2 allergic inflammation effectively but not neutrophilic inflammation.",
+  "key_quote": "G-CSF does more than regulate neutrophils.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-11-28T20:09:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7f3756c6478c1c58",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
+    "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28T18:40:01+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1263,5 +1263,27 @@
     "title": "European Respiratory Journal: Inhaled itraconazole (PUR1900) 40 mg once daily improved lung function, asthma control, and reduced serum IgE in adults with ABPA,",
     "url": "https://x.com/ERSpublications/status/2126376818361930212",
     "why": "writer: Single-sentence teaser; lacks design, numbers or detail for a full article"
+  },
+  {
+    "at": "2026-11-28T20:08:52+00:00",
+    "id": "rss:bc9c883392ff0f98",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "EurekAlert!",
+    "title": "Landmark publication makes PROLIFIC risk score publicly available to pulmonary fibrosis researchers",
+    "url": "https://www.eurekalert.org/news-releases/1153481",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-11-28T20:08:56+00:00",
+    "id": "x:2126617168812920879",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "This is the first report of 24-h FEV1 response to a biologic (rademikibart) in a large cohort of adults with moderate-to-severe uncontrolled asthma, based on se",
+    "url": "https://x.com/ERSpublications/status/2126617168812920879",
+    "why": "writer: Single teaser post; one finding, no design, comparator or journal details"
   }
 ]
