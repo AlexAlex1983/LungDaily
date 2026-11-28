@@ -518,6 +518,10 @@ import yaml
 cfg = yaml.safe_load(open("config/optout.yaml")); cfg["takedown"] = [slug]
 yaml.safe_dump(cfg, open("config/optout.yaml", "w"))
 assert build.build() == n - 1
+# every category's headline rule in the writer prompt carries a length cap (checker holds >130)
+from lungdaily import process as _p
+_rules = [l for l in _p.WRITER_SYSTEM.splitlines() if l.startswith("- ") and "headline" in l]
+assert _rules and all("max 110 chars" in l for l in _rules), _rules
 print("OK — articles built:", n, "| example:", slug)
 '''
 

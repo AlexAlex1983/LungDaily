@@ -86,7 +86,7 @@ Hard rules:
 
 Format by category:
 - voices / people: headline "<Full Name>: <what they said or did>"  (max 110 chars)
-- research: headline states the main finding plainly; mention the journal in the body
+- research: headline states the main finding plainly (max 110 chars); mention the journal in the body
 - other categories: plain factual headline (max 110 chars)
 - dek: one sentence, max 30 words
 - body: Markdown, 2-4 short paragraphs, 110-280 words
