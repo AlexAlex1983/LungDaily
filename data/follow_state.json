@@ -479,6 +479,14 @@
     "NM_Lung": {
       "at": "2026-11-25T21:58:32+00:00",
       "why": "respiratory bio"
+    },
+    "ArchBronconeumo": {
+      "at": "2026-11-28T20:34:28+00:00",
+      "why": "respiratory bio"
+    },
+    "draw_e87": {
+      "at": "2026-11-28T20:34:28+00:00",
+      "why": "respiratory bio"
     }
   },
   "failed": {},
