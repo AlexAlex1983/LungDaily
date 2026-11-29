@@ -1,0 +1,43 @@
+{
+  "slug": "2026-11-29-copd-survival-in-denmark-improved-from-1983-to-2018-but-lagged-behind",
+  "headline": "COPD survival in Denmark improved from 1983 to 2018 but lagged behind the general population",
+  "dek": "A nationwide matched cohort study found five-year survival rose in people with COPD, but the mortality gap with matched comparators widened over three time periods.",
+  "body": "Survival among people with chronic obstructive pulmonary disease (COPD) in Denmark improved between 1983 and 2018, but by less than in the general population, according to a nationwide matched cohort study published by BMJ.\n\nThe researchers identified patients with a first recorded COPD diagnosis in the Danish National Patient Registry using ICD-8/10 codes. Each was matched 1:4 with comparators from the general population who had no recorded COPD diagnosis in the registry. The analysis included 1,426,787 comparators. All-cause mortality was assessed across three periods (1983–1993, 1994–2007 and 2008–2018) using Kaplan-Meier and Cox proportional hazards models.\n\nFive-year survival rose from 46% to 61% in people with COPD and from 61% to 81% in comparators. The adjusted hazard ratio for death in COPD cases compared with comparators increased from 1.24 (95% CI 1.23 to 1.25) in 1983–1993 to 1.91 (95% CI 1.89 to 1.93) in 2008–2018.\n\nIn women, the adjusted hazard ratio rose from 1.51 (95% CI 1.49 to 1.53) to 2.00 (1.97 to 2.03). In men, it rose from 1.08 (95% CI 1.07 to 1.10) to 1.82 (1.79 to 1.84). Chronic lower respiratory diseases remained the leading cause of death among people with COPD.\n\nThe authors concluded that all-cause mortality declined among patients with a first recorded COPD diagnosis, but at a slower rate than in the matched population. They said the results point to a continuing need for research and innovation to better identify, treat and prevent COPD across the disease spectrum.",
+  "key_quote": "This widening mortality gap highlights unmet needs in COPD care.",
+  "tags": [
+    "copd",
+    "epidemiology",
+    "global-health"
+  ],
+  "people": [
+    "Melina Gade Sikjær"
+  ],
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-11-29T12:01:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812898/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-3c95a8bf94e9a166",
+    "source": "rss",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812898/",
+    "title": "Long-term mortality trends in COPD: a nationwide cohort study, 1983–2018",
+    "author_name": "PubMed Central (PMC)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-29T12:00:51.249441+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
