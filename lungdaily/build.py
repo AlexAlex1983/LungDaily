@@ -169,6 +169,13 @@ def build() -> int:
 
     from .reports import build_reports
     reps = build_reports(posts)
+    try:
+        from . import tracker_data as _td
+        _rows = _td.rows(posts, base)
+        for r in reps:
+            r["tracker"] = _td.month_rows(_rows, r["key"])
+    except Exception as e:
+        log.warning("Report tracker rows failed: %s", e)
     for r in reps:
         _write(OUT / "reports" / r["key"] / "index.html", env.get_template("report.html").render(
             **ctx, root="../../", r=r, title=f"{r['title']} — {site['name']}"))
@@ -234,9 +241,35 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
     gl = [{"post": p, "topics": [h["name"] for h in hub_list if p in h["posts"]][:2]} for p in posts if portal.is_guideline(p)]
     page("trackers/guidelines", "guidelines.html", "Guidelines & statements tracker", 2, rows=gl, active="trackers",
          topics=[h["name"] for h in hub_list if any(h["name"] in r["topics"] for r in gl)])
+    from . import tracker_data
+    trows = tracker_data.rows(posts, base)
+    pol = [r for r in trows if r["kind"] in ("policy", "air")]
+    page("trackers/policy", "policy.html", "Policy & air-quality tracker", 2, rows=pol, active="trackers",
+         kinds=[tracker_data.KIND_LABELS[k] for k in ("policy", "air") if any(r["kind"] == k for r in pol)],
+         countries=sorted({r["country"] for r in pol if r["country"]}),
+         outcomes=[o for o in tracker_data.OUTCOMES["policy"] if any(r["outcome"] == o for r in pol)])
+    tcfg = settings().get("tracker") or {}
+    _write(OUT / "data" / "lungdaily-tracker.csv", tracker_data.to_csv(trows))
+    _write(OUT / "data" / "lungdaily-tracker.json", tracker_data.to_json(trows, site, base))
+    dataset_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "Dataset",
+        "name": f"{name} respiratory policy & regulatory tracker",
+        "description": "Regulatory decisions, trial readouts, health policies and air-quality policies in respiratory "
+                       "health reported by LungDaily, one row per fact-checked article.",
+        "url": f"{base}/data/", "license": tcfg.get("license_url") or None, "isAccessibleForFree": True,
+        "creator": {"@type": "Organization", "name": name, "url": f"{base}/"},
+        "dateModified": trows[0]["published"] if trows else None,
+        "keywords": ["COPD", "asthma", "lung cancer", "air pollution", "tobacco control", "drug approvals", "health policy"],
+        "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{base}/data/lungdaily-tracker.csv"},
+                         {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base}/data/lungdaily-tracker.json"}],
+    }, ensure_ascii=False).replace("</", "<\\/")
+    page("data", "data.html", "Open data", 1, rows=trows, total=len(trows), active="trackers", dataset_ld=dataset_ld,
+         license_name=tcfg.get("license_name", ""), license_url=tcfg.get("license_url", ""),
+         counts=[{"label": tracker_data.KIND_LABELS[k], "n": sum(r["kind"] == k for r in trows)} for k in tracker_data.KIND_LABELS])
     page("trials", "trials.html", "Recruiting trials", 1, groups=groups, active="trackers",
          fetched=parse_date(trial_data["fetched_at"]) if trial_data.get("fetched_at") else None)
     page("trackers", "trackers.html", "Trackers", 1, active="trackers", n_approvals=len(appr), n_guidelines=len(gl),
+         n_policy=len(pol), n_data=len(trows),
          n_trials=sum(len(g["rows"]) for g in groups))
 
     top, hours = portal.top_today(posts)

@@ -528,6 +528,60 @@ assert build.build() == n - 1
 from lungdaily import process as _p
 _rules = [l for l in _p.WRITER_SYSTEM.splitlines() if l.startswith("- ") and "headline" in l]
 assert _rules and all("max 110 chars" in l for l in _rules), _rules
+# open-data tracker: fields kept only if the article states them; event date only if the day+month is in the text
+from lungdaily import tracker_data as _td
+_art = {"headline": "FDA approves ensifentrine for COPD maintenance", "dek": "The US FDA approved the drug on 18 November.",
+        "body": "The Food and Drug Administration (FDA) approved ensifentrine for adults with COPD in the United States.",
+        "published_at": "2026-11-20T08:00:00+00:00"}
+_v = _td.validate({"kind": "approval", "date": "2026-11-18", "country": "United States", "body": "FDA", "subject": "ensifentrine",
+                   "condition": "COPD", "outcome": "approved"}, _art)
+assert _v["body"] == "FDA" and _v["subject"] == "ensifentrine" and _v["date"] == "2026-11-18" and _v["date_basis"] == "event", _v
+_v = _td.validate({"kind": "approval", "date": "2026-11-12", "country": "Japan", "body": "FDA", "subject": "Ohtuvayre",
+                   "condition": "COPD", "outcome": "fast-tracked"}, _art)
+assert _v["country"] == "" and _v["subject"] == "" and _v["outcome"] == "other" and _v["date"] == "2026-11-20" and _v["date_basis"] == "reported", _v
+assert _td.validate({"kind": "policy", "body": "Ministry of Magic", "subject": "Floo law"}, _art) == {"kind": "none"}
+assert _td.validate({"kind": "opinion"}, _art) == {"kind": "none"}
+_tp = json.loads(next(POSTS.glob("*.json")).read_text())
+_tp.update(slug="2026-11-06-who-adopts-new-air-quality-roadmap", status="published", category="policy",
+           headline="WHO adopts new air quality roadmap", dek="The WHO adopted a roadmap.", body="The WHO adopted a roadmap on air quality.",
+           published_at=_tp.get("published_at") or "2026-11-06T09:00:00+00:00")
+(POSTS / f"{_tp['slug']}.json").write_text(json.dumps(_tp))
+assert _td.update() >= 1
+_cache = read_json(DATA / "tracker.json", {})
+assert _cache[_tp["slug"]]["kind"] == "policy" and _cache[_tp["slug"]]["body"] == "WHO"
+assert _td.update() == 0          # cached: not read again
+build.build()
+_csv = (site / "data" / "lungdaily-tracker.csv").read_text()
+assert _csv.startswith("id,kind,kind_label,date") and "WHO adopts new air quality roadmap" in _csv
+_dj = json.loads((site / "data" / "lungdaily-tracker.json").read_text())
+assert _dj["license"].startswith("https://creativecommons.org/") and any(r["body"] == "WHO" for r in _dj["rows"])
+_dh = (site / "data" / "index.html").read_text()
+assert '"@type": "Dataset"' in _dh and "lungdaily-tracker.csv" in _dh
+assert "WHO adopts new air quality roadmap" in (site / "trackers" / "policy" / "index.html").read_text()
+assert "/data/" in (site / "sitemap.xml").read_text() and "trackers/policy/" in (site / "sitemap.xml").read_text()
+assert _td._stable_id(_tp["slug"]) == _td._stable_id(_tp["slug"]) and _td._stable_id(_tp["slug"]).startswith("LD-20261106-")
+# weekly Q&A invitation draft: people from recent coverage; never the site's own people; once a week
+from lungdaily import qa_invite as _qi
+_cfg = _y.safe_load(open("config/settings.yaml"))
+_cfg["follow"]["exclude"] = ["ownerhandle"]
+_y.safe_dump(_cfg, open("config/settings.yaml", "w"))
+_o.environ["LUNGDAILY_NOW"] = "2026-11-24T08:00:00+00:00"   # a Tuesday
+_nowp = {"status": "published", "category": "voices", "tags": ["copd"], "score": 8, "dek": "d", "body": "b"}
+for _i, (_who, _hd) in enumerate([("Jane Expert", "jane"), ("Owner Person", "ownerhandle"), ("Jane Expert", "jane"), ("Owner Person", "ownerhandle")]):
+    _r = dict(_tp, **_nowp, slug=f"2026-11-2{_i}-qa-{_i}", headline=f"{_who} on COPD care {_i}", people=[_who, "Owner Person"],
+              published_at=f"2026-11-2{_i}T08:00:00+00:00",
+              source=dict(_tp["source"], author_name=_who, author_handle=_hd, author_url=f"https://x.com/{_hd}"))
+    (POSTS / f"{_r['slug']}.json").write_text(json.dumps(_r))
+_c = _qi.candidates(_qi._published(), {}, {"candidates": 3, "lookback_days": 45})
+_names = [e["name"] for e in _c]
+assert _names and _names[0] == "Jane Expert" and "Owner Person" not in _names, _names
+assert not any(_qi.ORG_RX.search(n) for n in _names), _names          # organisations listed as "people" are never invited
+assert _qi.is_person("MeiLan Han") and not _qi.is_person("European Respiratory Society") and not _qi.is_person("Pfizer Inc")
+_c2 = _qi.candidates(_qi._published(), {"suggested": {"janeexpert": "2026-11-01T00:00:00+00:00"}}, {"lookback_days": 45})
+assert "Jane Expert" not in [e["name"] for e in _c2]   # suggested 3 weeks ago: not again yet
+_txt = _qi.compose(_c[:1], "https://lungdaily.org", _dt.date(2026, 12, 4))
+assert "Dear Jane Expert" in _txt and "4 December 2026" in _txt and "in COPD most" in _txt and "https://x.com/jane" in _txt
+assert _qi.run() is False         # no SMTP in tests: composed only, state not marked as sent
 print("OK — articles built:", n, "| example:", slug)
 '''
 

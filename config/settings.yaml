@@ -148,6 +148,23 @@ amplify:
 
 # "You've been featured" notes to the press office of the organisation an article is based on
 # (voices.yaml -> press_email). One per address per week at most. Opt-outs: optout.yaml -> emails.
+# Structured tracker / open data (/trackers/policy/, /data/): one row per Approvals or Policy article,
+# fields read from the fact-checked article by the triage model and kept only if they appear in it.
+tracker:
+  enabled: true
+  max_per_run: 12            # new articles read per pipeline run (backfill spreads over a few runs)
+  license_name: "CC BY 4.0"  # reuse with attribution — what lets others (and AI answers) cite the data
+  license_url: "https://creativecommons.org/licenses/by/4.0/"
+
+# Weekly Q&A invitation draft, emailed to the editor (nothing is sent to the expert automatically).
+qa_invite:
+  enabled: true
+  day: "tue"                 # runs with the Tuesday LinkedIn-digest workflow
+  candidates: 3              # people suggested per email
+  lookback_days: 45          # articles that count as "recent coverage"
+  reinvite_after_days: 180   # do not suggest the same person again within this time
+  reply_days: 10             # "a reply by <date>" in the invitation
+
 featured_email:
   enabled: true
   send: true                      # false = preview only (listed in the run report); true = send (needs SMTP_* secrets)

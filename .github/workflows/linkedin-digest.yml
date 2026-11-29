@@ -41,6 +41,11 @@ jobs:
           F=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then F="force"; fi
           python -m lungdaily.run linkedin-digest $F
+      - name: Q&A invitation drafts (Tuesdays, once a week; emailed to the editor only)
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python -m lungdaily.run qa-invite
       - name: Save state
         run: |
           git config user.name "lungdaily-bot"

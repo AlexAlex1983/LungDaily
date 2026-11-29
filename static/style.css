@@ -284,3 +284,5 @@ a.thumb:hover img{transform:scale(1.03)}
 .btn{font:600 .9rem var(--sans);background:var(--brand);color:#fff;border:0;border-radius:4px;padding:9px 16px;cursor:pointer}
 @media (max-width:700px){.top5 .n{font-size:2rem}.top5 h2{font-size:1.25rem}}
 @media (max-width:640px){.topline .tl-social{display:none}.topline .today{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%}}
+a.btn{display:inline-block;text-decoration:none;margin:0 8px 8px 0}
+a.btn:hover{background:var(--brand-dark);color:#fff}

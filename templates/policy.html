@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block description %}Health policy, tobacco and air-quality decisions affecting lung health, country by country — a structured tracker from {{ site.name }}.{% endblock %}
+{% block head %}<link rel="canonical" href="{{ base }}/trackers/policy/">{% endblock %}
+{% block content %}
+<header class="section-head cat-policy">
+  <p class="crumbs"><a href="{{ root }}trackers/">Trackers</a></p>
+  <h1 class="section-title">Policy &amp; air-quality tracker</h1>
+  <p class="section-intro">Laws, strategies, funding, court rulings and air-quality standards affecting lung health, as reported by {{ site.name }}. Each row is read from one fact-checked article and links to it and to the original source. <a href="{{ root }}data/">Download the data</a>.</p>
+</header>
+<div class="filters" data-filter-table="pol">
+  <label>Type <select data-col="1"><option value="">All</option>{% for k in kinds %}<option>{{ k }}</option>{% endfor %}</select></label>
+  <label>Country <select data-col="2"><option value="">All</option>{% for c in countries %}<option>{{ c }}</option>{% endfor %}</select></label>
+  <label>Outcome <select data-col="4"><option value="">All</option>{% for o in outcomes %}<option>{{ o }}</option>{% endfor %}</select></label>
+</div>
+<div class="table-wrap"><table class="tracker" id="pol">
+<thead><tr><th>Date</th><th>Type</th><th>Country</th><th>Who</th><th>Outcome</th><th>What</th></tr></thead>
+<tbody>
+{% for r in rows %}<tr><td class="nowrap">{{ r.date }}{% if r.date_basis == "reported" %}<sup title="Date reported by LungDaily">r</sup>{% endif %}</td>
+<td>{{ r.kind_label }}</td><td>{{ r.country or "—" }}</td><td>{{ r.body or "—" }}</td><td>{{ r.outcome }}</td>
+<td><a href="{{ root }}news/{{ r.post.slug }}/">{{ r.subject or r.headline }}</a>{% if r.subject %}<br><span class="meta">{{ r.headline }}</span>{% endif %}</td></tr>
+{% else %}<tr><td colspan="6">No entries yet — the tracker fills as policy articles are published.</td></tr>
+{% endfor %}
+</tbody></table></div>
+<p class="howmade"><sup>r</sup> = the article gives no event date, so the date shown is when {{ site.name }} reported it. Rows cover our coverage, not every policy worldwide. Cite as: “{{ site.name }} policy &amp; air-quality tracker, {{ base }}/trackers/policy/, accessed [date]”.</p>
+{% include "_filter.js.html" %}
+{% endblock %}

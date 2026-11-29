@@ -4,7 +4,7 @@
 <header class="section-head cat-approvals">
   <p class="crumbs"><a href="{{ root }}trackers/">Trackers</a></p>
   <h1 class="section-title">Approvals &amp; pipeline tracker</h1>
-  <p class="section-intro">Regulatory decisions, filings and trial readouts in respiratory medicine reported by {{ site.name }}, newest first. Regulator and stage are read from each headline; always check the linked article and its source.</p>
+  <p class="section-intro">Regulatory decisions, filings and trial readouts in respiratory medicine reported by {{ site.name }}, newest first. Regulator and stage are read from each headline; always check the linked article and its source. Structured rows (dates, products, outcomes) are in the <a href="{{ root }}data/">open data</a>.</p>
 </header>
 <div class="filters" data-filter-table="appr">
   <label>Regulator <select data-col="1"><option value="">All</option>{% for r in regulators %}<option>{{ r }}</option>{% endfor %}</select></label>

@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "all = full run · publish-slot = publish one ready article if a slot is due · write = collect + write into ready queue · release/discard = act on a held article · build = rebuild site only · linkedin-test = send one sample to Make · check-handles = look up X handles given in slug (comma-separated) · add-image = download image_url as the picture for slug, then build · from-url = write an article from the page at url (press release, announcement) and publish it at the next slot · qa = publish the email Q&A file given in slug (content/qa/<name>.md) · featured-test = send one sample featured email to editor@ only"
+        description: "all = full run · publish-slot = publish one ready article if a slot is due · write = collect + write into ready queue · release/discard = act on a held article · build = rebuild site only · linkedin-test = send one sample to Make · check-handles = look up X handles given in slug (comma-separated) · add-image = download image_url as the picture for slug, then build · from-url = write an article from the page at url (press release, announcement) and publish it at the next slot · qa = publish the email Q&A file given in slug (content/qa/<name>.md) · featured-test = send one sample featured email to editor@ only · tracker = fill the open-data tracker from published Approvals/Policy articles (backfill), then build"
         type: choice
-        options: [all, publish-slot, write, release, discard, build, linkedin-test, check-handles, add-image, from-url, qa, featured-test]
+        options: [all, publish-slot, write, release, discard, build, linkedin-test, check-handles, add-image, from-url, qa, featured-test, tracker]
         default: all
       slug:
         description: "Article slug (for release/discard/add-image)"
@@ -111,6 +111,8 @@ jobs:
             python -m lungdaily.run "$ACTION"
           elif [ "$ACTION" = "build" ]; then
             python -m lungdaily.run build
+          elif [ "$ACTION" = "tracker" ]; then
+            python -m lungdaily.run tracker 80
           else
             python -m lungdaily.run all
           fi

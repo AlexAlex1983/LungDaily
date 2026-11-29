@@ -25,6 +25,15 @@
 <p class="meta">Ranked by our editors' newsworthiness score (journal, design, size and relevance), not by citations.</p>
 <ol>{% for p in r.studies %}<li><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a>{% if p.source.extra and p.source.extra.journal %} — <em>{{ p.source.extra.journal }}</em>{% endif %}</li>{% endfor %}</ol>
 {% endif %}
+{% if r.tracker %}
+<h2>On the trackers this month</h2>
+<p class="meta">{{ r.tracker|length }} regulatory, trial and policy events reported in {{ r.month_label }}. Full dataset: <a href="{{ root }}data/">LungDaily open data</a>.</p>
+<div class="table-wrap"><table class="tracker">
+<thead><tr><th>Date</th><th>Type</th><th>Country</th><th>Who</th><th>What</th><th>Outcome</th></tr></thead><tbody>
+{% for t in r.tracker %}<tr><td class="nowrap">{{ t.date }}</td><td>{{ t.kind_label }}</td><td>{{ t.country or "—" }}</td><td>{{ t.body or "—" }}</td>
+<td><a href="{{ root }}news/{{ t.post.slug }}/">{{ t.subject or t.headline }}</a></td><td>{{ t.outcome }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endif %}
 {% if r.voices %}
 <h2>Most-featured voices</h2>
 <ul class="orgs">{% for v in r.voices %}<li>{{ v.name }} ({{ v.n }})</li>{% endfor %}</ul>

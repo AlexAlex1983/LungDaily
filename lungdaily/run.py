@@ -19,6 +19,8 @@
   python -m lungdaily.run congress-daily   during a congress: today's congress email as a Buttondown draft
   python -m lungdaily.run skipped          list items skipped as too thin (14 days) and the latest held articles
   python -m lungdaily.run reshares         check X for shares of LungDaily now and print the sharing-loop report
+  python -m lungdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
+  python -m lungdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
   python -m lungdaily.run release <slug> publish a held article
   python -m lungdaily.run discard <slug> drop a held article
 """
@@ -29,6 +31,15 @@ import sys
 
 from . import amplify, build, collect, follow, images, process
 from .util import log
+
+
+def _tracker() -> None:
+    """Fill the open-data tracker for newly published articles (never stops the run)."""
+    try:
+        from . import tracker_data
+        tracker_data.update()
+    except Exception as e:
+        log.error("Tracker update failed: %s", e)
 
 
 def main(argv: list[str]) -> int:
@@ -107,19 +118,29 @@ def main(argv: list[str]) -> int:
     elif cmd == "newsletter":
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")
+    elif cmd == "tracker":
+        from . import tracker_data
+        tracker_data.update(int(argv[1]) if len(argv) > 1 else None)
+        build.build()
+    elif cmd == "qa-invite":
+        from . import qa_invite
+        qa_invite.run(force=len(argv) > 1 and argv[1] == "force")
     elif cmd == "all":
         collect.run()
         stats = process.run()
         process.publish_slot()
+        _tracker()
         build.build()
         amplify.run(stats)
     elif cmd == "write":
         collect.run()
         stats = process.run()
+        _tracker()
         build.build()
         amplify.run(stats)
     elif cmd == "publish-slot":
         process.publish_slot()
+        _tracker()
         build.build()
         amplify.run()
     elif cmd == "add-image" and len(argv) > 2:
@@ -128,6 +149,7 @@ def main(argv: list[str]) -> int:
         ok = (process.release if cmd == "release" else process.discard)(argv[1])
         log.info("%s %s: %s", cmd, argv[1], "done" if ok else "not found in held queue")
         if ok and cmd == "release":
+            _tracker()
             build.build()
             amplify.run()
         return 0 if ok else 2

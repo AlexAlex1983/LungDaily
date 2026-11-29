@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block description %}Open dataset of respiratory regulatory decisions, trial readouts, health policies and air-quality policies reported by {{ site.name }}. CSV and JSON, free to reuse with attribution.{% endblock %}
+{% block head %}<link rel="canonical" href="{{ base }}/data/">
+<script type="application/ld+json">{{ dataset_ld|safe }}</script>{% endblock %}
+{% block content %}
+<header class="section-head">
+  <p class="crumbs"><a href="{{ root }}trackers/">Trackers</a></p>
+  <h1 class="section-title">LungDaily open data</h1>
+  <p class="section-intro">One row per regulatory decision, trial readout, health policy or air-quality policy that {{ site.name }} has reported: {{ total }} rows, updated with every article. Free to reuse{% if license_name %} under <a href="{{ license_url }}" rel="license">{{ license_name }}</a>{% endif %}. Please credit “{{ site.name }}” and link to this page.</p>
+</header>
+<div class="stat-row">
+  {% for k in counts %}<div><b>{{ k.n }}</b>{{ k.label }}</div>{% endfor %}
+</div>
+<p><a class="btn" href="{{ root }}data/lungdaily-tracker.csv" download>Download CSV</a> <a class="btn" href="{{ root }}data/lungdaily-tracker.json" download>Download JSON</a></p>
+<h2>Fields</h2>
+<div class="table-wrap"><table class="tracker">
+<thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>id</td><td>Stable row id (LD-date-code); never changes.</td></tr>
+<tr><td>kind / kind_label</td><td>approval (regulatory decision), readout (trial result), policy (health, tobacco or vaping policy), air (air-quality policy).</td></tr>
+<tr><td>date, date_basis</td><td>Event date when the article states it (<em>event</em>), otherwise the date {{ site.name }} reported it (<em>reported</em>).</td></tr>
+<tr><td>country, body, subject, condition</td><td>Where, who acted, what (drug, trial, policy, law or standard) and the disease area — copied as written in the article; blank if the article does not say.</td></tr>
+<tr><td>outcome</td><td>One value from a fixed list per kind (e.g. approved, met primary endpoint, adopted / enacted).</td></tr>
+<tr><td>summary, headline</td><td>The article's fact-checked summary and headline.</td></tr>
+<tr><td>article_url, source_url, published</td><td>Our article, the original source, and our publication date.</td></tr>
+</tbody></table></div>
+<h2>How it is made</h2>
+<p>Each article is written from a linked primary source and independently fact-checked before publication (<a href="{{ root }}editorial-policy/">editorial policy</a>). An AI model then reads the published article and fills the fields; code keeps a value only if it appears in the article text, so the dataset contains nothing that is not in a fact-checked article. Always check the original source before relying on a row, and tell us about errors via <a href="{{ root }}corrections/">corrections</a>.</p>
+<h2>Latest rows</h2>
+<div class="table-wrap"><table class="tracker">
+<thead><tr><th>Date</th><th>Type</th><th>Country</th><th>Who</th><th>What</th><th>Outcome</th></tr></thead><tbody>
+{% for r in rows[:25] %}<tr><td class="nowrap">{{ r.date }}</td><td>{{ r.kind_label }}</td><td>{{ r.country or "—" }}</td><td>{{ r.body or "—" }}</td>
+<td><a href="{{ root }}news/{{ r.post.slug }}/">{{ r.subject or r.headline }}</a></td><td>{{ r.outcome }}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="howmade">Cite as: “{{ site.name }} respiratory policy &amp; regulatory tracker ({{ year }}), {{ base }}/data/”.</p>
+{% endblock %}
