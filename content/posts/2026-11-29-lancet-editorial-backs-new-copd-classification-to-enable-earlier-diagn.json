@@ -1,0 +1,43 @@
+{
+  "slug": "2026-11-29-lancet-editorial-backs-new-copd-classification-to-enable-earlier-diagn",
+  "headline": "Lancet editorial backs new COPD classification to enable earlier diagnosis",
+  "dek": "The Lancet says COPD should be treated as a preventable, modifiable disorder, and supports a Lancet Commission proposal to classify COPD with preserved lung function.",
+  "body": "An editorial in The Lancet (Vol 408, 28 November 2026) argues that chronic obstructive pulmonary disease (COPD) should be approached as a life-course disorder. It cites predictions that COPD will affect an estimated 600 million people worldwide by 2050, 23% more than in 2020. It notes that these estimates do not account for people with undiagnosed or early-stage disease.\n\nThe editorial backs an Update Review by the Lancet Commission on COPD, published in the same issue. The review proposes a new classification of COPD with preserved lung function. The current spirometry threshold is an FEV1:FVC ratio of 0.7 or lower, but the editorial says many people have functional or structural abnormalities before reaching it. These can be detected by imaging or non-spirometric physiological testing, which it says could open new avenues for treatments that might halt or even reverse progression.\n\nThe editorial is critical of the latest Global Initiative for Chronic Obstructive Lung Disease report, published on 18 November 2026. It calls the report's terminology \"confusing\", and says the concept of pre-COPD implies the disease has not yet developed. It describes this as \"a missed opportunity\".\n\nThe editorial sets out three priorities. The first is prevention, including stronger anti-tobacco strategies that cover other inhaled products, action on air pollution and vaccination. The second is wide adoption of the Commission's classification, with imaging-based, physiological and patient-reported outcomes used as trial endpoints. The third is bringing primary care clinicians into this approach, as most patients with an established diagnosis are seen there.",
+  "key_quote": "COPD should no longer be seen as an end-stage disease with limited options beyond symptom control but as a preventable and modifiable disorder.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "primary-care",
+    "guidelines",
+    "screening"
+  ],
+  "people": [],
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-11-29T12:31:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02407-4/fulltext"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-e5af98e61e9e1f9c",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02407-4/fulltext",
+    "title": "COPD as a life-course disorder: possibilities and practicalities",
+    "author_name": "The Lancet",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
