@@ -236,7 +236,8 @@
     "2026-11-28-air-pollution-linked-to-more-than-2-million-deaths-in-india-in-2023-re": "pollution/pollution-02.jpg",
     "2026-11-28-doctorspeak-air-pollution-poses-particular-risks-to-children-s-develop": "pollution/pollution-03.jpg",
     "2026-11-28-network-meta-analysis-finds-cbt-based-interventions-linked-to-higher-q": "tobacco/tobacco-03.jpg",
-    "2026-11-28-study-links-g-csf-surge-during-rhinovirus-infection-to-asthma-flare-up": "cells/cells-10.jpg"
+    "2026-11-28-study-links-g-csf-surge-during-rhinovirus-infection-to-asthma-flare-up": "cells/cells-10.jpg",
+    "2026-11-29-meilan-han-new-copd-treatments-mark-one-of-the-most-exciting-times-in": "airways/airways-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -249,7 +250,7 @@
     "airways/airways-05.jpg": 221,
     "airways/airways-12.jpg": 226,
     "asthma/asthma-08.jpg": 202,
-    "airways/airways-11.jpg": 11,
+    "airways/airways-11.jpg": 238,
     "airways/airways-07.jpg": 12,
     "airways/airways-10.jpg": 13,
     "pharma/pharma-01.jpg": 186,
@@ -436,5 +437,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 237
+  "counter": 238
 }
