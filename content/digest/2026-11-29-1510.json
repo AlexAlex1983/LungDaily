@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Sunday, 29 November 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Air pollution mechanism that triggers asthma attacks discovered",
+      "url": "https://medicalxpress.com/news/2026-11-air-pollution-mechanism-triggers-asthma.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-11-25",
+      "topic": "asthma",
+      "summary": "A King's College London and Cardiff University study in eBioMedicine found that metal particles in air pollution activate the calcium-sensing receptor (CaSR) in the airway lining, driving inflammation linked to asthma attacks and chronic bronchitis. The receptor is proposed as a potential drug target to prevent pollution-driven exacerbations."
+    },
+    {
+      "title": "Toxic air raises concerns over skin and mental health in India's metros",
+      "url": "https://www.business-standard.com/health/toxic-air-raises-concerns-over-skin-and-mental-health-in-india-s-metros-126112900444_1.html",
+      "publisher": "Business Standard",
+      "published_date": "2026-11-29",
+      "topic": "air_pollution",
+      "summary": "Dermatologists in Indian cities report more skin irritation, eczema, dermatitis and acne during periods of poor air quality. Physicians also describe fatigue, disturbed sleep, low mood and anxiety during high-pollution spells, consistent with a 2026 meta-analysis linking ambient air pollution to depression and anxiety."
+    },
+    {
+      "title": "COPD patients urged to recognise warning signs as Cape Town study highlights disease burden",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-11-26-copd-patients-urged-to-recognise-warning-signs-as-cape-town-study-highlights-disease-burden/",
+      "publisher": "TimesLIVE",
+      "published_date": "2026-11-26",
+      "topic": "copd",
+      "summary": "A Cape Town study highlights the burden of chronic respiratory disease and the difficulty of diagnosing and treating COPD in South Africa. Patients are urged to seek medical attention when breathlessness, cough or sputum suddenly worsen, as exacerbations can require urgent care."
+    }
+  ]
+}
