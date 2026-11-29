@@ -32,40 +32,5 @@
       "duplicate": false,
       "reason": "New BMC study on air pollution and older adults' activity"
     }
-  },
-  {
-    "id": "x:2126556758596337813",
-    "source": "x",
-    "url": "https://x.com/ERSpublications/status/2126556758596337813",
-    "title": "",
-    "text": "Telemedicine feedback systems that combine home NIV data and bidirectional patient feedback via app with phone support may be an important component of care to support NIV adherence and improve quality of life in patients with severe hypercapnic COPD https://t.co/aGNDGAJfHW https://t.co/ihltISmwO7",
-    "author_name": "ERS publications",
-    "author_handle": "ERSpublications",
-    "author_url": "https://x.com/ERSpublications",
-    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "published_at": "2026-11-28T06:00:15+00:00",
-    "metrics": {
-      "likes": 4,
-      "reposts": 4,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2126556758596337813",
-      "query_kind": "voices",
-      "links": [
-        "https://bit.ly/4uZ1hsL",
-        "https://x.com/ERSpublications/status/2126556758596337813/photo/1"
-      ],
-      "author_followers": 33519,
-      "author_id": "424241621"
-    },
-    "collected_at": "2026-11-28T17:08:21+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Telemedicine feedback for NIV adherence in hypercapnic COPD"
-    }
   }
 ]

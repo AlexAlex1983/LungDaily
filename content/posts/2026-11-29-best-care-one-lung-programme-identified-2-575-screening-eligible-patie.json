@@ -1,0 +1,53 @@
+{
+  "slug": "2026-11-29-best-care-one-lung-programme-identified-2-575-screening-eligible-patie",
+  "headline": "Best Care One-Lung programme identified 2,575 screening-eligible patients in first year",
+  "dek": "A Perspective in npj Primary Care Respiratory Medicine describes a primary care programme aligned with a provincial lung cancer screening scheme, with 18% of eligible patients declining screening.",
+  "body": "A programme designed to support lung cancer screening in primary care identified 2,575 eligible patients in its first year, according to a Perspective published in npj Primary Care Respiratory Medicine.\n\nThe authors describe the Best Care One-Lung programme as an integrated disease management solution aligned with the provincial lung cancer screening programme. In Year 1 it worked alongside 447 primary care providers at 81 clinics. The authors reported high patient acceptance, with 18% declining to be screened.\n\nUsing the PLCO m2012 lung cancer risk calculator, the authors estimated that the programme would identify 94 lung cancers over the next six years, most of them early-stage disease that is curable.\n\nThe paper also reviews the rationale, scientific evidence, policy environment and barriers to screening. The authors note that low-dose computed tomography screening reduces mortality in high-risk populations and is recommended by preventive health authorities. They add that primary care providers effectively deliver preventive health services, but that many barriers exist and access to screening remains low.\n\nThe authors concluded that a modest investment in primary care screening could improve access to care and patient outcomes and enhance health equity. They said this would involve identifying at-risk individuals and creating a team environment knowledgeable about screening and supportive of shared decision-making.\n\nThe publication was sponsored by AstraZeneca, which reviewed selected literature sources and the manuscript but had no role in the data analysis, according to the disclosures. Three of the authors are AstraZeneca Canada employees. The corresponding author is Christopher J. Licskai.",
+  "key_quote": "could substantially improve access to care and patient outcomes and enhance health equity",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "primary-care",
+    "equity"
+  ],
+  "people": [
+    "Christopher J. Licskai",
+    "Anna J. Hussey",
+    "Madonna Ferrone",
+    "Amy Domik",
+    "Fatima Foster",
+    "Christine Mckenna Smith",
+    "Ross Ormsby",
+    "Erin Phillips"
+  ],
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-11-29T08:08:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41533-026-00579-2"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4e6ee20e3aead0c0",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41533-026-00579-2",
+    "title": "Building effective diagnostic pathways for the early diagnosis and treatment of lung cancer in primary care: The Best Care One-lung program approach",
+    "author_name": "npj Primary Care Respiratory Medicine (Nature Portfolio)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "An open-access perspective describes a primary-care lung cancer screening programme that identified 2,575 eligible patients with 447 providers at 81 clinics in its first year; 18% declined screening. A risk calculator projects about 94 lung cancers detected over six years, mostly at curable early stages.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

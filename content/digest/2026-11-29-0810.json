@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Sunday, 29 November 2026 – Morning edition",
+  "items": [
+    {
+      "title": "COPD patients urged to recognise warning signs as Cape Town study highlights disease burden",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-11-26-copd-patients-urged-to-recognise-warning-signs-as-cape-town-study-highlights-disease-burden/",
+      "publisher": "TimesLIVE",
+      "published_date": "2026-11-26",
+      "topic": "copd",
+      "summary": "South African clinicians urge people with COPD to seek care when breathlessness, cough or sputum suddenly worsen, as a Cape Town study highlights the burden of chronic respiratory disease. Related local research found adolescents successfully treated for TB often do not regain lung function, raising the risk of earlier chronic lung disease."
+    },
+    {
+      "title": "India Logs Over 2 Million Air Pollution Deaths a Year",
+      "url": "https://en.sedaily.com/world/2026/11/28/india-logs-over-2-million-air-pollution-deaths-a-year",
+      "publisher": "Seoul Economic Daily",
+      "published_date": "2026-11-28",
+      "topic": "air_pollution",
+      "summary": "Citing the State of Global Air report by HEI and IHME, the article reports that air-pollution-linked deaths in India exceeded 2 million in 2023, up 43% from 1.4 million in 2000. New Delhi remains the world's most polluted capital and protesters near Parliament demanded action."
+    },
+    {
+      "title": "Opdivo Plus Yervoy Keeps Lung Cancer Survival Edge at 7.5 Years",
+      "url": "https://www.curetoday.com/view/opdivo-plus-yervoy-keeps-lung-cancer-survival-edge-at-7-5-years",
+      "publisher": "CURE",
+      "published_date": "2026-11-28",
+      "topic": "lung_cancer",
+      "summary": "Final 7.5-year results of the phase 3 CheckMate 227 trial, published in the Journal of Thoracic Oncology, show more people with metastatic non-small cell lung cancer were alive after first-line nivolumab plus ipilimumab than after chemotherapy."
+    },
+    {
+      "title": "Building effective diagnostic pathways for the early diagnosis and treatment of lung cancer in primary care: The Best Care One-lung program approach",
+      "url": "https://nature.com/articles/s41533-026-00579-2",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature Portfolio)",
+      "published_date": "2026-11-28",
+      "topic": "lung_cancer",
+      "summary": "An open-access perspective describes a primary-care lung cancer screening programme that identified 2,575 eligible patients with 447 providers at 81 clinics in its first year; 18% declined screening. A risk calculator projects about 94 lung cancers detected over six years, mostly at curable early stages."
+    },
+    {
+      "title": "November FDA Approvals Bring New Options Across 5 Cancers",
+      "url": "https://ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers",
+      "publisher": "AJMC",
+      "published_date": "2026-11-27",
+      "topic": "lung_cancer",
+      "summary": "The FDA granted accelerated approval to neladalkib for previously treated ALK-positive non-small cell lung cancer, based on the phase 1/2 ALKOVE-1 study. It was one of several November oncology approvals."
+    }
+  ]
+}
