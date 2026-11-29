@@ -241,7 +241,8 @@
     "2026-11-29-best-care-one-lung-programme-identified-2-575-screening-eligible-patie": "ctscan/ctscan-15.jpg",
     "2026-11-29-copd-survival-in-denmark-improved-from-1983-to-2018-but-lagged-behind": "research/research-17.jpg",
     "2026-11-29-khomotso-mashilane-earlier-copd-diagnosis-needs-a-connected-pathway-fr": "airways/airways-07.jpg",
-    "2026-11-29-lancet-editorial-backs-new-copd-classification-to-enable-earlier-diagn": "airways/airways-10.jpg"
+    "2026-11-29-lancet-editorial-backs-new-copd-classification-to-enable-earlier-diagn": "airways/airways-10.jpg",
+    "2026-11-29-higher-personal-pm2-5-exposure-linked-to-less-light-activity-the-next": "pollution/pollution-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -335,7 +336,7 @@
     "events/events-05.jpg": 89,
     "asthma/asthma-20.jpg": 90,
     "ctscan/ctscan-01.jpg": 228,
-    "pollution/pollution-04.jpg": 92,
+    "pollution/pollution-04.jpg": 243,
     "cells/cells-15.jpg": 93,
     "pollution/pollution-07.jpg": 94,
     "airways/airways-27.jpg": 95,
@@ -441,5 +442,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 242
+  "counter": 243
 }
