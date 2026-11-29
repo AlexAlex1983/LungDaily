@@ -277,3 +277,19 @@ def caregiver_posts(posts: list[dict], cfg: dict, limit: int = 12) -> list[dict]
         if any(k in t for k in kws):
             out.append(p)
     return out[:limit]
+
+
+# ---------------------------------------------------------------------------------- living with (patients)
+
+def living_with() -> dict:
+    return load_yaml("living_with.yaml") or {}
+
+
+def plain_posts(posts: list[dict], limit: int = 12) -> list[dict]:
+    """Newest articles that carry the plain-language 'In plain words' box (for_patients)."""
+    return [p for p in posts if (p.get("for_patients") or "").strip()][:limit]
+
+
+def stories(posts: list[dict], limit: int = 12) -> list[dict]:
+    """First-person stories from people living with lung conditions (content/qa/, kind: story)."""
+    return [p for p in posts if p.get("kind") == "story"][:limit]

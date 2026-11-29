@@ -89,6 +89,7 @@ selection:                        # how the best items are chosen each run
   digest_boost: 1.5               # picks from the editor's 08:00/15:00 digest rank well up
   digest_min_score: 5             # ...and need only score 5 (they were already hand-picked by topic)
   awareness_boost: 1.0            # items about an awareness day in its window (config/awareness.yaml)
+  lived_experience_boost: 1.0     # voices.yaml lived_experience: true (patient advocates, people living with a lung condition)
   category_boost:                 # help under-served sections
     people: 1.0
     approvals: 1.0
@@ -185,6 +186,9 @@ newsletter:
   min_score: 8                    # only stories scored 8+ (falls back if fewer than 5 qualify)
   languages: [es, fr, pt, ru]     # translated editions, created as drafts for subscribers tagged lang-xx ([] = off)
   congress_daily: true            # during ATS/ERS (awareness.yaml congresses): a daily congress email draft
+  patients_monthly: true          # first Friday of the month: "Living with lung conditions" DRAFT for subscribers tagged
+  patients_tag: "patients"        #   patients_tag (sign-up on /living-with/); they don't get the weekly issue
+  patients_top_n: 8
 
 # Twice-weekly LinkedIn round-up ("The Week So Far" Tue / "The Week in Review" Fri), EMAILED as a draft
 # to the editor inbox; you tag the pages and post it yourself (.github/workflows/linkedin-digest.yml)

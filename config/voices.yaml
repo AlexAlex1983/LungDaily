@@ -12,6 +12,8 @@
 # linkedin_id: numeric LinkedIn company id (from each company page's own data, 14 Nov 2026) — lets LinkedIn posts tag the organisation.
 # linkedin_person_urn + linkedin_name: LinkedIn member id and exact profile name for @tags, read back from a
 #   hand-tagged LungDaily page post via Make (16 Nov 2026). Never add the owner.
+# lived_experience: true = patient advocate / person living with a lung condition (29 Nov 2026, /living-with/):
+#   +selection.lived_experience_boost. Add only public advocates who post publicly about it, handle verified on X.
 # focus: true = owner priority voice (settings.yaml -> selection.focus_boost / focus_min_score; LinkedIn + Bluesky queue first).
 # Individuals below: handles checked on 8 Nov 2026 with the X API (name and bio match).
 

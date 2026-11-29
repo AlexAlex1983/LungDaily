@@ -18,7 +18,7 @@ import yaml
 from . import process
 from .sources import make_item
 from .sources.page import UA, extract_text, real_url
-from .util import ROOT, log, now, read_json, slugify, write_json
+from .util import ROOT, log, now, read_json, settings, slugify, write_json
 
 CATEGORIES = ("voices", "research", "policy", "approvals", "people", "events")
 
@@ -117,6 +117,8 @@ def qa(path: str) -> str | None:
         log.error("Q&A: %s — consent is not 'yes'; not publishing", path)
         return None
     body = re.sub(r"(?m)^## (.+)$", r"**\1**", body)   # questions in bold, answers as plain paragraphs
+    if str(meta.get("kind", "")).lower() == "story":
+        return _story(p, meta, body)
     name = meta["name"]
     rec = {
         "slug": process._unique_slug(f"{now().date().isoformat()}-{slugify(meta.get('headline') or 'qa-' + name)}"),
@@ -140,4 +142,38 @@ def qa(path: str) -> str | None:
     }
     process.save_ready(rec)
     log.info("Q&A ready for the next slot: %s", rec["headline"])
+    return rec["slug"]
+
+
+def _story(p, meta: dict, body: str) -> str | None:
+    """A first-person story from someone living with a lung condition (content/qa/_STORY_TEMPLATE.md).
+    Published as given, under the name they chose (display_name, e.g. "Maria" or "Anonymous");
+    never tagged, never linked to a profile, no 'people' entry (no directory page)."""
+    shown = (meta.get("display_name") or "").strip() or "Anonymous"
+    if not str(meta.get("approved_final_text", "")).lower() in ("yes", "true"):
+        log.error("Story: %s — approved_final_text is not 'yes'; not publishing", p)
+        return None
+    base = settings()["site"]["base_url"].rstrip("/")
+    rec = {
+        "slug": process._unique_slug(f"{now().date().isoformat()}-{slugify(meta.get('headline') or 'story')}"),
+        "headline": meta.get("headline") or f"My story: {shown}",
+        "dek": meta.get("dek", ""),
+        "body": body,
+        "key_quote": meta.get("key_quote", ""),
+        "tags": [str(t).lower() for t in meta.get("tags") or []][:5],
+        "people": [],
+        "category": "voices",
+        "kind": "story",
+        "score": 8.0,
+        "created_at": now().isoformat(timespec="seconds"),
+        "checker": {"pass": True, "issues": [], "note": "Story published as given, with written consent"},
+        "embed": {},
+        "mentions": [],
+        "source": {"id": f"story:{p.stem}", "source": "story", "url": f"{base}/share-your-story/",
+                   "title": f"{shown}{', ' + meta['about'] if meta.get('about') else ''}",
+                   "author_name": shown, "author_handle": "", "author_url": "",
+                   "published_at": now().isoformat(timespec="seconds"), "extra": {"feed": "Story"}},
+    }
+    process.save_ready(rec)
+    log.info("Story ready for the next slot: %s", rec["headline"])
     return rec["slug"]

@@ -53,7 +53,7 @@
     <a href="{{ root }}topics/" {% if active == "topics" %}class="on"{% endif %}>Topics</a>
     <a href="{{ root }}trackers/" {% if active == "trackers" %}class="on"{% endif %}>Trackers</a>
     <a href="{{ root }}directory/" {% if active == "directory" %}class="on"{% endif %}>Directory</a>
-    <a href="{{ root }}caregivers/" {% if active == "caregivers" %}class="on"{% endif %}>For caregivers</a>
+    <a href="{{ root }}living-with/" {% if active in ("living-with", "caregivers") %}class="on"{% endif %}>Patients &amp; carers</a>
     </div>
   </nav>
 </header>
@@ -76,7 +76,7 @@
       <h2>Sections</h2>
       <ul>{% for key, label in categories.items() %}<li><a href="{{ root }}{{ key }}/">{{ label }}</a></li>{% endfor %}
         <li><a href="{{ root }}topics/">Topics</a></li><li><a href="{{ root }}trackers/">Trackers</a></li>
-        <li><a href="{{ root }}directory/">Directory</a></li><li><a href="{{ root }}caregivers/">For caregivers</a></li></ul>
+        <li><a href="{{ root }}directory/">Directory</a></li><li><a href="{{ root }}living-with/">Living with a lung condition</a></li><li><a href="{{ root }}caregivers/">For caregivers</a></li></ul>
     </div>
     <div>
       <h2>About</h2>
@@ -87,6 +87,7 @@
         <li><a href="{{ root }}opt-out/">Request a correction or opt-out</a></li>
         <li><a href="{{ root }}widget/">Headlines widget for your site</a></li>
         <li><a href="{{ root }}submit-news/">Send us your news</a></li>
+        <li><a href="{{ root }}share-your-story/">Share your story</a></li>
         <li><a href="{{ root }}reports/">Monthly reports</a></li>
         <li><a href="{{ root }}days/">Awareness days &amp; congresses</a></li>
         <li><a href="{{ root }}featured/">Featured? Get the badge</a></li>

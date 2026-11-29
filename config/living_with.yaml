@@ -1,0 +1,62 @@
+# Living with a lung condition: /living-with/ — for people living with COPD, asthma, pulmonary fibrosis,
+# bronchiectasis and other chronic respiratory diseases (CRDs), and their families.
+# LungDaily does not run its own forum: this page points to established, moderated peer-support
+# communities run by patient organisations, and collects LungDaily articles that carry the
+# plain-language "In plain words" box, plus first-person stories (content/qa/, kind: story).
+# Add only communities run (or endorsed) by established patient organisations. URLs checked 29 Nov 2026.
+
+intro: >-
+  Living with a long-term lung condition is easier when you can talk to people who understand. Here you
+  can find moderated support communities run by trusted lung health organisations, the latest news
+  explained in plain words, and stories from people living with lung conditions.
+safety: >-
+  This page links to information and support; it is not medical advice. If your breathing suddenly gets
+  much worse, your lips or face turn blue or grey, or you are too breathless to speak, call your local
+  emergency number. For everything else, talk to your doctor, nurse or pharmacist.
+
+# news shown in "In plain words": articles with a for_patients box (newest first)
+news_limit: 12
+
+communities:
+  - title: "COPD"
+    items:
+      - {name: "COPD360social", org: "COPD Foundation", url: "https://www.copdfoundation.org/COPD360social/How-to-Participate/FAQ.aspx",
+         what: "Online community for people with COPD, families, carers and health professionals", where: "Online, worldwide"}
+      - {name: "Living with COPD", org: "American Lung Association (on Inspire)", url: "https://www.lung.org/help-support/online-support-communities",
+         what: "Free moderated online support community", where: "Online"}
+      - {name: "Lung Conditions Community Forum", org: "Asthma + Lung UK (on HealthUnlocked)", url: "https://healthunlocked.com/asthmalunguk-lung",
+         what: "Online forum for people with any lung condition", where: "Online, UK-based"}
+  - title: "Asthma"
+    items:
+      - {name: "Asthma Community Forum", org: "Asthma + Lung UK (on HealthUnlocked)", url: "https://healthunlocked.com/asthmalunguk-asthma",
+         what: "Online forum moderated with the charity's respiratory nurses", where: "Online, UK-based"}
+      - {name: "Living with Asthma", org: "American Lung Association (on Inspire)", url: "https://www.inspire.com/groups/living-with-asthma/about/",
+         what: "Free online peer-support community", where: "Online"}
+  - title: "Pulmonary fibrosis and ILD"
+    items:
+      - {name: "PFF support groups (Zoom, local, phone)", org: "Pulmonary Fibrosis Foundation", url: "https://www.pulmonaryfibrosis.org/life-with-pf/support-groups",
+         what: "Monthly online groups for patients, carers and transplant; local volunteer-led groups", where: "Online and US"}
+      - {name: "Living with Pulmonary Fibrosis", org: "American Lung Association (on Inspire)", url: "https://www.lung.org/help-support/online-support-communities",
+         what: "Free online support community, plus one for carers", where: "Online"}
+      - {name: "Peer Connect", org: "Lung Foundation Australia", url: "https://lungfoundation.com.au/find-support-service/one-to-one-peer-support/",
+         what: "Free one-to-one phone support with a trained volunteer who has the same condition", where: "Australia"}
+  - title: "Meet people near you"
+    items:
+      - {name: "Breathe Easy and local support groups", org: "Asthma + Lung UK", url: "https://www.asthmaandlung.org.uk/help/support-network/support-in-your-area/all-breathe-easy-groups",
+         what: "Peer-led groups that meet locally", where: "UK"}
+      - {name: "Better Breathers Club", org: "American Lung Association", url: "https://www.lung.org/help-support/better-breathers-club",
+         what: "Support groups for adults with chronic lung disease", where: "US"}
+      - {name: "Peer support groups", org: "Lung Foundation Australia", url: "https://lungfoundation.com.au/find-a-service/peer-support-groups/",
+         what: "Face-to-face and online groups led by volunteers", where: "Australia"}
+  - title: "Patient organisations in your country"
+    items:
+      - {name: "ELF Patient Organisation Network", org: "European Lung Foundation", url: "https://europeanlung.org/en/people-and-partners/",
+         what: "Search lung patient organisations by country or condition", where: "Europe and beyond"}
+      - {name: "Patient & Caregiver Network", org: "American Lung Association", url: "https://www.lung.org/help-support/patient-caregiver-network",
+         what: "Support, education and research opportunities in one free network", where: "US"}
+
+# ways to take part (shown under "Have your say")
+get_involved:
+  - {name: "Recruiting clinical trials", url: "trials/", internal: true, what: "Respiratory trials that are recruiting now, from ClinicalTrials.gov"}
+  - {name: "European Lung Foundation — get involved", org: "European Lung Foundation", url: "https://europeanlung.org/en/people-and-partners/",
+     what: "Patient advisory groups and surveys that shape research and guidelines"}

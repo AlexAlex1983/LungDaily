@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block description %}For people living with COPD, asthma, pulmonary fibrosis and other lung conditions: support communities, news in plain words and real stories.{% endblock %}
+{% block head %}<link rel="canonical" href="{{ base }}/living-with/">
+<meta property="og:title" content="Living with a lung condition — {{ site.name }}">
+<meta property="og:description" content="Support communities, news in plain words and real stories for people living with lung conditions and their families.">
+<meta property="og:url" content="{{ base }}/living-with/">
+<meta property="og:image" content="{{ base }}/static/icons/logo-512.png">{% endblock %}
+{% block content %}
+<header class="section-head cat-voices">
+  <h1 class="section-title">Living with a lung condition</h1>
+  <p class="section-intro lw-intro">{{ lw.intro }}</p>
+</header>
+<p class="safety">{{ lw.safety }}</p>
+<nav class="chips" aria-label="On this page">
+  <a href="#communities">Find people who understand</a>
+  {% if news %}<a href="#plain">News in plain words</a>{% endif %}
+  <a href="#stories">Stories</a>
+  <a href="#involved">Have your say</a>
+  <a href="{{ root }}caregivers/">For carers and families</a>
+  {% if newsletter.buttondown_username %}<a href="#monthly">Monthly email</a>{% endif %}
+</nav>
+
+<section class="sect" id="communities"><header class="sect-head"><h2>Find people who understand</h2></header>
+<p class="lw-intro">These communities are run by lung health charities and patient organisations, with moderators and clear rules. They are free to join. {{ site.name }} is not connected to them.</p>
+<div class="comm-grid">
+{% for g in lw.communities %}
+  <section class="comm"><h3>{{ g.title }}</h3>
+  <ul>{% for c in g["items"] %}<li><a href="{{ c.url }}" rel="noopener" target="_blank">{{ c.name }}</a>
+    <span class="what">{{ c.what }}</span><span class="src">{{ c.org }}{% if c.where %} · {{ c.where }}{% endif %}</span></li>{% endfor %}</ul></section>
+{% endfor %}
+</div></section>
+
+{% if news %}
+<section class="sect" id="plain"><header class="sect-head"><h2>News in plain words</h2></header>
+<p class="lw-intro">Recent {{ site.name }} stories, each with a short plain-language summary. Open a story for the full article and its original source.</p>
+<ul class="plain-list">{% for p in news %}
+  <li><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a>
+    <p>{{ p.for_patients }}</p>
+    <span class="meta">{{ p.category_label }} · {{ p.date|datefmt }}</span></li>{% endfor %}
+</ul></section>
+{% endif %}
+
+<section class="sect" id="stories"><header class="sect-head"><h2>Stories</h2></header>
+{% if stories %}
+<div class="row three">{% for p in stories[:6] %}{{ card(p, root, build_id) }}{% endfor %}</div>
+{% endif %}
+<div class="cta-box">
+  <h2>Share your story</h2>
+  <p>Living with COPD, asthma, pulmonary fibrosis, bronchiectasis or another lung condition — or caring for someone who is? Your experience can help others feel less alone. We publish stories in your own words, only with your written permission, and you can stay anonymous.</p>
+  <p><a href="{{ root }}share-your-story/"><strong>How to share your story →</strong></a></p>
+</div></section>
+
+<section class="sect" id="involved"><header class="sect-head"><h2>Have your say</h2></header>
+<ul class="plain-list">{% for g in lw.get_involved or [] %}
+  <li><a href="{% if g.internal %}{{ root }}{% endif %}{{ g.url }}"{% if not g.internal %} rel="noopener" target="_blank"{% endif %}>{{ g.name }}</a>
+    <p>{{ g.what }}</p>{% if g.org %}<span class="meta">{{ g.org }}</span>{% endif %}</li>{% endfor %}
+</ul></section>
+
+{% if newsletter.buttondown_username %}
+<section class="newsletter" id="monthly" aria-labelledby="lw-nl-h">
+  <div>
+    <h2 id="lw-nl-h">Living with lung conditions — a monthly email</h2>
+    <p>Once a month: the news that matters to patients and families, in plain words, plus stories and support. Free; unsubscribe any time.</p>
+  </div>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/{{ newsletter.buttondown_username }}" method="post" target="_blank" class="nl-form">
+    <label class="visually-hidden" for="lw-nl-email">Email address</label>
+    <input type="email" name="email" id="lw-nl-email" placeholder="you@example.org" required>
+    <input type="hidden" name="tag" value="{{ newsletter.patients_tag or 'patients' }}">
+    <input type="hidden" value="1" name="embed">
+    <input type="hidden" name="referrer_url" value="{{ base }}/living-with/">
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+{% endif %}
+<p class="howmade">{{ site.name }} does not give medical advice and does not run these communities. Each link goes to the organisation that runs it. Plain-language summaries are drafted with AI-assisted tools from the original source and checked against it before publication (<a href="{{ root }}editorial-policy/">editorial standards</a>). Links checked {{ checked }}.</p>
+{% endblock %}

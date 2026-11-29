@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block description %}Share your experience of living with a lung condition, or caring for someone who is, in {{ site.name }}. In your own words, with your permission.{% endblock %}
+{% block head %}<link rel="canonical" href="{{ base }}/share-your-story/">{% endblock %}
+{% block content %}
+<article class="article page">
+<p class="kicker"><a href="{{ root }}living-with/">Living with a lung condition</a></p>
+<h1>Share your story</h1>
+<p class="dek">Living with COPD, asthma, pulmonary fibrosis, bronchiectasis or another lung condition — or caring for someone who is? Telling your story can help others feel less alone and help health professionals and decision-makers understand what really matters.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li>Email <a href="mailto:{{ site.contact_email }}?subject=My%20story%20for%20{{ site.name }}">{{ site.contact_email }}</a> with a line or two about you and your condition. Please don't send medical records or test results.</li>
+  <li>We reply with five short questions. Answer as much or as little as you like, in your own words.</li>
+  <li>We send you the finished story to read before anything is published. We only fix obvious typos, and we never use AI to rewrite your answers.</li>
+  <li>We publish it only after you confirm <strong>in writing</strong> that you agree.</li>
+</ol>
+
+<h2>Your choices</h2>
+<ul>
+  <li><strong>Your name:</strong> full name, first name only, or anonymous — you decide.</li>
+  <li><strong>No photos of you are needed.</strong> Every story uses one of our own illustrations.</li>
+  <li><strong>Changed your mind?</strong> Email us at any time and we will take your story down.</li>
+  <li>You must be 18 or over. Please don't name other people (such as your doctors or family) without their permission.</li>
+</ul>
+
+<h2>What we publish — and what we don't</h2>
+<ul>
+  <li>Your experience: diagnosis, daily life, what helped, what you wish others knew.</li>
+  <li>We don't publish advice to others about medicines or treatment, criticism of named health workers, or anything that could identify someone else.</li>
+  <li>Stories are personal experience, not medical advice. Each one carries a note saying so.</li>
+</ul>
+
+<h2>Your information</h2>
+<p>Your story includes information about your health, so we treat it carefully: we use your email only to work on your story with you, we keep only what is needed to publish it, and we delete your messages if you withdraw. Questions? Write to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+
+<p>Looking for support now? See <a href="{{ root }}living-with/#communities">moderated support communities</a> run by lung health organisations. If your breathing suddenly gets much worse, call your local emergency number.</p>
+</article>
+{% endblock %}

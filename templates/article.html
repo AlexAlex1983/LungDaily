@@ -48,6 +48,14 @@
     {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}
   </figure>
 
+  {% if post.for_patients %}
+  <aside class="plain" aria-labelledby="plain-h">
+    <h2 id="plain-h">In plain words <span>for patients and families</span></h2>
+    <p>{{ post.for_patients }}</p>
+    <p class="plain-note">A short summary of the source, not medical advice. Don't change any treatment without talking to your doctor, nurse or pharmacist. <a href="{{ root }}living-with/">More for people living with lung conditions →</a></p>
+  </aside>
+  {% endif %}
+
   {% if post.key_quote %}<blockquote class="pull">“{{ post.key_quote }}”{% if post.source.author_name %}<cite>— {{ post.source.author_name }}</cite>{% endif %}</blockquote>{% endif %}
 
   <div class="body">{{ post.html|safe }}</div>
@@ -63,7 +71,8 @@
   {% include "_newsletter.html" %}
 
   <section class="source">
-    <h2>{% if post.kind == "qa" %}About the interviewee{% else %}Original source{% endif %}</h2>
+    <h2>{% if post.kind == "qa" %}About the interviewee{% elif post.kind == "story" %}About this story{% else %}Original source{% endif %}</h2>
+    {% if post.kind == "story" %}<p>This is one person's experience, published in their own words with their written permission. It is not medical advice. <a href="{{ root }}share-your-story/">Share your story</a> · <a href="{{ root }}living-with/">Support communities</a></p>{% endif %}
     {% if x_embed %}
       <div class="xpost">
         <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none">
@@ -74,7 +83,7 @@
       <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
     {% elif post.embed.type == "linkedin" and post.embed.embed_url %}
       <iframe src="{{ post.embed.embed_url }}" height="560" width="100%" frameborder="0" allowfullscreen title="LinkedIn post"></iframe>
-    {% else %}
+    {% elif post.kind != "story" %}
       <a class="sourcecard" href="{{ post.source.url }}" rel="nofollow noopener" target="_blank">
         <strong>{{ post.source.title or post.source.author_name or post.source.url }}</strong>
         <span>{% if post.source.extra and post.source.extra.journal %}{{ post.source.extra.journal }} · {% endif %}{{ post.source.url }}</span>

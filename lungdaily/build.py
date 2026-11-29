@@ -116,8 +116,9 @@ def build() -> int:
             **ctx, root="../../", post=p, related=related, more=same_cat,
             latest=[r for r in posts[:9] if r is not p][:8], title=f"{p['headline']} — {site['name']}", active=p["category"]))
     page_titles = {"submit-news": "Send us your news", "featured": "Featured in LungDaily",
+                   "share-your-story": "Share your story",
                    "newsletter": "The Week in Respiratory Health — newsletter"}
-    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "newsletter"):
+    for page in ("about", "editorial-policy", "opt-out", "submit-news", "featured", "newsletter", "share-your-story"):
         _write(OUT / page / "index.html", env.get_template(f"{page}.html").render(
             **ctx, root="../", title=f"{page_titles.get(page, page.replace('-', ' ').title())} — {site['name']}"))
 
@@ -284,6 +285,12 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
         page("caregivers", "caregivers.html", "For caregivers", 1, cg=cg, news=portal.caregiver_posts(posts, cg),
              checked="27 November 2026", active="caregivers")
 
+    lw = portal.living_with()
+    if lw.get("communities"):
+        page("living-with", "living-with.html", "Living with a lung condition", 1, lw=lw,
+             news=portal.plain_posts(posts, int(lw.get("news_limit", 12))), stories=portal.stories(posts),
+             checked="29 November 2026", active="living-with")
+
     page("corrections", "corrections.html", "Corrections", 1,
          items=load_yaml("corrections.yaml").get("corrections") or [])
     page("widget", "widget.html", "Headlines widget", 1, hubs=hub_list)
@@ -376,7 +383,7 @@ def sitemap(posts, base, day_slugs=(), report_keys=(), extra=()) -> str:
     pages += [(f"{base}/{u}", None) for u in extra]
     pages += [(f"{base}/days/{s}/", None) for s in day_slugs]
     pages += [(f"{base}/days/", None), (f"{base}/reports/", None)] + [(f"{base}/reports/{k}/", None) for k in report_keys]
-    pages += [(f"{base}/{pg}/", None) for pg in ("about", "editorial-policy", "opt-out", "submit-news", "newsletter", "featured")]
+    pages += [(f"{base}/{pg}/", None) for pg in ("about", "editorial-policy", "opt-out", "submit-news", "newsletter", "featured", "share-your-story")]
     pages += [(f"{base}/news/{p['slug']}/", p["date"]) for p in posts]
     if posts:
         pages[0] = (pages[0][0], posts[0]["date"])

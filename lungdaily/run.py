@@ -13,6 +13,7 @@
   python -m lungdaily.run follow           follow relevant respiratory accounts on X
   python -m lungdaily.run social           after deploy: LinkedIn + Bluesky + "you've been featured" emails
   python -m lungdaily.run from-url <url> [category]  write an article from a press release / announcement link
+  python -m lungdaily.run patients-monthly [force]  "Living with lung conditions" monthly draft (Buttondown, tag patients)
   python -m lungdaily.run qa <content/qa/file.md>   publish an email Q&A (answers as given) at the next slot
   python -m lungdaily.run newsletter [force]  create this week's newsletter in Buttondown (+ language editions)
   python -m lungdaily.run linkedin-digest [force]  email the twice-weekly LinkedIn round-up draft to the editor
@@ -118,6 +119,10 @@ def main(argv: list[str]) -> int:
     elif cmd == "newsletter":
         from . import newsletter
         newsletter.run(force=len(argv) > 1 and argv[1] == "force")
+        newsletter.patients_monthly()       # first Friday of the month only
+    elif cmd == "patients-monthly":
+        from . import newsletter
+        newsletter.patients_monthly(force=len(argv) > 1 and argv[1] == "force")
     elif cmd == "tracker":
         from . import tracker_data
         tracker_data.update(int(argv[1]) if len(argv) > 1 else None)

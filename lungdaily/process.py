@@ -97,8 +97,14 @@ Format by category:
   tb, rehab, air-pollution, tobacco, vaping, ai, policy, who, guidelines, trial, paediatrics,
   primary-care, global-health, ncds, equity, diagnostics, therapeutics
 - people: names of people named in the source
+- for_patients: 1-2 short sentences (max 45 words) in plain everyday language for people living
+  with the condition and their families: what was found, decided or announced, and who it concerns.
+  Same rule as the body: ONLY what the source says. No advice, no "ask your doctor", no promises
+  about availability, timing or benefit unless the source states them; keep "may"/"in a trial".
+  Avoid jargon; explain any term you must use. Leave "" for appointments, awards, events, company
+  business news, or anything with nothing meaningful for patients.
 
-Return ONLY JSON: {"headline": "", "dek": "", "body": "", "key_quote": "", "tags": [], "people": []}"""
+Return ONLY JSON: {"headline": "", "dek": "", "body": "", "key_quote": "", "tags": [], "people": [], "for_patients": ""}"""
 
 CHECKER_SYSTEM = """You are the fact-checker of LungDaily. Compare the ARTICLE with the SOURCE.
 Fail the article if ANY of these is true:
@@ -108,6 +114,8 @@ Fail the article if ANY of these is true:
 - it gives medical advice, or could be defamatory, or reveals details about an identifiable patient
 - it is thin: it restates a headline, pads with generic background, or says the source gives no
   details — a reader would learn almost nothing beyond the headline
+- for_patients (the plain-language box, if not empty) adds facts the source lacks, gives advice,
+  overstates benefit or availability, or misleads. Start any such issue with "for_patients:".
 Minor style issues are not failures.
 
 Return ONLY JSON: {"pass": true|false, "issues": ["..."]}"""
@@ -242,8 +250,22 @@ def write(item: dict) -> dict:
                 "dek": "Test dek for offline run.",
                 "body": ("Offline test body paragraph. " * 25).strip(),
                 "key_quote": " ".join(words[:10]),
-                "tags": ["copd", "test"], "people": [item.get("author_name")]}
+                "tags": ["copd", "test"], "people": [item.get("author_name")],
+                "for_patients": "Offline test: a plain-language summary for people living with COPD and their families."}
     return ask_json("writer", WRITER_SYSTEM, user, fake=fake)
+
+
+ADVICE = ("ask your doctor", "talk to your doctor", "speak to your doctor", "consult your", "you should",
+          "should ask", "should talk", "should speak", "you can now", "now available to you")
+
+
+def patient_box(art: dict) -> str:
+    """The writer's plain-language box, or "" when it is missing, off-topic for the category, too long,
+    or slips into advice (the template adds its own fixed 'not medical advice' line)."""
+    t = " ".join(str(art.get("for_patients") or "").split())
+    if not t or word_count(t) > 60 or any(a in t.lower() for a in ADVICE):
+        return ""
+    return t
 
 
 FILLER = ("gives no further detail", "give no further detail", "no further details", "no further detail",
@@ -352,6 +374,10 @@ def rank(item: dict, sel: dict) -> float:
         from .util import is_focus
         if is_focus(item):           # owner's priority voices (voices.yaml focus: true)
             boost += float(sel["focus_boost"])
+    if sel.get("lived_experience_boost"):
+        from .util import is_focus
+        if is_focus(item, flag="lived_experience"):   # patient advocates (voices.yaml lived_experience: true)
+            boost += float(sel["lived_experience_boost"])
     if sel.get("awareness_boost"):
         from .awareness import days_for
         if days_for(item):          # e.g. a COPD item in the days around World COPD Day
@@ -534,7 +560,13 @@ def produce(item: dict, held: list, stats: dict):
         log.error("Writer returned no usable article for %s", item["id"])
         stats["failed"] = stats.get("failed", 0) + 1
         return False
+    art["for_patients"] = patient_box(art)
     verdict = check(item, art)
+    if not verdict["pass"] and art["for_patients"] and verdict["issues"] and \
+            all(str(i).lower().startswith("for_patients") for i in verdict["issues"]):
+        log.info("Patient box dropped (%s): %s", "; ".join(verdict["issues"])[:160], art["headline"])
+        art["for_patients"] = ""
+        verdict = {"pass": True, "issues": [], "note": "patient box removed by fact-check"}
     date = now().date().isoformat()
     rec = {
         "slug": _unique_slug(f"{date}-{slugify(art['headline'])}"),
@@ -544,6 +576,7 @@ def produce(item: dict, held: list, stats: dict):
         "key_quote": art.get("key_quote", "").strip(),
         "tags": [t.lower() for t in art.get("tags", [])][:5],
         "people": [p for p in art.get("people", []) if p],
+        "for_patients": art.get("for_patients", ""),
         "category": item["triage"]["category"],
         "score": item["triage"]["score"],
         "created_at": now().isoformat(timespec="seconds"),

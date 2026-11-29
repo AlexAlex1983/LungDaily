@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       kind:
-        description: "weekly = The Week in Respiratory Health (+ language editions) · congress-daily = today's congress email"
+        description: "weekly = The Week in Respiratory Health (+ language editions; first Friday also the patients monthly) · congress-daily = today's congress email · patients-monthly = Living with lung conditions (now)"
         type: choice
-        options: [weekly, congress-daily]
+        options: [weekly, congress-daily, patients-monthly]
         default: weekly
       force:
         description: "Create it again even if this week's newsletter already exists"
@@ -45,7 +45,9 @@ jobs:
         run: |
           F=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then F="force"; fi
-          if [ "${{ github.event.inputs.kind }}" = "congress-daily" ] || [ "${{ github.event.schedule }}" = "41 17 * * *" ]; then
+          if [ "${{ github.event.inputs.kind }}" = "patients-monthly" ]; then
+            python -m lungdaily.run patients-monthly $F
+          elif [ "${{ github.event.inputs.kind }}" = "congress-daily" ] || [ "${{ github.event.schedule }}" = "41 17 * * *" ]; then
             python -m lungdaily.run congress-daily $F
           else
             python -m lungdaily.run newsletter $F

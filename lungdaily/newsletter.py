@@ -105,7 +105,9 @@ def run(force: bool = False) -> bool:
         return False
     status = "about_to_send" if ncfg.get("mode") == "send" else "draft"
     langs = [l for l in ncfg.get("languages") or [] if l in LANGUAGES]
-    english_filter = _filters([("not_contains", f"lang-{l}") for l in langs]) if langs else None
+    ptag = ncfg.get("patients_tag", "patients") if ncfg.get("patients_monthly") else ""
+    excl = [("not_contains", f"lang-{l}") for l in langs] + ([("not_contains", ptag)] if ptag else [])
+    english_filter = _filters(excl) if excl else None   # patients-list subscribers get only the monthly email
     email_id = create_email(key, subject, body, status, english_filter)
     if not email_id:
         return False
@@ -191,9 +193,98 @@ def ensure_tags(key: str, names: list[str]) -> None:
         for n in names:
             if n not in have:
                 requests.post("https://api.buttondown.com/v1/tags", headers=h, timeout=30,
-                              json={"name": n, "color": "#0B6E73", "description": "Newsletter language edition"})
+                              json={"name": n, "color": "#0B6E73", "description": "Newsletter edition / audience"})
     except (requests.RequestException, ValueError) as e:
         log.warning("Newsletter: could not check tags: %s", e)
+
+
+# ---------------------------------------------------------------- patients & families monthly
+
+def patients_pick(days: int = 31, n: int = 8) -> list[dict]:
+    """Last month's articles with a plain-language box (best first, max 2 per source) + any stories."""
+    since = now() - dt.timedelta(days=days)
+    recs = []
+    for p in POSTS.glob("*.json"):
+        r = read_json(p, {})
+        d = parse_date(r.get("published_at"))
+        if r.get("status") == "published" and d and d >= since and (r.get("for_patients") or r.get("kind") == "story"):
+            recs.append(r)
+    recs.sort(key=lambda r: (r.get("kind") != "story", -float(r.get("score") or 0)))
+    out, per = [], {}
+    for r in recs:
+        a = ((r.get("source") or {}).get("author_name") or "").lower()
+        if per.get(a, 0) < 2:
+            out.append(r)
+            per[a] = per.get(a, 0) + 1
+        if len(out) >= n:
+            break
+    return out
+
+
+def patients_compose(recs: list[dict], site: dict, base: str) -> tuple[str, str]:
+    month = now().strftime("%B %Y")
+    stories = [r for r in recs if r.get("kind") == "story"]
+    news = [r for r in recs if r.get("kind") != "story"]
+    subject = f"Living with lung conditions — {month}: {(news or recs)[0]['headline']}"
+    lines = [f"*{month}*", "",
+             f"The month's lung-health news that matters to patients and families, in plain words, from {site['name']}.", ""]
+    for i, r in enumerate(news):
+        url = f"{base}/news/{r['slug']}/?utm_source=newsletter&utm_campaign=patients"
+        if i == 0:
+            lines += [f"[![]({base}/cards/{r['slug']}.png)]({url})", ""]
+        lines += [f"### [{r['headline']}]({url})", "", r.get("for_patients") or r.get("dek", ""), ""]
+    if stories:
+        lines += ["## Stories", ""]
+        for r in stories:
+            lines += [f"### [{r['headline']}]({base}/news/{r['slug']}/)", "", r.get("dek", ""), ""]
+    lines += ["---", "",
+              f"**Looking for people who understand?** Find moderated support communities run by lung health "
+              f"organisations: [{base.replace('https://', '')}/living-with]({base}/living-with/#communities)", "",
+              f"**Your story can help others.** [Share your story]({base}/share-your-story/) — in your own words, "
+              f"only with your permission.", "",
+              f"Summaries are drafted with AI-assisted tools from the original sources and checked against them "
+              f"([editorial standards]({base}/editorial-policy/)). This email is not medical advice: don't change any "
+              f"treatment without talking to your doctor, nurse or pharmacist. If your breathing suddenly gets much "
+              f"worse, call your local emergency number."]
+    return subject[:150], "\n".join(lines)
+
+
+def patients_monthly(force: bool = False) -> bool:
+    """First Friday of the month (called from the weekly newsletter job): a Buttondown DRAFT for
+    subscribers tagged `patients` (sign-up form on /living-with/). Owner reviews and presses Send."""
+    cfg = settings()
+    ncfg, site = cfg.get("newsletter") or {}, cfg["site"]
+    base = site["base_url"].rstrip("/")
+    if not ncfg.get("patients_monthly"):
+        log.info("Patients monthly: off (settings.yaml -> newsletter.patients_monthly)")
+        return False
+    month = now().strftime("%Y-%m")
+    state = read_json(STATE, {})
+    if not force and (now().day > 7 or state.get("patients_month") == month):
+        log.info("Patients monthly: not due (first Friday only; last %s)", state.get("patients_month"))
+        return False
+    recs = patients_pick(n=int(ncfg.get("patients_top_n", 8)))
+    if len(recs) < 3:
+        log.info("Patients monthly: only %d plain-language stories this month, skipping", len(recs))
+        return False
+    subject, body = patients_compose(recs, site, base)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"## Patients monthly {month}\n\n**{subject}**\n\n{body}\n")
+    key = os.environ.get("BUTTONDOWN_API_KEY")
+    if not key:
+        log.info("Patients monthly: BUTTONDOWN_API_KEY not set — composed only (see run summary)")
+        return False
+    tag = ncfg.get("patients_tag", "patients")
+    ensure_tags(key, [tag])
+    eid = create_email(key, subject, body, "draft", _filters([("contains", tag)]))
+    if not eid:
+        return False
+    state.update({"patients_month": month, "patients_id": eid})
+    write_json(STATE, state)
+    log.info("Patients monthly %s created as draft: %s", month, subject)
+    return True
 
 
 # ---------------------------------------------------------------- congress daily
