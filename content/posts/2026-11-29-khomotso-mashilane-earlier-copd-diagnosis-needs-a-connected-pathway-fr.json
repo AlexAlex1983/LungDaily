@@ -44,6 +44,9 @@
   "status": "published",
   "published_at": "2026-11-29T13:00:13+00:00",
   "shared": {
-    "x": "2127026334266167804"
+    "x": "2127026334266167804",
+    "linkedin": "make",
+    "linkedin_at": "2026-11-29T13:07:27+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n3hbwuysp72n"
   }
 }
