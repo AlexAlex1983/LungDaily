@@ -429,6 +429,12 @@ _qa.write_text(_qa.read_text().replace("consent: no", "consent: yes"))
 _qs = _sub.qa("content/qa/test.md")
 _qr = json.loads((POSTS / f"{_qs}.json").read_text())
 assert _qr["status"] == "ready" and "**Why spirometry?**" in _qr["body"] and "Because it works." in _qr["body"]
+# from-url with editor-pasted source text: real link cited, text used as given, no fetch
+_fi = _sub.item_from_text("https://www.thelancet.com/journals/lancet/article/X/fulltext",
+                          "---\ntitle: COPD as a life-course disorder\npublisher: The Lancet\npublished_at: '2026-11-28'\n---\n" + "COPD word " * 30)
+assert _fi and _fi["url"].startswith("https://www.thelancet.com/") and _fi["author_name"] == "The Lancet" and _fi["title"].startswith("COPD as")
+assert _fi["extra"]["page_fetched"] and _fi["text"].startswith("COPD word")
+assert _sub.item_from_text("https://example.org/x", "too short") is None and _sub.item_from_text("", "COPD word " * 30) is None
 # newsletter form + congress banner
 import yaml as _y
 _cfg = _y.safe_load(open("config/settings.yaml")); _cfg["newsletter"]["buttondown_username"] = "lungdaily"

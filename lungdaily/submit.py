@@ -32,6 +32,27 @@ def _meta(page: str, *names: str) -> str:
     return ""
 
 
+def item_from_text(url: str, raw: str) -> dict | None:
+    """Source text the editor pasted (e.g. a paywalled journal editorial they have access to),
+    for a page our fetcher cannot read. `url` is the real source link, cited in the article.
+    Optional front matter (YAML between --- lines): title, publisher, published_at.
+    The text is used verbatim, then triaged, written and fact-checked like any other item.
+    Passed as a workflow input, never committed, so publisher text is not republished in the repo."""
+    url, raw = url.strip(), raw.strip()
+    meta, text = {}, raw
+    m = re.match(r"(?s)---\n(.*?)\n---\n(.*)", raw)
+    if m:
+        meta, text = yaml.safe_load(m.group(1)) or {}, m.group(2).strip()
+    if not url.startswith("http") or len(text.split()) < 40:
+        log.error("From URL: pasted text needs the source url and at least 40 words (%d)", len(text.split()))
+        return None
+    return make_item("rss", "submitted-" + hashlib.sha1(url.encode()).hexdigest()[:16], url=url,
+                     title=str(meta.get("title") or ""), text=text,
+                     author_name=str(meta.get("publisher") or urlparse(url).netloc.replace("www.", "")),
+                     published_at=str(meta.get("published_at") or now().isoformat()),
+                     extra={"feed": "Submitted", "submitted": True, "page_fetched": True})
+
+
 def item_from_url(url: str) -> dict | None:
     url = real_url(url.strip())
     try:
@@ -54,9 +75,10 @@ def item_from_url(url: str) -> dict | None:
                      extra={"feed": "Submitted", "submitted": True, "page_fetched": True})
 
 
-def from_url(url: str, category: str = "") -> str | None:
-    """Write one article from a URL straight into the ready queue. Returns the slug (or None)."""
-    item = item_from_url(url)
+def from_url(url: str, category: str = "", text: str = "") -> str | None:
+    """Write one article from a URL straight into the ready queue. Returns the slug (or None).
+    With `text`, that pasted source text is used instead of fetching the page."""
+    item = item_from_text(url, text) if text.strip() else item_from_url(url)
     if not item:
         return None
     process.triage([item])

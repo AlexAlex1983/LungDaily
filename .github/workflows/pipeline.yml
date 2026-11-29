@@ -26,6 +26,9 @@ on:
       category:
         description: "from-url: optional section — voices, research, policy, approvals, people, events (blank = automatic)"
         required: false
+      source_text:
+        description: "from-url: optional pasted source text (e.g. a paywalled editorial) used instead of fetching url; url is still cited. Not saved in the repo."
+        required: false
 
 permissions:
   contents: write
@@ -82,6 +85,7 @@ jobs:
           IN_IMAGE_CREDIT: ${{ github.event.inputs.image_credit }}
           IN_URL: ${{ github.event.inputs.url }}
           IN_CATEGORY: ${{ github.event.inputs.category }}
+          IN_SOURCE_TEXT: ${{ github.event.inputs.source_text }}
         run: |
           ACTION="${{ github.event.inputs.action }}"
           if [ -z "$ACTION" ]; then

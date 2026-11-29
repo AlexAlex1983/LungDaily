@@ -24,6 +24,7 @@
 """
 from __future__ import annotations
 
+import os
 import sys
 
 from . import amplify, build, collect, follow, images, process
@@ -77,7 +78,7 @@ def main(argv: list[str]) -> int:
         return 0 if featured.send_test() else 3
     elif cmd == "from-url" and len(argv) > 1:
         from . import submit
-        slug = submit.from_url(argv[1], argv[2] if len(argv) > 2 else "")
+        slug = submit.from_url(argv[1], argv[2] if len(argv) > 2 else "", os.environ.get("IN_SOURCE_TEXT", ""))
         build.build()
         return 0 if slug else 2
     elif cmd == "qa" and len(argv) > 1:
