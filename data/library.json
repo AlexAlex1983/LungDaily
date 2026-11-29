@@ -242,7 +242,8 @@
     "2026-11-29-copd-survival-in-denmark-improved-from-1983-to-2018-but-lagged-behind": "research/research-17.jpg",
     "2026-11-29-khomotso-mashilane-earlier-copd-diagnosis-needs-a-connected-pathway-fr": "airways/airways-07.jpg",
     "2026-11-29-lancet-editorial-backs-new-copd-classification-to-enable-earlier-diagn": "airways/airways-10.jpg",
-    "2026-11-29-higher-personal-pm2-5-exposure-linked-to-less-light-activity-the-next": "pollution/pollution-04.jpg"
+    "2026-11-29-higher-personal-pm2-5-exposure-linked-to-less-light-activity-the-next": "pollution/pollution-04.jpg",
+    "2026-11-29-gold-now-classes-a-single-moderate-copd-exacerbation-as-high-risk-says": "airways/airways-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -265,7 +266,7 @@
     "pharma/pharma-15.jpg": 197,
     "city/city-12.jpg": 19,
     "research/research-11.jpg": 179,
-    "airways/airways-04.jpg": 21,
+    "airways/airways-04.jpg": 244,
     "ctscan/ctscan-10.jpg": 139,
     "ctscan/ctscan-05.jpg": 164,
     "asthma/asthma-04.jpg": 24,
@@ -442,5 +443,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 243
+  "counter": 244
 }

@@ -3692,49 +3692,5 @@
       }
     },
     "status": "held"
-  },
-  {
-    "slug": "2026-11-29-gold-now-classes-a-single-moderate-copd-exacerbation-as-high-risk-says",
-    "headline": "GOLD now classes a single moderate COPD exacerbation as high risk, says Claus Vogelmeier",
-    "dek": "The chair of the GOLD Science Committee told HCPLive the change reflects newer data in treatment-naive patients and evidence of high cardiovascular risk after an exacerbation.",
-    "body": "Patients with chronic obstructive pulmonary disease (COPD) who have had even one moderate exacerbation in the past year now fall into the Global Initiative for Chronic Obstructive Lung Disease (GOLD) high-risk group E, according to an HCPLive interview with Claus F. Vogelmeier, MD. He chairs the GOLD Science Committee and is professor of medicine at Philipps University of Marburg, Germany.\n\nGOLD now states that even one moderate or severe exacerbation before maintenance therapy increases the risk of subsequent events and should prompt consideration of treatment escalation, aiming for a low disease activity state without exacerbations. Vogelmeier said the previous threshold of at least two moderate or one severe exacerbation came from data about 15 years old in selected secondary and tertiary care patients whose treatment status was unknown. \"We learned that, in particular, the cardiovascular risk in the aftermath of an exacerbation is very high…and that's another argument why we came to the conclusion that every exacerbation counts,\" he said.\n\nThe report also introduces disease stability and clinical control as treatment targets, an approach Vogelmeier said GOLD borrowed from rheumatology. Disease stability is a low disease activity state with no exacerbations, no worsening of symptoms and no accelerated loss of lung function; clinical control also requires symptoms below a defined threshold. He said the longer-term goal is to change the natural course of COPD, and that a period without exacerbations or major deterioration is the most attainable near-term target because most trials collect those data. An analysis of five phase 3 trials in the American Journal of Respiratory and Critical Care Medicine linked achieving disease stability with better longer-term outcomes.\n\nVogelmeier said the current exacerbation definition is descriptive, and that grading severity by physician contact, corticosteroid use or hospitalisation is subjective and usable only after the event. He pointed to the Rome proposal, which grades exacerbations as mild, moderate or severe using measures such as heart rate, respiratory rate, oxygen saturation and C-reactive protein, and which he said predicts prognosis.\n\nGOLD has also fully revised its multimorbidity chapter, calling for clinicians to actively search for comorbidities, which are often underdiagnosed and undertreated. Vogelmeier described COPD and cardiovascular disease as a syndemic in which each worsens the other's prognosis, and said it remains an open question whether biologics have effects outside the lung, including on the cardiovascular system.",
-    "key_quote": "We learned that, in particular, the cardiovascular risk in the aftermath of an exacerbation is very high…and that's another argument why we came to the conclusion that every exacerbation counts",
-    "tags": [
-      "copd",
-      "guidelines",
-      "therapeutics"
-    ],
-    "people": [
-      "Claus Vogelmeier"
-    ],
-    "category": "research",
-    "score": 9.0,
-    "created_at": "2026-11-29T17:09:52+00:00",
-    "checker": {
-      "pass": false,
-      "issues": [
-        "body length 395 words outside limits"
-      ]
-    },
-    "embed": {
-      "type": "link",
-      "url": "https://www.hcplive.com/view/gold-lowers-copd-high-risk-bar-1-exacerbation-claus-vogelmeier-md"
-    },
-    "mentions": [],
-    "source": {
-      "id": "rss:91a9a3e572d66c9f",
-      "source": "rss",
-      "url": "https://www.hcplive.com/view/gold-lowers-copd-high-risk-bar-1-exacerbation-claus-vogelmeier-md",
-      "title": "GOLD Lowers COPD High-Risk Bar to 1 Exacerbation: Claus Vogelmeier, MD",
-      "author_name": "HCPLive",
-      "author_handle": "",
-      "author_url": "",
-      "published_at": "2026-11-29T15:05:49+00:00",
-      "extra": {
-        "feed": "Google News — COPD",
-        "page_fetched": true
-      }
-    },
-    "status": "held"
   }
 ]
