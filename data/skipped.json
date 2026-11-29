@@ -1285,5 +1285,27 @@
     "title": "This is the first report of 24-h FEV1 response to a biologic (rademikibart) in a large cohort of adults with moderate-to-severe uncontrolled asthma, based on se",
     "url": "https://x.com/ERSpublications/status/2126617168812920879",
     "why": "writer: Single teaser post; one finding, no design, comparator or journal details"
+  },
+  {
+    "at": "2026-11-29T05:08:53+00:00",
+    "id": "linkedin:7532518814807150592",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "linkedin",
+    "author": "International Association for the Study of Lung Cancer",
+    "title": "Devarakonda et al. set out to characterize genomic and transcriptomic alterations in relapsed SCLC with the goal of identifying potential pathways for functiona",
+    "url": "https://www.linkedin.com/posts/iaslc_lungcancerresearch-jto-activity-7532518814807150592-HL29",
+    "why": "writer: Teaser-level post: no sample size, journal or data, only a brief summary."
+  },
+  {
+    "at": "2026-11-29T05:08:56+00:00",
+    "id": "x:2126888940963611052",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: Air pollution is associated with virus-induced acute exacerbations of COPD. Influenza virus and respiratory syncytial virus were positively c",
+    "url": "https://x.com/ERSpublications/status/2126888940963611052",
+    "why": "writer: Single teaser post; too few facts for a full article"
   }
 ]
