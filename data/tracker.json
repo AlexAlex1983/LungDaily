@@ -1,0 +1,627 @@
+{
+  "2026-11-28-fda-approves-new-therapies-across-five-cancers-in-november-including-n": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "amivantamab and hyaluronidase-lpuj (Rybrevant Faspro)",
+    "condition": "head and neck squamous cell carcinoma",
+    "country": "US",
+    "outcome": "approved",
+    "date": "2026-11-05",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:03:03+00:00"
+  },
+  "2026-11-27-the-union-and-partners-publish-report-on-widening-access-to-inhaled-me": {
+    "kind": "policy",
+    "body": "The Union",
+    "subject": "Enhancing Access to Inhaled Medicines: Lessons from Insulin Access",
+    "condition": "asthma and COPD",
+    "country": "",
+    "outcome": "strategy / report published",
+    "date": "2026-11-27",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:05+00:00"
+  },
+  "2026-11-27-saffron-osimertinib-plus-savolitinib-improves-pfs-and-os-in-egfr-mutan": {
+    "kind": "readout",
+    "body": "",
+    "subject": "SAFFRON",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-11-27",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:08+00:00"
+  },
+  "2026-11-27-canadian-cancer-society-urges-all-provinces-and-territories-to-fully-i": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:10+00:00"
+  },
+  "2026-11-26-china-s-nmpa-accepts-hutchmed-application-for-savolitinib-plus-osimert": {
+    "kind": "approval",
+    "body": "China National Medical Products Administration (NMPA)",
+    "subject": "ORPATHYS (savolitinib) combined with osimertinib",
+    "condition": "non-small cell lung cancer",
+    "country": "China",
+    "outcome": "filing accepted",
+    "date": "2026-11-26",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:03:11+00:00"
+  },
+  "2026-11-26-european-commission-approves-six-weekly-libtayo-dosing-including-in-fi": {
+    "kind": "approval",
+    "body": "European Commission",
+    "subject": "",
+    "condition": "non-small cell lung cancer",
+    "country": "EU",
+    "outcome": "label expanded",
+    "date": "2026-11-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:12+00:00"
+  },
+  "2026-11-25-phase-3-verducatib-bronchiectasis-trial-now-recruiting-in-22-countries": {
+    "kind": "readout",
+    "body": "Boehringer Ingelheim",
+    "subject": "AIRTIVITY",
+    "condition": "bronchiectasis",
+    "country": "",
+    "outcome": "trial started",
+    "date": "2026-11-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:14+00:00"
+  },
+  "2026-11-25-hull-respiratory-team-secures-funding-for-proactive-copd-treatment": {
+    "kind": "policy",
+    "body": "Hull University Teaching Hospitals NHS Trust",
+    "subject": "",
+    "condition": "COPD",
+    "country": "England",
+    "outcome": "funding committed",
+    "date": "2026-11-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:17+00:00"
+  },
+  "2026-11-25-maia-biotechnology-begins-dosing-patients-in-spain-in-phase-3-thio-104": {
+    "kind": "readout",
+    "body": "MAIA Biotechnology",
+    "subject": "THIO-104",
+    "condition": "non-small cell lung cancer",
+    "country": "Spain",
+    "outcome": "trial started",
+    "date": "2026-11-24",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:03:19+00:00"
+  },
+  "2026-11-25-cipla-and-teva-win-usfda-approval-for-first-generic-flovent-hfa-in-110": {
+    "kind": "approval",
+    "body": "USFDA",
+    "subject": "generic Flovent HFA",
+    "condition": "",
+    "country": "US",
+    "outcome": "approved",
+    "date": "2026-11-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:21+00:00"
+  },
+  "2026-11-25-us-supreme-court-declines-to-hear-appeal-over-order-blocking-federal-r": {
+    "kind": "policy",
+    "body": "US Supreme Court",
+    "subject": "",
+    "condition": "",
+    "country": "",
+    "outcome": "court ruling",
+    "date": "2026-11-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:23+00:00"
+  },
+  "2026-11-25-us-fda-clears-first-generic-flovent-hfa-asthma-inhaler-made-by-cipla-a": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "Flovent HFA",
+    "condition": "asthma",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-11-25",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:26+00:00"
+  },
+  "2026-11-24-updated-asthma-guidance-changes-how-children-under-five-are-diagnosed": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:29+00:00"
+  },
+  "2026-11-24-eea-links-fine-particle-pollution-to-about-222-000-premature-deaths-in": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:31+00:00"
+  },
+  "2026-11-24-american-lung-association-senate-funding-bills-are-a-step-in-the-right": {
+    "kind": "policy",
+    "body": "Senate",
+    "subject": "Senate appropriations bills",
+    "condition": "lung health",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-11-24",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:34+00:00"
+  },
+  "2026-11-23-erasca-reports-tumour-shrinkage-in-early-trial-of-ras-targeting-pill-e": {
+    "kind": "readout",
+    "body": "Erasca",
+    "subject": "ERAS-0015",
+    "condition": "advanced pancreatic and lung cancers",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-11-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:38+00:00"
+  },
+  "2026-11-23-amico-phase-iii-trial-to-test-metformin-against-accelerated-lung-agein": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:41+00:00"
+  },
+  "2026-11-23-nucala-approved-in-korea-for-copd-patients-with-persistent-exacerbatio": {
+    "kind": "approval",
+    "body": "",
+    "subject": "Nucala (mepolizumab)",
+    "condition": "COPD",
+    "country": "Korea",
+    "outcome": "approved",
+    "date": "2026-11-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:42+00:00"
+  },
+  "2026-11-23-fda-rejects-ivonescimab-for-egfr-mutant-lung-cancer-citing-93-of-trial": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "ivonescimab",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "rejected",
+    "date": "2026-11-13",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:03:45+00:00"
+  },
+  "2026-11-23-fda-issues-complete-response-letter-for-ivonescimab-in-egfr-mutated-ns": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "ivonescimab",
+    "condition": "",
+    "country": "United States",
+    "outcome": "rejected",
+    "date": "2026-11-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:47+00:00"
+  },
+  "2026-11-22-rep-bob-onder-introduces-bill-requiring-insurers-to-cover-allergy-and": {
+    "kind": "policy",
+    "body": "Rep. Bob Onder",
+    "subject": "Allergy & Asthma Patient Protection Act",
+    "condition": "allergy and asthma",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-11-22",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:49+00:00"
+  },
+  "2026-11-22-un-inter-agency-task-force-on-ncds-holds-27th-meeting-at-who-in-geneva": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:52+00:00"
+  },
+  "2026-11-21-fda-grants-accelerated-approval-to-neladalkib-for-advanced-alk-positiv": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "neladalkib",
+    "condition": "ALK-positive non-small cell lung cancer",
+    "country": "US",
+    "outcome": "approved",
+    "date": "2026-11-21",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:03:55+00:00"
+  },
+  "2026-11-20-downpatrick-roadside-monitor-breaches-northern-ireland-no2-limit-for-f": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:03:58+00:00"
+  },
+  "2026-11-19-people-activism-forum-questions-india-s-ncap-spending-as-air-pollution": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:02+00:00"
+  },
+  "2026-11-19-ers-experts-take-part-in-11th-european-conference-on-tobacco-control-i": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:04+00:00"
+  },
+  "2026-11-19-asthma-lung-uk-welcomes-tobacco-and-vapes-act-as-it-nears-entry-into-f": {
+    "kind": "policy",
+    "body": "",
+    "subject": "Tobacco and Vapes Act",
+    "condition": "",
+    "country": "",
+    "outcome": "adopted / enacted",
+    "date": "2026-11-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:07+00:00"
+  },
+  "2026-11-19-ers-joins-coalition-urging-cop31-to-put-healthcare-workers-at-centre-o": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:10+00:00"
+  },
+  "2026-11-19-international-federation-on-ageing-joins-speak-up-for-copd-and-backs-t": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:12+00:00"
+  },
+  "2026-11-18-wisconsin-act-76-ratifies-respiratory-care-interstate-compact-says-rep": {
+    "kind": "policy",
+    "body": "Wisconsin State Representative Jessie Rodriguez",
+    "subject": "",
+    "condition": "lung health",
+    "country": "Wisconsin",
+    "outcome": "adopted / enacted",
+    "date": "2026-11-18",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:04:16+00:00"
+  },
+  "2026-11-18-british-thoracic-society-seeks-feedback-on-draft-pulmonary-nodules-gui": {
+    "kind": "policy",
+    "body": "British Thoracic Society",
+    "subject": "draft Pulmonary Nodules Guideline",
+    "condition": "pulmonary nodules",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-11-18",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:20+00:00"
+  },
+  "2026-11-18-irish-lung-cancer-screening-pilot-takes-ct-scans-to-gaa-clubs-with-ove": {
+    "kind": "policy",
+    "body": "Beaumont Hospital and RCSI",
+    "subject": "Lung Health Check pilot",
+    "condition": "lung cancer",
+    "country": "Ireland",
+    "outcome": "other",
+    "date": "2026-11-18",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:23+00:00"
+  },
+  "2026-11-17-american-lung-association-reports-lung-cancer-5-year-survival-at-31-ur": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:26+00:00"
+  },
+  "2026-11-17-biologic-prior-authorisation-approvals-for-children-with-atopic-condit": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:28+00:00"
+  },
+  "2026-11-17-biologic-prior-authorisation-for-children-with-atopic-conditions-took": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:30+00:00"
+  },
+  "2026-11-17-fda-issues-complete-response-letter-for-summit-s-ivonescimab-in-egfr-m": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "ivonescimab",
+    "condition": "EGFR-mutated non-small cell lung cancer",
+    "country": "US",
+    "outcome": "rejected",
+    "date": "2026-11-17",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:32+00:00"
+  },
+  "2026-11-16-rein-therapeutics-reports-preliminary-blinded-phase-2-renew-data-in-id": {
+    "kind": "readout",
+    "body": "Rein Therapeutics",
+    "subject": "RENEW",
+    "condition": "idiopathic pulmonary fibrosis",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-11-16",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:34+00:00"
+  },
+  "2026-11-15-georgia-lawmaker-michelle-au-urges-cigarette-tax-rise-to-help-fund-med": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:37+00:00"
+  },
+  "2026-11-15-civil-rights-group-highlights-race-based-spirometry-and-veterans-disab": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:40+00:00"
+  },
+  "2026-11-14-national-screenings-to-detect-copd-to-start-this-year-report-says": {
+    "kind": "policy",
+    "body": "",
+    "subject": "national screenings to detect COPD",
+    "condition": "COPD",
+    "country": "",
+    "outcome": "announced",
+    "date": "2026-11-14",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:42+00:00"
+  },
+  "2026-11-14-31-health-groups-urge-us-congress-to-pass-soar-act-before-2027": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:45+00:00"
+  },
+  "2026-11-14-pulmonary-fibrosis-trust-to-take-survey-findings-to-westminster": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:04:47+00:00"
+  },
+  "2026-11-14-zipalertinib-plus-chemotherapy-heads-toward-fda-review-in-egfr-exon-20": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "Zipalertinib plus chemotherapy",
+    "condition": "lung cancer with EGFR exon 20 insertion mutations",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-11-14",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:50+00:00"
+  },
+  "2026-11-13-fda-feedback-supports-planned-trial-and-possible-early-approval-for-bl": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "Black Diamond's lung cancer drug",
+    "condition": "lung cancer",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-11-13",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:04:53+00:00"
+  },
+  "2026-11-13-merck-receives-positive-chmp-opinion-to-extend-enflonsia-use-to-childr": {
+    "kind": "approval",
+    "body": "CHMP",
+    "subject": "Enflonsia (clesrovimab)",
+    "condition": "RSV disease",
+    "country": "EU",
+    "outcome": "recommended for approval",
+    "date": "2026-11-13",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:04:55+00:00"
+  },
+  "2026-11-13-il-33-blockade-cut-copd-exacerbations-by-29-34-in-two-phase-iii-trials": {
+    "kind": "readout",
+    "body": "European Medical Journal",
+    "subject": "",
+    "condition": "COPD",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-11-13",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:04:57+00:00"
+  },
+  "2026-11-13-blossomhill-gets-fda-alignment-on-phase-2-dose-for-lung-cancer-drug-2": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "phase 2 dose for its lung cancer drug",
+    "condition": "lung cancer",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-11-13",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:00+00:00"
+  },
+  "2026-11-13-who-tb-incidence-down-14-since-2015-far-short-of-50-milestone-for-2025": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:02+00:00"
+  },
+  "2026-11-12-who-an-estimated-10-6-million-people-developed-tb-in-2025": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:05+00:00"
+  },
+  "2026-11-12-ethris-announces-positive-phase-2a-results-for-eth47-in-mild-to-modera": {
+    "kind": "readout",
+    "body": "Ethris",
+    "subject": "",
+    "condition": "asthma",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-11-12",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:08+00:00"
+  },
+  "2026-11-12-gps-to-receive-40m-to-support-patients-with-frailty-heart-disease-and": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:11+00:00"
+  },
+  "2026-11-12-moderna-rsv-vaccine-shown-to-give-strong-protection-against-serious-ca": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:14+00:00"
+  },
+  "2026-11-12-amicus-tells-supreme-court-lungs-of-even-children-in-delhi-are-not-pin": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:18+00:00"
+  },
+  "2026-11-12-investigational-immunotherapy-nearly-doubled-overall-survival-in-advan": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:20+00:00"
+  },
+  "2026-11-11-cullinan-starts-fda-review-for-zipalertinib-in-first-line-lung-cancer": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "zipalertinib",
+    "condition": "first-line lung cancer",
+    "country": "US",
+    "outcome": "filing accepted",
+    "date": "2026-11-11",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:23+00:00"
+  },
+  "2026-11-11-philippines-health-department-pushes-higher-taxes-on-tobacco-alcohol-a": {
+    "kind": "policy",
+    "body": "Department of Health",
+    "subject": "higher excise taxes on tobacco, alcohol and sugary products",
+    "condition": "noncommunicable diseases",
+    "country": "Philippines",
+    "outcome": "announced",
+    "date": "2026-11-11",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:05:26+00:00"
+  },
+  "2026-11-11-slovak-health-minister-cites-swedish-experience-in-shaping-lung-cancer": {
+    "kind": "policy",
+    "body": "Minister of Health of the Slovak Republic",
+    "subject": "future of lung cancer screening",
+    "condition": "lung cancer",
+    "country": "Slovakia",
+    "outcome": "announced",
+    "date": "2026-11-10",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-11-29T19:05:29+00:00"
+  },
+  "2026-11-11-firs-says-climate-change-is-a-growing-threat-to-lung-health-and-calls": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:31+00:00"
+  },
+  "2026-11-10-300-000-people-to-receive-support-from-their-doctor-this-winter-says-a": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:34+00:00"
+  },
+  "2026-11-10-40m-for-gps-to-keep-vulnerable-patients-out-of-hospital-this-winter-po": {
+    "kind": "policy",
+    "body": "",
+    "subject": "£40m for GPs to keep vulnerable patients out of hospital this winter",
+    "condition": "frailty, heart disease and COPD",
+    "country": "",
+    "outcome": "funding committed",
+    "date": "2026-11-10",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:39+00:00"
+  },
+  "2026-11-10-who-says-climate-action-can-improve-health-and-save-lives-in-cop31-pos": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:05:43+00:00"
+  },
+  "2026-11-10-samsung-bioepis-keytruda-biosimilar-sb27-meets-equivalence-in-phase-3": {
+    "kind": "readout",
+    "body": "Samsung Bioepis",
+    "subject": "SB27",
+    "condition": "lung cancer",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-11-10",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:45+00:00"
+  },
+  "2026-11-09-merck-starts-enhance-3-copd-trial-as-cancer-drug-review-nears": {
+    "kind": "readout",
+    "body": "Merck",
+    "subject": "ENHANCE 3",
+    "condition": "COPD",
+    "country": "",
+    "outcome": "trial started",
+    "date": "2026-11-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:47+00:00"
+  },
+  "2026-11-09-samsung-bioepis-keytruda-biosimilar-meets-equivalence-endpoint-in-phas": {
+    "kind": "readout",
+    "body": "Samsung Bioepis",
+    "subject": "Keytruda biosimilar",
+    "condition": "lung cancer",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-11-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:50+00:00"
+  },
+  "2026-11-09-government-announces-40m-programme-to-help-gps-support-vulnerable-pati": {
+    "kind": "policy",
+    "body": "Government",
+    "subject": "£40 million programme to help GPs identify and support vulnerable patients this winter",
+    "condition": "heart disease, frailty or COPD",
+    "country": "UK",
+    "outcome": "announced",
+    "date": "2026-11-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:53+00:00"
+  },
+  "2026-11-09-us-fda-declines-to-approve-novocure-s-lung-cancer-device": {
+    "kind": "approval",
+    "body": "US FDA",
+    "subject": "Novocure's lung cancer device",
+    "condition": "lung cancer",
+    "country": "US",
+    "outcome": "rejected",
+    "date": "2026-11-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-29T19:05:56+00:00"
+  },
+  "2026-11-08-punjab-minister-cites-fall-in-asthma-hospital-visits-as-test-of-air-qu": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:06:00+00:00"
+  },
+  "2026-11-07-air-pollution-costs-india-up-to-9-5-of-gdp-new-report-says": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:06:02+00:00"
+  },
+  "2026-11-07-removing-prior-authorisation-for-copd-inhalers-in-british-columbia-lin": {
+    "kind": "none",
+    "v": 1,
+    "at": "2026-11-29T19:06:05+00:00"
+  }
+}
