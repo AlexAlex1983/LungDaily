@@ -237,7 +237,8 @@
     "2026-11-28-doctorspeak-air-pollution-poses-particular-risks-to-children-s-develop": "pollution/pollution-03.jpg",
     "2026-11-28-network-meta-analysis-finds-cbt-based-interventions-linked-to-higher-q": "tobacco/tobacco-03.jpg",
     "2026-11-28-study-links-g-csf-surge-during-rhinovirus-infection-to-asthma-flare-up": "cells/cells-10.jpg",
-    "2026-11-29-meilan-han-new-copd-treatments-mark-one-of-the-most-exciting-times-in": "airways/airways-11.jpg"
+    "2026-11-29-meilan-han-new-copd-treatments-mark-one-of-the-most-exciting-times-in": "airways/airways-11.jpg",
+    "2026-11-29-best-care-one-lung-programme-identified-2-575-screening-eligible-patie": "ctscan/ctscan-15.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -375,7 +376,7 @@
     "pollution/pollution-08.jpg": 133,
     "pharma/pharma-04.jpg": 134,
     "data/data-08.jpg": 135,
-    "ctscan/ctscan-15.jpg": 136,
+    "ctscan/ctscan-15.jpg": 239,
     "xray/xray-06.jpg": 137,
     "lungs/lungs-18.jpg": 138,
     "globe/globe-07.jpg": 140,
@@ -437,5 +438,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 238
+  "counter": 239
 }
