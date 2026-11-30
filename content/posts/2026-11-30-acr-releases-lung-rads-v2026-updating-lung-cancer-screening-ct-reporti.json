@@ -1,0 +1,44 @@
+{
+  "slug": "2026-11-30-acr-releases-lung-rads-v2026-updating-lung-cancer-screening-ct-reporti",
+  "headline": "ACR releases Lung-RADS v2026, updating lung cancer screening CT reporting",
+  "dek": "The American College of Radiology has revised how nodules are measured, classified and followed up in its quality assurance tool for lung cancer screening.",
+  "body": "The American College of Radiology (ACR) released Lung-RADS v2026 on 30 November 2026, an update to its quality assurance tool for lung cancer screening. Lung-RADS standardises how radiologists report lung cancer screening CT results and recommend follow-up. The update revises how lung nodules are measured, how findings are classified, and when additional evaluation is recommended.\n\nAccording to the ACR, the changes reflect more than a decade of lung cancer screening outcomes, published evidence and expert consensus, and focus on ease of use and directing appropriate follow-up care. Lung-RADS now recommends reporting nodule size in whole millimetres and updates the definition of nodule growth to account for variability in CT measurements. It also revises category descriptions to communicate cancer suspicion more clearly.\n\nThe update refines how radiologists classify selected ground-glass nodules, nodules in contact with the pleural surface, and atypical pulmonary cysts. It further clarifies when PET/CT is appropriate and recommends multidisciplinary discussion for specific clinical scenarios.\n\nJared Christensen, MD, MBA, chair of the ACR Lung-RADS Committee, said Lung-RADS gives radiologists and referring clinicians \"a common, evidence-based framework to determine which findings need timely evaluation and which can be followed with imaging surveillance\". He said the aim is to give physicians better tools to make the right decision for the right patient at the right time.\n\nThe ACR is also developing a Lung-RADS Atlas with illustrated examples, intended to give physicians additional visual guidance and help radiologists apply the system consistently.",
+  "key_quote": "Lung cancer screening saves lives, but finding a nodule is only the beginning. What happens next matters,",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "guidelines",
+    "diagnostics"
+  ],
+  "people": [
+    "Jared Christensen"
+  ],
+  "for_patients": "The American College of Radiology has updated the system radiologists use to report lung cancer screening CT scans and recommend follow-up, including how nodules are measured and classified. It concerns people who have lung cancer screening scans.",
+  "category": "policy",
+  "score": 9.0,
+  "created_at": "2026-11-30T17:09:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.newswise.com/articles/new-acr-lung-rads-v2026-advances-lung-cancer-detection-reporting-and-care"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c23b79ce350fadfa",
+    "source": "rss",
+    "url": "https://www.newswise.com/articles/new-acr-lung-rads-v2026-advances-lung-cancer-detection-reporting-and-care",
+    "title": "New ACR Lung-RADS v2026 Advances Lung Cancer Detection, Reporting, and Care | Newswise",
+    "author_name": "Newswise",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T14:30:00+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

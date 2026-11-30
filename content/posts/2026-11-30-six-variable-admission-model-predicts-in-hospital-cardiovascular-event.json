@@ -1,0 +1,49 @@
+{
+  "slug": "2026-11-30-six-variable-admission-model-predicts-in-hospital-cardiovascular-event",
+  "headline": "Six-variable admission model predicts in-hospital cardiovascular events in COPD exacerbations",
+  "dek": "The ACRONOS study developed and externally validated the AECOPD-CV model, which uses routinely available admission data to estimate cardiovascular risk during hospitalisation.",
+  "body": "A multicentre observational study published in Chest has described the development, external validation and pilot implementation of a model to predict in-hospital cardiovascular events in patients admitted with acute exacerbations of chronic obstructive pulmonary disease (AECOPD). The authors, led by Stavroula Zaneli, Christelos Kapatais and Iosif Chatzimichalis, noted that cardiovascular complications are common during such admissions, yet no externally validated admission-based model had been available.\n\nThe ACRONOS derivation cohort included 642 consecutive adults hospitalised with AECOPD at two tertiary respiratory centres. Of these, 122 (19.0%) experienced an in-hospital cardiovascular event. The researchers built a multivariable logistic regression model from routinely available admission variables. The final AECOPD-CV model uses six: age, history of heart failure, history of atrial fibrillation, arterial pH, urea and lactate.\n\nInternal validation showed good discrimination, with an area under the curve (AUC) of 0.831 (95% CI, 0.755-0.897). In external validation, the AUC was 0.868 (95% CI, 0.839-0.895) in the MIMIC-IV cohort (n=716) and 0.701 (95% CI, 0.685-0.718) in the eICU Collaborative Research Database cohort (n=4210), which the authors described as acceptable.\n\nThe model was also implemented as a web-based risk calculator and tested in an independent temporal pilot cohort of 33 patients. It was applied successfully to all of them, with an AUC of 0.932 (95% CI, 0.778-1.000).\n\nThe authors concluded that AECOPD-CV enables early cardiovascular risk stratification using routine clinical variables and may support risk-guided cardiovascular surveillance.",
+  "key_quote": "AECOPD-CV is an externally validated admission-based prediction model that enables early cardiovascular risk stratification using routinely available clinical variables.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [
+    "Stavroula Zaneli",
+    "Christelos Kapatais",
+    "Iosif Chatzimichalis"
+  ],
+  "for_patients": "Researchers built a tool that uses six routine measures taken on admission to estimate the risk of heart problems during a hospital stay for a COPD flare-up. It was tested in several patient groups, including a very small pilot of 33 patients.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-11-30T17:09:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110255/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43110255",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110255/",
+    "title": "Development, external validation, and pilot implementation of an admission-based model for predicting in-hospital cardiovascular events during acute exacerbations of COPD (ACRONOS): a multicentre observational study.",
+    "author_name": "Stavroula Zaneli, Christelos Kapatais, Iosif Chatzimichalis et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.11.029",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Stavroula Zaneli"
+    }
+  },
+  "status": "ready"
+}
