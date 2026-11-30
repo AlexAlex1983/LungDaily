@@ -31,7 +31,7 @@ models:
   translator_max_tokens: 6000
   scout: "claude-sonnet-5-5"      # web-search news scout
   scout_max_tokens: 6000
-  max_tokens: 1500
+  max_tokens: 3000
   triage_max_tokens: 8000         # triage scores a whole batch in one reply; too low = cut-off JSON
 
 sources:
