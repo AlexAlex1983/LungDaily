@@ -245,7 +245,8 @@
     "2026-11-29-higher-personal-pm2-5-exposure-linked-to-less-light-activity-the-next": "pollution/pollution-04.jpg",
     "2026-11-29-gold-now-classes-a-single-moderate-copd-exacerbation-as-high-risk-says": "airways/airways-04.jpg",
     "2026-11-30-dellphi-305-tarlatamab-plus-durvalumab-improves-survival-over-durvalum": "pharma/pharma-19.jpg",
-    "2026-11-30-iaslc-committee-members-uk-tobacco-and-vapes-act-must-be-matched-by-in": "tobacco/tobacco-12.jpg"
+    "2026-11-30-iaslc-committee-members-uk-tobacco-and-vapes-act-must-be-matched-by-in": "tobacco/tobacco-12.jpg",
+    "2026-11-30-fda-accepts-orpathys-plus-tagrisso-application-for-egfr-mutated-nsclc": "pharma/pharma-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -332,7 +333,7 @@
     "research/research-03.jpg": 210,
     "asthma/asthma-05.jpg": 83,
     "asthma/asthma-13.jpg": 84,
-    "pharma/pharma-11.jpg": 85,
+    "pharma/pharma-11.jpg": 247,
     "ctscan/ctscan-14.jpg": 225,
     "pharma/pharma-24.jpg": 87,
     "cells/cells-02.jpg": 88,
@@ -445,5 +446,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 246
+  "counter": 247
 }
