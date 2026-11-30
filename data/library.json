@@ -250,7 +250,8 @@
     "2026-11-30-fda-accepts-gsk-filing-to-extend-jideytro-to-earlier-ros1-positive-lun": "pharma/pharma-24.jpg",
     "2026-11-30-fda-accepts-gsk-filing-to-widen-jideytro-use-in-ros1-positive-non-smal": "pharma/pharma-21.jpg",
     "2026-11-30-summit-says-ivonescimab-beat-keytruda-in-head-to-head-squamous-lung-ca": "pharma/pharma-06.jpg",
-    "2026-11-30-who-launches-first-global-atlas-mapping-how-161-countries-monitor-heal": "globe/globe-24.jpg"
+    "2026-11-30-who-launches-first-global-atlas-mapping-how-161-countries-monitor-heal": "globe/globe-24.jpg",
+    "2026-11-30-irish-mobile-lung-screening-pilot-detects-almost-40-cancers-in-people": "ctscan/ctscan-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -274,7 +275,7 @@
     "city/city-12.jpg": 19,
     "research/research-11.jpg": 179,
     "airways/airways-04.jpg": 244,
-    "ctscan/ctscan-10.jpg": 139,
+    "ctscan/ctscan-10.jpg": 252,
     "ctscan/ctscan-05.jpg": 164,
     "asthma/asthma-04.jpg": 24,
     "research/research-12.jpg": 184,
@@ -451,5 +452,5 @@
     "cells/cells-10.jpg": 237,
     "globe/globe-24.jpg": 251
   },
-  "counter": 251
+  "counter": 252
 }
