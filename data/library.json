@@ -247,7 +247,8 @@
     "2026-11-30-dellphi-305-tarlatamab-plus-durvalumab-improves-survival-over-durvalum": "pharma/pharma-19.jpg",
     "2026-11-30-iaslc-committee-members-uk-tobacco-and-vapes-act-must-be-matched-by-in": "tobacco/tobacco-12.jpg",
     "2026-11-30-fda-accepts-orpathys-plus-tagrisso-application-for-egfr-mutated-nsclc": "pharma/pharma-11.jpg",
-    "2026-11-30-fda-accepts-gsk-filing-to-extend-jideytro-to-earlier-ros1-positive-lun": "pharma/pharma-24.jpg"
+    "2026-11-30-fda-accepts-gsk-filing-to-extend-jideytro-to-earlier-ros1-positive-lun": "pharma/pharma-24.jpg",
+    "2026-11-30-fda-accepts-gsk-filing-to-widen-jideytro-use-in-ros1-positive-non-smal": "pharma/pharma-21.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -361,7 +362,7 @@
     "asthma/asthma-07.jpg": 109,
     "globe/globe-20.jpg": 110,
     "research/research-17.jpg": 240,
-    "pharma/pharma-21.jpg": 112,
+    "pharma/pharma-21.jpg": 249,
     "tobacco/tobacco-02.jpg": 113,
     "tobacco/tobacco-01.jpg": 114,
     "ctscan/ctscan-07.jpg": 230,
@@ -447,5 +448,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 248
+  "counter": 249
 }

@@ -647,5 +647,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-11-30T09:30:18+00:00"
+  },
+  "2026-11-30-fda-accepts-gsk-filing-to-widen-jideytro-use-in-ros1-positive-non-smal": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "Jideytro (zidesamtinib)",
+    "condition": "ROS1-positive non-small cell lung cancer",
+    "country": "",
+    "outcome": "filing accepted",
+    "date": "2026-11-30",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-11-30T11:16:15+00:00"
   }
 }
