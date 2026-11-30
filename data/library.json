@@ -244,7 +244,8 @@
     "2026-11-29-lancet-editorial-backs-new-copd-classification-to-enable-earlier-diagn": "airways/airways-10.jpg",
     "2026-11-29-higher-personal-pm2-5-exposure-linked-to-less-light-activity-the-next": "pollution/pollution-04.jpg",
     "2026-11-29-gold-now-classes-a-single-moderate-copd-exacerbation-as-high-risk-says": "airways/airways-04.jpg",
-    "2026-11-30-dellphi-305-tarlatamab-plus-durvalumab-improves-survival-over-durvalum": "pharma/pharma-19.jpg"
+    "2026-11-30-dellphi-305-tarlatamab-plus-durvalumab-improves-survival-over-durvalum": "pharma/pharma-19.jpg",
+    "2026-11-30-iaslc-committee-members-uk-tobacco-and-vapes-act-must-be-matched-by-in": "tobacco/tobacco-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -263,7 +264,7 @@
     "pharma/pharma-01.jpg": 186,
     "pharma/pharma-13.jpg": 187,
     "pollution/pollution-11.jpg": 211,
-    "tobacco/tobacco-12.jpg": 17,
+    "tobacco/tobacco-12.jpg": 246,
     "pharma/pharma-15.jpg": 197,
     "city/city-12.jpg": 19,
     "research/research-11.jpg": 179,
@@ -444,5 +445,5 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237
   },
-  "counter": 245
+  "counter": 246
 }
