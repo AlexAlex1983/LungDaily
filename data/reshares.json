@@ -41,6 +41,17 @@
       "at": "2026-11-27T14:43:53+00:00"
     }
   },
-  "shares": [],
-  "x_checked_at": "2026-11-29T14:06:52+00:00"
+  "shares": [
+    {
+      "slug": "2026-11-27-slow-oxygen-saturation-recovery-after-6-minute-walk-test-linked-to-hig",
+      "by": "AMS-Composites",
+      "handle": "AMSCompositeC",
+      "channel": "x",
+      "url": "https://x.com/AMSCompositeC/status/2127328028003049594#2026-11-27-slow-oxygen-saturation-recovery-after-6-minute-walk-test-linked-to-hig",
+      "at": "2026-11-30T09:05:00.000Z",
+      "featured": false
+    }
+  ],
+  "x_checked_at": "2026-11-30T12:52:32+00:00",
+  "x_since_id": "2127328028003049594"
 }
