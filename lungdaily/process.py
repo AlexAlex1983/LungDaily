@@ -164,6 +164,16 @@ def recent_headlines(days: int = 10) -> list[str]:
     return out
 
 
+def latest_written() -> str:
+    """created_at (UTC ISO) of the newest article written or held, '' if none."""
+    best = None
+    for p in _all_posts() + read_json(HELD, []):
+        d = parse_date(p.get("created_at"))
+        if d and (best is None or d > best):
+            best = d
+    return best.astimezone(dt.timezone.utc).isoformat(timespec="seconds") if best else ""
+
+
 def published_today() -> int:
     today = now().date()
     return sum(1 for p in _all_posts() if p.get("status") == "published"
@@ -211,8 +221,16 @@ def _source_block(item: dict) -> str:
 # ---------------------------------------------------------------- steps
 
 def triage(items: list[dict]) -> None:
-    """Adds item['triage'] = {score, category, duplicate, reason} in place (only for untriaged)."""
-    todo = [i for i in items if "triage" not in i]
+    """Adds item['triage'] = {score, category, duplicate, reason} in place (only for untriaged).
+    Items carried over from an earlier run are triaged again once an article has been written since,
+    so a story covered in the meantime (e.g. the same FDA filing from another outlet) is caught as a
+    duplicate instead of being written up a second time on its stale 'not a duplicate' verdict."""
+    newest = parse_date(latest_written()) if latest_written() else None
+
+    def stale(t: dict) -> bool:
+        at = parse_date(t.get("at")) if t.get("at") else None
+        return bool(newest) and (at is None or at < newest)
+    todo = [i for i in items if "triage" not in i or stale(i["triage"])]
     if not todo:
         return
     tiers = _voice_tiers()
@@ -237,7 +255,8 @@ def triage(items: list[dict]) -> None:
             if r:
                 i["triage"] = {"score": float(r.get("score", 0)), "category": r.get("category", "voices"),
                                "author_type": r.get("author_type", ""),
-                               "duplicate": bool(r.get("duplicate")), "reason": r.get("reason", "")}
+                               "duplicate": bool(r.get("duplicate")), "reason": r.get("reason", ""),
+                               "at": now().isoformat(timespec="seconds")}
 
 
 def write(item: dict) -> dict:

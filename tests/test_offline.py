@@ -264,6 +264,24 @@ try:
 finally:
     _dupfile.unlink()
 
+# carried-over inbox items are re-triaged once an article was written after their triage
+# (2026-11-30: GSK's Jideytro item, triaged 08:08, was written at 11:08 after the Yahoo version ran)
+_dupfile.write_text(json.dumps({
+    "slug": _dupslug, "headline": "FDA accepts filing for probe drug", "status": "published",
+    "created_at": _now().isoformat(), "published_at": _now().isoformat()}))
+try:
+    _old = {"id": "old", "source": "rss", "title": "t", "text": "x", "metrics": {},
+            "triage": {"score": 9, "category": "approvals", "duplicate": False, "reason": "r",
+                       "at": (_now() - _dt.timedelta(hours=3)).isoformat()}}
+    _fresh = {"id": "fresh", "source": "rss", "title": "t", "text": "x", "metrics": {},
+              "triage": {"score": 9, "category": "approvals", "duplicate": False, "reason": "r",
+                         "at": (_now() + _dt.timedelta(minutes=5)).isoformat()}}
+    process.triage([_old, _fresh])
+    assert _old["triage"]["reason"] == "test" and _old["triage"].get("at"), _old["triage"]
+    assert _fresh["triage"]["reason"] == "r", _fresh["triage"]
+finally:
+    _dupfile.unlink()
+
 # People section: page text extraction, Bing redirect unwrap, Bing <News:Source>, short-brief length
 from lungdaily.sources import page as _pg
 assert _pg.real_url("http://www.bing.com/news/apiclick.aspx?ref=FexRss&url=https%3a%2f%2fexample.org%2fa&c=1") == "https://example.org/a"
