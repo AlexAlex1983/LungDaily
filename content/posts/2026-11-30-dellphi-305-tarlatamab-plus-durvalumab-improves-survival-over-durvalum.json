@@ -46,6 +46,7 @@
   "status": "published",
   "published_at": "2026-11-30T06:00:19+00:00",
   "shared": {
-    "x": "2127283049289433088"
+    "x": "2127283049289433088",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n3j2yejirp24"
   }
 }
