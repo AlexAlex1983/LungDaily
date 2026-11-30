@@ -252,7 +252,8 @@
     "2026-11-30-summit-says-ivonescimab-beat-keytruda-in-head-to-head-squamous-lung-ca": "pharma/pharma-06.jpg",
     "2026-11-30-who-launches-first-global-atlas-mapping-how-161-countries-monitor-heal": "globe/globe-24.jpg",
     "2026-11-30-irish-mobile-lung-screening-pilot-detects-almost-40-cancers-in-people": "ctscan/ctscan-10.jpg",
-    "2026-11-30-ivonescimab-plus-chemotherapy-extends-progression-free-survival-versus": "pharma/pharma-23.jpg"
+    "2026-11-30-ivonescimab-plus-chemotherapy-extends-progression-free-survival-versus": "pharma/pharma-23.jpg",
+    "2026-11-30-acr-releases-lung-rads-v2026-updating-lung-cancer-screening-ct-reporti": "ctscan/ctscan-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -277,7 +278,7 @@
     "research/research-11.jpg": 179,
     "airways/airways-04.jpg": 244,
     "ctscan/ctscan-10.jpg": 252,
-    "ctscan/ctscan-05.jpg": 164,
+    "ctscan/ctscan-05.jpg": 254,
     "asthma/asthma-04.jpg": 24,
     "research/research-12.jpg": 184,
     "airways/airways-02.jpg": 26,
@@ -453,5 +454,5 @@
     "cells/cells-10.jpg": 237,
     "globe/globe-24.jpg": 251
   },
-  "counter": 253
+  "counter": 254
 }
