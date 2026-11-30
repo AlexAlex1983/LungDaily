@@ -1,0 +1,42 @@
+{
+  "slug": "2026-11-30-fda-accepts-gsk-filing-to-extend-jideytro-to-earlier-ros1-positive-lun",
+  "headline": "FDA accepts GSK filing to extend Jideytro to earlier ROS1-positive lung cancer treatment",
+  "dek": "The US regulator aims to decide by 23 July 2027 on widening the drug's approval to adults who have not yet received a ROS1 inhibitor.",
+  "body": "The US Food and Drug Administration has accepted GSK's application to extend the use of its lung cancer drug Jideytro (zidesamtinib), according to a report by Proactive carried on Yahoo Finance. The extension would cover adults starting targeted treatment for locally advanced or metastatic ROS1-positive non-small cell lung cancer.\n\nThe regulator aims to decide by 23 July 2027. The existing approval covers adults who have already received a ROS1 tyrosine kinase inhibitor, a type of targeted drug. GSK acquired Jideytro through its purchase of Nuvalent in July 2026.\n\nThe report said ROS1 mutations occur in about 2% of non-small cell lung cancers. The filing draws on the ARROS-1 trial, in patients who had not yet received a ROS1 inhibitor. The trial had no comparison group. Tumours shrank or disappeared in 88 of 94 patients, a response rate of 94%, and an estimated 86% of those who responded were still responding at 12 months.\n\nGSK said treatment-related side effects led to dose reductions in 11% of patients, while 1% stopped treatment for that reason.",
+  "key_quote": "tumours shrank or disappeared in 88 of 94 patients, a response rate of 94%",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "The US regulator is reviewing whether Jideytro could be used in adults with ROS1-positive lung cancer who are starting their first targeted treatment. In a trial without a comparison group, tumours shrank or disappeared in most patients.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-11-30T08:56:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/gsk-jideytro-filing-earlier-lung-073500729.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f13956a9b00f0f6d",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/gsk-jideytro-filing-earlier-lung-073500729.html",
+    "title": "GSK’s Jideytro filing for earlier lung cancer use gets FDA review",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T07:35:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
