@@ -3791,5 +3791,59 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-11-30-chest-and-ats-groups-urge-caution-over-jama-recommendations-on-e-cigar",
+    "headline": "CHEST and ATS groups urge caution over JAMA recommendations on e-cigarettes for smoking cessation",
+    "dek": "Leaders of CHEST's Tobacco/Vaping Work Group and the ATS Tobacco Action Committee have submitted a letter to the editor responding to a JAMA special communication.",
+    "body": "CHEST, the American College of Chest Physicians, said on X that leaders from its Tobacco/Vaping Work Group and the American Thoracic Society (ATS) Tobacco Action Committee have submitted a letter to the editor. The letter responds to a recent special communication published in JAMA.\n\nThe JAMA special communication offered recommendations to US clinicians on the use of nicotine e-cigarettes for cigarette smoking cessation. According to CHEST, the letter's authors are urging clinicians to consider important limitations in those recommendations and in the evidence supporting them.\n\nCHEST's post, published on 30 November 2026, directs readers to the full letter through a link. The account describes itself as the official account of the American College of Chest Physicians, which says it has advanced lung health through education, advocacy and research since 1935.",
+    "key_quote": "urging clinicians to consider important limitations in those recommendations and the evidence supporting them",
+    "tags": [
+      "vaping",
+      "tobacco",
+      "policy",
+      "guidelines"
+    ],
+    "people": [],
+    "for_patients": "Two US lung health groups have raised concerns about limitations in recent JAMA recommendations for clinicians on using nicotine e-cigarettes to help people stop smoking cigarettes.",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-11-30T20:09:57+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It restates the post's single sentence and adds nothing beyond the headline. It does not say what the limitations are, which recommendations are disputed, or who wrote the letter. The closing paragraph on CHEST's bio and its 1935 founding is generic padding.",
+        "The article says the link leads to \"the full letter\". The post only says \"Read more\" with a link, so the destination is not supported by the source.",
+        "The article expands \"ATS\" to \"American Thoracic Society\". The source gives only \"ATS\" and the handle @atscommunity, so this expansion is not in the source. It is a minor point."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2127485341871301072",
+      "url": "https://x.com/accpchest/status/2127485341871301072"
+    },
+    "mentions": [
+      "atscommunity"
+    ],
+    "source": {
+      "id": "x:2127485341871301072",
+      "source": "x",
+      "url": "https://x.com/accpchest/status/2127485341871301072",
+      "title": "",
+      "author_name": "CHEST",
+      "author_handle": "accpchest",
+      "author_url": "https://x.com/accpchest",
+      "published_at": "2026-11-30T19:30:06+00:00",
+      "extra": {
+        "tweet_id": "2127485341871301072",
+        "query_kind": "voices",
+        "links": [
+          "https://x.com/accpchest/status/2127485341871301072/photo/1"
+        ],
+        "author_followers": 47393,
+        "author_id": "34827666"
+      }
+    },
+    "status": "held"
   }
 ]
