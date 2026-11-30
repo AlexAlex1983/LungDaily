@@ -1,0 +1,47 @@
+{
+  "slug": "2026-11-30-dellphi-305-tarlatamab-plus-durvalumab-improves-survival-over-durvalum",
+  "headline": "DeLLphi-305: tarlatamab plus durvalumab improves survival over durvalumab alone in ES-SCLC maintenance",
+  "dek": "Interim phase III data presented at ESMO 2026 showed longer overall and progression-free survival with the combination as first-line maintenance therapy in extensive-stage small cell lung cancer.",
+  "body": "Adding tarlatamab to durvalumab significantly improved overall survival (OS) compared with durvalumab alone as first-line maintenance therapy for extensive-stage small cell lung cancer (ES-SCLC), according to a prespecified interim analysis of the phase III DeLLphi-305 trial. Jacob Sands, MD, of the Dana-Farber Cancer Institute in Boston, presented the results at the 2026 European Society for Medical Oncology Congress in Madrid, as reported by the International Association for the Study of Lung Cancer's ILCN.\n\nThe trial randomly assigned 563 patients 1:1 to tarlatamab (10 mg every two weeks) plus durvalumab (1,500 mg every four weeks) or durvalumab alone. Treatment followed initial induction with platinum-etoposide plus durvalumab and continued until disease progression or unacceptable toxicity. OS was the primary endpoint.\n\nMedian OS was 21.1 months with the combination versus 12.7 months with durvalumab (hazard ratio 0.42), at a median follow-up of about 16 months. Sands noted that these are not final OS data. Median progression-free survival was 7.4 months versus 1.9 months (HR 0.34). At one year, 38% of patients in the combination arm were progression-free, against 10% in the durvalumab arm. The objective response rate was 26.4% versus 4.1%.\n\nSands said the OS benefit appeared consistent across subgroups, including by brain or liver metastases at baseline. He cautioned that response rate has limited validity for durvalumab maintenance after chemotherapy plus durvalumab, and described it as an endpoint chiefly for assessing the contribution of tarlatamab.",
+  "key_quote": "We do this work not to improve everybody’s survival by a few months, but to improve it by years.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Jacob Sands"
+  ],
+  "for_patients": "In a trial of 563 people with extensive-stage small cell lung cancer, adding tarlatamab to durvalumab maintenance treatment was linked to longer survival and longer time without disease progression than durvalumab alone. These are interim results presented at a conference.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-11-30T05:11:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7531106411339206656",
+    "url": "https://www.linkedin.com/posts/iaslc_dellphi-305-data-suggest-tarlatamab-plus-activity-7532820966972932096-Jsw1"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7532820966972932096",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/iaslc_dellphi-305-data-suggest-tarlatamab-plus-activity-7532820966972932096-Jsw1",
+    "title": "",
+    "author_name": "International Association for the Study of Lung Cancer",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/iaslc/posts",
+    "published_at": "2026-11-29T15:01:11+00:00",
+    "extra": {
+      "urn": "urn:li:share:7531106411339206656",
+      "embed_url": "",
+      "via": "profiles",
+      "page_fetched": true,
+      "linked_url": "https://www.ilcn.org/dellphi-305-data-suggest-tarlatamab-plus-durvalumab-could-become-the-new-soc-for-first-line-maintenance-therapy-in-extensive-stage-small-cell-lung-cancer/?utm_source=linkedin&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-linkedin-share&utm_content=link-share"
+    }
+  },
+  "status": "ready"
+}
