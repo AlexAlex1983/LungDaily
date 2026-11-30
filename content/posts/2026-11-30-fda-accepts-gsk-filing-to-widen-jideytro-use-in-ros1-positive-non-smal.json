@@ -1,0 +1,43 @@
+{
+  "slug": "2026-11-30-fda-accepts-gsk-filing-to-widen-jideytro-use-in-ros1-positive-non-smal",
+  "headline": "FDA accepts GSK filing to widen Jideytro use in ROS1-positive non-small cell lung cancer",
+  "dek": "GSK said the US regulator has accepted a supplemental application for zidesamtinib in all adult patients with locally advanced or metastatic ROS1-positive NSCLC, with a decision date of 23 July 2027.",
+  "body": "GSK announced that the US Food and Drug Administration (FDA) has accepted a supplemental New Drug Application for Jideytro (zidesamtinib) in all adult patients with locally advanced or metastatic ROS1-positive non-small cell lung cancer (NSCLC). The submission seeks to expand the indication beyond its current use in patients who have received a prior ROS1 tyrosine kinase inhibitor (TKI). The FDA has set a Prescription Drug User Fee Act goal date of 23 July 2027.\n\nThe application is supported by data from TKI-naïve patients in the phase I/II ARROS-1 trial (NCT05118789). According to GSK, the objective response rate was 94% (88/94; 95% CI: 87-98), including a 15% complete response rate (14/94), after a median follow-up of 15.2 months. Of patients, 94% were still responding at nine months and 86% at 12 months, and progression-free survival at 12 months was 90%. Median duration of response and median progression-free survival had not been reached at the time of analysis. Among 10 patients with measurable brain metastases at baseline, all responded, and seven had complete clearance of detectable brain tumours.\n\nThe most common treatment-related adverse events (≥15%) were peripheral oedema, weight increase, raised blood creatine phosphokinase, dysgeusia and raised aspartate aminotransferase; most were low grade. Treatment-related events led to dose reductions in 11% of patients and discontinuation in 1%.\n\nTony Wood, GSK's Chief Scientific Officer, said patients with ROS1-positive NSCLC are often younger and stay on targeted therapy for years. He said the FDA's acceptance is an important step toward making zidesamtinib available as an option from the start of targeted treatment.\n\nThe efficacy-evaluable population comprised 94 patients who started treatment by 15 June 2025. The data cut-off was 16 April 2026.",
+  "key_quote": "Patients with ROS1-positive NSCLC are often younger and stay on targeted therapy for years.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Tony Wood"
+  ],
+  "for_patients": "GSK has asked the US regulator to extend the use of zidesamtinib to all adults with advanced ROS1-positive lung cancer, not only those who have had a previous ROS1-targeted drug. In a trial of previously untreated patients, most responded to the drug.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-11-30T11:08:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://us.gsk.com/en-us/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:906156d5c79e82a1",
+    "source": "rss",
+    "url": "https://us.gsk.com/en-us/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/",
+    "title": "Jideytro (zidesamtinib) accepted for review by the US FDA to expand use to all adult patients with advanced or metastatic ROS1-positive non-small cell lung cancer",
+    "author_name": "GSK US",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T07:12:17+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
