@@ -1,0 +1,44 @@
+{
+  "slug": "2026-11-30-ivonescimab-plus-chemotherapy-extends-progression-free-survival-versus",
+  "headline": "Ivonescimab plus chemotherapy extends progression-free survival versus Keytruda in squamous NSCLC, Summit says",
+  "dek": "Summit Therapeutics said the squamous cohort of the Phase 3 HARMONi-3 trial showed a statistically significant progression-free survival benefit over pembrolizumab plus chemotherapy.",
+  "body": "Summit Therapeutics announced on Monday that ivonescimab combined with chemotherapy extended progression-free survival compared with Keytruda (pembrolizumab) plus chemotherapy in the squamous cohort of its global Phase 3 HARMONi-3 trial, according to Quartz.\n\nThe company said median progression-free survival improved by 4.0 months in the ivonescimab arm. The hazard ratio was 0.70, which Summit described as a 30% reduction in the risk of disease progression or death, and the company said the difference was statistically significant. Summit said results were consistent across predefined clinical subgroups, with a favourable overall survival trend at an interim analysis and no new safety signals.\n\nHARMONi-3 is a randomised, double-blind, multiregional study in first-line metastatic non-small cell lung cancer. Enrolment is complete, with about 1,600 patients randomised. The squamous cohort results come from an ongoing study.\n\n\"HARMONi-3 is the first global Phase III study to take on pembrolizumab plus chemotherapy, head-to-head, in first-line metastatic non-small cell lung cancer and deliver a statistically significant PFS benefit in a squamous population,\" said Robert W. Duggan, chairman and co-chief executive of Summit, in a statement.\n\nSummit plans to discuss the results and the data package for its proposed marketing applications with global regulators, including the US Food and Drug Administration, and to present detailed results at an upcoming medical meeting. No regulator has approved ivonescimab in Summit's license territories.\n\nThis month, the FDA declined to approve ivonescimab in its present form for patients previously treated with an EGFR tyrosine kinase inhibitor, according to Summit. The company said the agency determined that substantial evidence of effectiveness was not established without a statistically significant improvement in overall survival. That application rested on the earlier HARMONi trial, which met its progression-free survival endpoint but not its overall survival endpoint.\n\nBloomberg reported that Summit's shares rose 88% before the market opened, while Merck's fell roughly 2.5%. Akeso invented ivonescimab, and Summit obtained the drug from it in 2022 under an agreement valued at up to $5 billion.",
+  "key_quote": "HARMONi-3 is the first global Phase III study to take on pembrolizumab plus chemotherapy, head-to-head, in first-line metastatic non-small cell lung cancer",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Robert W. Duggan"
+  ],
+  "for_patients": "In a large trial of people with squamous non-small cell lung cancer, the drug ivonescimab with chemotherapy delayed cancer progression for longer than Keytruda with chemotherapy, the company said. No regulator has yet approved ivonescimab in Summit's territories.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-11-30T14:30:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://qz.com/summit-therapeutics-stock-lung-cancer-keytruda-113026"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d1bc5ecedd751f2b",
+    "source": "rss",
+    "url": "https://qz.com/summit-therapeutics-stock-lung-cancer-keytruda-113026",
+    "title": "Summit Therapeutics stock soars after lung cancer drug beat Keytruda in global trial",
+    "author_name": "Quartz",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T13:59:54+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

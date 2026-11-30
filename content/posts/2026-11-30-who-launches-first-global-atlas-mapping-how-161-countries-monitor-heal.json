@@ -1,0 +1,57 @@
+{
+  "slug": "2026-11-30-who-launches-first-global-atlas-mapping-how-161-countries-monitor-heal",
+  "headline": "WHO launches first global atlas mapping how 161 countries monitor health inequalities",
+  "dek": "The Health Inequality Monitoring Atlas draws on self-reported information from 161 countries to show how they lead, collect data on and report health inequalities.",
+  "body": "The World Health Organization is launching a new global report, the Health Inequality Monitoring Atlas, according to Dr Alexey Kulikov, a Technical Officer in WHO's Department of NCDs and Mental Health. He wrote on X on 30 November that the launch would take place at 13:00 CET that day.\n\nKulikov said the Atlas uses self-reported information from 161 countries and is the first global mapping of how countries monitor health inequalities. It covers leadership and planning, the collection of disaggregated data, and the capacity to analyse and report inequality data. It also points to strengths, common gaps and good practices that countries can learn from each other, he said.\n\nAccording to Kulikov, the launch will open with Tedros, followed by a keynote from Michael Marmot and the main findings from the WHO Health Inequality Monitoring team. Experts from Malawi, Viet Nam, the UK, Peru, Australia and WHO regional offices will then discuss how to build inequality monitoring into national health information systems.\n\nKulikov noted that health inequalities exist in every country, but national averages can hide them.",
+  "key_quote": "Knowing who is being left behind is the first step towards health equity.",
+  "tags": [
+    "who",
+    "policy",
+    "equity",
+    "global-health",
+    "ncds"
+  ],
+  "people": [
+    "Alexey Kulikov",
+    "Tedros",
+    "Michael Marmot"
+  ],
+  "for_patients": "",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-11-30T14:29:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2127359432375873780",
+    "url": "https://x.com/KulikovUNIATF/status/2127359432375873780"
+  },
+  "mentions": [
+    "WHO",
+    "DrTedros",
+    "MichaelMarmot"
+  ],
+  "source": {
+    "id": "x:2127359432375873780",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2127359432375873780",
+    "title": "",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "published_at": "2026-11-30T11:09:47+00:00",
+    "extra": {
+      "tweet_id": "2127359432375873780",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/KulikovUNIATF/status/2127359432375873780/photo/1"
+      ],
+      "author_followers": 63346,
+      "author_id": "737362108397060096"
+    }
+  },
+  "status": "ready"
+}

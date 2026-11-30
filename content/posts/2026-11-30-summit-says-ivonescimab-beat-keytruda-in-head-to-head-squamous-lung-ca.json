@@ -1,0 +1,41 @@
+{
+  "slug": "2026-11-30-summit-says-ivonescimab-beat-keytruda-in-head-to-head-squamous-lung-ca",
+  "headline": "Summit says ivonescimab beat Keytruda in head-to-head squamous lung cancer trial",
+  "dek": "Summit Therapeutics said ivonescimab plus chemotherapy reduced the risk of progression or death by 30% against Keytruda plus chemotherapy in the HARMONi-3 study.",
+  "body": "Summit Therapeutics said on Monday that its experimental drug ivonescimab outperformed Merck's Keytruda in a head-to-head lung cancer study. According to STAT, it is the first time the drug has done so in a trial conducted outside China, where it was originally developed.\n\nThe study, known as HARMONi-3, was conducted in the US and Europe. In patients with squamous non-small cell lung cancer, ivonescimab combined with chemotherapy reduced the risk of tumour progression or death by 30% compared with Keytruda plus chemotherapy, the company said.\n\nSummit also said that ivonescimab plus chemotherapy improved median progression-free survival by four months compared with Keytruda plus chemotherapy.",
+  "key_quote": "reduced the risk of tumor progression or death by 30% in patients with squamous non-small cell lung cancer",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "The company Summit Therapeutics says an experimental drug, ivonescimab, combined with chemotherapy slowed squamous non-small cell lung cancer more than Keytruda plus chemotherapy in a trial in the US and Europe.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-11-30T14:29:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cd147230e23b216c",
+    "source": "rss",
+    "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+    "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+    "author_name": "STAT",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T13:08:42+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

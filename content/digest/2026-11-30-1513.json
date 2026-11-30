@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Monday, 30 November 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "State Minister for Health calls for urgent countrywide survey on COPD",
+      "url": "https://dhakatribune.com/bangladesh/health/426208/state-minister-for-health-calls-for-urgent",
+      "publisher": "Dhaka Tribune",
+      "published_date": "2026-11-30",
+      "topic": "copd",
+      "summary": "Bangladesh's State Minister for Health, Dr MA Muhit, said the country has no accurate national statistics on COPD and called for an expert-led countrywide survey. He spoke at a COPD seminar at the National Institute of Diseases of the Chest and Hospital in Dhaka, urging stronger chest-disease care at upazila and primary care level."
+    },
+    {
+      "title": "COPD patients urged to recognise warning signs as Cape Town study highlights disease burden",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-11-26-copd-patients-urged-to-recognise-warning-signs-as-cape-town-study-highlights-disease-burden/",
+      "publisher": "TimesLIVE",
+      "published_date": "2026-11-26",
+      "topic": "copd",
+      "summary": "A study of adults attending two Cape Town hospitals with exacerbations of chronic respiratory disease highlights the burden and diagnostic challenges of COPD. Researchers found no clear indication for inhaled corticosteroids in most participants using ICS alone or with a long-acting beta-agonist."
+    },
+    {
+      "title": "HUTCHMED announces ORPATHYS plus TAGRISSO granted Priority Review in the US for MET-driven EGFR-mutated lung cancer after progression on TAGRISSO",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411711/0/en/hutchmed-announces-orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html",
+      "publisher": "HUTCHMED (via GlobeNewswire)",
+      "published_date": "2026-11-30",
+      "topic": "lung_cancer",
+      "summary": "The US NDA for savolitinib plus osimertinib in EGFR-mutated advanced NSCLC with MET overexpression or amplification after progression on osimertinib was accepted with Priority Review. It is based on the phase III SAFFRON trial, which showed a 45% reduction in risk of progression or death and a 32% reduction in risk of death versus chemotherapy."
+    },
+    {
+      "title": "RSNA 2026 Day 1 Highlights",
+      "url": "https://theimagingwire.com/2026/11/29/highlights-on-the-first-day-of-rsna-2026/",
+      "publisher": "The Imaging Wire",
+      "published_date": "2026-11-29",
+      "topic": "lung_cancer",
+      "summary": "At RSNA 2026, the open-source Sybil AI model for predicting lung cancer risk outperformed the PLCOm2012 risk model in two screening datasets but flagged more exams, suggesting it may need calibration. A separate deep learning model using body-composition data from low-dose CT predicted 60% higher all-cause mortality in high-risk heavy smokers."
+    }
+  ]
+}

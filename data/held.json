@@ -3738,5 +3738,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-11-30-outpatient-follow-up-of-long-term-niv-in-stable-copd-matches-inpatient",
+    "headline": "Outpatient follow-up of long-term NIV in stable COPD matches inpatient outcomes at lower cost",
+    "dek": "A study in ERJ Open Research reports that outpatient follow-up of long-term noninvasive ventilation in stable COPD is safe, cheaper than inpatient care and preferred by most patients.",
+    "body": "Outpatient follow-up of long-term noninvasive ventilation (NIV) in patients with stable COPD is safe and achieves clinical outcomes comparable to those of inpatient care, according to a study published in ERJ Open Research.\n\nThe findings were summarised in a post on X on 30 November 2026 by ERS publications, the account covering titles including the European Respiratory Journal and ERJ Open Research. The post said outpatient follow-up reduces costs substantially and is preferred by most patients.\n\nThe study concerns people with stable COPD who receive long-term NIV, and compares outpatient follow-up with inpatient care. According to the post, the outpatient approach performed comparably on clinical outcomes, lowered costs and was favoured by most of the patients involved.",
+    "key_quote": "is safe, achieves comparable clinical outcomes to inpatient care, reduces costs substantially and is preferred by most patients",
+    "tags": [
+      "copd",
+      "therapeutics",
+      "rehab"
+    ],
+    "people": [],
+    "for_patients": "A study reports that follow-up for long-term breathing-machine (ventilation) treatment in stable COPD can be done in outpatient clinics rather than in hospital, with similar clinical results and lower costs. Most patients preferred it.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-11-30T14:30:02+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. The source is a single-sentence post, and the article restates it in the headline, dek, body and key quote without adding anything. A reader learns nothing beyond the headline: no study design, population size, cost figures, outcome measures or country.",
+        "The third body paragraph just repeats the first two ('According to the post, the outpatient approach performed comparably on clinical outcomes, lowered costs and was favoured by most...').",
+        "for_patients: it says follow-up 'can be done in outpatient clinics', but the source says only 'outpatient follow-up' and does not mention clinics. The box also repeats the headline claim without adding any substance."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2127402451523293488",
+      "url": "https://x.com/ERSpublications/status/2127402451523293488"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2127402451523293488",
+      "source": "x",
+      "url": "https://x.com/ERSpublications/status/2127402451523293488",
+      "title": "",
+      "author_name": "ERS publications",
+      "author_handle": "ERSpublications",
+      "author_url": "https://x.com/ERSpublications",
+      "published_at": "2026-11-30T14:00:44+00:00",
+      "extra": {
+        "tweet_id": "2127402451523293488",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/3T6X88C",
+          "https://x.com/ERSpublications/status/2127402451523293488/photo/1"
+        ],
+        "author_followers": 33514,
+        "author_id": "424241621",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

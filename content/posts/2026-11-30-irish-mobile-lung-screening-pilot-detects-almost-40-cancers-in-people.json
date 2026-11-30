@@ -1,0 +1,46 @@
+{
+  "slug": "2026-11-30-irish-mobile-lung-screening-pilot-detects-almost-40-cancers-in-people",
+  "headline": "Irish mobile lung screening pilot detects almost 40 cancers in people with no symptoms",
+  "dek": "The Royal College of Surgeons in Ireland said the Lung Health Check mobile unit found around 40 lung cancers, about 80% of them at stage 1.",
+  "body": "A community-based mobile lung screening pilot in Ireland has detected around 40 lung cancers in people with no symptoms, the Royal College of Surgeons (RCSI) said.\n\nThe Beaumont RCSI Irish Cancer Society Lung Health Check mobile unit uses low-dose CT scanning and can be set up in local community settings, such as GAA clubs. Since its launch in 2025, it has operated across North Dublin and the North East region. Around 80% of the cancers detected were at stage 1, where curative treatment is most achievable, according to the RCSI.\n\nThe programme is part of a €4.9 million investment by the Irish Cancer Society, supported by the EU4Health SOLACE consortium and the Department of Health's Women's Health Fund. Lung cancer remains the leading cause of cancer death in Ireland, with around 60% of cases diagnosed too late for curative treatment.\n\nNikki Gallagher, CEO of the Irish Cancer Society, said that bringing the technology to accessible settings had ensured very high participation rates and had helped detect lung cancer earlier in almost 40 people, many of whom have already had curative surgery. She said the society is calling for a national lung cancer screening programme.\n\nProfessor Fergal O'Brien, Deputy Vice Chancellor for Research and Innovation at RCSI, said the pilot is also generating evidence that could potentially inform future lung cancer screening in Ireland. Barbara Keogh Dunne, Chief Executive of Beaumont Hospital, said the pilot's success reflected the expertise of clinical teams and the value of partnership.",
+  "key_quote": "We are calling for a national screening programme for lung cancer to build on the momentum of the success of the pilot.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics",
+    "policy"
+  ],
+  "people": [
+    "Nikki Gallagher",
+    "Fergal O'Brien",
+    "Barbara Keogh Dunne"
+  ],
+  "for_patients": "A mobile CT scanning unit visiting community venues in Ireland found around 40 lung cancers in people without symptoms, with about 80% at an early stage, when curative treatment is most achievable.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-11-30T14:30:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.tuamherald.ie/2026/11/30/mobile-lung-screening-pilot-detects-almost-40-cancers-in-people-with-no-symptoms/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:eff8e7f8e4bd6b4e",
+    "source": "rss",
+    "url": "https://www.tuamherald.ie/2026/11/30/mobile-lung-screening-pilot-detects-almost-40-cancers-in-people-with-no-symptoms/",
+    "title": "Mobile lung screening pilot detects almost 40 cancers in people with no symptoms",
+    "author_name": "Tuam Herald",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T14:15:38+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
