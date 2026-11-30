@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Monday, 30 November 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Improvement in peripheral airway function after a 12-week exercise intervention in COPD",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13656524/",
+      "publisher": "Respiratory Research (BMC) via PubMed Central",
+      "published_date": "2026-11-26",
+      "topic": "copd",
+      "summary": "A Lund University-led study of 62 people with stable COPD found that a 12-week supervised cardio and strength programme improved small-airway function measured by impulse oscillometry. Spirometry showed little or no change, while walking distance and symptom scores improved."
+    },
+    {
+      "title": "Association and biological pathways between lung function and incident depression in chronic obstructive pulmonary disease participants: a prospective cohort study",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2024731/full",
+      "publisher": "Frontiers in Public Health",
+      "published_date": "2026-11-26",
+      "topic": "copd",
+      "summary": "In a prospective cohort of people with COPD, lower lung function (FEV1% and FVC% predicted) was associated with a higher risk of developing depression. The authors explored candidate biological pathways and call for closer attention to mental health in COPD patients with impaired lung function."
+    },
+    {
+      "title": "Air pollution reprograms brain's immune cells, harms healthy brains and accelerates Alzheimer's disease, new study finds",
+      "url": "https://news.uhhospitals.org/news-releases/articles/2026/11/air-pollution-reprograms-brains-immune-cells-harms-healthy-brains",
+      "publisher": "University Hospitals Cleveland",
+      "published_date": "2026-11-23",
+      "topic": "air_pollution",
+      "summary": "Analysis of about 500,000 UK Biobank adults found those in the most PM2.5-polluted areas had roughly 25% higher risk of Alzheimer's disease or related dementias, regardless of genetic risk. Mouse experiments showed polluted air altered gene activity in microglia, supporting a causal role; published in the Journal of Neuroinflammation."
+    },
+    {
+      "title": "India Logs Over 2 Million Air Pollution Deaths a Year",
+      "url": "https://en.sedaily.com/world/2026/11/28/india-logs-over-2-million-air-pollution-deaths-a-year",
+      "publisher": "Seoul Economic Daily",
+      "published_date": "2026-11-28",
+      "topic": "air_pollution",
+      "summary": "Citing the State of Global Air report by HEI and IHME, the article notes air-pollution-linked deaths in India exceeded 2 million in 2023, up 43% from 2000. New Delhi remains the world's most polluted capital as winter smog returns."
+    }
+  ]
+}
