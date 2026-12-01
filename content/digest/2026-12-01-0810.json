@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Tuesday, 1 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "COPD in India: Why early diagnosis and treatment are crucial",
+      "url": "https://theweek.in/news/health/2026/11/30/copd-in-india-why-early-diagnosis-and-treatment-are-crucial.html",
+      "publisher": "The Week",
+      "published_date": "2026-11-30",
+      "topic": "copd",
+      "summary": "A pulmonologist writes that nearly two-thirds of COPD cases in India go undiagnosed and only a fraction of patients receive appropriate inhaled therapy. Non-smokers exposed to indoor pollution, second-hand smoke or occupational dust are also at risk."
+    },
+    {
+      "title": "Disentangling short-term and long-term asthma risk following early childhood lower respiratory tract infections",
+      "url": "https://www.nature.com/articles/s41598-026-78801-x",
+      "publisher": "Scientific Reports (Nature)",
+      "published_date": "2026-11-27",
+      "topic": "asthma",
+      "summary": "Using Hungarian health insurance claims for 463,436 children followed to age 7, researchers found claims-defined asthma risk was highest immediately after a lower respiratory tract infection and declined steeply, with only a small excess beyond two years. The authors conclude short-term diagnostic effects do not fully explain the association."
+    },
+    {
+      "title": "Summit shares soar after lung cancer drug cuts risk of disease progression in late-stage trial",
+      "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
+      "publisher": "CNBC",
+      "published_date": "2026-11-30",
+      "topic": "lung_cancer",
+      "summary": "Summit Therapeutics reported that ivonescimab plus chemotherapy reduced the risk of disease progression or death by 30% versus Keytruda plus chemotherapy in the global phase 3 HARMONi-3 trial in first-line metastatic non-small cell lung cancer. Overall survival benefit has not yet been established."
+    },
+    {
+      "title": "5 FDA Cancer Approvals From November 2026 Patients Should Know",
+      "url": "https://www.curetoday.com/view/5-fda-cancer-approvals-from-november-2026-patients-should-know",
+      "publisher": "CURE",
+      "published_date": "2026-11-30",
+      "topic": "lung_cancer",
+      "summary": "The roundup includes the FDA accelerated approval of neladalkib (Nelkarmi) for ALK-positive lung cancer after prior ALK inhibitors. In the ALKOVE-1 study, tumors shrank in 49% of patients previously treated with alectinib and 32% of those who had received two or more ALK drugs."
+    }
+  ]
+}
