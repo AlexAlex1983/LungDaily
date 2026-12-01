@@ -70,5 +70,14 @@
     "followers": 85713,
     "example": "https://x.com/blocmates/status/2125160967612821973",
     "last_seen": "2026-11-24T11:08:48+00:00"
+  },
+  "usbilltracker": {
+    "handle": "USBillTracker",
+    "name": "USBillTracker",
+    "bio": "Automated U.S. legislative updates resource\nHourly updates  |   🏛  Data from  https://t.co/bubONPnkiw  |  https://t.co/eFsACWFr2W |  https://t.co/CQMNT3D6Wb\n\n🇪🇺",
+    "hits": 1,
+    "followers": 181,
+    "example": "https://x.com/USBillTracker/status/2127715468563673125",
+    "last_seen": "2026-12-01T11:08:55+00:00"
   }
 }

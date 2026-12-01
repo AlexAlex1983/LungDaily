@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-01-us-house-passes-women-and-lung-cancer-research-and-preventive-services",
+  "headline": "US House passes Women and Lung Cancer Research and Preventive Services Act by voice vote",
+  "dek": "S. 1157, sponsored by Sen. Tina Smith, would require HHS to review federal lung cancer activities concerning women and other populations; it now awaits presidential review.",
+  "body": "The Women and Lung Cancer Research and Preventive Services Act of 2025 (S. 1157) passed the House by voice vote on 30 November 2026, according to a post by the automated legislative tracker USBillTracker on X. The next step is presidential review, which the post puts at around 10 days.\n\nThe bill was sponsored by Sen. Tina Smith (D-MN) and referred to the Senate Health, Education, Labor, and Pensions Committee. The post cites the Congressional Research Service summary of the version that passed the Senate.\n\nAccording to that summary, the bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities on lung cancer research, prevention, diagnosis and treatment. The review concerns women and certain other populations, for example individuals aged 50 to 80 with a history of smoking.\n\nThe review must analyse existing research and current knowledge gaps. It must also identify new opportunities for collaborative research into the causes of lung cancer and into advancing prevention, screening, diagnosis and treatment. In addition, it must assess current public health strategies for lung cancer screening and diagnosis, including the need for greater public awareness.\n\nHHS must then report to Congress on the results of the review. The report must cover any identified knowledge gaps, resulting changes to federal activities, and recommendations for other changes.",
+  "key_quote": "This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment",
+  "tags": [
+    "lung-cancer",
+    "policy",
+    "screening",
+    "equity"
+  ],
+  "people": [
+    "Tina Smith"
+  ],
+  "for_patients": "A US bill passed by Congress would require the health department to review federal lung cancer research, prevention, screening and treatment for women and other groups, including people aged 50 to 80 with a smoking history. It now awaits presidential review.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-01T11:09:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2127715468563673125",
+    "url": "https://x.com/USBillTracker/status/2127715468563673125"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2127715468563673125",
+    "source": "x",
+    "url": "https://x.com/USBillTracker/status/2127715468563673125",
+    "title": "",
+    "author_name": "USBillTracker",
+    "author_handle": "USBillTracker",
+    "author_url": "https://x.com/USBillTracker",
+    "published_at": "2026-12-01T10:44:33+00:00",
+    "extra": {
+      "tweet_id": "2127715468563673125",
+      "query_kind": "keywords",
+      "links": [],
+      "author_followers": 181,
+      "author_id": "2013943789354704896"
+    }
+  },
+  "status": "ready"
+}
