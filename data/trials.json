@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T03:19:53+00:00",
+  "fetched_at": "2026-12-01T02:00:40+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -105,20 +105,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07908381",
-          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
-          "phase": "Phase 2 / Phase 3",
-          "sponsor": "Enanta Pharmaceuticals, Inc",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 860,
-          "url": "https://clinicaltrials.gov/study/NCT07908381"
-        },
-        {
           "nct": "NCT07910006",
           "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
           "phase": "N/A",
@@ -145,6 +131,20 @@
           "status": "RECRUITING",
           "enrollment": 2800,
           "url": "https://clinicaltrials.gov/study/NCT07910409"
+        },
+        {
+          "nct": "NCT07908381",
+          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Enanta Pharmaceuticals, Inc",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 860,
+          "url": "https://clinicaltrials.gov/study/NCT07908381"
         },
         {
           "nct": "NCT07896252",
@@ -358,6 +358,20 @@
       "label": "Lung cancer",
       "rows": [
         {
+          "nct": "NCT07965425",
+          "title": "Comparison of Lavage Cytology and Transbronchial Biopsy for Small Peripheral Pulmonary Nodules",
+          "phase": "N/A",
+          "sponsor": "Central TB Research Institute",
+          "countries": [
+            "Russia"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-30",
+          "status": "RECRUITING",
+          "enrollment": 80,
+          "url": "https://clinicaltrials.gov/study/NCT07965425"
+        },
+        {
           "nct": "NCT07963540",
           "title": "Single-Cell Sequencing to Identify New Predictors of Immunotherapy Response in Non-Small Cell Lung Cancer",
           "phase": "—",
@@ -414,20 +428,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07957820"
         },
         {
-          "nct": "NCT07953881",
-          "title": "Postoperative Outcomes Without Adjuvant Therapy in NSCLC Patients With MPR and Negative ctDNA After Neoadjuvant Immunotherapy",
-          "phase": "N/A",
-          "sponsor": "Chang Chen",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 88,
-          "url": "https://clinicaltrials.gov/study/NCT07953881"
-        },
-        {
           "nct": "NCT07952347",
           "title": "A Study of IBR854 Combined With Pemetrexed Plus Platinum Versus Pemetrexed Plus Platinum in PD-L1-Negative Non-Squamous Non-Small Cell Lung Cancer",
           "phase": "Phase 2",
@@ -440,6 +440,20 @@
           "status": "RECRUITING",
           "enrollment": 60,
           "url": "https://clinicaltrials.gov/study/NCT07952347"
+        },
+        {
+          "nct": "NCT07953881",
+          "title": "Postoperative Outcomes Without Adjuvant Therapy in NSCLC Patients With MPR and Negative ctDNA After Neoadjuvant Immunotherapy",
+          "phase": "N/A",
+          "sponsor": "Chang Chen",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-23",
+          "status": "RECRUITING",
+          "enrollment": 88,
+          "url": "https://clinicaltrials.gov/study/NCT07953881"
         },
         {
           "nct": "NCT07953699",
@@ -484,20 +498,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07946848"
         },
         {
-          "nct": "NCT07941128",
-          "title": "Pragmatic AI-Assisted Lung Cancer Translational Study",
-          "phase": "N/A",
-          "sponsor": "Sir Run Run Shaw Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-17",
-          "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07941128"
-        },
-        {
           "nct": "NCT07940881",
           "title": "SI-B037-ST-101 in Adult Patients With Advanced/Metastatic Solid Tumors",
           "phase": "Phase 1",
@@ -512,18 +512,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07940881"
         },
         {
-          "nct": "NCT07938385",
-          "title": "Characterisation of Immunological and Molecular Changes Evolving in Patients Undergoing Radiotherapy (CHIMERA)",
-          "phase": "—",
-          "sponsor": "Royal Marsden NHS Foundation Trust",
+          "nct": "NCT07941128",
+          "title": "Pragmatic AI-Assisted Lung Cancer Translational Study",
+          "phase": "N/A",
+          "sponsor": "Sir Run Run Shaw Hospital",
           "countries": [
-            "United Kingdom"
+            "China"
           ],
           "n_countries": 1,
-          "first_posted": "2026-11-16",
+          "first_posted": "2026-11-17",
           "status": "RECRUITING",
-          "enrollment": 94,
-          "url": "https://clinicaltrials.gov/study/NCT07938385"
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07941128"
         }
       ]
     },
@@ -672,20 +672,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07869147"
         },
         {
-          "nct": "NCT07867938",
-          "title": "A Clinical Trial of Tulisokibart (MK-7240) in Participants With Pulmonary Sarcoidosis (MK-7240-016)",
-          "phase": "Phase 2",
-          "sponsor": "Merck Sharp & Dohme LLC",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 158,
-          "url": "https://clinicaltrials.gov/study/NCT07867938"
-        },
-        {
           "nct": "NCT07868419",
           "title": "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets",
           "phase": "Phase 3",
@@ -698,6 +684,20 @@
           "status": "RECRUITING",
           "enrollment": 201,
           "url": "https://clinicaltrials.gov/study/NCT07868419"
+        },
+        {
+          "nct": "NCT07867730",
+          "title": "Effects of Inspiratory Muscle Training and Positive Expiratory Pressure on Mechanically Ventilated Restrictive Lung Disease Patients",
+          "phase": "N/A",
+          "sponsor": "Foundation University Islamabad",
+          "countries": [
+            "Pakistan"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-09",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07867730"
         }
       ]
     },
@@ -734,20 +734,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915024",
-          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 47,
-          "url": "https://clinicaltrials.gov/study/NCT07915024"
-        },
-        {
           "nct": "NCT07915011",
           "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
           "phase": "Phase 1",
@@ -760,6 +746,20 @@
           "status": "RECRUITING",
           "enrollment": 24,
           "url": "https://clinicaltrials.gov/study/NCT07915011"
+        },
+        {
+          "nct": "NCT07915024",
+          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 47,
+          "url": "https://clinicaltrials.gov/study/NCT07915024"
         },
         {
           "nct": "NCT07913009",
