@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Tuesday, 1 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "7 Pulmonology Headlines You Missed in November",
+      "url": "https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-november",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-01",
+      "topic": "copd",
+      "summary": "Month-end roundup led by the GOLD 2026 change that moves COPD group E to one or more exacerbations in the prior 12 months (previously two or more). Also covers a CHEST 2026 post hoc analysis of the TETON-2 trial."
+    },
+    {
+      "title": "Nasal mRNA ETH47 lowers rhinovirus load in asthma challenge study",
+      "url": "https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-november",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "In a randomized, placebo-controlled phase 2a rhinovirus challenge study in 50 adults with asthma, a single nasal dose of Ethris' interferon-lambda mRNA therapy reduced peak viral load about 40-fold and lower respiratory symptom scores by 58%, per topline company data. The primary endpoint showed only a numerical trend and no P values were reported; multiple-dose studies in asthma and COPD are planned."
+    },
+    {
+      "title": "Intermittent Asthma and Risk of Severe Exacerbation in Children",
+      "url": "https://publications.aap.org/pediatrics/article/158/Supplement%203/S40/211539/Intermittent-Asthma-and-Risk-of-Severe",
+      "publisher": "Pediatrics (American Academy of Pediatrics)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "A Pediatrics review of a CHEST study on severe exacerbation risk in children with intermittent asthma. Reviewers suggest children with infrequent SABA use and no high-risk determinants over the previous two years may be managed with as-needed SABA alone."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature Portfolio)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using ZOE app data from 11,535 adults with asthma, five routinely available variables (younger age, female sex, higher BMI, allergic rhinitis, former smoking) predicted higher odds of respiratory symptoms. Predictive performance was modest, with top-decile review achieving a PPV of 20.3% and sensitivity of 19.4%."
+    }
+  ]
+}

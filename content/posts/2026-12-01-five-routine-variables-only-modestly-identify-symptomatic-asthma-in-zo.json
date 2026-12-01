@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo",
+  "headline": "Five routine variables only modestly identify symptomatic asthma in ZOE app study, researchers report",
+  "dek": "A study of 11,535 adults with asthma found that age, sex, BMI, allergic rhinitis and smoking history predicted respiratory symptoms, though performance was modest.",
+  "body": "Researchers have tested whether five variables commonly available in primary care could help prioritise patients with asthma for review, according to a study in npj Primary Care Respiratory Medicine.\n\nThe team used self-reported data from 11,535 adults with asthma who contributed to the ZOE COVID Symptom Study app. According to the study, younger age, female sex, higher BMI, allergic rhinitis and a history of former smoking predicted higher odds of respiratory symptoms.\n\nPredictive performance was modest. Test average precision was 0.163. Reviewing the top decile achieved a positive predictive value (PPV) of 20.3% and a sensitivity of 19.4%.\n\nThe authors concluded that the approach supports use as a prioritisation aid, not as a standalone triage tool. The paper is by Wei Wei Ee, M. Antonelli, L. S. Canas and colleagues, including Richard EK Russell and Mona Bafadhel of King's Centre for Lung Health, King's College London. The authors thanked the contributors to the ZOE COVID Symptom Study app for enabling the research and declared no competing interests.",
+  "key_quote": "This supports use as prioritisation aid, not as a standalone triage tool.",
+  "tags": [
+    "asthma",
+    "primary-care",
+    "diagnostics"
+  ],
+  "people": [
+    "Wei Wei Ee",
+    "Richard EK Russell",
+    "Mona Bafadhel",
+    "Antonelli",
+    "Canas"
+  ],
+  "for_patients": "In a study using app data from 11,535 adults with asthma, being younger, female, having a higher BMI, allergic rhinitis or a past smoking history were linked to more respiratory symptoms. The researchers said the approach was only modestly accurate.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-01T14:31:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41533-026-00532-3"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f1316b3cece30155",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41533-026-00532-3",
+    "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+    "author_name": "npj Primary Care Respiratory Medicine (Nature Portfolio)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "Using ZOE app data from 11,535 adults with asthma, five routinely available variables (younger age, female sex, higher BMI, allergic rhinitis, former smoking) predicted higher odds of respiratory symptoms. Predictive performance was modest, with top-decile review achieving a PPV of 20.3% and sensitivity of 19.4%.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

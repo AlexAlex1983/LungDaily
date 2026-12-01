@@ -10,10 +10,10 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 47,
+    "seen": 48,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47393
+    "followers": 47395
   },
   "erspublications": {
     "id": "424241621",
@@ -50,15 +50,15 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 33,
+    "seen": 34,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42203
+    "followers": 42202
   },
   "eurorespsoc": {
     "id": "121685027",
     "username": "EuroRespSoc",
-    "seen": 40,
+    "seen": 41,
     "name": "ERS",
     "bio": "The European Respiratory Society is dedicated to sharing scientific knowledge, fighting lung disease and promoting lung health.",
     "followers": 31655
@@ -466,10 +466,10 @@
   "ginasthma": {
     "id": "266637566",
     "username": "ginasthma",
-    "seen": 2,
+    "seen": 3,
     "name": "Global Initiative for Asthma (GINA)",
     "bio": "A nonprofit working to reduce the burden of #asthma worldwide through publications such as evidence-based guidelines and events such as #WorldAsthmaDay.",
-    "followers": 8441
+    "followers": 8445
   },
   "boltonfibrosis": {
     "id": "932002946144985089",

@@ -3845,5 +3845,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-01-asthma-lung-uk-ceo-sarah-sleet-says-respiratory-care-depends-on-where",
+    "headline": "Asthma + Lung UK: CEO Sarah Sleet says respiratory care depends on where people live",
+    "dek": "Writing with GSK, Sarah Sleet said access and outcomes vary widely across England and set out the case for a national respiratory strategy.",
+    "body": "Asthma + Lung UK said on LinkedIn that its chief executive, Sarah Sleet, worked with GSK to examine the inequality faced by people with respiratory disease.\n\nSleet said: \"For too many people, the quality of respiratory care depends more on where they live than on their condition.\" She said good respiratory care exists across England, but access to services and patient outcomes remain highly variable.\n\nAccording to Sleet, Asthma + Lung UK estimates that the COPD mortality rate is 4.7 times higher in the most deprived communities, while asthma mortality is three times higher. She said these figures reflect people experiencing delayed diagnosis, fragmented care and inconsistent access to specialist support.\n\nThe charity said Sleet explored the opportunities a national respiratory strategy would create to reduce health inequalities and improve respiratory outcomes across the country. It said that by prioritising prevention, earlier diagnosis and more consistent care, the ambitions of NHS reform can be realised and more people can live better with respiratory disease.\n\nThe full article is linked from the LinkedIn post.",
+    "key_quote": "For too many people, the quality of respiratory care depends more on where they live than on their condition.",
+    "tags": [
+      "copd",
+      "asthma",
+      "equity",
+      "policy",
+      "primary-care"
+    ],
+    "people": [
+      "Sarah Sleet"
+    ],
+    "for_patients": "Asthma + Lung UK says the quality of respiratory care in England varies by area, and that COPD and asthma deaths are higher in the most deprived communities. The charity is calling for a national respiratory strategy.",
+    "category": "voices",
+    "score": 7.0,
+    "created_at": "2026-12-01T14:31:34+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Dek: 'Writing with GSK' is not supported. The source says only that Sleet explored the issue 'together with GSK' and points to a full article. It does not say GSK co-wrote it.",
+        "Dek: 'set out the case for a national respiratory strategy' overstates the source. The source says she 'explored the opportunities a national respiratory strategy would create', not that she argued for one.",
+        "for_patients: 'The charity is calling for a national respiratory strategy' is an advocacy claim the source does not make. It also states the mortality figures as fact, although the source presents them as the charity's estimates.",
+        "Tag 'primary-care' has no basis in the source, which never mentions primary care."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7533498686358601728",
+      "url": "https://www.linkedin.com/posts/asthma-lung-uk_together-with-gsk-our-ceo-sarah-sleet-explored-activity-7533530646946967553-5OLp"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7533530646946967553",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/asthma-lung-uk_together-with-gsk-our-ceo-sarah-sleet-explored-activity-7533530646946967553-5OLp",
+      "title": "",
+      "author_name": "Asthma + Lung UK",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/asthma-lung-uk/posts",
+      "published_at": "2026-12-01T14:01:12+00:00",
+      "extra": {
+        "urn": "urn:li:share:7533498686358601728",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]
