@@ -257,7 +257,8 @@
     "2026-11-30-six-variable-admission-model-predicts-in-hospital-cardiovascular-event": "airways/airways-02.jpg",
     "2026-11-30-mucin-5b-variant-linked-to-pulmonary-fibrosis-may-be-tied-to-longer-su": "research/research-01.jpg",
     "2026-12-01-risvutatug-rezetecan-extends-survival-over-topotecan-in-relapsed-sclc": "pharma/pharma-09.jpg",
-    "2026-12-01-jose-luis-castro-new-copd-therapies-must-come-with-affordability-and-e": "airways/airways-14.jpg"
+    "2026-12-01-jose-luis-castro-new-copd-therapies-must-come-with-affordability-and-e": "airways/airways-14.jpg",
+    "2026-12-01-elf-and-ers-urge-action-on-air-pollution-ahead-of-11-december-eu-direc": "pollution/pollution-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -353,7 +354,7 @@
     "ctscan/ctscan-01.jpg": 228,
     "pollution/pollution-04.jpg": 243,
     "cells/cells-15.jpg": 93,
-    "pollution/pollution-07.jpg": 94,
+    "pollution/pollution-07.jpg": 259,
     "airways/airways-27.jpg": 95,
     "pollution/pollution-16.jpg": 96,
     "data/data-02.jpg": 97,
@@ -458,5 +459,5 @@
     "cells/cells-10.jpg": 237,
     "globe/globe-24.jpg": 251
   },
-  "counter": 258
+  "counter": 259
 }
