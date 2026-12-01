@@ -261,7 +261,8 @@
     "2026-12-01-elf-and-ers-urge-action-on-air-pollution-ahead-of-11-december-eu-direc": "pollution/pollution-07.jpg",
     "2026-12-01-jose-luis-castro-prevention-and-care-must-advance-together-at-vienna-r": "lungs/lungs-06.jpg",
     "2026-12-01-us-house-passes-women-and-lung-cancer-research-and-preventive-services": "ctscan/ctscan-06.jpg",
-    "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo": "research/research-04.jpg"
+    "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo": "research/research-04.jpg",
+    "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to": "asthma/asthma-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -287,7 +288,7 @@
     "airways/airways-04.jpg": 244,
     "ctscan/ctscan-10.jpg": 252,
     "ctscan/ctscan-05.jpg": 254,
-    "asthma/asthma-04.jpg": 24,
+    "asthma/asthma-04.jpg": 263,
     "research/research-12.jpg": 184,
     "airways/airways-02.jpg": 255,
     "research/research-14.jpg": 189,
@@ -463,5 +464,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 262
+  "counter": 263
 }

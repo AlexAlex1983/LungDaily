@@ -45,5 +45,9 @@
       "first_author": "Clarus Leung"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-01T17:17:48+00:00",
+  "shared": {
+    "x": "2127815798777602427"
+  }
 }
