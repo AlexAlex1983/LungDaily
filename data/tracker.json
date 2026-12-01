@@ -710,5 +710,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-01T09:00:21+00:00"
+  },
+  "2026-12-01-us-house-passes-women-and-lung-cancer-research-and-preventive-services": {
+    "kind": "policy",
+    "body": "US House",
+    "subject": "Women and Lung Cancer Research and Preventive Services Act of 2025 (S. 1157)",
+    "condition": "lung cancer",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-11-30",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-01T11:15:26+00:00"
   }
 }
