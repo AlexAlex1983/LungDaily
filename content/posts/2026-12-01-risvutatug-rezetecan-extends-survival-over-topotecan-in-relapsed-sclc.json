@@ -45,5 +45,9 @@
       "first_author": "Linlin Wang"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-01T06:00:14+00:00",
+  "shared": {
+    "x": "2127645537142804725"
+  }
 }

@@ -693,5 +693,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-11-30T17:18:14+00:00"
+  },
+  "2026-12-01-risvutatug-rezetecan-extends-survival-over-topotecan-in-relapsed-sclc": {
+    "kind": "readout",
+    "body": "Shanghai Hansoh BioMedical",
+    "subject": "ARTEMIS-008",
+    "condition": "relapsed small-cell lung cancer",
+    "country": "China",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-01",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-01T06:00:18+00:00"
   }
 }
