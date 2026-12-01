@@ -26,7 +26,7 @@
   "iaslc": {
     "id": "61241883",
     "username": "IASLC",
-    "seen": 24,
+    "seen": 25,
     "name": "IASLC",
     "bio": "The International Association for the Study of Lung Cancer is the only global organization dedicated solely to the study of lung cancer. #LCSM",
     "followers": 21333
@@ -50,10 +50,10 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 32,
+    "seen": 33,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42204
+    "followers": 42203
   },
   "eurorespsoc": {
     "id": "121685027",
@@ -474,10 +474,10 @@
   "boltonfibrosis": {
     "id": "932002946144985089",
     "username": "BoltonFibrosis",
-    "seen": 3,
+    "seen": 4,
     "name": "Bolton Pulmonary Fibrosis Support Group",
     "bio": "We are a support group made up of men and women who live with Idiopathic Pulmonary Fibrosis, Our aim is to help and support those who have Pulmonary Firbrosis",
-    "followers": 1064
+    "followers": 1065
   },
   "salmajabbour1": {
     "id": "2280002478",
@@ -918,5 +918,13 @@
     "name": "Lung Care Foundation",
     "bio": "A non-profit organization working towards Care & Cure of 2.8 billion lungs in India with key focus on Clean Air, Asthma Control and Lung Cancer.",
     "followers": 3594
+  },
+  "jradmd": {
+    "id": "3291475601",
+    "username": "JRadMD",
+    "seen": 1,
+    "name": "Jared Christensen MD, MBA",
+    "bio": "Professor and Vice Chair of Strategy @DukeRadiology; Imaging Director of Lung Screening @DukeHealth",
+    "followers": 762
   }
 }

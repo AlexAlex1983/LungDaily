@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-01-risvutatug-rezetecan-extends-survival-over-topotecan-in-relapsed-sclc",
+  "headline": "Risvutatug rezetecan extends survival over topotecan in relapsed SCLC in phase 3 trial",
+  "dek": "In the ARTEMIS-008 trial in China, the B7-H3-directed antibody-drug conjugate gave a median overall survival of 18.5 months versus 10.3 months with topotecan.",
+  "body": "Risvutatug rezetecan, a B7-H3-directed antibody-drug conjugate, significantly prolonged overall survival compared with topotecan in patients with relapsed small-cell lung cancer (SCLC), according to a phase 3 trial published in The Lancet.\n\nThe open-label ARTEMIS-008 trial was conducted at 57 hospitals in 20 provinces or municipalities in China. Between July 2024 and November 2025, 461 adults whose SCLC had progressed or relapsed after first-line platinum-based therapy were randomly assigned 1:1 to risvutatug rezetecan (n=230) or topotecan (n=231). Overall survival was the primary endpoint. Of the patients, 87% had extensive-stage disease at study entry.\n\nAt a prespecified interim analysis (data cutoff 6 June 2026, median follow-up 12.2 months), 77 patients (33%) in the risvutatug rezetecan group and 121 (52%) in the topotecan group had died. Median overall survival was 18.5 months (95% CI 14.3 to not estimable) with risvutatug rezetecan and 10.3 months (95% CI 8.6-12.2) with topotecan (hazard ratio 0.46, 95% CI 0.35-0.62; p<0.0001).\n\nGrade 3 or higher treatment-related adverse events occurred in 61% of patients on risvutatug rezetecan and 78% on topotecan. Dose reductions were needed in 20% versus 38%, while treatment discontinuation due to treatment-related events was 9% versus 4%. Interstitial lung disease events occurred in 27 patients (12%) on risvutatug rezetecan and four (2%) on topotecan; grade 3 events occurred in nine (4%) and two (1%) respectively, with no grade 4 or 5 events reported.\n\nThe authors concluded that the drug offers a new treatment option in this setting with a manageable safety profile. The study was funded by Shanghai Hansoh BioMedical.",
+  "key_quote": "risvutatug rezetecan significantly prolonged overall survival compared with topotecan",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Linlin Wang",
+    "Jianchun Duan",
+    "Haifeng Liu"
+  ],
+  "for_patients": "In a trial in China of people whose small-cell lung cancer had returned, those given risvutatug rezetecan lived longer on average than those given topotecan. Inflammation-related lung problems (interstitial lung disease) were more common with the new drug.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-01T05:09:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112883/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43112883",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112883/",
+    "title": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
+    "author_name": "Linlin Wang, Jianchun Duan, Haifeng Liu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "extra": {
+      "journal": "Lancet (London, England)",
+      "doi": "10.1016/S0140-6736(26)02194-X",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Linlin Wang"
+    }
+  },
+  "status": "ready"
+}
