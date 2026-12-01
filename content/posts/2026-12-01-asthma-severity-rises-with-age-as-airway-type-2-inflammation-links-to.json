@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to",
+  "headline": "Asthma severity rises with age as airway type 2 inflammation links to tissue-resident lymphocytes",
+  "dek": "An analysis of 714 participants aged 6 to 84 years found that airway inflammation increased with age even as systemic markers of allergy declined.",
+  "body": "Asthma severity increases with age even as systemic measures of atopy decrease, according to a study published in the American Journal of Respiratory and Critical Care Medicine. The authors, led by Clarus Leung, Monica Tang and Loren C Denlinger, set out to compare inflammation outcomes in blood and sputum across the lifespan to better understand why asthma tends to worsen with age.\n\nThe researchers analysed asthma traits and inflammation outcomes in 714 participants aged 6 to 84 years in the Severe Asthma Research Program-3. Age was analysed both as a continuous variable and in tertiles. Sputum measures included gene expression of inflammation and gene signatures of lymphocyte subtypes derived from bulk RNA sequencing.\n\nCompared with the youngest tertile, participants in the middle and older tertiles more commonly had severe asthma, chronic rhinosinusitis, nasal polyps, mucus plugging and air trapping. Serum immunoglobulin E (IgE) and the number of allergen-specific IgE responses decreased markedly with age. Blood eosinophils tended to decrease with age, and body mass index modified this relationship.\n\nIn sputum, cell gene signatures for type 1 and type 2 immune responses increased with age, as did gene signatures for multiple lymphocyte subtypes. The authors reported a strong association between the type 2 gene mean, a composite of gene expression for IL-4, IL-5 and IL-13, and a gene signature for tissue-resident lymphocytes.\n\nThe authors concluded that higher sputum IL-5 and IL-13 gene expression is associated with higher gene signatures of tissue-resident lymphocytes, which may contribute to age-related worsening of airway type 2 inflammation.",
+  "key_quote": "Asthma severity increases with age even as systemic measures of atopy decrease.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Clarus Leung",
+    "Monica Tang",
+    "Loren C Denlinger"
+  ],
+  "for_patients": "A study of 714 people with asthma aged 6 to 84 found that asthma was more often severe in older age groups, with more inflammation in the airways even though allergy markers in the blood were lower.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-01T17:09:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116575/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43116575",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116575/",
+    "title": "Analysis of asthma outcomes across the lifespan uncovers link between airway type 2 inflammation and tissue-resident lymphocytes in older patients.",
+    "author_name": "Clarus Leung, Monica Tang, Loren C Denlinger et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "American journal of respiratory and critical care medicine",
+      "doi": "10.1093/ajrccm/aamag636",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Clarus Leung"
+    }
+  },
+  "status": "ready"
+}
