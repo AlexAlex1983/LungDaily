@@ -274,7 +274,8 @@
     "2026-12-02-kif5b-fusion-partner-linked-to-shorter-survival-in-ret-fusion-positive": "ctscan/ctscan-11.jpg",
     "2026-12-02-overseas-wildfire-smoke-can-raise-uk-pm2-5-and-ozone-levels-modelling": "pollution/pollution-10.jpg",
     "2026-12-02-bts-publishes-emergency-assessment-pathways-for-asthma-and-copd-exacer": "airways/airways-06.jpg",
-    "2026-12-02-pulmonary-rehabilitation-adherence-in-copd-shaped-by-many-factors-beyo": "airways/airways-09.jpg"
+    "2026-12-02-pulmonary-rehabilitation-adherence-in-copd-shaped-by-many-factors-beyo": "airways/airways-09.jpg",
+    "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": "airways/airways-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -327,7 +328,7 @@
     "globe/globe-05.jpg": 48,
     "globe/globe-01.jpg": 49,
     "research/research-09.jpg": 209,
-    "airways/airways-13.jpg": 51,
+    "airways/airways-13.jpg": 276,
     "globe/globe-14.jpg": 52,
     "events/events-07.jpg": 53,
     "pharma/pharma-02.jpg": 217,
@@ -476,5 +477,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 275
+  "counter": 276
 }

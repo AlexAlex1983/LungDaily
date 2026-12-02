@@ -770,5 +770,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-02T15:00:23+00:00"
+  },
+  "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": {
+    "kind": "policy",
+    "body": "British Columbia and Quebec",
+    "subject": "Dupixent (dupilumab injection)",
+    "condition": "COPD",
+    "country": "Canada",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-02T17:36:17+00:00"
   }
 }
