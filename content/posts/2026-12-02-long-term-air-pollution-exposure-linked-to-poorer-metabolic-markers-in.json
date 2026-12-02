@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-02-long-term-air-pollution-exposure-linked-to-poorer-metabolic-markers-in",
+  "headline": "Long-term air pollution exposure linked to poorer metabolic markers in newly diagnosed diabetes",
+  "dek": "Researchers in Germany report that chronic exposure to polluted air was associated with higher HbA1c and early kidney damage in adults recently diagnosed with type 1 or type 2 diabetes.",
+  "body": "Long-term exposure to air pollution was associated with poorer metabolic markers in adults shortly after a diabetes diagnosis, according to a study by the German Diabetes Center (DDZ) and the Leibniz Institute for Environmental Medicine (IUF). The findings were published in the journal Diabetologia.\n\nDDZ researchers analysed data from 1,120 adults aged 18 to 69 who had been diagnosed with type 1 or type 2 diabetes within the previous 12 months. The data came from the German Diabetes Study, described as the largest ongoing study of newly diagnosed diabetes in adults in Europe. Diabetes type was classified using comprehensive testing, including a hyperinsulinaemic-euglycaemic clamp test and a glucagon stimulation test.\n\nThe pattern was most consistent in type 2 diabetes. \"Long-term exposure to fine particulate matter and nitrogen dioxide was associated with higher HbA1c levels, lower insulin sensitivity and reduced insulin degradation,\" said Dr Nitika Singh, a research associate at the DDZ's Institute for Clinical Diabetology. She added that higher pollution levels were also linked to reduced beta-cell function, higher cardiovascular risk, impaired physical fitness, early kidney damage and diabetic nerve damage.\n\nIn type 1 diabetes the picture was less consistent. Air pollutants were linked to higher HbA1c, but not to insulin sensitivity. Higher pollution was associated with increased insulin secretion by beta cells, which the researchers called surprising. They suspect this reflects timing of diagnosis rather than a protective effect: if pollutants increase insulin resistance, diabetes might be detected earlier, while beta cells are still producing comparatively large amounts of insulin. For complications, they observed links with lower physical fitness and early kidney damage, but not with cardiovascular disease risk or nerve damage.",
+  "key_quote": "Long-term exposure to fine particulate matter and nitrogen dioxide was associated with higher HbA1c levels, lower insulin sensitivity and reduced insulin degradation.",
+  "tags": [
+    "air-pollution",
+    "ncds"
+  ],
+  "people": [
+    "Nitika Singh"
+  ],
+  "for_patients": "In a German study of adults recently diagnosed with diabetes, those with higher long-term exposure to air pollution tended to have higher HbA1c (a measure of blood sugar over time) and more signs of early kidney damage.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-02T08:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:58cafe7beaf34423",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+    "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+    "author_name": "Medical Xpress (German Center for Diabetes Research release)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A study in Diabetologia found long-term air pollution exposure was associated with higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

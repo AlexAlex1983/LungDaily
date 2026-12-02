@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Wednesday, 2 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "7 Pulmonology Headlines You Missed in November",
+      "url": "https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-november",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-01",
+      "topic": "copd",
+      "summary": "HCPLive's November pulmonology roundup highlights GOLD's lowered threshold for the highest-risk COPD group, so that one exacerbation in the prior year now qualifies. It also covers a CHEST 2026 post hoc analysis of the TETON-2 trial."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using self-reported ZOE app data from 11,535 adults with asthma, researchers found younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted respiratory symptoms. Predictive performance was modest, with top-decile review reaching about 20% PPV and 19% sensitivity."
+    },
+    {
+      "title": "Why Some Patients With Asthma Don't Reach Remission",
+      "url": "https://ajmc.com/view/why-some-patients-with-asthma-dont-reach-remission",
+      "publisher": "AJMC",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Speakers at Mount Sinai's Advances in Pulmonary Medicine Symposium 2026 noted longer disease duration and steroid-related weight gain as factors that may prevent asthma remission. Ongoing trials are testing treatment in more moderate patients with high-risk biomarkers such as elevated eosinophils or exhaled nitric oxide."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress (German Center for Diabetes Research release)",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "A study in Diabetologia found long-term air pollution exposure was associated with higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "Qure.ai lands FDA clearances for lung and coronary artery AI algorithms",
+      "url": "https://www.medicaldevice-network.com/news/qure-lands-fda-clearances-for-lung-and-coronary-artery-ai-algorithms/",
+      "publisher": "Medical Device Network",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "Qure.ai received FDA clearances for qCT Lung, an AI tool for detecting and characterising pulmonary nodules on chest CT, and qCT CAC for coronary calcium. The tools were showcased at RSNA 2026 in Chicago."
+    },
+    {
+      "title": "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda",
+      "url": "https://fool.com/investing/2026/12/01/summit-therapeutics-stock-skyrockets-after-its-lung-cancer-drug-outperforms-keytruda",
+      "publisher": "The Motley Fool",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "Summit Therapeutics reported that ivonescimab plus chemotherapy outperformed Keytruda plus chemotherapy in a global phase 3 trial in metastatic squamous and non-squamous NSCLC, with consistent results across subgroups. Overall survival data, a co-primary endpoint, are not yet mature."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as",
+  "headline": "Longer disease duration and steroid complications may lower odds of asthma remission, Rogers says",
+  "dek": "Linda Rogers of Mount Sinai told AJMC that disease duration, steroid-related complications and late use of advanced therapies may reduce the likelihood of asthma remission.",
+  "body": "The concept of remission is relatively new in asthma, and researchers and clinicians are still identifying factors that may predict whether patients reach it, said Linda Rogers, MD, in an interview with The American Journal of Managed Care. Rogers is clinical director of the Adult Asthma Program and of the Medicine Clinical Trials Office in the Department of Medicine, Pulmonary, Critical Care, and Sleep Medicine at Mount Sinai Health System.\n\nThe work was a major talking point at the Mount Sinai Respiratory Institute's Advances in Pulmonary Medicine Symposium 2026, held on 12-13 November at the New York Academy of Medicine in New York City. Rogers named longer disease duration and weight gain from steroids as factors suggesting a patient may not reach remission. She also pointed to complications of treatment, including conditions such as cardiovascular disease and diabetes associated with repeated rounds or chronic use of oral steroids. \"The longer that goes on, it seems like the lower likelihood that patients may meet remission,\" she said.\n\nRogers said the timing of advanced therapies may also play a role, with many patients receiving them too late, when disease is too far entrenched. She noted that much of the data point in that direction, but that it is not yet certain.\n\nShe said clinical trials have not been done in patients with milder asthma, and that biologics are currently mainly considered for patients who usually have two flares a year requiring prednisone. Ongoing trials are examining people with more moderate disease, such as one flare a year, or one flare plus other high-risk characteristics, including high eosinophil counts or high levels of exhaled nitric oxide. Rogers added that eosinophil counts can be measured in primary care, whereas exhaled nitric oxide testing is generally done in a specialty setting.",
+  "key_quote": "The longer that goes on, it seems like the lower likelihood that patients may meet remission",
+  "tags": [
+    "asthma",
+    "trial",
+    "therapeutics",
+    "primary-care"
+  ],
+  "people": [
+    "Linda Rogers"
+  ],
+  "for_patients": "A Mount Sinai asthma specialist said that longer-standing asthma and complications from repeated steroid tablets may make remission less likely, and that starting advanced treatments late may also play a part. She said this is not yet certain.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-02T08:08:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/why-some-patients-with-asthma-dont-reach-remission"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b373b22ee205be43",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/why-some-patients-with-asthma-dont-reach-remission",
+    "title": "Why Some Patients With Asthma Don't Reach Remission",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "Speakers at Mount Sinai's Advances in Pulmonary Medicine Symposium 2026 noted longer disease duration and steroid-related weight gain as factors that may prevent asthma remission. Ongoing trials are testing treatment in more moderate patients with high-risk biomarkers such as elevated eosinophils or exhaled nitric oxide.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
