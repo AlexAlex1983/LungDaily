@@ -262,7 +262,8 @@
     "2026-12-01-jose-luis-castro-prevention-and-care-must-advance-together-at-vienna-r": "lungs/lungs-06.jpg",
     "2026-12-01-us-house-passes-women-and-lung-cancer-research-and-preventive-services": "ctscan/ctscan-06.jpg",
     "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo": "research/research-04.jpg",
-    "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to": "asthma/asthma-04.jpg"
+    "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to": "asthma/asthma-04.jpg",
+    "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but": "pharma/pharma-20.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -396,7 +397,7 @@
     "airways/airways-19.jpg": 129,
     "data/data-13.jpg": 130,
     "airways/airways-18.jpg": 131,
-    "pharma/pharma-20.jpg": 132,
+    "pharma/pharma-20.jpg": 264,
     "pollution/pollution-08.jpg": 133,
     "pharma/pharma-04.jpg": 134,
     "data/data-08.jpg": 135,
@@ -464,5 +465,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 263
+  "counter": 264
 }
