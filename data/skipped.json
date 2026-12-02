@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-11-17T20:08:54+00:00",
-    "id": "rss:4ec82b7011beff94",
-    "kind": "thin",
-    "score": 9.0,
-    "source": "rss",
-    "author": "Cure Today",
-    "title": "FDA Approves Neladalkib for Previously Treated ALK+ Lung Cancer",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3JNODRhck5QM0pnMkVvMGpKR0E2dmJ1ZVdsTldWd294OFU2aklmQU1wLXc4aEtUZGRqRXZhQ00zUEdGa1RwWFpwVVB3Q1JPeVFyVE5nVDFneTM2bFlEZEVvTXZYMkZNem9DSU92WVBWYVd2WWsyUHBidGRiSXNySWFpWnVMRS15cG5NLTQ3SElKeURjdUhzeQ?oc=5",
-    "why": "source too thin (11 words of text)"
-  },
-  {
-    "at": "2026-11-17T20:08:54+00:00",
-    "id": "rss:d10f7b3e0106f428",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Denkstrom",
-    "title": "FDA also approves Hyrnuo as first-line treatment for certain HER2 NSCLC",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGxEMjJQSjJ3UlJ4cEtDcDNqU1QwQXlUQ2Rfdko5c0hSc0daNHlWRXRoZ28wMmZTOGFhNkhKcFdjZkhlLXJOSEVMMURHd1hrbjE0Ym5Bel9BYmVaQTB2ZWJKWGdqWFptZUVvRnJWTjFTVFVGaU9yeUphc1lIVzFsS0tKX3JvaElWckI1UzJLeTZKVmtxQV91QUFUa09QbTRtWWc4?oc=5",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-11-17T20:26:09+00:00",
-    "id": "rss:ca39df6960adb997",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Oncology News Central",
-    "title": "Neladalkib (Nelkarmi): FDA Approval and Uses",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWo3MWtYNmE4UzZZNnVQRWJEUFc3Vy04OVE3Zi00dlpteHg5RWFscTNJUUdJTl9Eb3VYbm9hWVF3UnFjeWdNR1Y4YTdIXzdXQ2k4VVZDOTdkUDluYlBPWjEwWElvX0lDMmtXam50ZTMwNWl2VlNvbXhWeUJXZEJUNVpsazMwLVdpRVNNMVoyQjRSTmxNc0pUbU1uNWs0WjZDQ0poU19Ia2U2dXVFWGJYbDFXS0k?oc=5",
-    "why": "source too thin (9 words of text)"
-  },
-  {
     "at": "2026-11-18T05:09:53+00:00",
     "id": "rss:9bdd41635a0b96e7",
     "kind": "thin",
@@ -1186,5 +1153,27 @@
     "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): What is the comparative incidence of lymphoma among adult patients with asthma treated with dupilumab v",
     "url": "https://x.com/accpchest/status/2127795002583535858",
     "why": "writer: Teaser poses a research question only; no findings or data stated."
+  },
+  {
+    "at": "2026-12-02T05:09:20+00:00",
+    "id": "rss:af8b6d8ccf36319b",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Australian Government Department of Health, Disability and Ageing",
+    "title": "Australians with severe asthma to benefit from new listing on the PBS",
+    "url": "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/australians-with-severe-asthma-to-benefit-from-new-listing-on-the-pbs",
+    "why": "source too thin (20 words of text)"
+  },
+  {
+    "at": "2026-12-02T05:09:21+00:00",
+    "id": "rss:4599f6d25d7a606a",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "University of Leicester",
+    "title": "Common painkillers linked to greater risk of pneumonia and lung infections in COPD patients",
+    "url": "https://le.ac.uk/news/2026/november/copd-strong-painkiller-pneumonia-hospital-leicester",
+    "why": "source too thin (17 words of text)"
   }
 ]

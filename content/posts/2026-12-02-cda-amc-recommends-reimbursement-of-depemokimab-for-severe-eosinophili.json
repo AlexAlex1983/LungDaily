@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili",
+  "headline": "CDA-AMC recommends reimbursement of depemokimab for severe eosinophilic asthma in Canada",
+  "dek": "Canada's Drug Agency has issued a positive recommendation with conditions for Exdensur in patients aged 12 and over, GSK announced, with provinces and territories making the final funding decisions.",
+  "body": "GSK Canada announced that Exdensur (depemokimab injection) has received a positive reimbursement recommendation with conditions from Canada's Drug Agency (CDA-AMC). The agency recommends it as an add-on maintenance treatment for adults and adolescents aged 12 years and older with severe asthma of an eosinophilic phenotype that is inadequately controlled by medium- to high-dose inhaled corticosteroids plus another asthma controller.\n\nAccording to GSK, provincial and territorial governments make the final decision on public coverage. The recommendation follows Health Canada's approval of Exdensur for this indication in June 2026.\n\nGSK said the recommendation is based on the SWIFT-1 and SWIFT-2 Phase III trials. These showed a statistically significant reduction in the annualised rate of asthma exacerbations with Exdensur compared with placebo. The rate ratios were 0.42 (95% CI, 0.30 to 0.59) in SWIFT-1 and 0.52 (95% CI, 0.36 to 0.73) in SWIFT-2.\n\nDr Michelle Horn, Country Medical Director at GSK Canada, said the recommendation is a step towards offering a long-acting treatment option with twice-yearly dosing. Jeffrey Beach, President and CEO of Asthma Canada, said the twice-yearly dosing offers the potential for a more personalised and less burdensome approach to managing the condition.\n\nGSK describes Exdensur as the first and only long-acting biologic approved in Canada for severe eosinophilic asthma. It is a monoclonal antibody that binds to interleukin-5 (IL-5) and is given as one injection every six months. Full details of the recommendation, including clinical criteria and conditions, are available on the CDA-AMC website.",
+  "key_quote": "Severe eosinophilic asthma significantly impacts patients' daily lives, often leading to unpredictable and severe exacerbations",
+  "tags": [
+    "asthma",
+    "policy",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Michelle Horn",
+    "Jeffrey Beach"
+  ],
+  "for_patients": "A Canadian drug agency has recommended, with conditions, public coverage of depemokimab, a twice-yearly injection for severe eosinophilic asthma in people aged 12 and over. Provinces and territories make the final funding decision.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-02T05:10:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biospace.com/press-releases/exdensur-depemokimab-injection-receives-a-positive-reimbursement-recommendation-from-cda-amc-for-adults-and-adolescents-with-severe-eosinophilic-asthma"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1ba00838c2847125",
+    "source": "rss",
+    "url": "https://www.biospace.com/press-releases/exdensur-depemokimab-injection-receives-a-positive-reimbursement-recommendation-from-cda-amc-for-adults-and-adolescents-with-severe-eosinophilic-asthma",
+    "title": "Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma",
+    "author_name": "BioSpace",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T01:59:50+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

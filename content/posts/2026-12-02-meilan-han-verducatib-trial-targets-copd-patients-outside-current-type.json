@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type",
+  "headline": "MeiLan Han: Verducatib trial targets COPD patients outside current type 2 biologic criteria",
+  "dek": "The AIRWARD principal investigator told AJMC the phase 3 trial of oral verducatib focuses on patients with blood eosinophil counts below 300 cells/µL who still have exacerbations.",
+  "body": "MeiLan Han, MD, MS, professor of medicine and chief of the Division of Pulmonary and Critical Care Medicine at the University of Michigan Health, discussed the phase 3 AIRWARD trial in a Q&A with The American Journal of Managed Care. She is the trial's principal investigator.\n\nAccording to the article, Boehringer Ingelheim registered AIRWARD (NCT07907991) in October 2026. The global, randomised, double-blind, placebo-controlled trial will test verducatib (BI 1291583), an investigational oral dipeptidyl peptidase 1 (DPP1) inhibitor. It will enrol adults with symptomatic COPD who continue to have exacerbations despite usual therapy and have blood eosinophil counts below 300 cells/µL. The trial plans to enrol about 1800 adults aged 40 years and older at about 450 sites in more than 25 countries, comparing verducatib 2.5 mg with placebo.\n\nHan said exacerbations are \"extremely multifactorial\" and driven by viruses, bacteria, irritants and allergic inflammation. She noted that the approved COPD biologics, mepolizumab and dupilumab, were originally developed in asthma and target type 2 inflammation, which she said affects an estimated 20% to 40% of patients with COPD. COPD, she said, has traditionally been thought of as a disease of neutrophilic inflammation.\n\nHan said the below-300 threshold was chosen because established therapies already exist for patients above it, and because of how verducatib works. She said the drug targets neutrophilic inflammation in particular. The primary endpoint is the annualised rate of moderate or severe exacerbations over 52 to 76 weeks, with lung function and quality of life among the secondary endpoints.",
+  "key_quote": "there still is a huge unmet need for patients who are having frequent exacerbations",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "MeiLan Han"
+  ],
+  "for_patients": "",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-02T05:09:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/verducatib-targets-low-eosinophil-copd-meilan-han-md-ms"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7989cb31ac372f4c",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/verducatib-targets-low-eosinophil-copd-meilan-han-md-ms",
+    "title": "Verducatib Targets Low-Eosinophil COPD: MeiLan Han, MD, MS",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T17:02:56+00:00",
+    "extra": {
+      "feed": "Google News — COPD",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

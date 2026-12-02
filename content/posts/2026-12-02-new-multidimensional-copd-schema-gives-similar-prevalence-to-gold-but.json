@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but",
+  "headline": "New multidimensional COPD schema gives similar prevalence to GOLD but a different case mix, study finds",
+  "dek": "A Swedish population study of 29,281 adults found the schema, which combines spirometry, symptoms and imaging, identified people with higher mortality, according to Surya Bhatt.",
+  "body": "A general population validation of a multidimensional diagnostic schema for COPD has been published in JAMA Internal Medicine, according to a LinkedIn post by Surya Bhatt, Director of the Center for Lung Analytics and Imaging Research (CLAIR) at the University of Alabama at Birmingham School of Medicine.\n\nBhatt wrote that the schema uses spirometry, symptoms and imaging. Researchers in Sweden applied it to 29,281 randomly sampled adults aged 50 to 64, using CT and spirometry.\n\nAccording to Bhatt's summary, applying the schema produced a prevalence similar to that obtained with current GOLD standards, but with a different case mix. Individuals newly diagnosed under the schema had a 2.5-fold higher mortality. Those detected by GOLD only, meaning people with airflow obstruction but a low symptom burden, had no excess mortality compared with people without COPD.\n\nBhatt wrote: \"Spirometry alone misses people at real risk.\" He congratulated the authors, naming Helena Backman among them.",
+  "key_quote": "Spirometry alone misses people at real risk.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "screening",
+    "guidelines"
+  ],
+  "people": [
+    "Surya Bhatt",
+    "Helena Backman"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-02T05:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7533716538546356224",
+    "url": "https://www.linkedin.com/posts/surya-bhatt-7ba14810_population-based-evaluation-of-a-multidimensional-activity-7533716539360010241-8C3I"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7533716539360010241",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/surya-bhatt-7ba14810_population-based-evaluation-of-a-multidimensional-activity-7533716539360010241-8C3I",
+    "title": "",
+    "author_name": "Surya Bhatt",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/in/surya-bhatt-7ba14810",
+    "published_at": "2026-12-02T02:19:52+00:00",
+    "extra": {
+      "urn": "urn:li:share:7533716538546356224",
+      "embed_url": "",
+      "via": "profiles"
+    }
+  },
+  "status": "ready"
+}
