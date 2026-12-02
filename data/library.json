@@ -267,7 +267,8 @@
     "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": "tobacco/tobacco-09.jpg",
     "2026-12-02-american-lung-association-recruits-for-copd-oma-trial-of-omalizumab-to": "airways/airways-08.jpg",
     "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type": "research/research-20.jpg",
-    "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg"
+    "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg",
+    "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as": "asthma/asthma-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -313,7 +314,7 @@
     "ctscan/ctscan-11.jpg": 175,
     "airways/airways-09.jpg": 42,
     "ctscan/ctscan-02.jpg": 185,
-    "asthma/asthma-10.jpg": 44,
+    "asthma/asthma-10.jpg": 269,
     "lungs/lungs-04.jpg": 45,
     "cells/cells-05.jpg": 46,
     "ctscan/ctscan-08.jpg": 192,
@@ -469,5 +470,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 268
+  "counter": 269
 }
