@@ -48,5 +48,9 @@
       "first_author": "Simone Paulson"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-02T13:00:19+00:00",
+  "shared": {
+    "x": "2128113653727813978"
+  }
 }

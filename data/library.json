@@ -269,7 +269,8 @@
     "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type": "research/research-20.jpg",
     "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg",
     "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as": "asthma/asthma-10.jpg",
-    "2026-12-02-long-term-air-pollution-exposure-linked-to-poorer-metabolic-markers-in": "pollution/pollution-16.jpg"
+    "2026-12-02-long-term-air-pollution-exposure-linked-to-poorer-metabolic-markers-in": "pollution/pollution-16.jpg",
+    "2026-12-02-systematic-review-finds-no-paediatric-acute-asthma-severity-score-suff": "asthma/asthma-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -330,7 +331,7 @@
     "xray/xray-01.jpg": 56,
     "cells/cells-06.jpg": 57,
     "ctscan/ctscan-03.jpg": 193,
-    "asthma/asthma-11.jpg": 59,
+    "asthma/asthma-11.jpg": 271,
     "globe/globe-02.jpg": 60,
     "pharma/pharma-12.jpg": 233,
     "events/events-02.jpg": 62,
@@ -471,5 +472,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 270
+  "counter": 271
 }
