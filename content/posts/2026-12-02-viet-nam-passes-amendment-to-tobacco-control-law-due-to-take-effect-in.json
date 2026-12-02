@@ -40,5 +40,9 @@
       "via": "profiles"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-02T08:00:19+00:00",
+  "shared": {
+    "x": "2128037911543128274"
+  }
 }

@@ -722,5 +722,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-01T11:15:26+00:00"
+  },
+  "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": {
+    "kind": "policy",
+    "body": "National Assembly",
+    "subject": "amendment to tobacco control law",
+    "condition": "tobacco",
+    "country": "Viet Nam",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-02T08:00:20+00:00"
   }
 }

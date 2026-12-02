@@ -263,7 +263,8 @@
     "2026-12-01-us-house-passes-women-and-lung-cancer-research-and-preventive-services": "ctscan/ctscan-06.jpg",
     "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo": "research/research-04.jpg",
     "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to": "asthma/asthma-04.jpg",
-    "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but": "pharma/pharma-20.jpg"
+    "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but": "pharma/pharma-20.jpg",
+    "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": "tobacco/tobacco-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -299,7 +300,7 @@
     "pollution/pollution-12.jpg": 213,
     "events/events-01.jpg": 32,
     "ctscan/ctscan-06.jpg": 261,
-    "tobacco/tobacco-09.jpg": 34,
+    "tobacco/tobacco-09.jpg": 265,
     "research/research-06.jpg": 206,
     "pollution/pollution-02.jpg": 234,
     "pollution/pollution-03.jpg": 235,
@@ -465,5 +466,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 264
+  "counter": 265
 }
