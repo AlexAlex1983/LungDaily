@@ -734,5 +734,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-02T08:00:20+00:00"
+  },
+  "2026-12-02-american-lung-association-recruits-for-copd-oma-trial-of-omalizumab-to": {
+    "kind": "readout",
+    "body": "American Lung Association",
+    "subject": "COPD-OMA",
+    "condition": "COPD",
+    "country": "United States",
+    "outcome": "trial started",
+    "date": "2026-12-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-02T09:00:21+00:00"
   }
 }

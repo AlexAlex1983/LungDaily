@@ -264,7 +264,8 @@
     "2026-12-01-five-routine-variables-only-modestly-identify-symptomatic-asthma-in-zo": "research/research-04.jpg",
     "2026-12-01-asthma-severity-rises-with-age-as-airway-type-2-inflammation-links-to": "asthma/asthma-04.jpg",
     "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but": "pharma/pharma-20.jpg",
-    "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": "tobacco/tobacco-09.jpg"
+    "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": "tobacco/tobacco-09.jpg",
+    "2026-12-02-american-lung-association-recruits-for-copd-oma-trial-of-omalizumab-to": "airways/airways-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -296,7 +297,7 @@
     "research/research-14.jpg": 189,
     "research/research-07.jpg": 196,
     "airways/airways-14.jpg": 258,
-    "airways/airways-08.jpg": 30,
+    "airways/airways-08.jpg": 266,
     "pollution/pollution-12.jpg": 213,
     "events/events-01.jpg": 32,
     "ctscan/ctscan-06.jpg": 261,
@@ -466,5 +467,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 265
+  "counter": 266
 }
