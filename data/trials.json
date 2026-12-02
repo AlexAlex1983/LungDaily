@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T02:00:40+00:00",
+  "fetched_at": "2026-12-02T00:39:38+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -81,10 +81,11 @@
           "phase": "Phase 2",
           "sponsor": "GlaxoSmithKline",
           "countries": [
+            "Canada",
             "United Kingdom",
             "United States"
           ],
-          "n_countries": 2,
+          "n_countries": 3,
           "first_posted": "2026-11-04",
           "status": "RECRUITING",
           "enrollment": 279,
@@ -105,18 +106,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910006",
-          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
-          "phase": "N/A",
-          "sponsor": "Universitas Padjadjaran",
+          "nct": "NCT07908381",
+          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Enanta Pharmaceuticals, Inc",
           "countries": [
-            "Indonesia"
+            "United States"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 45,
-          "url": "https://clinicaltrials.gov/study/NCT07910006"
+          "enrollment": 860,
+          "url": "https://clinicaltrials.gov/study/NCT07908381"
         },
         {
           "nct": "NCT07910409",
@@ -133,18 +134,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07908381",
-          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
-          "phase": "Phase 2 / Phase 3",
-          "sponsor": "Enanta Pharmaceuticals, Inc",
+          "nct": "NCT07910006",
+          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
+          "phase": "N/A",
+          "sponsor": "Universitas Padjadjaran",
           "countries": [
-            "United States"
+            "Indonesia"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 860,
-          "url": "https://clinicaltrials.gov/study/NCT07908381"
+          "enrollment": 45,
+          "url": "https://clinicaltrials.gov/study/NCT07910006"
         },
         {
           "nct": "NCT07896252",
@@ -251,6 +252,21 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
+          "nct": "NCT07904195",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
+          "phase": "Phase 3",
+          "sponsor": "Inmunotek S.L.",
+          "countries": [
+            "Portugal",
+            "Spain"
+          ],
+          "n_countries": 2,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT07904195"
+        },
+        {
           "nct": "NCT07903805",
           "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
           "phase": "—",
@@ -278,21 +294,6 @@
           "status": "RECRUITING",
           "enrollment": 250,
           "url": "https://clinicaltrials.gov/study/NCT07904052"
-        },
-        {
-          "nct": "NCT07904195",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
-          "phase": "Phase 3",
-          "sponsor": "Inmunotek S.L.",
-          "countries": [
-            "Portugal",
-            "Spain"
-          ],
-          "n_countries": 2,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904195"
         },
         {
           "nct": "NCT07899996",
@@ -358,6 +359,20 @@
       "label": "Lung cancer",
       "rows": [
         {
+          "nct": "NCT07966582",
+          "title": "Clinical Treatment and Survival Outcomes in Patients With Lung Cancer: A Retrospective Cohort Study",
+          "phase": "—",
+          "sponsor": "Hunan Province Tumor Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-01",
+          "status": "RECRUITING",
+          "enrollment": 15000,
+          "url": "https://clinicaltrials.gov/study/NCT07966582"
+        },
+        {
           "nct": "NCT07965425",
           "title": "Comparison of Lavage Cytology and Transbronchial Biopsy for Small Peripheral Pulmonary Nodules",
           "phase": "N/A",
@@ -384,6 +399,20 @@
           "status": "RECRUITING",
           "enrollment": 20,
           "url": "https://clinicaltrials.gov/study/NCT07963540"
+        },
+        {
+          "nct": "NCT07957820",
+          "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
+          "phase": "Phase 1",
+          "sponsor": "Zymeworks BC Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-24",
+          "status": "RECRUITING",
+          "enrollment": 140,
+          "url": "https://clinicaltrials.gov/study/NCT07957820"
         },
         {
           "nct": "NCT07956065",
@@ -414,18 +443,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07955051"
         },
         {
-          "nct": "NCT07957820",
-          "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
-          "phase": "Phase 1",
-          "sponsor": "Zymeworks BC Inc.",
+          "nct": "NCT07953881",
+          "title": "Postoperative Outcomes Without Adjuvant Therapy in NSCLC Patients With MPR and Negative ctDNA After Neoadjuvant Immunotherapy",
+          "phase": "N/A",
+          "sponsor": "Chang Chen",
           "countries": [
-            "United States"
+            "China"
           ],
           "n_countries": 1,
-          "first_posted": "2026-11-24",
+          "first_posted": "2026-11-23",
           "status": "RECRUITING",
-          "enrollment": 140,
-          "url": "https://clinicaltrials.gov/study/NCT07957820"
+          "enrollment": 88,
+          "url": "https://clinicaltrials.gov/study/NCT07953881"
         },
         {
           "nct": "NCT07952347",
@@ -442,20 +471,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07952347"
         },
         {
-          "nct": "NCT07953881",
-          "title": "Postoperative Outcomes Without Adjuvant Therapy in NSCLC Patients With MPR and Negative ctDNA After Neoadjuvant Immunotherapy",
-          "phase": "N/A",
-          "sponsor": "Chang Chen",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 88,
-          "url": "https://clinicaltrials.gov/study/NCT07953881"
-        },
-        {
           "nct": "NCT07953699",
           "title": "Prospective Multi-omics Study in Advanced Lung Cancer",
           "phase": "—",
@@ -468,20 +483,6 @@
           "status": "RECRUITING",
           "enrollment": 50,
           "url": "https://clinicaltrials.gov/study/NCT07953699"
-        },
-        {
-          "nct": "NCT07947043",
-          "title": "Exploratory Clinical Study of Autologous Tumor-Infiltrating Lymphocytes (TIL) Injection",
-          "phase": "Phase 1",
-          "sponsor": "Tongji Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-18",
-          "status": "RECRUITING",
-          "enrollment": 18,
-          "url": "https://clinicaltrials.gov/study/NCT07947043"
         },
         {
           "nct": "NCT07946848",
@@ -498,18 +499,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07946848"
         },
         {
-          "nct": "NCT07940881",
-          "title": "SI-B037-ST-101 in Adult Patients With Advanced/Metastatic Solid Tumors",
+          "nct": "NCT07947043",
+          "title": "Exploratory Clinical Study of Autologous Tumor-Infiltrating Lymphocytes (TIL) Injection",
           "phase": "Phase 1",
-          "sponsor": "SystImmune Inc.",
+          "sponsor": "Tongji Hospital",
           "countries": [
-            "United States"
+            "China"
           ],
           "n_countries": 1,
-          "first_posted": "2026-11-17",
+          "first_posted": "2026-11-18",
           "status": "RECRUITING",
-          "enrollment": 400,
-          "url": "https://clinicaltrials.gov/study/NCT07940881"
+          "enrollment": 18,
+          "url": "https://clinicaltrials.gov/study/NCT07947043"
         },
         {
           "nct": "NCT07941128",
@@ -658,20 +659,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07885410"
         },
         {
-          "nct": "NCT07869147",
-          "title": "Study of ORJ-001 for the Treatment of IPF",
-          "phase": "Phase 2",
-          "sponsor": "Oorja Bio, Inc.",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 95,
-          "url": "https://clinicaltrials.gov/study/NCT07869147"
-        },
-        {
           "nct": "NCT07868419",
           "title": "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets",
           "phase": "Phase 3",
@@ -698,6 +685,20 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07867730"
+        },
+        {
+          "nct": "NCT07869147",
+          "title": "Study of ORJ-001 for the Treatment of IPF",
+          "phase": "Phase 2",
+          "sponsor": "Oorja Bio, Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-09",
+          "status": "RECRUITING",
+          "enrollment": 95,
+          "url": "https://clinicaltrials.gov/study/NCT07869147"
         }
       ]
     },
