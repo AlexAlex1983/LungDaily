@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-02-bts-publishes-emergency-assessment-pathways-for-asthma-and-copd-exacer",
+  "headline": "BTS publishes emergency assessment pathways for asthma and COPD exacerbations",
+  "dek": "The pathways, developed with emergency and acute medicine bodies, set out immediate actions for patients arriving at hospital with an exacerbation of asthma or COPD.",
+  "body": "The British Thoracic Society (BTS) has published Emergency Assessment Pathways for Asthma and COPD. Professor Nick Hopkinson, a respiratory medicine specialist, flagged the resource on X, writing: \"New: Emergency Assessment Pathways for Asthma and COPD.\"\n\nAccording to the BTS page, the 2025 NRAP State of the Nation report found deficiencies in how early emergency care for patients with asthma and COPD was being implemented. It reported significant regional variation, with several areas unable to return to pre-pandemic levels. NRAP recommended that BTS lead the development of standardised pathways for patients presenting to hospital with an exacerbation of either condition.\n\nBTS said it worked with the Royal College of Emergency Medicine, the Society for Acute Medicine, NRAP clinical leads and a multidisciplinary group of respiratory specialists. The aim is to support rapid assessment and treatment of patients arriving at hospital with an exacerbation.\n\nThe pathways set out the immediate actions for attending clinicians, with a rationale for why each constitutes the optimal approach. Section A covers asthma and Section B covers COPD.\n\nTwo appendices provide one-page template versions of the pathways. These can be adapted for local use or integrated into electronic patient record systems. BTS described them as quick reference visual guides, \"designed to allow services to implement the required steps and track the progress of their patients\".",
+  "key_quote": "designed to allow services to implement the required steps and track the progress of their patients",
+  "tags": [
+    "asthma",
+    "copd",
+    "guidelines",
+    "policy"
+  ],
+  "people": [
+    "Nick Hopkinson"
+  ],
+  "for_patients": "New step-by-step pathways have been published for hospital staff caring for people who arrive with a flare-up of asthma or COPD. They are intended to speed up assessment and treatment.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-02T14:31:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2128125526485209355",
+    "url": "https://x.com/COPDdoc/status/2128125526485209355"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2128125526485209355",
+    "source": "x",
+    "url": "https://x.com/COPDdoc/status/2128125526485209355",
+    "title": "",
+    "author_name": "Nick Hopkinson",
+    "author_handle": "COPDdoc",
+    "author_url": "https://x.com/COPDdoc",
+    "published_at": "2026-12-02T13:53:58+00:00",
+    "extra": {
+      "tweet_id": "2128125526485209355",
+      "query_kind": "voices",
+      "links": [
+        "https://www.brit-thoracic.org.uk/clinical-resources/quality-improvement/emergency-assessment-pathways-for-asthma-and-copd/"
+      ],
+      "author_followers": 8677,
+      "author_id": "356203202",
+      "page_fetched": true,
+      "linked_url": "https://www.brit-thoracic.org.uk/clinical-resources/quality-improvement/emergency-assessment-pathways-for-asthma-and-copd/"
+    }
+  },
+  "status": "ready"
+}

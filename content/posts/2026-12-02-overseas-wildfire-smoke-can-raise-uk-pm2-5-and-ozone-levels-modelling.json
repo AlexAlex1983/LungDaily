@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-02-overseas-wildfire-smoke-can-raise-uk-pm2-5-and-ozone-levels-modelling",
+  "headline": "Overseas wildfire smoke can raise UK PM2.5 and ozone levels, modelling study finds",
+  "dek": "University of Manchester researchers built a high-resolution UK model of atmospheric chemistry and found biomass burning abroad can substantially add to PM2.5 and ozone.",
+  "body": "Smoke from wildfires can travel thousands of miles across national borders and make a significant contribution to air pollution in parts of the UK, according to new research from The University of Manchester. The findings were published in the Journal of Geophysical Research: Atmospheres.\n\nThe team developed the first high-resolution UK configuration of the Multi-Scale Infrastructure for Chemistry and Aerosols version 0 (MUSICAv0), a multiscale atmospheric chemistry model. The new configuration resolves around 7 km across the UK, compared with around 56 km in the global version. The researchers used satellite-based data on where fires were burning and how intense they were, then simulated how the resulting pollution moved through the atmosphere. Comparing simulations with and without biomass-burning emissions allowed them to estimate the contribution to PM2.5 and ozone in the UK.\n\nThe study found that biomass burning, including wildfires, can substantially increase UK levels of both pollutants, even when the fires are outside the country. In spring 2018, PM2.5 rose by up to 25% in some parts of the UK because of smoke from continental Europe. A summary accompanying the article says the modelled increase was 15–25% in parts of Scotland and eastern Britain, and that the Saddleworth Moor wildfire raised modelled PM2.5 over Manchester by 133%.\n\nLead author Dr Zhonghua Zheng, associate professor in the Department of Earth and Environmental Sciences, said some pollution affecting UK towns and cities \"cannot be tackled through domestic emissions reductions alone\" and could make air-quality targets harder to meet. He said this highlights the need for countries to work together.",
+  "key_quote": "air pollution does not stop at national borders",
+  "tags": [
+    "air-pollution",
+    "policy"
+  ],
+  "people": [
+    "Zhonghua Zheng"
+  ],
+  "for_patients": "A modelling study found that smoke from wildfires, including fires in other countries, can raise levels of harmful fine particles (PM2.5) and ozone in parts of the UK. The effect varied by season, weather and location.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-02T14:31:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c641212426dbb82f",
+    "source": "rss",
+    "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+    "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+    "author_name": "Phys.org (University of Manchester)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Multiscale atmospheric chemistry modelling shows wildfire smoke from abroad raises PM2.5 and ozone levels in parts of the UK. The researchers say cross-border cooperation is needed for the UK to meet its air-quality targets.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

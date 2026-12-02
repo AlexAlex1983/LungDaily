@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Wednesday, 2 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Connect Biopharma at Piper Sandler conference: rademikibart pipeline in focus",
+      "url": "https://investing.com/news/transcripts/connect-biopharma-at-piper-sandler-conference-rademikibart-pipeline-in-focus-93CH-5061661",
+      "publisher": "Investing.com",
+      "published_date": "2026-12-02",
+      "topic": "copd",
+      "summary": "Connect Biopharma has completed two Phase II studies of the IL-4R alpha antibody rademikibart in acute exacerbations of asthma and COPD, reporting an 80%+ reduction in COPD treatment failures. FDA meetings are planned for late 2026 (asthma) and Q1 2027 (COPD), and the company said the COPD Phase III will likely need a commercial partner."
+    },
+    {
+      "title": "7 Pulmonology Headlines You Missed in November",
+      "url": "https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-november",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Monthly round-up led by GOLD's lowered threshold for the high-risk COPD group. It also reports topline Phase 2a data in which a single nasal dose of Ethris's interferon-lambda mRNA therapy ETH47 cut peak rhinovirus load about 40-fold at day 2 in 50 adults with asthma."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using ZOE app data from 11,535 adults with asthma, younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted respiratory symptoms. Predictive performance was modest, with top-decile review reaching about 20% PPV and sensitivity."
+    },
+    {
+      "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+      "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+      "publisher": "Phys.org (University of Manchester)",
+      "published_date": "2026-12-02",
+      "topic": "air_pollution",
+      "summary": "Multiscale atmospheric chemistry modelling shows wildfire smoke from abroad raises PM2.5 and ozone levels in parts of the UK. The researchers say cross-border cooperation is needed for the UK to meet its air-quality targets."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "MedicalXpress (German Center for Diabetes Research)",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "In adults with recently diagnosed type 1 or type 2 diabetes, long-term air pollution exposure was associated with higher HbA1c, poorer physical fitness and early kidney damage. The study was published in Diabetologia."
+    },
+    {
+      "title": "Can an mRNA cancer vaccine cure a form of NSCLC? These researchers are putting it to a test",
+      "url": "https://endpoints.news/can-an-mrna-cancer-vaccine-cure-a-form-of-nsclc-these-researchers-are-putting-it-to-a-test/",
+      "publisher": "Endpoints News",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "Break Through Cancer and ALK Positive are launching an $11.5M first-in-human mRNA vaccine trial aimed at curing ALK-positive non-small cell lung cancer, a disease that ALK inhibitors control but do not cure."
+    },
+    {
+      "title": "Oncology Drugs Fast-Tracked by the FDA in November 2026",
+      "url": "https://www.oncologynewscentral.com/drugs/info/oncology-drugs-fast-tracked-by-the-fda-in-november-2026",
+      "publisher": "Oncology News Central",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "The FDA granted fast track designation to six investigational cancer agents in November, including elticertinib (PFL-721), an oral irreversible TKI for EGFR exon 20 insertion-mutated NSCLC that progressed after platinum chemotherapy and amivantamab."
+    }
+  ]
+}

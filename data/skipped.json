@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-11-18T14:09:50+00:00",
-    "id": "rss:506c4ef3242f647b",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "BioSpace",
-    "title": "GSK nabs FDA greenlight for second lung cancer asset from Nuvalent buy",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3pER0FqS000bVZfTEoyMUZrc3dIa19wSVF4ZnJUbE0yMC1qaFF6WXQ4OVJiWDlIbk8wNEJGT2FScWsxODRIUFdzSkpBNEtLbnNNNUJ6RXhRUVJzMWppMFJRQmdPTkJOTGxKZGJ6bXlnNHRNT082RlNqeXg3NTRzdEVWdkVLNVNVNUlkMDhmM3FENlB5eVdGd3JkTGxvTG9I?oc=5",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-11-18T14:09:50+00:00",
-    "id": "rss:4354ab4b94bacf72",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Investing.com",
-    "title": "Summit starts phase 3 trial of ivonescimab in lung cancer",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGNoS29zY0pYSGtzWjZQWFprbzdjdGx1WEE1dVJaTS1oaVZpNlR5ckFKNXN1bFhSOW5jZk9CaFdhOVd0clNITkl3aDMtdjRRYldPOG9WWmJoVV9SdEl3ZUFoaVRVWEMzZjZ1aVp2UE8tckU4TzB0SFljY3A0aXo5RkN6dkpmRmxZTUlyZWZ2TDY2U2c4WWZfZjd2MUtrdWl4ZE5CbzBIeU5MN3kwUTBTd3hfR3M?oc=5",
-    "why": "source too thin (12 words of text)"
-  },
-  {
     "at": "2026-11-18T17:09:55+00:00",
     "id": "rss:663ff197e9d85a19",
     "kind": "thin",
@@ -1087,5 +1065,38 @@
     "title": "🫁 How can we close the global oxygen gap?\n\nAt ATS 2026, the ATS International Health Committee explored the challenges of hypoxemia assessment and equitable acc",
     "url": "https://x.com/tmmRESPIRATORY/status/2128079277979533691",
     "why": "writer: Teaser post linking to an interview; no substantive facts or statements."
+  },
+  {
+    "at": "2026-12-02T14:30:52+00:00",
+    "id": "rss:8ca589dbd903f301",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "PharmaDispatch",
+    "title": "GSK secures PBS listings for new severe asthma and myeloma treatments",
+    "url": "https://pharmadispatch.com/news/gsk-secures-pbs-listings-for-new-severe-asthma-and-myeloma-treatments",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-02T14:31:21+00:00",
+    "id": "x:2128127248364404937",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJOR: This case supports independent bosutinib-associated pulmonary vascular toxicity and highlights the importance of early recognition of PAH. Prompt drug wi",
+    "url": "https://x.com/ERSpublications/status/2128127248364404937",
+    "why": "writer: Only a one-sentence case report conclusion; no patient or study details"
+  },
+  {
+    "at": "2026-12-02T14:31:24+00:00",
+    "id": "x:2128127135248183806",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): Original research shows that mediastinal lymph node size, count, and longitudinal progression are acces",
+    "url": "https://x.com/accpchest/status/2128127135248183806",
+    "why": "writer: Teaser post with one finding sentence and no data, methods or authors."
   }
 ]
