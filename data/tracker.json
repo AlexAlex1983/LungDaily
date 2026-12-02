@@ -758,5 +758,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-02T10:00:17+00:00"
+  },
+  "2026-12-02-bts-publishes-emergency-assessment-pathways-for-asthma-and-copd-exacer": {
+    "kind": "policy",
+    "body": "British Thoracic Society (BTS)",
+    "subject": "Emergency Assessment Pathways for Asthma and COPD",
+    "condition": "asthma and COPD exacerbations",
+    "country": "",
+    "outcome": "strategy / report published",
+    "date": "2026-12-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-02T15:00:23+00:00"
   }
 }

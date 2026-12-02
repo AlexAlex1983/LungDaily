@@ -48,5 +48,9 @@
       "linked_url": "https://www.brit-thoracic.org.uk/clinical-resources/quality-improvement/emergency-assessment-pathways-for-asthma-and-copd/"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-02T15:00:19+00:00",
+  "shared": {
+    "x": "2128143658381976034"
+  }
 }
