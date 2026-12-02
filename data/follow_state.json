@@ -491,6 +491,10 @@
     "icareforlungs": {
       "at": "2026-12-01T03:10:10+00:00",
       "why": "respiratory bio"
+    },
+    "JRadMD": {
+      "at": "2026-12-02T03:33:42+00:00",
+      "why": "respiratory bio"
     }
   },
   "failed": {},
