@@ -266,7 +266,8 @@
     "2026-12-02-new-multidimensional-copd-schema-gives-similar-prevalence-to-gold-but": "pharma/pharma-20.jpg",
     "2026-12-02-viet-nam-passes-amendment-to-tobacco-control-law-due-to-take-effect-in": "tobacco/tobacco-09.jpg",
     "2026-12-02-american-lung-association-recruits-for-copd-oma-trial-of-omalizumab-to": "airways/airways-08.jpg",
-    "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type": "research/research-20.jpg"
+    "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type": "research/research-20.jpg",
+    "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -402,7 +403,7 @@
     "airways/airways-18.jpg": 131,
     "pharma/pharma-20.jpg": 264,
     "pollution/pollution-08.jpg": 133,
-    "pharma/pharma-04.jpg": 134,
+    "pharma/pharma-04.jpg": 268,
     "data/data-08.jpg": 135,
     "ctscan/ctscan-15.jpg": 239,
     "xray/xray-06.jpg": 137,
@@ -468,5 +469,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 267
+  "counter": 268
 }

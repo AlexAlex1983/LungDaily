@@ -746,5 +746,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-02T09:00:21+00:00"
+  },
+  "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": {
+    "kind": "approval",
+    "body": "CDA-AMC",
+    "subject": "Exdensur (depemokimab injection)",
+    "condition": "severe eosinophilic asthma",
+    "country": "Canada",
+    "outcome": "recommended for approval",
+    "date": "2026-12-02",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-02T10:00:17+00:00"
   }
 }
