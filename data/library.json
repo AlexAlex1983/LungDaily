@@ -270,7 +270,8 @@
     "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg",
     "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as": "asthma/asthma-10.jpg",
     "2026-12-02-long-term-air-pollution-exposure-linked-to-poorer-metabolic-markers-in": "pollution/pollution-16.jpg",
-    "2026-12-02-systematic-review-finds-no-paediatric-acute-asthma-severity-score-suff": "asthma/asthma-11.jpg"
+    "2026-12-02-systematic-review-finds-no-paediatric-acute-asthma-severity-score-suff": "asthma/asthma-11.jpg",
+    "2026-12-02-kif5b-fusion-partner-linked-to-shorter-survival-in-ret-fusion-positive": "ctscan/ctscan-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -313,7 +314,7 @@
     "pharma/pharma-05.jpg": 205,
     "pharma/pharma-14.jpg": 207,
     "airways/airways-06.jpg": 40,
-    "ctscan/ctscan-11.jpg": 175,
+    "ctscan/ctscan-11.jpg": 272,
     "airways/airways-09.jpg": 42,
     "ctscan/ctscan-02.jpg": 185,
     "asthma/asthma-10.jpg": 269,
@@ -472,5 +473,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 271
+  "counter": 272
 }
