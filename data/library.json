@@ -268,7 +268,8 @@
     "2026-12-02-american-lung-association-recruits-for-copd-oma-trial-of-omalizumab-to": "airways/airways-08.jpg",
     "2026-12-02-meilan-han-verducatib-trial-targets-copd-patients-outside-current-type": "research/research-20.jpg",
     "2026-12-02-cda-amc-recommends-reimbursement-of-depemokimab-for-severe-eosinophili": "pharma/pharma-04.jpg",
-    "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as": "asthma/asthma-10.jpg"
+    "2026-12-02-longer-disease-duration-and-steroid-complications-may-lower-odds-of-as": "asthma/asthma-10.jpg",
+    "2026-12-02-long-term-air-pollution-exposure-linked-to-poorer-metabolic-markers-in": "pollution/pollution-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -366,7 +367,7 @@
     "cells/cells-15.jpg": 93,
     "pollution/pollution-07.jpg": 259,
     "airways/airways-27.jpg": 95,
-    "pollution/pollution-16.jpg": 96,
+    "pollution/pollution-16.jpg": 270,
     "data/data-02.jpg": 97,
     "pollution/pollution-10.jpg": 98,
     "asthma/asthma-14.jpg": 99,
@@ -470,5 +471,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 269
+  "counter": 270
 }
