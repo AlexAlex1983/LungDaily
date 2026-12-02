@@ -43,6 +43,11 @@
   "status": "published",
   "published_at": "2026-12-02T08:00:19+00:00",
   "shared": {
-    "x": "2128037911543128274"
+    "x": "2128037911543128274",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n3ockkelan2a",
+    "featured_email": {
+      "to": "press@vitalstrategies.org",
+      "at": "2026-12-02T08:07:09+00:00"
+    }
   }
 }
