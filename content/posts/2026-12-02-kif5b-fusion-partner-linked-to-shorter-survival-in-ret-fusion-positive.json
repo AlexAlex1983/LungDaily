@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-02-kif5b-fusion-partner-linked-to-shorter-survival-in-ret-fusion-positive",
+  "headline": "KIF5B fusion partner linked to shorter survival in RET fusion-positive NSCLC, JTO report",
+  "dek": "Stephen V Liu said a JTO report found that KIF5B and CCDC6 partners differed in sensitivity to selective RET inhibitors, with KIF5B linked to poorer survival.",
+  "body": "A report in JTO examines how the fusion partner affects outcomes in RET fusion-positive non-small cell lung cancer (NSCLC), according to a post on X by thoracic oncologist Stephen V Liu.\n\nLiu wrote that KIF5B and CCDC6 were the most common fusion partners and displayed differential sensitivities to selective RET inhibitors.\n\nHe added that KIF5B was associated with shorter progression-free survival (PFS) and overall survival (OS), particularly in patients with a TP53 co-mutation.\n\nLiu's post links to the report in the journal. His profile describes him as chief of hematology and oncology at Georgetown and MedStar Georgetown University Hospital.",
+  "key_quote": "KIF5B had shorter PFS and OS, particularly with TP53 co-mutation.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A report in a lung cancer journal looked at lung cancers driven by a RET gene fusion. It found that the partner gene involved may affect how the cancer responds to RET-targeted drugs and how long people live.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-02T11:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2128058087781372307",
+    "url": "https://x.com/StephenVLiu/status/2128058087781372307"
+  },
+  "mentions": [
+    "JTOonline"
+  ],
+  "source": {
+    "id": "x:2128058087781372307",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2128058087781372307",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-02T09:26:00+00:00",
+    "extra": {
+      "tweet_id": "2128058087781372307",
+      "query_kind": "voices",
+      "links": [
+        "https://www.jto.org/article/S1556-0864(26)02746-2/abstract"
+      ],
+      "author_followers": 30893,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

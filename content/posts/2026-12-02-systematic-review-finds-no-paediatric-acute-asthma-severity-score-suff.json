@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-02-systematic-review-finds-no-paediatric-acute-asthma-severity-score-suff",
+  "headline": "Systematic review finds no paediatric acute asthma severity score sufficiently valid and reliable",
+  "dek": "A COSMIN-based review of scores used in trials of intravenous therapy for children with acute severe asthma found inconsistent use and gaps in evidence on measurement properties.",
+  "body": "No clinical severity score for acute severe asthma in children has been shown to be sufficiently valid and reliable for use as a primary trial outcome, according to a systematic review published in Pediatric Pulmonology.\n\nThe authors, led by Simone Paulson, noted that clinical severity scores are the most commonly used primary outcome measures in trials of intravenous therapy for paediatric acute severe asthma, but that their validity and reliability were unclear. They set out to identify these scores and evaluate their measurement properties using the COnsensus-based Standards for the selection of health Measurement Instruments (COSMIN) guidelines.\n\nThe review had two stages: a scoping review to identify scores used in paediatric trials of intravenous therapy for acute severe asthma, followed by a systematic review of their measurement properties. Four databases were searched from inception to 28 July 2025. The authors appraised study methodology, summarised results and graded certainty of evidence according to COSMIN.\n\nThe first stage identified eight original clinical severity scores. Frequent modifications meant that 25 distinct versions were appraised. Sixty-one articles on the development or measurement properties of these scores were identified.\n\nNo score had sufficient evidence for all measurement properties. The most evidence was available for the asthma severity score (ASS) and the paediatric respiratory assessment measure (PRAM) score, but the sufficiency of that evidence was inconsistent. The most sufficient evidence was found for the paediatric asthma severity score (PASS) and version 9 of the pulmonary index score.\n\nThe authors concluded that scores are used inconsistently in the literature, with frequent modifications and variations in nomenclature.",
+  "key_quote": "No score has been shown to be sufficiently valid and reliable for use in this context.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "trial",
+    "diagnostics"
+  ],
+  "people": [
+    "Simone Paulson",
+    "Melvin Lee Qiyu",
+    "Pamela Jump"
+  ],
+  "for_patients": "A review of scores used to judge how severe a child's asthma attack is, in trials of intravenous treatments, found that none had been shown to be fully reliable and valid. It concerns how future studies measure children's severe asthma.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-02T11:08:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120907/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43120907",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120907/",
+    "title": "Acute Severe Asthma Severity Scores in Children and Young People: A Systematic Review.",
+    "author_name": "Simone Paulson, Melvin Lee Qiyu, Pamela Jump et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Pediatric pulmonology",
+      "doi": "10.1002/ppul.71943",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Simone Paulson"
+    }
+  },
+  "status": "ready"
+}
