@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-02-pulmonary-rehabilitation-adherence-in-copd-shaped-by-many-factors-beyo",
+  "headline": "Pulmonary rehabilitation adherence in COPD shaped by many factors beyond motivation, review finds",
+  "dek": "A mixed-methods systematic review of 31 studies identified 64 barriers and 46 facilitators affecting community-based pulmonary rehabilitation among people with COPD.",
+  "body": "A systematic review in the *International Journal of Chronic Obstructive Pulmonary Disease* has mapped the factors that influence whether people with COPD take part in and stick with community-based pulmonary rehabilitation (PR). The authors, led by Shiyao Zhong, Yuanjin Tang and Yuanqing Jiang, note that PR is a core non-pharmacological intervention but is limited by poor referral, uptake, attendance, completion and long-term adherence.\n\nThe team searched seven databases, from inception to 28 March 2026, for qualitative, quantitative and mixed-methods studies of barriers or facilitators to PR participation, adherence or completion in community-based, home-based or remote settings. They included 31 studies from 14 countries (17 qualitative, 10 quantitative and 4 mixed-methods). Findings were mapped to the COM-B model and the Theoretical Domains Framework.\n\nThe review identified 64 barriers and 46 facilitators. Patient-level barriers included limited knowledge of PR, low health literacy, inadequate exercise or digital skills, dyspnoea and fatigue. Opportunity-related barriers included transport difficulties, poor service availability, financial constraints and limited social support. Facilitators included clear education, professional guidance, tailored exercise plans, flexible delivery models, peer and family support, symptom improvement and self-efficacy.\n\nHealthcare professionals' knowledge, referral practices, communication skills, role clarity, time and organisational support also shaped access and adherence. Evidence on caregivers was limited but pointed to knowledge gaps, burden and emotional strain.\n\nThe authors concluded that adherence depends on multiple determinants and that interventions should improve personal capability, service accessibility, programme flexibility, professional referral, and social and carer support. They said the COM-B/TDF framework can support theory-driven development of tailored community rehabilitation strategies.",
+  "key_quote": "PR adherence in community-dwelling patients with COPD depends on multifactorial determinants beyond individual motivation.",
+  "tags": [
+    "copd",
+    "rehab",
+    "primary-care",
+    "guidelines"
+  ],
+  "people": [
+    "Shiyao Zhong",
+    "Yuanjin Tang",
+    "Yuanqing Jiang"
+  ],
+  "for_patients": "A review of 31 studies found that many things affect whether people with COPD take part in and keep up pulmonary rehabilitation, including transport, cost, support from family and peers, and clear information about the programme.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-02T17:09:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121806/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43121806",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121806/",
+    "title": "Barriers and Facilitators to Pulmonary Rehabilitation Adherence Among Community-Dwelling Patients with COPD: A Mixed-Methods Systematic Review Using the COM-B/TDF Framework.",
+    "author_name": "Shiyao Zhong, Yuanjin Tang, Yuanqing Jiang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-25T00:00:00+00:00",
+    "extra": {
+      "journal": "International journal of chronic obstructive pulmonary disease",
+      "doi": "10.2147/COPD.S646562",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Shiyao Zhong"
+    }
+  },
+  "status": "ready"
+}
