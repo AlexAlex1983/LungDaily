@@ -284,7 +284,8 @@
     "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a": "data/data-07.jpg",
     "2026-12-03-fda-clears-nob-hill-s-inhaled-nht102-for-phase-1-2-trial-in-non-small": "pharma/pharma-18.jpg",
     "2026-12-03-data-centre-electricity-linked-to-an-estimated-650-premature-us-deaths": "pollution/pollution-01.jpg",
-    "2026-12-03-systematic-review-links-higher-pm2-5-exposure-to-poorer-cognition-and": "pollution/pollution-14.jpg"
+    "2026-12-03-systematic-review-links-higher-pm2-5-exposure-to-poorer-cognition-and": "pollution/pollution-14.jpg",
+    "2026-12-03-shortened-tb-regimens-linked-to-higher-relapse-risk-than-six-month-the": "pharma/pharma-17.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -436,7 +437,7 @@
     "pharma/pharma-18.jpg": 283,
     "xray/xray-11.jpg": 149,
     "tobacco/tobacco-04.jpg": 150,
-    "pharma/pharma-17.jpg": 151,
+    "pharma/pharma-17.jpg": 286,
     "tobacco/tobacco-05.jpg": 152,
     "pollution/pollution-06.jpg": 153,
     "research/research-02.jpg": 154,
@@ -487,5 +488,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 285
+  "counter": 286
 }

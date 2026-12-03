@@ -47,5 +47,9 @@
       "first_author": "C F Gilks"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-03T17:20:31+00:00",
+  "shared": {
+    "x": "2128541125141307490"
+  }
 }
