@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-03-shortened-tb-regimens-linked-to-higher-relapse-risk-than-six-month-the",
+  "headline": "Shortened TB regimens linked to higher relapse risk than six-month therapy, systematic review finds",
+  "dek": "A review of 13 trials in adults with drug-susceptible TB found shorter regimens carried higher risks of relapse and unfavourable outcomes, but better sputum culture conversion at eight weeks.",
+  "body": "A systematic review published in The International Journal of Tuberculosis and Lung Disease has compared shortened treatment regimens (STRs) with standard six-month therapy in adults with drug-susceptible pulmonary TB. The authors, led by C F Gilks, D Rogers and M Waller, noted that six-month treatment poses challenges to patients and health systems.\n\nThe review covered 13 trials with 11,370 participants. Efficacy outcomes were TB recurrence, treatment failure, sputum culture positivity at eight weeks and unfavourable outcomes. Safety outcomes were serious adverse events (SAEs), grade three and higher adverse events, and death.\n\nAccording to the study, STRs carried higher risks of relapse (RR 2.83, 95% CI 2.30 to 3.47) and of unfavourable outcomes at end of follow-up (RR 1.62, 95% CI 1.24 to 2.12). Mortality and SAEs did not differ significantly between the regimens. Treatment discontinuation because of adverse events was higher with STRs (RR 2.38, 95% CI 1.57 to 3.63).\n\nSTRs performed better on some measures. They had superior sputum culture conversion at eight weeks (RR 0.64, 95% CI 0.49 to 0.84) and lower end-of-treatment failure rates in six adequately powered trials (RR 0.61, 95% CI 0.41 to 0.93).\n\nThe authors concluded that the review provides encouraging evidence that more potent agents offer effective avenues for further evaluating STRs for drug-susceptible TB. They said future studies should focus more on patient sub-groups with easier-to-treat phenotypes.",
+  "key_quote": "Future studies should focus more on patient sub-groups with easier-to-treat phenotypes.",
+  "tags": [
+    "tb",
+    "trial",
+    "therapeutics",
+    "guidelines"
+  ],
+  "people": [
+    "C F Gilks",
+    "D Rogers",
+    "M Waller"
+  ],
+  "for_patients": "A review of 13 trials in adults with drug-susceptible TB found that shorter treatment regimens were linked to more relapses than the standard six months, although some early measures, such as sputum tests at eight weeks, were better with shorter treatment.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-03T17:11:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114015/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43114015",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114015/",
+    "title": "Evaluating the outcomes of shortened treatment regimens for drug-susceptible pulmonary TB in adults: a systematic review.",
+    "author_name": "C F Gilks, D Rogers, M Waller et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "extra": {
+      "journal": "The international journal of tuberculosis and lung disease : the official journal of the International Union against Tuberculosis and Lung Disease",
+      "doi": "10.5588/ijtld.26.0415",
+      "pub_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "first_author": "C F Gilks"
+    }
+  },
+  "status": "ready"
+}
