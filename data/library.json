@@ -283,7 +283,8 @@
     "2026-12-03-jose-luis-castro-world-must-stop-neglecting-copd-and-the-right-to-brea": "airways/airways-03.jpg",
     "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a": "data/data-07.jpg",
     "2026-12-03-fda-clears-nob-hill-s-inhaled-nht102-for-phase-1-2-trial-in-non-small": "pharma/pharma-18.jpg",
-    "2026-12-03-data-centre-electricity-linked-to-an-estimated-650-premature-us-deaths": "pollution/pollution-01.jpg"
+    "2026-12-03-data-centre-electricity-linked-to-an-estimated-650-premature-us-deaths": "pollution/pollution-01.jpg",
+    "2026-12-03-systematic-review-links-higher-pm2-5-exposure-to-poorer-cognition-and": "pollution/pollution-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -406,7 +407,7 @@
     "research/research-01.jpg": 256,
     "research/research-04.jpg": 262,
     "research/research-20.jpg": 267,
-    "pollution/pollution-14.jpg": 121,
+    "pollution/pollution-14.jpg": 285,
     "asthma/asthma-12.jpg": 122,
     "research/research-19.jpg": 123,
     "research/research-13.jpg": 124,
@@ -486,5 +487,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 284
+  "counter": 285
 }
