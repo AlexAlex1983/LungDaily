@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Thursday, 3 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "7 Pulmonology Headlines You Missed in November (GOLD lowers high-risk COPD threshold)",
+      "url": "https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-november",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-01",
+      "topic": "copd",
+      "summary": "HCPLive's November round-up leads with the GOLD update that moves COPD patients into the highest-risk group E after one exacerbation in the prior 12 months instead of two. It also covers a TETON-2 post hoc analysis of inhaled treprostinil in IPF presented at CHEST 2026."
+    },
+    {
+      "title": "Connect Biopharma at Piper Sandler conference: rademikibart pipeline in focus",
+      "url": "https://investing.com/news/transcripts/connect-biopharma-at-piper-sandler-conference-rademikibart-pipeline-in-focus-93CH-5061661",
+      "publisher": "Investing.com",
+      "published_date": "2026-12-02",
+      "topic": "asthma",
+      "summary": "Connect Biopharma said phase 2 studies of the IL-4Ralpha antibody rademikibart in acute exacerbations support a day-7 FEV1 endpoint in asthma and showed more than 80% fewer COPD treatment failures. FDA meetings are planned for late 2026 (asthma) and Q1 2027 (COPD)."
+    },
+    {
+      "title": "Asthma study finds a new clue to cold-triggered attacks",
+      "url": "https://knowridge.com/2026/11/asthma-study-finds-a-new-clue-to-cold-triggered-attacks/",
+      "publisher": "Knowridge",
+      "published_date": "2026-11-29",
+      "topic": "asthma",
+      "summary": "An Imperial College London study in Science Translational Medicine found the protein G-CSF rises after a cold virus infection in people with asthma. Blocking it in mice reduced both allergic and neutrophil-driven airway inflammation and improved airflow; human trials are still needed."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "Nature Portfolio",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using ZOE app data from 11,535 adults with asthma, researchers found younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted respiratory symptoms. Predictive performance was modest, with top-decile review reaching about 20% PPV and sensitivity."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress (German Center for Diabetes Research)",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "A Diabetologia study found long-term air pollution exposure was associated with higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes. Authors suggest closer metabolic monitoring for people with type 2 diabetes in polluted areas."
+    },
+    {
+      "title": "Potential Benefits of CT Surveillance Beyond 5 Years After Lung Cancer Diagnosis",
+      "url": "https://ascopost.com/articles/2026/12-december/potential-benefits-of-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis",
+      "publisher": "The ASCO Post",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "A nationwide cohort of 55,694 lung cancer survivors found CT receipt beyond 5 years was associated with more detection of late recurrence or second primaries, 46% higher odds of surgical resection after detection, and lower all-cause mortality. Investigators call for evaluation of risk-adapted long-term surveillance."
+    },
+    {
+      "title": "FDA clears 2 new AI tools for assessing chest CT scans",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
+      "publisher": "Radiology Business",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "The FDA granted 510(k) clearance to Qure.ai's qCT Lung, which detects and characterises 4-30 mm pulmonary nodules on dedicated or routine chest CT, alongside qCT CAC for coronary calcium. The tools were unveiled at RSNA 2026 in Chicago."
+    },
+    {
+      "title": "Before Lung Cancer Returns: Multi-Million Investment Targets the Cells That Survive Treatment",
+      "url": "https://prnewswire.com/news-releases/before-lung-cancer-returns-multi-million-investment-targets-the-cells-that-survive-treatment-302953974.html",
+      "publisher": "Break Through Cancer (PR Newswire)",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "Break Through Cancer, with support from ALK Positive Inc, announced an $11.5 million investment to target the persister cells that survive targeted therapy in ALK-positive lung cancer and drive relapse."
+    }
+  ]
+}

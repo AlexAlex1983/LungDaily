@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-03-break-through-cancer-commits-11-5m-to-target-residual-disease-in-alk-p",
+  "headline": "Break Through Cancer commits $11.5m to target residual disease in ALK-positive lung cancer",
+  "dek": "The funding raises the PoweRD 2 Cure ALK+ Lung Cancer TeamLab to $17.6m and will support a first-in-human mRNA vaccine directed at ALK.",
+  "body": "Break Through Cancer, with support from ALK Positive Inc, has announced a new $11.5 million investment to target cancer cells that survive targeted treatment in ALK-positive lung cancer. The funding brings the anticipated scale of the PoweRD 2 Cure ALK+ Lung Cancer TeamLab, which focuses on residual disease, to $17.6 million. The four-year programme spans nine institutions and will characterise residual disease and test therapies designed to eliminate it.\n\nALK-positive lung cancer is a form of non-small cell lung cancer driven by a rearrangement of the ALK gene. According to the announcement, it accounts for roughly three to five per cent of cases and often affects younger people and non-smokers. ALK-targeted therapies allow many patients to respond for years, but resistance almost always occurs and metastatic disease remains incurable. The release estimates that 70,000 people in the US are living with the disease.\n\nResidual disease is poorly understood because these cells are almost never biopsied. In standard care, biopsies are taken at diagnosis and at progression, but not in between, when treatment is working. The TeamLab is aiming at this window.\n\nA first-in-human mRNA vaccine directed at ALK is at the forefront of the effort. The release says ALK is an attractive target because it drives the cancer but has little expression in healthy adult tissues, and that studies have found 15 to 20 per cent of patients already carry antibodies against ALK. The initial trial will evaluate the vaccine's safety and whether it can generate an immune response against ALK while patients continue to respond to targeted therapy.\n\nMark Awad, a thoracic oncologist at Memorial Sloan Kettering Cancer Center and a lead investigator for the vaccine trial, said vaccine-based therapies may be most effective, and potentially even curative, in the minimal residual disease setting. Tyler Jacks, President of Break Through Cancer, said: \"we cannot be satisfied with controlling a cancer that will eventually return.\"\n\nThe release says investigators have worked together since 2024 on laboratory models of why cancer cells persist after targeted therapy, and on designing a clinical trial in which new therapies can be added without starting from scratch.",
+  "key_quote": "we cannot be satisfied with controlling a cancer that will eventually return",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Tyler Jacks",
+    "Mark Awad",
+    "Emily Venanzi"
+  ],
+  "for_patients": "A US research programme will study the cancer cells that remain during treatment for ALK-positive lung cancer and test therapies against them. This includes an experimental mRNA vaccine, whose first trial will look at safety and immune response.",
+  "category": "research",
+  "score": 5.0,
+  "created_at": "2026-12-03T08:08:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.prnewswire.com/news-releases/before-lung-cancer-returns-multi-million-investment-targets-the-cells-that-survive-treatment-302953974.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:278e1db7c55b735c",
+    "source": "rss",
+    "url": "https://www.prnewswire.com/news-releases/before-lung-cancer-returns-multi-million-investment-targets-the-cells-that-survive-treatment-302953974.html",
+    "title": "Before Lung Cancer Returns: Multi-Million Investment Targets the Cells That Survive Treatment",
+    "author_name": "Break Through Cancer (PR Newswire)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "Break Through Cancer, with support from ALK Positive Inc, announced an $11.5 million investment to target the persister cells that survive targeted therapy in ALK-positive lung cancer and drive relapse.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-11-19T05:09:44+00:00",
-    "id": "rss:8953731eb3f9dc9f",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "MedCentral",
-    "title": "2027 GOLD Report for COPD Spotlights Rehab, Early Diagnosis",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjZpdXJXdXAwVmkwejh2N1dTTnJyODRNUUR2OE03b1pPVXRLc2ZvTW1JSWcxWHpiS19iRGxpUUd6eWR5Yl8tU0pfSXZzRU5zeWY3ZU96R1N6T0lKYXo4TFBEdmo4MUoxRy00VUNNN2cyUEhfSG9iNHhsVUU2UVpYTXdLTk90QjdpMWtNWDNfUmpvZlgwTDRCQ1lDS2Q0Q3ltelJySA?oc=5",
-    "why": "source too thin (10 words of text)"
-  },
-  {
-    "at": "2026-11-19T05:09:44+00:00",
-    "id": "rss:15019f67169e3c99",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Nelkarmi wins FDA accelerated approval for ALK-positive lung cancer after alectinib or multiple prior therapies",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdG9FN29qYzhJbkprd0Z6MTVnUVdFenlnWEdTX2V3eUJOWTk5WjBzUkFFaENkUGw5eVRmYWRaaUVDLVVveHRscks0UGtTYm5ELXdKaXFXQmV4dzlXY2ZkMEYxMXU2T1RJc01xLVNjdW5STEtjM3RKUUE0ZzFfQk53X3BIVXJiQ2NQTHBpWjF0d3Q2VEgyMVQ5N2hObHk?oc=5",
-    "why": "source too thin (18 words of text)"
-  },
-  {
-    "at": "2026-11-19T08:08:26+00:00",
-    "id": "rss:064b69a0545d95c2",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "MLQ.ai",
-    "title": "Summit Therapeutics starts a sixth Phase III trial of ivonescimab, testing it against AstraZeneca's Imfinzi in stage III lung cancer",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWGhaWldkTmN2MHdyZFVQdUl5UExjZU5MZkE3MGpuSklJWWRTMElPYW1oNlBkeGIwMG85U0tOWEd4T1Jkbmx1WGNtVVEwT2lYci1ubFItUHpESVNxdG40dENwSWhUX0dzYkIzMUR4S3dCMDVacGZzTV9OQ0h5aWZaeF9GTGhYNzZGbzkxa0t0Z0h6RjVIRlVoZnlVQko4QjhFSk1KUm8zV0RxVm0ySGNPdzZQUmpYX2tlTk51S0JHb0x4cWIxMTJpVzg0eUtqSnhoRXJ5NUZ1emVYMDJLS2JoNzh1LXVrUQ?oc=5",
-    "why": "source too thin (23 words of text)"
-  },
-  {
     "at": "2026-11-19T11:09:43+00:00",
     "id": "rss:a747c32e30367157",
     "kind": "thin",
@@ -1065,5 +1032,27 @@
     "title": "New study on pediatric asthma: Nearly half of 951 HCPs in 78 countries rely on clinical assessments. Limited use of airway inflammation tests or monitoring betw",
     "url": "https://x.com/gaapporg/status/2128188833812410710",
     "why": "writer: Only a brief social post with a few statistics; too thin for an article"
+  },
+  {
+    "at": "2026-12-03T08:08:32+00:00",
+    "id": "x:2128386161848746167",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "José Luis Castro",
+    "title": "Check out the latest article in my newsletter: The right to breathe should not depend on where you live https://t.co/7XDUkJFaIL via @LinkedIn",
+    "url": "https://x.com/JLCastroGarcia/status/2128386161848746167",
+    "why": "writer: Only a newsletter title and link; no substantive facts to report."
+  },
+  {
+    "at": "2026-12-03T08:08:59+00:00",
+    "id": "x:2128398914445275486",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: Birt–Hogg–Dubé syndrome may be associated with PH, without significant hypoxaemia. Some patients are long-term responders to calcium channel ",
+    "url": "https://x.com/ERSpublications/status/2128398914445275486",
+    "why": "writer: Short teaser post with too little detail for a useful article"
   }
 ]

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-03-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis-linked-to-l",
+  "headline": "CT surveillance beyond 5 years after lung cancer diagnosis linked to lower all-cause mortality in Korean cohort",
+  "dek": "A nationwide South Korean cohort study found continued CT surveillance in long-term lung cancer survivors was associated with more event detection, more surgical resection and lower mortality.",
+  "body": "A nationwide population-based cohort study in South Korea has associated continued computed tomography (CT) surveillance beyond 5 years after lung cancer diagnosis with increased detection of lung cancer events, greater use of surgical resection and lower all-cause mortality. The study, by Yoon et al, was published in JAMA Oncology, according to The ASCO Post.\n\nUsing the Korean National Health Insurance Service database, the investigators conducted a sequential target trial emulation with monthly eligibility reassessment and time-updated propensity score matching. Patients were diagnosed between 2006 and 2019 and followed through 31 December 2024. Survivors could enter 5.5 years after diagnosis if they had no administrative evidence of active or recurrent lung cancer, a prior lung cancer event or another primary cancer. The cohort comprised 55,694 survivors (mean age 63.3 years; 58% male). Those who had chest CT in the one-month window at each monthly baseline were compared with those who did not.\n\nOver a median follow-up of 2.7 years, survivors who underwent CT surveillance had a higher annual incidence of lung cancer events (2.5% vs 2.0%; hazard ratio [HR] 1.28, 95% confidence interval [CI] 1.26–1.29) and a lower annual all-cause mortality rate (2.6% vs 4.3%; HR 0.66, 95% CI 0.65–0.67). Among patients who had a lung cancer event, CT surveillance was associated with 46% higher odds of subsequent surgical resection (odds ratio 1.46, 95% CI 1.41–1.52) and a 37% lower risk of subsequent death from any cause (HR 0.63, 95% CI 0.61–0.64).\n\nIn subgroup analyses, lower subsequent all-cause mortality was more commonly documented among women (HR 0.47), adults aged at least 80 years at the index date (HR 0.57) and never-smokers (HR 0.55). The investigators cautioned that \"residual confounding cannot be excluded, particularly for the mortality association.\" They said the findings support further evaluation of risk-adapted long-term CT surveillance strategies.\n\nThe corresponding authors are Dong Wook Shin and Hong Kwan Kim of Samsung Medical Center, Sungkyunkwan University School of Medicine, Seoul.",
+  "key_quote": "These findings support further evaluation of risk-adapted CT surveillance beyond 5 years in selected [lung cancer] survivors,",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Dong Wook Shin",
+    "Hong Kwan Kim"
+  ],
+  "for_patients": "A large South Korean study of lung cancer survivors found that those who had CT scans more than 5 years after diagnosis had more cancer events found, more surgery and lower death rates. The authors say other factors may partly explain this and further research is needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-03T08:08:42+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://ascopost.com/articles/2026/12-december/potential-benefits-of-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8a945387f59bb1b4",
+    "source": "rss",
+    "url": "https://ascopost.com/articles/2026/12-december/potential-benefits-of-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis",
+    "title": "Potential Benefits of CT Surveillance Beyond 5 Years After Lung Cancer Diagnosis",
+    "author_name": "The ASCO Post",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A nationwide cohort of 55,694 lung cancer survivors found CT receipt beyond 5 years was associated with more detection of late recurrence or second primaries, 46% higher odds of surgical resection after detection, and lower all-cause mortality. Investigators call for evaluation of risk-adapted long-term surveillance.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
