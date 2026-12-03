@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-03-jose-luis-castro-world-must-stop-neglecting-copd-and-the-right-to-brea",
+  "headline": "José Luis Castro: World must stop neglecting COPD and the right to breathe",
+  "dek": "In a commentary, Castro argues that delayed COPD diagnosis reflects public decisions on budgets, procurement and staffing, and calls for spirometry in primary care and stronger prevention policies.",
+  "body": "Writing in a commentary published by the Jamaica Gleaner, José Luis Castro argued that patients with chronic obstructive pulmonary disease (COPD) often wait years for a lung-function test. He opened with the case of Revaz Vachnadze, a Georgian university lecturer who was treated for heart disease for ten years before undergoing spirometry and being diagnosed with COPD. \"If I had started this treatment earlier, my symptoms could have been better controlled,\" Vachnadze told WHO/Europe.\n\nCastro cited World Health Organization figures: COPD caused 3.4 million deaths in 2023, making it the third leading cause of death worldwide, and nearly 90 per cent of COPD deaths among people under 70 occur in low- and middle-income countries. He wrote that spirometry has long been used to confirm the disease, but WHO notes it is often unavailable in those countries.\n\nHe argued that access to diagnosis and treatment follows from public decisions about budgets, procurement and staffing, and that the burden falls hardest on those least able to pay or travel. He also wrote that COPD is too readily dismissed as a result of smoking or ageing. Tobacco control remains essential, he said, but household smoke, outdoor air pollution, occupational dust and fumes, and early-life factors also affect lung health.\n\nCastro called for primary-care teams to be trained to perform and interpret spirometry and maintain equipment. He linked the argument to World COPD Day, held on 18 November by the Global Initiative for Chronic Obstructive Lung Disease under the theme \"Early Diagnosis and Management for a Better Life\".",
+  "key_quote": "A spirometer sitting unused in a clinic is not a diagnostic service.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "policy",
+    "global-health",
+    "air-pollution"
+  ],
+  "people": [
+    "José Luis Castro",
+    "Revaz Vachnadze"
+  ],
+  "for_patients": "A commentary argues that spirometry, a breathing test, is needed to confirm COPD, and that people in poorer countries often cannot get it. It says earlier diagnosis cannot reverse lung damage but can bring effective care sooner.",
+  "category": "voices",
+  "score": 9.5,
+  "created_at": "2026-12-03T11:23:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://jamaica-gleaner.com/article/commentary/20261122/jose-luis-castro-right-breathe-why-world-must-stop-neglecting-copd"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-dc6b1739510d6300",
+    "source": "rss",
+    "url": "https://jamaica-gleaner.com/article/commentary/20261122/jose-luis-castro-right-breathe-why-world-must-stop-neglecting-copd",
+    "title": "José Luis Castro | The right to breathe – Why the world must stop neglecting COPD",
+    "author_name": "jamaica-gleaner.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T11:23:41.196984+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
