@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-03-pictorial-asthma-action-plan-gave-higher-odds-of-good-control-at-12-mo",
+  "headline": "Pictorial asthma action plan gave higher odds of good control at 12 months than text plan",
+  "dek": "A randomised trial in four Malaysian public primary care clinics found asthma control improved in both groups, with higher odds of good control at 12 months for the pictorial plan.",
+  "body": "A randomised controlled trial in Malaysian public primary care has compared a pictorial personalised asthma action plan (PAAP) with a text-based version. The study was published in NPJ Primary Care Respiratory Medicine.\n\nThe authors noted that only about 14% of adult patients with asthma in Malaysia were counselled on an asthma action plan. They developed the pictorial-PAAP to support self-management. They recruited 180 adults treated with daily inhaled corticosteroids from four urban clinics in Klang District, Selangor, and randomly assigned them 1:1 to either plan. Treating doctors or pharmacists opened a sealed envelope and counselled patients according to their allocation. Outcomes were assessed by questionnaire at baseline, 3, 6 and 12 months. The primary outcome was asthma control.\n\nParticipants had a mean age of 44.93 years, and 80.0% were female. Of the participants, 91.1% were from low-income households and 27.2% had inadequate health literacy. The proportion with well-controlled asthma in the pictorial-PAAP group was 20.0%, 28.7%, 40.7% and 64.3% at baseline, 3, 6 and 12 months. In the text-PAAP group it was 21.1%, 28.9%, 45.5% and 44.6%.\n\nBoth groups showed significant reductions in asthma attacks, emergency visits, hospital admissions and work leave compared with baseline (p < 0.05). Controller medication adherence rose significantly in both groups, and PAAP use peaked at 3 months before declining but remained above baseline at 12 months.\n\nGeneralised estimating equation analysis showed higher likelihood of good control in the pictorial-PAAP group at 12 months (OR 2.645, 95% CI 1.232-5.679, p = 0.013). The authors concluded that primary care physicians should consider offering the pictorial-PAAP to support patient self-management.",
+  "key_quote": "The pictorial-PAAP group had significantly higher odds of achieving well controlled asthma than the text-PAAP group at 12 months.",
+  "tags": [
+    "asthma",
+    "primary-care",
+    "trial"
+  ],
+  "people": [
+    "Ai Theng Cheong",
+    "Shariff Ghazali Sazlina",
+    "Hani Salim"
+  ],
+  "for_patients": "In a trial of 180 adults with asthma in Malaysia, those given a picture-based asthma action plan were more likely to have well-controlled asthma after 12 months than those given a text-only plan. Asthma control improved in both groups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-03T11:08:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126907/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43126907",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126907/",
+    "title": "Effectiveness of pictorial versus text-based personalised asthma action plans in Malaysian public primary care clinics: a randomised controlled trial.",
+    "author_name": "Ai Theng Cheong, Shariff Ghazali Sazlina, Hani Salim et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-08-21T00:00:00+00:00",
+    "extra": {
+      "journal": "NPJ primary care respiratory medicine",
+      "doi": "10.1038/s41533-026-00553-y",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "first_author": "Ai Theng Cheong"
+    }
+  },
+  "status": "ready"
+}
