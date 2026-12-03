@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T23:22:50+00:00",
+  "fetched_at": "2026-12-03T20:07:41+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -120,20 +120,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07908381",
-          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
-          "phase": "Phase 2 / Phase 3",
-          "sponsor": "Enanta Pharmaceuticals, Inc",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 860,
-          "url": "https://clinicaltrials.gov/study/NCT07908381"
-        },
-        {
           "nct": "NCT07910006",
           "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
           "phase": "N/A",
@@ -160,6 +146,20 @@
           "status": "RECRUITING",
           "enrollment": 2800,
           "url": "https://clinicaltrials.gov/study/NCT07910409"
+        },
+        {
+          "nct": "NCT07908381",
+          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Enanta Pharmaceuticals, Inc",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 860,
+          "url": "https://clinicaltrials.gov/study/NCT07908381"
         },
         {
           "nct": "NCT07896252",
@@ -281,6 +281,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
+          "nct": "NCT07903805",
+          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
+          "phase": "—",
+          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
+          "countries": [
+            "Italy"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 74,
+          "url": "https://clinicaltrials.gov/study/NCT07903805"
+        },
+        {
           "nct": "NCT07904195",
           "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
           "phase": "Phase 3",
@@ -294,20 +308,6 @@
           "status": "RECRUITING",
           "enrollment": 250,
           "url": "https://clinicaltrials.gov/study/NCT07904195"
-        },
-        {
-          "nct": "NCT07903805",
-          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
-          "phase": "—",
-          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
-          "countries": [
-            "Italy"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 74,
-          "url": "https://clinicaltrials.gov/study/NCT07903805"
         },
         {
           "nct": "NCT07899996",
@@ -359,32 +359,32 @@
       "label": "Lung cancer",
       "rows": [
         {
-          "nct": "NCT07969689",
-          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
+          "nct": "NCT07972237",
+          "title": "Evaluation of Liquid Biopsy oncRNA Assay for Lung Cancer Detection",
           "phase": "—",
-          "sponsor": "Hunan Province Tumor Hospital",
+          "sponsor": "Exai Bio Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-03",
+          "status": "RECRUITING",
+          "enrollment": 660,
+          "url": "https://clinicaltrials.gov/study/NCT07972237"
+        },
+        {
+          "nct": "NCT07969234",
+          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
+          "phase": "Early Phase 1",
+          "sponsor": "Huashan Hospital",
           "countries": [
             "China"
           ],
           "n_countries": 1,
           "first_posted": "2026-12-02",
           "status": "RECRUITING",
-          "enrollment": 15000,
-          "url": "https://clinicaltrials.gov/study/NCT07969689"
-        },
-        {
-          "nct": "NCT07968974",
-          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
-          "phase": "N/A",
-          "sponsor": "NYU Langone Health",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
           "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07968974"
+          "url": "https://clinicaltrials.gov/study/NCT07969234"
         },
         {
           "nct": "NCT07969260",
@@ -401,18 +401,32 @@
           "url": "https://clinicaltrials.gov/study/NCT07969260"
         },
         {
-          "nct": "NCT07969234",
-          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
-          "phase": "Early Phase 1",
-          "sponsor": "Huashan Hospital",
+          "nct": "NCT07968974",
+          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
+          "phase": "N/A",
+          "sponsor": "NYU Langone Health",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07968974"
+        },
+        {
+          "nct": "NCT07969689",
+          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
+          "phase": "—",
+          "sponsor": "Hunan Province Tumor Hospital",
           "countries": [
             "China"
           ],
           "n_countries": 1,
           "first_posted": "2026-12-02",
           "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969234"
+          "enrollment": 15000,
+          "url": "https://clinicaltrials.gov/study/NCT07969689"
         },
         {
           "nct": "NCT07966582",
@@ -457,18 +471,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
-          "nct": "NCT07956065",
-          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
-          "phase": "—",
-          "sponsor": "University of Foggia",
+          "nct": "NCT07957820",
+          "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
+          "phase": "Phase 1",
+          "sponsor": "Zymeworks BC Inc.",
           "countries": [
-            "Italy"
+            "United States"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07956065"
+          "enrollment": 140,
+          "url": "https://clinicaltrials.gov/study/NCT07957820"
         },
         {
           "nct": "NCT07955051",
@@ -485,32 +499,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07955051"
         },
         {
-          "nct": "NCT07957820",
-          "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
-          "phase": "Phase 1",
-          "sponsor": "Zymeworks BC Inc.",
+          "nct": "NCT07956065",
+          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
+          "phase": "—",
+          "sponsor": "University of Foggia",
           "countries": [
-            "United States"
+            "Italy"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 140,
-          "url": "https://clinicaltrials.gov/study/NCT07957820"
-        },
-        {
-          "nct": "NCT07952347",
-          "title": "A Study of IBR854 Combined With Pemetrexed Plus Platinum Versus Pemetrexed Plus Platinum in PD-L1-Negative Non-Squamous Non-Small Cell Lung Cancer",
-          "phase": "Phase 2",
-          "sponsor": "Imbioray (Hangzhou) Biomedicine Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 60,
-          "url": "https://clinicaltrials.gov/study/NCT07952347"
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07956065"
         },
         {
           "nct": "NCT07953699",
@@ -532,6 +532,20 @@
       "slug": "ild",
       "label": "ILD & pulmonary fibrosis",
       "rows": [
+        {
+          "nct": "NCT07972783",
+          "title": "Effectiveness of Commercial Bacterial and Viral Filters Used in Spirometry: A Comparative Study",
+          "phase": "N/A",
+          "sponsor": "Thammasat University",
+          "countries": [
+            "Thailand"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-03",
+          "status": "RECRUITING",
+          "enrollment": 280,
+          "url": "https://clinicaltrials.gov/study/NCT07972783"
+        },
         {
           "nct": "NCT07955350",
           "title": "Clinical Characteristics and Prognostic Analysis of Patients With Acute Exacerbation of Interstitial Lung Disease",
@@ -659,20 +673,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07885410"
         },
         {
-          "nct": "NCT07867938",
-          "title": "A Clinical Trial of Tulisokibart (MK-7240) in Participants With Pulmonary Sarcoidosis (MK-7240-016)",
-          "phase": "Phase 2",
-          "sponsor": "Merck Sharp & Dohme LLC",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 158,
-          "url": "https://clinicaltrials.gov/study/NCT07867938"
-        },
-        {
           "nct": "NCT07867730",
           "title": "Effects of Inspiratory Muscle Training and Positive Expiratory Pressure on Mechanically Ventilated Restrictive Lung Disease Patients",
           "phase": "N/A",
@@ -735,20 +735,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915024",
-          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 47,
-          "url": "https://clinicaltrials.gov/study/NCT07915024"
-        },
-        {
           "nct": "NCT07915011",
           "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
           "phase": "Phase 1",
@@ -761,6 +747,20 @@
           "status": "RECRUITING",
           "enrollment": 24,
           "url": "https://clinicaltrials.gov/study/NCT07915011"
+        },
+        {
+          "nct": "NCT07915024",
+          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 47,
+          "url": "https://clinicaltrials.gov/study/NCT07915024"
         },
         {
           "nct": "NCT07913009",
