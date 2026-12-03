@@ -107,22 +107,21 @@ def run(force: bool = False) -> bool:
     langs = [l for l in ncfg.get("languages") or [] if l in LANGUAGES]
     ptag = ncfg.get("patients_tag", "patients") if ncfg.get("patients_monthly") else ""
     excl = [("not_contains", f"lang-{l}") for l in langs] + ([("not_contains", ptag)] if ptag else [])
-    english_filter = _filters(excl) if excl else None   # patients-list subscribers get only the monthly email
+    tag_ids = ensure_tags(key, [f"lang-{l}" for l in langs]) if excl else {}
+    english_filter = _filters(excl, tag_ids) if excl else None   # patients-list subscribers get only the monthly email
     email_id = create_email(key, subject, body, status, english_filter)
     if not email_id:
         return False
     state.update({"last_week": week, "subject": subject, "status": status, "id": email_id,
                   "at": now().isoformat(timespec="seconds")})
     editions = {}
-    if langs:
-        ensure_tags(key, [f"lang-{l}" for l in langs])
     for lang in langs:   # language editions: always drafts, sent only to subscribers who chose that language
         try:
             t_subject, t_body = translate(subject, body, lang)
         except Exception as e:
             log.warning("Newsletter %s edition failed: %s", lang, e)
             continue
-        eid = create_email(key, t_subject, t_body, "draft", _filters([("contains", f"lang-{lang}")]))
+        eid = create_email(key, t_subject, t_body, "draft", _filters([("contains", f"lang-{lang}")], tag_ids))
         if eid:
             editions[lang] = eid
             log.info("Newsletter %s edition created as draft: %s", lang, t_subject)
@@ -163,9 +162,18 @@ def translate(subject: str, body: str, lang: str) -> tuple[str, str]:
     return t_subject[:150], t_body + f"\n\n*{LANG_NOTE[lang]}*"
 
 
-def _filters(rules: list[tuple[str, str]]) -> dict:
-    return {"predicate": "and", "groups": [],
-            "filters": [{"operator": op, "field": "subscriber.tags", "value": v} for op, v in rules]}
+def _filters(rules: list[tuple[str, str]], ids: dict[str, str] | None = None) -> dict | None:
+    """Buttondown audience filter. With `ids` (tag name -> tag ID) the values become tag IDs, as the
+    API requires; a "not_contains" rule for a tag that doesn't exist is dropped (nobody has it)."""
+    out = []
+    for op, v in rules:
+        if ids is not None:
+            if v in ids:
+                v = ids[v]
+            elif op == "not_contains":
+                continue
+        out.append({"operator": op, "field": "subscriber.tags", "value": v})
+    return {"predicate": "and", "groups": [], "filters": out} if out else None
 
 
 def create_email(key: str, subject: str, body: str, status: str, filters: dict | None = None) -> str | None:
@@ -174,8 +182,8 @@ def create_email(key: str, subject: str, body: str, status: str, filters: dict |
         payload["filters"] = filters
     r = requests.post(API, timeout=30, headers={"Authorization": f"Token {key}"}, json=payload)
     if r.status_code >= 400 and filters:   # older plans/API versions: create without the audience, log it
-        log.warning("Newsletter: Buttondown refused the audience filter (%s) — created without it; "
-                    "pick the audience in Buttondown before sending", r.status_code)
+        log.warning("Newsletter: Buttondown refused the audience filter (%s: %s) — created without it; "
+                    "pick the audience in Buttondown before sending", r.status_code, r.text[:300])
         payload.pop("filters")
         r = requests.post(API, timeout=30, headers={"Authorization": f"Token {key}"}, json=payload)
     if r.status_code >= 400:
@@ -184,18 +192,31 @@ def create_email(key: str, subject: str, body: str, status: str, filters: dict |
     return r.json().get("id") or "ok"
 
 
-def ensure_tags(key: str, names: list[str]) -> None:
-    """Create the language tags in Buttondown if they don't exist yet (best effort)."""
+def ensure_tags(key: str, names: list[str]) -> dict[str, str]:
+    """Look up Buttondown tag IDs by name, creating missing tags (best effort). Returns {name: id}.
+    Buttondown's email filters match subscriber.tags by tag ID, not by name."""
     h = {"Authorization": f"Token {key}"}
+    ids: dict[str, str] = {}
     try:
-        r = requests.get("https://api.buttondown.com/v1/tags", headers=h, timeout=30)
-        have = {t.get("name") for t in (r.json().get("results") or [])} if r.ok else set()
+        url = "https://api.buttondown.com/v1/tags"
+        for _ in range(20):   # follow pagination
+            r = requests.get(url, headers=h, timeout=30)
+            if not r.ok:
+                break
+            data = r.json()
+            ids.update({t["name"]: t["id"] for t in (data.get("results") or []) if t.get("name") and t.get("id")})
+            url = data.get("next")
+            if not url:
+                break
         for n in names:
-            if n not in have:
-                requests.post("https://api.buttondown.com/v1/tags", headers=h, timeout=30,
-                              json={"name": n, "color": "#0B6E73", "description": "Newsletter edition / audience"})
+            if n not in ids:
+                r = requests.post("https://api.buttondown.com/v1/tags", headers=h, timeout=30,
+                                  json={"name": n, "color": "#0B6E73", "description": "Newsletter edition / audience"})
+                if r.ok and r.json().get("id"):
+                    ids[n] = r.json()["id"]
     except (requests.RequestException, ValueError) as e:
         log.warning("Newsletter: could not check tags: %s", e)
+    return ids
 
 
 # ---------------------------------------------------------------- patients & families monthly
@@ -277,8 +298,8 @@ def patients_monthly(force: bool = False) -> bool:
         log.info("Patients monthly: BUTTONDOWN_API_KEY not set — composed only (see run summary)")
         return False
     tag = ncfg.get("patients_tag", "patients")
-    ensure_tags(key, [tag])
-    eid = create_email(key, subject, body, "draft", _filters([("contains", tag)]))
+    tag_ids = ensure_tags(key, [tag])
+    eid = create_email(key, subject, body, "draft", _filters([("contains", tag)], tag_ids))
     if not eid:
         return False
     state.update({"patients_month": month, "patients_id": eid})

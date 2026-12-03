@@ -411,6 +411,11 @@ assert "/newsletter/" in _body                 # forward-to-a-colleague line
 _ts, _tb = _nl.translate(_s2, _body, "es")     # fake LLM: returns the text; real run translates
 assert _ts.startswith("[ES]") and "Traducido del inglés" in _tb
 assert _nl._filters([("contains", "lang-es")])["filters"][0] == {"operator": "contains", "field": "subscriber.tags", "value": "lang-es"}
+# Buttondown filters match tag IDs, not names; unknown excluded tags are dropped
+_f = _nl._filters([("not_contains", "lang-es"), ("not_contains", "patients")], {"lang-es": "tag_123"})
+assert _f["filters"] == [{"operator": "not_contains", "field": "subscriber.tags", "value": "tag_123"}], _f
+assert _nl._filters([("not_contains", "patients")], {}) is None
+assert _nl._filters([("contains", "lang-fr")], {"lang-fr": "tag_9"})["filters"][0]["value"] == "tag_9"
 # LinkedIn round-up draft: pick, bullets checked against the story, compose (no SMTP -> composed only)
 from lungdaily import linkedin_digest as _ld
 _lr = _ld.pick(_now() - _dt.timedelta(days=30), set())
