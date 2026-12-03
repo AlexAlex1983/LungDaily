@@ -278,7 +278,8 @@
     "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": "airways/airways-13.jpg",
     "2026-12-03-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis-linked-to-l": "ctscan/ctscan-02.jpg",
     "2026-12-03-break-through-cancer-commits-11-5m-to-target-residual-disease-in-alk-p": "ctscan/ctscan-08.jpg",
-    "2026-12-03-stephen-v-liu-adc-selection-in-lung-cancer-needs-drug-and-disease-spec": "ctscan/ctscan-03.jpg"
+    "2026-12-03-stephen-v-liu-adc-selection-in-lung-cancer-needs-drug-and-disease-spec": "ctscan/ctscan-03.jpg",
+    "2026-12-03-pictorial-asthma-action-plan-gave-higher-odds-of-good-control-at-12-mo": "asthma/asthma-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -351,7 +352,7 @@
     "tobacco/tobacco-10.jpg": 68,
     "globe/globe-16.jpg": 69,
     "events/events-03.jpg": 70,
-    "asthma/asthma-16.jpg": 71,
+    "asthma/asthma-16.jpg": 280,
     "events/events-09.jpg": 72,
     "pharma/pharma-19.jpg": 245,
     "ctscan/ctscan-16.jpg": 203,
@@ -480,5 +481,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 279
+  "counter": 280
 }

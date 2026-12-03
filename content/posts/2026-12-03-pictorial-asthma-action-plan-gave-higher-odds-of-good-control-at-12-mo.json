@@ -47,5 +47,9 @@
       "first_author": "Ai Theng Cheong"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-03T11:15:19+00:00",
+  "shared": {
+    "x": "2128449653616296118"
+  }
 }
