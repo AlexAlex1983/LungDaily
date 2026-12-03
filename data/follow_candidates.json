@@ -10,10 +10,10 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 53,
+    "seen": 54,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47396
+    "followers": 47394
   },
   "erspublications": {
     "id": "424241621",
@@ -50,10 +50,10 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 37,
+    "seen": 38,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42204
+    "followers": 42202
   },
   "eurorespsoc": {
     "id": "121685027",
@@ -130,10 +130,10 @@
   "stephenvliu": {
     "id": "377425889",
     "username": "StephenVLiu",
-    "seen": 30,
+    "seen": 31,
     "name": "Stephen V Liu, MD",
     "bio": "Chief of Hematology & Oncology @Georgetown @MedStarGUH, Head of Developmental Therapeutics @LombardiCancer, Thoracic Oncologist #TexasLung27 #DCLung27 #HereWeGo",
-    "followers": 30893
+    "followers": 30898
   },
   "narjustflorezmd": {
     "id": "855372288455311360",
@@ -146,10 +146,10 @@
   "pulmcrit": {
     "id": "873314053",
     "username": "PulmCrit",
-    "seen": 26,
+    "seen": 27,
     "name": "Josh Farkas MD 💊",
     "bio": "Author of the Internet Book of Critical Care (100% free, link below) 🖋️ Board certified in critical care, pulmonology, and neurocritical care 🤓 No COI💰",
-    "followers": 65572
+    "followers": 65579
   },
   "copddoc": {
     "id": "356203202",
@@ -554,10 +554,10 @@
   "gold_copd": {
     "id": "723254289708158976",
     "username": "GOLD_COPD",
-    "seen": 6,
+    "seen": 7,
     "name": "GOLD COPD",
     "bio": "The Global Initiative for Chronic Obstructive Lung Disease (GOLD) works around the world to raise awareness of COPD & improve the lives of those living with it.",
-    "followers": 9117
+    "followers": 9112
   },
   "apsrapsr": {
     "id": "3177502867",
@@ -926,5 +926,21 @@
     "name": "Jared Christensen MD, MBA",
     "bio": "Professor and Vice Chair of Strategy @DukeRadiology; Imaging Director of Lung Screening @DukeHealth",
     "followers": 762
+  },
+  "aab_ip": {
+    "id": "2961240033",
+    "username": "AAB_IP",
+    "seen": 1,
+    "name": "AABIP",
+    "bio": "Official Twitter of the American Association of Bronchology and Interventional Pulmonology. Content expresses only the views of the curator at time of posting.",
+    "followers": 5546
+  },
+  "4dmedicalxv": {
+    "id": "1452882534",
+    "username": "4DMedicalXV",
+    "seen": 1,
+    "name": "4DMedical",
+    "bio": "4DMedical is a global company with a full portfolio of cardiopulmonary imaging analysis software, led by contrast-free CT:VQ for clinicians & imaging leaders.",
+    "followers": 914
   }
 }
