@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Thursday, 3 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA",
+      "url": "https://medicaldialogues.in/pulmonology/news/new-multidimensional-copd-criteria-may-identify-patients-at-increased-mortality-risk-jama-183948",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-02",
+      "topic": "copd",
+      "summary": "A Swedish population-based study of 29,281 people found that a multidimensional COPD definition incorporating CT abnormalities identified patients missed by GOLD spirometric criteria. Symptomatic participants meeting only the new criteria had about 2.6-fold higher adjusted mortality, and nearly a third of those identified were asymptomatic."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using ZOE app data from 11,535 adults with asthma, five variables available in primary care (age, sex, BMI, allergic rhinitis, former smoking) predicted respiratory symptoms. Predictive performance was modest, with top-decile review reaching a PPV of about 20%."
+    },
+    {
+      "title": "Benjamin Hurrell Awarded Fellowship to Study Nanoplastics and Asthma",
+      "url": "https://nutrition.ucdavis.edu/news/benjamin-hurrell-awarded-fellowship-study-nanoplastics-and-asthma",
+      "publisher": "UC Davis Department of Nutrition",
+      "published_date": "2026-12-02",
+      "topic": "asthma",
+      "summary": "UC Davis awarded Benjamin Hurrell a two-year Dean's Fellowship in Environmental Health Sciences. He will study how inhaled and ingested nanoplastics may reprogramme lung immune cells and contribute to asthma."
+    },
+    {
+      "title": "Data Centers Are Fueling Air Pollution That Researchers Estimate Caused 650 Premature Deaths in 2023 Alone",
+      "url": "https://zmescience.com/ecology/data-center-air-pollution-deaths",
+      "publisher": "ZME Science",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "An MIT-led study estimates that electricity generation for US data centres caused about 650 premature deaths in 2023, 513 from PM2.5 and 137 from ozone. Health impacts were spread across a wide region, not only near data centre sites."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "Analysis of the German Diabetes Study, published in Diabetologia, associated long-term air pollution exposure with higher HbA1c, poorer physical fitness and early kidney damage in adults with recently diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+      "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+      "publisher": "Phys.org",
+      "published_date": "2026-12-02",
+      "topic": "air_pollution",
+      "summary": "University of Manchester modelling published in JGR Atmospheres shows biomass burning outside the UK measurably raises UK levels of harmful PM2.5 and ozone. The authors say cross-border cooperation is needed for the UK to meet air-quality targets."
+    },
+    {
+      "title": "Poor air quality often raises concerns about heart and lung health, but pollution may also affect our brains",
+      "url": "https://nkytribune.com/2026/12/poor-air-quality-often-raises-concerns-about-heart-and-lung-health-but-pollution-may-also-affect-our-brains/",
+      "publisher": "NKyTribune",
+      "published_date": "2026-12-02",
+      "topic": "air_pollution",
+      "summary": "University of Kentucky researchers describe a systematic review of 36 studies in adults aged 50+ linking air pollution exposure to memory, cognition and dementia risk. They note the evidence does not establish that air pollution causes dementia."
+    },
+    {
+      "title": "FDA Greenlights Phase 1/2 Trial for Novel Inhaled Therapy in NSCLC",
+      "url": "https://www.cancernetwork.com/view/fda-greenlights-phase-1-2-trial-for-novel-inhaled-therapy-in-nsclc",
+      "publisher": "CancerNetwork",
+      "published_date": "2026-12-03",
+      "topic": "lung_cancer",
+      "summary": "The FDA issued a 'study may proceed' letter for Nob Hill Therapeutics' inhaled dry-powder therapy NHT102 in non-small cell lung cancer. A phase 1/2 trial will enrol patients with stage I-III NSCLC with recurrent or persistent disease confined to the chest after curative-intent therapy."
+    }
+  ]
+}

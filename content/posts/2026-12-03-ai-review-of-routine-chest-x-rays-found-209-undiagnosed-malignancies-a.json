@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a",
+  "headline": "AI review of routine chest X-rays found 209 undiagnosed malignancies across four European countries",
+  "dek": "A real-world study in Poland, the Czech Republic, Hungary and Romania analysed almost 500,000 routine chest radiographs with CE-marked AI software, according to findings presented at ESMO AI & Digital Oncology 2026.",
+  "body": "AI-assisted analysis of routine chest radiographs identified previously undiagnosed pulmonary malignancies in hospitals across Central and Eastern Europe, according to a multinational real-world implementation study. The findings were presented at the 2026 European Society for Medical Oncology (ESMO) AI & Digital Oncology Annual Congress (Abstract 144RO).\n\nThe prospective, noninterventional study covered 41 hospitals. Between January 2025 and August 2026, 494,688 routine chest radiographs were analysed automatically with CE-marked AI software, regardless of the reason for imaging. Radiologists reviewed the images, an external panel provided additional review of AI-flagged examinations, and suspicious findings went on to further evaluation such as CT, PET, biopsy or bronchoscopy.\n\nA total of 4,288 examinations were selected for follow-up, leading to 209 previously undiagnosed malignancies. This equated to about 0.42 malignancies per 1,000 radiographs and 4.9% of selected examinations.\n\nPresenting author Daniel Kvak, PhD, Chief Technology Officer at Carebot, Prague, said 45.5% of 189 evaluable patients with de novo malignancies would fall outside the age criteria for the low-dose CT lung cancer screening programme running in the Czech Republic, which he described as younger than 55 or older than 75.\n\nIn an exploratory analysis, 44.1% of patients with a first diagnosis of lung cancer had stage I to III disease, compared with 29.3% of those with previously known or treated malignancies. Dr Kvak described one patient diagnosed with stage III lung cancer in July 2025 whose lesion was retrospectively detectable by AI on a chest radiograph taken about 20 months earlier.\n\nInvited discussant Vanja Mišković, PhD, of Politecnico di Milano and Fondazione IRCCS Istituto Nazionale dei Tumori, Milan, called the results \"promising\". She highlighted the study's large-scale implementation within existing radiology workflows with radiologist oversight, saying: \"This is the biggest contribution of the abstract.\"",
+  "key_quote": "We are able to find patients [earlier], even with routine chest X-ray examinations",
+  "tags": [
+    "lung-cancer",
+    "ai",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Daniel Kvak",
+    "Vanja Mišković"
+  ],
+  "for_patients": "In a study across 41 hospitals in four central and eastern European countries, AI software helped flag routine chest X-rays that led to previously undiagnosed cancers being found. The results were presented at a medical conference.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-03T14:30:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://ascopost.com/articles/2026/12-december/ai-assisted-routine-chest-x-rays-may-expand-opportunities-for-lung-cancer-detection/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a0c2f67089ca46b9",
+    "source": "rss",
+    "url": "https://ascopost.com/articles/2026/12-december/ai-assisted-routine-chest-x-rays-may-expand-opportunities-for-lung-cancer-detection/",
+    "title": "AI-Assisted Routine Chest X-Rays May Expand Opportunities for Lung Cancer Detection",
+    "author_name": "The ASCO Post",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T14:14:56+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

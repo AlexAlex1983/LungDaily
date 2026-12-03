@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-03-data-centre-electricity-linked-to-an-estimated-650-premature-us-deaths",
+  "headline": "Data centre electricity linked to an estimated 650 premature US deaths from air pollution in 2023",
+  "dek": "Researchers at MIT, UC Irvine and Yale modelled the power grid and estimate that pollution from electricity supplying data centres fell hardest on Midwestern, rural and suburban areas.",
+  "body": "Electricity used by US data centres in 2023 caused roughly 650 premature deaths through air pollution, according to a study by researchers at MIT, UC Irvine and Yale. Of these, 513 were attributed to fine particulate matter (PM2.5) and 137 to ground-level ozone, a major component of smog. The figures are statistical estimates, not individually documented deaths.\n\nMIT graduate student Yuang Chen and colleagues modelled the hourly operations of more than 10,000 electricity generators across the country. They simulated the 2023 grid twice, once as normal and once without data centres' electricity demand. Comparing the two showed which power plants increased output, how much extra pollution they produced and where it travelled. Most of the additional electricity came from burning coal and natural gas.\n\nData centres accounted for 3.8% of modelled US electricity generation but 6.7% of power-sector carbon dioxide emissions and 5.3% of premature deaths attributable to electricity-related air pollution.\n\nThe burden was not highest where data centres are concentrated. Virginia and Texas used the most data centre power, with servers consuming over a quarter of Virginia's electricity, yet both had moderate per-capita death rates. Nebraska had the highest rate at 6.5 deaths per million residents, followed closely by Iowa, Kansas and South Dakota. People outside urban areas had a nearly 29% higher mortality rate attributable to data centre electricity use than city dwellers.\n\nThe researchers explain that regional grids trade power across state lines, so demand in Virginia can push utilities in the Ohio Valley and Midwest to run older coal and gas plants. Winds then carry sulphur and nitrogen gases over agricultural states, where ammonia from fertiliser reacts with power-plant exhaust to form harmful particles.\n\nNoelle Selin, the MIT professor who is the study's senior author, said: \"Different regions have different mixes of power. If you turn on a major new demand source, by plugging a data center into the grid, you might have to fire up your really dirty power plant to meet that new demand.\"",
+  "key_quote": "the air quality impacts of data centers are very widespread across a large region",
+  "tags": [
+    "air-pollution",
+    "equity"
+  ],
+  "people": [
+    "Noelle Selin",
+    "Yuang Chen"
+  ],
+  "for_patients": "A modelling study estimated that pollution from power plants supplying US data centres contributed to about 650 premature deaths in 2023. Rural and suburban residents, especially in Midwestern states, faced higher risks than city dwellers.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-03T14:29:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.zmescience.com/ecology/data-center-air-pollution-deaths/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4c28707606a665e4",
+    "source": "rss",
+    "url": "https://www.zmescience.com/ecology/data-center-air-pollution-deaths/",
+    "title": "Data Centers Are Fueling Air Pollution That Researchers Estimate Caused 650 Premature Deaths in 2023 Alone",
+    "author_name": "ZME Science",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "An MIT-led study estimates that electricity generation for US data centres caused about 650 premature deaths in 2023, 513 from PM2.5 and 137 from ozone. Health impacts were spread across a wide region, not only near data centre sites.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

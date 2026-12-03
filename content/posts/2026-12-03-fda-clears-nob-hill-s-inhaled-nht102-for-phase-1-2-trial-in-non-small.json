@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-03-fda-clears-nob-hill-s-inhaled-nht102-for-phase-1-2-trial-in-non-small",
+  "headline": "FDA clears Nob Hill's inhaled NHT102 for phase 1/2 trial in non-small cell lung cancer",
+  "dek": "The FDA has issued a \"Study May Proceed\" letter for NHT102, an inhaled dry-powder therapy, allowing a first-in-human trial in advanced NSCLC, according to the developer.",
+  "body": "The US Food and Drug Administration (FDA) has issued a \"Study May Proceed\" letter for the investigational new drug application for NHT102, an inhaled dry-powder therapy for non-small cell lung cancer (NSCLC), according to a news release from the developer, Nob Hill Therapeutics. The letter indicates the FDA has completed its review and the sponsor may begin the proposed first-in-human study.\n\nNHT102 is designed to deliver high concentrations of an anticancer agent directly to the lungs using the company's DryNeb dry-powder delivery platform, with the aim of limiting systemic exposure and associated toxicities. According to the trial registry, an active ingredient is azacitidine, a hypomethylating agent formulated as a micronised dry powder for oral inhalation.\n\nThe open-label, multicentre phase 1/2 study (NCT07864584, NHT102-001) plans to enrol approximately 100 patients in three parts. Part 1 is a 3+3 dose-escalation phase across up to five dose levels, from 7 to 42 mg per treatment day. Part 2 randomly assigns patients to two selected dose levels, and Part 3 is a dose-expansion phase at the recommended phase 2 dose. NHT102 will be given once daily on days 1 to 5 and 15 to 19 of each 28-day cycle.\n\nThe trial will enrol patients with stage I to III NSCLC who have recurrent or persistent disease confined to the lung and thoracic region, have completed prior curative-intent therapy and are not eligible for further curative treatment. Primary end points include adverse events and dose-limiting toxicities in Part 1, and overall response rate, progression-free survival, overall survival and duration of response in Parts 2 and 3. Change in global DNA methylation will be assessed as a pharmacodynamic measure. The study is not yet recruiting and is estimated to start in January 2027.\n\n\"Receiving the FDA Study May Proceed letter for our IND is a major milestone for Nob Hill Therapeutics as we advance NHT102 into clinical development,\" said chief executive officer Noel Greenberger. Executive chairman Paul Atkins said the company was excited about the potential of NHT102 in lung cancer.",
+  "key_quote": "We believe our approach of delivering therapeutics directly to the lungs has the potential to improve treatment outcomes for patients with lung cancer.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Noel Greenberger",
+    "Paul Atkins"
+  ],
+  "for_patients": "The FDA has cleared a first trial of NHT102, an inhaled powder for advanced non-small cell lung cancer. It is not yet recruiting and is estimated to start in January 2027; it will test safety and early effects.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-03T14:29:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernetwork.com/view/fda-greenlights-phase-1-2-trial-for-novel-inhaled-therapy-in-nsclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0f09ed079cf3077f",
+    "source": "rss",
+    "url": "https://www.cancernetwork.com/view/fda-greenlights-phase-1-2-trial-for-novel-inhaled-therapy-in-nsclc",
+    "title": "FDA Greenlights Phase 1/2 Trial for Novel Inhaled Therapy in NSCLC",
+    "author_name": "CancerNetwork",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "The FDA issued a 'study may proceed' letter for Nob Hill Therapeutics' inhaled dry-powder therapy NHT102 in non-small cell lung cancer. A phase 1/2 trial will enrol patients with stage I-III NSCLC with recurrent or persistent disease confined to the chest after curative-intent therapy.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-03-systematic-review-links-higher-pm2-5-exposure-to-poorer-cognition-and",
+  "headline": "Systematic review links higher PM2.5 exposure to poorer cognition and dementia risk in older adults",
+  "dek": "A review of 36 studies in adults aged 50 and over found most reported associations between fine particulate pollution and worse cognitive outcomes, though causation is not established.",
+  "body": "A systematic review of 36 studies from North America, Europe and Asia has found that most reported an association between air pollution and poorer cognitive outcomes in adults aged 50 and older. The review was published in *Reviews on Environmental Health*, which selected it as an Editor's Choice article, according to its authors.\n\nWriting in the Northern Kentucky Tribune, Yisi Liu and Tianjun Lu of the University of Kentucky said 31 of the 36 studies investigated fine particulate matter (PM2.5). These are tiny airborne particles that can come from sources such as vehicle exhaust, industrial activities and fuel combustion. Most of those studies reported that higher PM2.5 exposure was associated with poorer cognitive performance, including memory and thinking skills, faster cognitive decline or increased risk of dementia. Evidence for several other pollutants also suggested cognitive impacts, although findings for ozone were less consistent.\n\nThe authors stressed that the findings do not establish that air pollution causes dementia, and that further research is needed to understand how pollution may affect the brain and which populations may be most vulnerable.\n\nThe team is also running related work at the University of Kentucky. Doctoral student Xiaotong Ning is analysing brain-autopsy data from hundreds of participants in the university's Alzheimer's Disease Research Center, looking for amyloid, an abnormal, misfolded protein that clumps into tiny fibres. Preliminary findings suggest that higher long-term PM2.5 exposure is associated with greater amyloid-related changes, including those linked to Alzheimer's disease and cerebral amyloid angiopathy, a condition involving amyloid build-up in the walls of brain blood vessels.\n\nLiu and Lu are assistant professors in the Department of Epidemiology and Environmental Health at the University of Kentucky College of Public Health. They said their teams are also studying how the built environment influences air pollution, developing methods to measure personal exposure, and partnering with communities to monitor local air quality.",
+  "key_quote": "These findings raise important concerns, but they do not establish that air pollution causes dementia.",
+  "tags": [
+    "air-pollution",
+    "policy"
+  ],
+  "people": [
+    "Yisi Liu",
+    "Tianjun Lu",
+    "Xiaotong Ning"
+  ],
+  "for_patients": "A review of 36 studies in adults aged 50 and over found that higher exposure to fine particle air pollution was mostly linked to poorer memory and thinking, and to dementia risk. The authors say this does not prove pollution causes dementia.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-03T14:29:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://nkytribune.com/2026/12/poor-air-quality-often-raises-concerns-about-heart-and-lung-health-but-pollution-may-also-affect-our-brains/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ff0599edee7a1928",
+    "source": "rss",
+    "url": "https://nkytribune.com/2026/12/poor-air-quality-often-raises-concerns-about-heart-and-lung-health-but-pollution-may-also-affect-our-brains/",
+    "title": "Poor air quality often raises concerns about heart and lung health, but pollution may also affect our brains",
+    "author_name": "NKyTribune",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "University of Kentucky researchers describe a systematic review of 36 studies in adults aged 50+ linking air pollution exposure to memory, cognition and dementia risk. They note the evidence does not establish that air pollution causes dementia.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
