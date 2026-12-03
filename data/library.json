@@ -275,7 +275,8 @@
     "2026-12-02-overseas-wildfire-smoke-can-raise-uk-pm2-5-and-ozone-levels-modelling": "pollution/pollution-10.jpg",
     "2026-12-02-bts-publishes-emergency-assessment-pathways-for-asthma-and-copd-exacer": "airways/airways-06.jpg",
     "2026-12-02-pulmonary-rehabilitation-adherence-in-copd-shaped-by-many-factors-beyo": "airways/airways-09.jpg",
-    "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": "airways/airways-13.jpg"
+    "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": "airways/airways-13.jpg",
+    "2026-12-03-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis-linked-to-l": "ctscan/ctscan-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -320,7 +321,7 @@
     "airways/airways-06.jpg": 274,
     "ctscan/ctscan-11.jpg": 272,
     "airways/airways-09.jpg": 275,
-    "ctscan/ctscan-02.jpg": 185,
+    "ctscan/ctscan-02.jpg": 277,
     "asthma/asthma-10.jpg": 269,
     "lungs/lungs-04.jpg": 45,
     "cells/cells-05.jpg": 46,
@@ -477,5 +478,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 276
+  "counter": 277
 }
