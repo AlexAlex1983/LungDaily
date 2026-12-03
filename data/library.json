@@ -280,7 +280,8 @@
     "2026-12-03-break-through-cancer-commits-11-5m-to-target-residual-disease-in-alk-p": "ctscan/ctscan-08.jpg",
     "2026-12-03-stephen-v-liu-adc-selection-in-lung-cancer-needs-drug-and-disease-spec": "ctscan/ctscan-03.jpg",
     "2026-12-03-pictorial-asthma-action-plan-gave-higher-odds-of-good-control-at-12-mo": "asthma/asthma-16.jpg",
-    "2026-12-03-jose-luis-castro-world-must-stop-neglecting-copd-and-the-right-to-brea": "airways/airways-03.jpg"
+    "2026-12-03-jose-luis-castro-world-must-stop-neglecting-copd-and-the-right-to-brea": "airways/airways-03.jpg",
+    "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a": "data/data-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -480,7 +481,8 @@
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237,
     "globe/globe-24.jpg": 251,
-    "lungs/lungs-06.jpg": 260
+    "lungs/lungs-06.jpg": 260,
+    "data/data-07.jpg": 282
   },
-  "counter": 281
+  "counter": 282
 }
