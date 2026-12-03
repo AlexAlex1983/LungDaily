@@ -782,5 +782,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-02T17:36:17+00:00"
+  },
+  "2026-12-03-fda-clears-nob-hill-s-inhaled-nht102-for-phase-1-2-trial-in-non-small": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "NHT102",
+    "condition": "non-small cell lung cancer",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-12-03",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-03T14:45:18+00:00"
   }
 }

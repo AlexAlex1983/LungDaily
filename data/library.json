@@ -281,7 +281,8 @@
     "2026-12-03-stephen-v-liu-adc-selection-in-lung-cancer-needs-drug-and-disease-spec": "ctscan/ctscan-03.jpg",
     "2026-12-03-pictorial-asthma-action-plan-gave-higher-odds-of-good-control-at-12-mo": "asthma/asthma-16.jpg",
     "2026-12-03-jose-luis-castro-world-must-stop-neglecting-copd-and-the-right-to-brea": "airways/airways-03.jpg",
-    "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a": "data/data-07.jpg"
+    "2026-12-03-ai-review-of-routine-chest-x-rays-found-209-undiagnosed-malignancies-a": "data/data-07.jpg",
+    "2026-12-03-fda-clears-nob-hill-s-inhaled-nht102-for-phase-1-2-trial-in-non-small": "pharma/pharma-18.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -430,7 +431,7 @@
     "city/city-11.jpg": 145,
     "airways/airways-24.jpg": 146,
     "data/data-09.jpg": 147,
-    "pharma/pharma-18.jpg": 148,
+    "pharma/pharma-18.jpg": 283,
     "xray/xray-11.jpg": 149,
     "tobacco/tobacco-04.jpg": 150,
     "pharma/pharma-17.jpg": 151,
@@ -484,5 +485,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 282
+  "counter": 283
 }
