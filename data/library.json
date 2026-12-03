@@ -277,7 +277,8 @@
     "2026-12-02-pulmonary-rehabilitation-adherence-in-copd-shaped-by-many-factors-beyo": "airways/airways-09.jpg",
     "2026-12-02-british-columbia-and-quebec-add-dupixent-to-formularies-for-four-indic": "airways/airways-13.jpg",
     "2026-12-03-ct-surveillance-beyond-5-years-after-lung-cancer-diagnosis-linked-to-l": "ctscan/ctscan-02.jpg",
-    "2026-12-03-break-through-cancer-commits-11-5m-to-target-residual-disease-in-alk-p": "ctscan/ctscan-08.jpg"
+    "2026-12-03-break-through-cancer-commits-11-5m-to-target-residual-disease-in-alk-p": "ctscan/ctscan-08.jpg",
+    "2026-12-03-stephen-v-liu-adc-selection-in-lung-cancer-needs-drug-and-disease-spec": "ctscan/ctscan-03.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -337,7 +338,7 @@
     "pharma/pharma-16.jpg": 232,
     "xray/xray-01.jpg": 56,
     "cells/cells-06.jpg": 57,
-    "ctscan/ctscan-03.jpg": 193,
+    "ctscan/ctscan-03.jpg": 279,
     "asthma/asthma-11.jpg": 271,
     "globe/globe-02.jpg": 60,
     "pharma/pharma-12.jpg": 233,
@@ -479,5 +480,5 @@
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260
   },
-  "counter": 278
+  "counter": 279
 }
