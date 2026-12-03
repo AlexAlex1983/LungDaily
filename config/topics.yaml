@@ -32,12 +32,12 @@ people_query: >-
   OR "chest physician" OR ERSCongress OR ATS2027)
 
 pubmed_query: >-
-  ("pulmonary disease, chronic obstructive"[MeSH] OR COPD[tiab] OR asthma[tiab]
+  "Int J Tuberc Lung Dis"[ta] OR "IJTLD Open"[ta] OR (("pulmonary disease, chronic obstructive"[MeSH] OR COPD[tiab] OR asthma[tiab]
   OR bronchiectasis[tiab] OR "interstitial lung disease"[tiab] OR "pulmonary fibrosis"[tiab]
   OR "lung cancer screening"[tiab] OR ("air pollution"[tiab] AND (lung[tiab] OR respiratory[tiab])))
   AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]
   OR "Lancet"[ta] OR "N Engl J Med"[ta] OR "Eur Respir J"[ta] OR "Am J Respir Crit Care Med"[ta]
-  OR "Lancet Respir Med"[ta] OR "Thorax"[ta] OR "Chest"[ta] OR "JAMA"[ta] OR "BMJ"[ta])
+  OR "Lancet Respir Med"[ta] OR "Thorax"[ta] OR "Chest"[ta] OR "JAMA"[ta] OR "BMJ"[ta]))
 
 rss_feeds:
   - name: "WHO news"

@@ -50,7 +50,7 @@ voices:
     x: "TheUnion_TBLH"
     linkedin: "https://www.linkedin.com/company/theunion-tblh/"
     linkedin_id: "227180"
-    aliases: ["The Union"]
+    aliases: ["The Union", "IJTLD", "International Journal of Tuberculosis and Lung Disease", "IJTLD Open"]   # publisher of IJTLD
     tier: 1
     tags: [tb, tobacco, global]
   - name: "Vital Strategies"
@@ -140,6 +140,14 @@ voices:
     aliases: ["GAAPP", "Global Allergy and Airways Patient Platform"]
     tier: 1
     tags: [patients]
+  - name: "COPD Foundation"
+    press_email: "mediarelations@copdfoundation.org"   # media contact on its press releases
+    linkedin: "https://www.linkedin.com/company/copd-foundation/"
+    # linkedin_id: ""   # add the page's numeric id to tag it on LinkedIn
+    # x: "COPDFoundation"   # not yet verified on X — run check-handles first
+    aliases: ["COPDF", "COPD360social"]
+    tier: 1
+    tags: [copd, bronchiectasis, patients]   # added 3 Dec 2026 (owner)
   - name: "European Lung Foundation"
     press_email: "info@europeanlung.org"
     x: "EuropeanLung"
@@ -314,6 +322,13 @@ voices:
     aliases: ["Dr Ruth Tal-Singer"]
     tier: 2
     tags: [copd, bronchiectasis, patients]   # patient advocate and lung health researcher
+
+  - name: "Siân Williams"
+    linkedin_name: "Siân Williams"   # confirm exact profile name; tagging also needs linkedin_person_urn
+    linkedin: "https://www.linkedin.com/in/sianwilliams4health/"
+    aliases: ["Sian Williams"]
+    tier: 2
+    tags: [primary-care, global-health]   # primary care respiratory health (IPCRG); added 3 Dec 2026 (owner)
 
   - name: "John Cush"
     linkedin_name: "John Cush"
