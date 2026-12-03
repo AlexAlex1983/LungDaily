@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-03-opioid-and-nerve-pain-medicine-use-linked-to-higher-pneumonia-hospital",
+  "headline": "Opioid and nerve pain medicine use linked to higher pneumonia hospitalisation odds in COPD",
+  "dek": "A Leicester-led case-control study of 652,240 adults with COPD found recent opioid or neuropathic pain medication use was associated with worse respiratory outcomes, though causation cannot be shown.",
+  "body": "Adults with chronic obstructive pulmonary disease (COPD) who recently used opioids or neuropathic pain medications had higher odds of respiratory infections and COPD flare-ups, according to a case-control study in The Lancet Regional Health Europe.\n\nA University of Leicester-led team linked primary care data from the Clinical Practice Research Datalink England to Hospital Episode Statistics for 652,240 adults aged 40 and older with COPD. They examined whether use of these drugs in the previous 30 days was associated with hospitalisation or primary care visits within 30 days for pneumonia, lower respiratory tract infection (LRTI) or COPD flare-ups. The opioids studied were tramadol, oxycodone, morphine, fentanyl, codeine and buprenorphine. The neuropathic drugs were amitriptyline, gabapentin and pregabalin.\n\nAdjusted odds ratios for poor respiratory outcomes ranged from 1.29 for primary care LRTI to 1.80 for pneumonia hospitalisation after opioid use. After neuropathic medication use, they ranged from 1.30 for primary care LRTI to 1.83 for pneumonia hospitalisation.\n\nFor opioids, the population-attributable percentages were highest for LRTI (2,597 of 38,481 cases, or 6.8%) and pneumonia hospital admission (5,498 of 83,997 cases, or 6.6%). For neuropathic drugs, the figures were 1,413 of 38,481 cases (3.7%) and 2,987 of 83,997 cases (3.6%). Patients who had received eight or more prescriptions in the previous year tended to have a higher probability of respiratory difficulties than those with fewer.\n\nLead author Anna Meffen, PhD, of the University of Leicester said in a university news release: \"While these findings cannot prove that these medications cause the respiratory problems directly, we do know that, because of the way these medications work, they can make changes to how the body functions that can increase the risk of respiratory infections and flare-ups.\" She added that, given the strength of the association, doctors should carefully consider their use and, where appropriate, discuss alternative treatments with patients.",
+  "key_quote": "While these findings cannot prove that these medications cause the respiratory problems directly",
+  "tags": [
+    "copd",
+    "therapeutics",
+    "primary-care"
+  ],
+  "people": [
+    "Anna Meffen"
+  ],
+  "for_patients": "A UK study of people with COPD found that those who had recently taken opioids or nerve pain medicines were more likely to have chest infections, flare-ups or pneumonia hospital stays. The study cannot show the medicines caused this.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-03T20:11:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-strong-pain-meds-linked-higher.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8a5c95d0df8e543b",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-strong-pain-meds-linked-higher.html",
+    "title": "Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T18:00:02+00:00",
+    "extra": {
+      "feed": "Google News — COPD",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

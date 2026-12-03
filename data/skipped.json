@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-11-19T17:47:28+00:00",
-    "id": "rss:77488ac7db7401f9",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "AuntMinnie",
-    "title": "LDCT screening shifts SCLC to earlier stages, improves survival",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUVDc1ZvbloxUWQ4LUVNeTN0cnFxQjRzN2l3blFjZC1DQWhja1g1UF84emZWMjdqaHJseEw3YWV6VHduMVFVQjBWdjRFTEptZGZXaEhqSTd3U21lelRmSFlqVEhWamJwOXctM0J4aEVUckNMTFRWUkMzWUgwb3lVUk5HZ0RWV2dyVEEzaXY5MjJGQ2twVG9pejZna3JyV2dPM0d1d1hzbGlfX3VESU9uUlloYnZ3ZHhkQm9XSFNKM2g?oc=5",
-    "why": "source too thin (10 words of text)"
-  },
-  {
-    "at": "2026-11-19T17:47:32+00:00",
-    "id": "x:2123463841212145779",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "The Lundquist Institute",
-    "title": "What happens when the immune system interferes with lung development?🫁\n\nNew research from The Lundquist Institute is helping uncover the answer.  \n\nIn a study r",
-    "url": "https://x.com/the_lundquist/status/2123463841212145779",
-    "why": "writer: Promotional teaser with one finding; no data, methods or detail for an article"
-  },
-  {
     "at": "2026-11-20T05:18:02+00:00",
     "id": "rss:102355a202e8a00c",
     "kind": "thin",
@@ -1010,5 +988,27 @@
     "title": "Less invasive surfactant administration (LISA) reduces the risk for mechanical ventilation and bronchopulmonary dysplasia. This review provides insight into the",
     "url": "https://x.com/ERSpublications/status/2128519822916890755",
     "why": "writer: Teaser post with one claim and a link; too thin for an article"
+  },
+  {
+    "at": "2026-12-03T20:10:47+00:00",
+    "id": "rss:47481a067020dd57",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "GenomeWeb",
+    "title": "Illumina’s TruSight Nabs FDA Approval as CDx for Eli Lilly’s Retevmo",
+    "url": "https://www.genomeweb.com/business-news/regulatory/fda/approval/gnw-illumina-expanded-fda-approval-cancer-assay-20261202/",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-03T20:11:10+00:00",
+    "id": "x:2128519735536955604",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "INSIDE LOOK 👀 Read more of the latest research from the upcoming issue (December 8): Original research shows that coexisting emphysema is important in IPF and n",
+    "url": "https://x.com/accpchest/status/2128519735536955604",
+    "why": "writer: Teaser post with one general finding; too thin for an article"
   }
 ]
