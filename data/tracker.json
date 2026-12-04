@@ -799,5 +799,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-04T09:31:21+00:00"
+  },
+  "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment": {
+    "kind": "policy",
+    "body": "",
+    "subject": "proposed PhilHealth lung cancer Z Benefit package",
+    "condition": "lung cancer",
+    "country": "Philippines",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-04",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-04T10:00:20+00:00"
   }
 }
