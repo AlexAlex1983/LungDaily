@@ -296,7 +296,8 @@
     "2026-12-04-insurance-coverage-edged-out-biomarkers-in-biologic-choice-at-asthma-a": "asthma/asthma-05.jpg",
     "2026-12-04-lung-on-a-chip-study-links-mechanical-stress-from-asthma-attacks-to-ai": "asthma/asthma-13.jpg",
     "2026-12-04-fda-grants-fast-track-designation-to-jnj-1900-for-locally-advanced-non": "pharma/pharma-10.jpg",
-    "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural": "pollution/pollution-08.jpg"
+    "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural": "pollution/pollution-08.jpg",
+    "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo": "ctscan/ctscan-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -377,7 +378,7 @@
     "city/city-03.jpg": 76,
     "asthma/asthma-03.jpg": 289,
     "globe/globe-04.jpg": 78,
-    "ctscan/ctscan-12.jpg": 212,
+    "ctscan/ctscan-12.jpg": 298,
     "ctscan/ctscan-09.jpg": 224,
     "airways/airways-20.jpg": 288,
     "research/research-03.jpg": 210,
@@ -499,5 +500,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 297
+  "counter": 298
 }
