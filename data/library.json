@@ -289,7 +289,8 @@
     "2026-12-03-opioid-and-nerve-pain-medicine-use-linked-to-higher-pneumonia-hospital": "airways/airways-15.jpg",
     "2026-12-04-prebronchodilator-simplified-spirometry-identifies-mild-copd-with-high": "airways/airways-20.jpg",
     "2026-12-04-feno-shows-limited-accuracy-as-a-stand-alone-test-for-asthma-in-school": "asthma/asthma-03.jpg",
-    "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur": "ctscan/ctscan-13.jpg"
+    "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur": "ctscan/ctscan-13.jpg",
+    "2026-12-04-belarus-to-offer-genetic-test-for-asthma-risk-in-young-children-from-1": "research/research-19.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -414,7 +415,7 @@
     "research/research-20.jpg": 267,
     "pollution/pollution-14.jpg": 285,
     "asthma/asthma-12.jpg": 122,
-    "research/research-19.jpg": 123,
+    "research/research-19.jpg": 291,
     "research/research-13.jpg": 124,
     "asthma/asthma-17.jpg": 125,
     "pharma/pharma-06.jpg": 250,
@@ -492,5 +493,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 290
+  "counter": 291
 }
