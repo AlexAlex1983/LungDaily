@@ -292,7 +292,8 @@
     "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur": "ctscan/ctscan-13.jpg",
     "2026-12-04-belarus-to-offer-genetic-test-for-asthma-risk-in-young-children-from-1": "research/research-19.jpg",
     "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment": "ctscan/ctscan-16.jpg",
-    "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s": "pharma/pharma-08.jpg"
+    "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s": "pharma/pharma-08.jpg",
+    "2026-12-04-insurance-coverage-edged-out-biomarkers-in-biologic-choice-at-asthma-a": "asthma/asthma-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -377,7 +378,7 @@
     "ctscan/ctscan-09.jpg": 224,
     "airways/airways-20.jpg": 288,
     "research/research-03.jpg": 210,
-    "asthma/asthma-05.jpg": 83,
+    "asthma/asthma-05.jpg": 294,
     "asthma/asthma-13.jpg": 84,
     "pharma/pharma-11.jpg": 247,
     "ctscan/ctscan-14.jpg": 225,
@@ -495,5 +496,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 293
+  "counter": 294
 }
