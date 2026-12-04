@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo",
+  "headline": "AI-read CT screening detects lung cancer in 1.9% of high-risk never-smokers in Hong Kong study",
+  "dek": "Baseline results from the LC-SHIELD study found lung cancer in 34 of 1,788 never-smokers with a family history, 31 of them at stage I.",
+  "body": "Low-dose CT scans read first by artificial intelligence (AI) detected lung cancer in about 1 in 50 people who had smoked fewer than 100 cigarettes in their lifetime and had a parent, sibling or child with lung cancer. The baseline findings from the LC-SHIELD study in Hong Kong were presented at the ESMO Asia Congress 2026.\n\nLC-SHIELD is a single-arm study that enrolled people aged 50 to 75 between July 2024 and October 2025. In total, 1,788 were eligible for analysis; 65% were women and the median age was 62. AI software designed to detect lung nodules (LungSIGHT) analysed each scan first. Scans with a nodule of 5 mm or more were classed as AI-positive and reported on by a radiologist. AI-negative scans were not routinely reviewed by a radiologist, and those participants are scheduled for a repeat scan after two years.\n\nAfter a median follow-up of 16 months, lung cancer had been detected in 34 people (1.9%). Of these, 31 (91%) had stage I disease and three (9%) had stage III disease. Of 54 tumour nodules identified, 24 (44%) were ground-glass nodules. AI flagged scans from 42% of participants for radiologist review, and 4.6% of those participants had been diagnosed with lung cancer by the data cutoff. Two further people among the 1,044 with AI-negative scans were also diagnosed, meaning the AI identified 34 of the 36 people diagnosed (94%).\n\nLead author Dr Molly Li, of the Department of Clinical Oncology at The Chinese University of Hong Kong, said the detection rate was higher than the roughly 1% seen among smokers eligible for screening. She said using AI as a first reader allows high-risk scans to be prioritised for radiologists, and that the results support feasibility and potential clinical utility but \"should be further studied\".",
+  "key_quote": "This further supports the role of lung cancer screening among Asian high-risk never-smokers and its potential to shift diagnosis to earlier stages.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "ai",
+    "diagnostics"
+  ],
+  "people": [
+    "Molly Li",
+    "Herdee Luna"
+  ],
+  "for_patients": "In a Hong Kong study of people who had never smoked but had a close relative with lung cancer, CT scans read first by AI found lung cancer in about 1 in 50, mostly at an early stage. The researchers say further study is needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-04T20:10:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:116eb4772051c63f",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+    "title": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T18:00:04+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
