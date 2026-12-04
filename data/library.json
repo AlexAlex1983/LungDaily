@@ -294,7 +294,8 @@
     "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment": "ctscan/ctscan-16.jpg",
     "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s": "pharma/pharma-08.jpg",
     "2026-12-04-insurance-coverage-edged-out-biomarkers-in-biologic-choice-at-asthma-a": "asthma/asthma-05.jpg",
-    "2026-12-04-lung-on-a-chip-study-links-mechanical-stress-from-asthma-attacks-to-ai": "asthma/asthma-13.jpg"
+    "2026-12-04-lung-on-a-chip-study-links-mechanical-stress-from-asthma-attacks-to-ai": "asthma/asthma-13.jpg",
+    "2026-12-04-fda-grants-fast-track-designation-to-jnj-1900-for-locally-advanced-non": "pharma/pharma-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -454,7 +455,7 @@
     "airways/airways-28.jpg": 156,
     "airways/airways-30.jpg": 157,
     "research/research-10.jpg": 158,
-    "pharma/pharma-10.jpg": 159,
+    "pharma/pharma-10.jpg": 296,
     "globe/globe-19.jpg": 160,
     "asthma/asthma-01.jpg": 161,
     "asthma/asthma-18.jpg": 162,
@@ -497,5 +498,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 295
+  "counter": 296
 }

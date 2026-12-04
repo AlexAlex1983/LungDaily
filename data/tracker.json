@@ -823,5 +823,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-04T10:30:28+00:00"
+  },
+  "2026-12-04-fda-grants-fast-track-designation-to-jnj-1900-for-locally-advanced-non": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "JNJ-1900",
+    "condition": "locally advanced non-small cell lung cancer",
+    "country": "",
+    "outcome": "priority review / designation",
+    "date": "2026-12-02",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-04T14:45:37+00:00"
   }
 }
