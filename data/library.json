@@ -288,7 +288,8 @@
     "2026-12-03-shortened-tb-regimens-linked-to-higher-relapse-risk-than-six-month-the": "pharma/pharma-17.jpg",
     "2026-12-03-opioid-and-nerve-pain-medicine-use-linked-to-higher-pneumonia-hospital": "airways/airways-15.jpg",
     "2026-12-04-prebronchodilator-simplified-spirometry-identifies-mild-copd-with-high": "airways/airways-20.jpg",
-    "2026-12-04-feno-shows-limited-accuracy-as-a-stand-alone-test-for-asthma-in-school": "asthma/asthma-03.jpg"
+    "2026-12-04-feno-shows-limited-accuracy-as-a-stand-alone-test-for-asthma-in-school": "asthma/asthma-03.jpg",
+    "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur": "ctscan/ctscan-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -357,7 +358,7 @@
     "airways/airways-15.jpg": 287,
     "tobacco/tobacco-13.jpg": 65,
     "tobacco/tobacco-16.jpg": 66,
-    "ctscan/ctscan-13.jpg": 198,
+    "ctscan/ctscan-13.jpg": 290,
     "tobacco/tobacco-10.jpg": 68,
     "globe/globe-16.jpg": 69,
     "events/events-03.jpg": 70,
@@ -491,5 +492,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 289
+  "counter": 290
 }
