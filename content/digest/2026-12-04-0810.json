@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Friday, 4 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA",
+      "url": "https://medicaldialogues.in/pulmonology/news/new-multidimensional-copd-criteria-may-identify-patients-at-increased-mortality-risk-jama-183948",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-02",
+      "topic": "copd",
+      "summary": "A Swedish population-based study of 29,281 participants found that a multidimensional COPD definition incorporating CT abnormalities identified patients missed by GOLD spirometric criteria. Symptomatic participants meeting only the new criteria had a 2.58-fold higher adjusted mortality risk, and nearly one-third of those identified were asymptomatic."
+    },
+    {
+      "title": "Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients",
+      "url": "https://medicalxpress.com/news/2026-12-strong-pain-meds-linked-higher.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-03",
+      "topic": "copd",
+      "summary": "A University of Leicester analysis found that recent opioid or neuropathic pain medication use in adults with COPD was associated with higher odds of respiratory infections and exacerbations. Adjusted odds of pneumonia hospitalisation were about 80% higher with opioids and 83% higher with neuropathic pain drugs; the observational data do not establish causation."
+    },
+    {
+      "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+      "url": "https://hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-03",
+      "topic": "asthma",
+      "summary": "Pulmonary clinicians discussed how biomarkers, dosing intervals, comorbidities and coverage shape biologic choice in asthma and COPD. In polling, insurance coverage edged out biomarkers as the leading driver of biologic selection in severe asthma."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using self-reported ZOE app data from 11,535 adults with asthma, younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted higher odds of respiratory symptoms. Predictive performance of these five primary-care variables was modest."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "A German Diabetes Center and IUF study in Diabetologia found long-term air pollution exposure associated with higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "Data Centers Are Fueling Air Pollution That Researchers Estimate Caused 650 Premature Deaths in 2023 Alone",
+      "url": "https://www.zmescience.com/ecology/data-center-air-pollution-deaths/",
+      "publisher": "ZME Science",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "Researchers at MIT, UC Irvine and Yale estimate that grid electricity powering US data centers in 2023 caused roughly 650 premature deaths, 513 from fine particles and 137 from ozone. Data centers accounted for 3.8% of modeled US electricity generation but 5.3% of premature deaths attributable to electricity-related air pollution."
+    },
+    {
+      "title": "Low-Dose CT Screening May Improve Outcomes in Small Cell Lung Cancer",
+      "url": "https://ascopost.com/articles/2026/12-december/low-dose-ct-screening-may-improve-outcomes-in-small-cell-lung-cancer/",
+      "publisher": "The ASCO Post",
+      "published_date": "2026-12-03",
+      "topic": "lung_cancer",
+      "summary": "In a retrospective JAMA Oncology cohort of Medicare beneficiaries diagnosed with small cell lung cancer from 2015 to 2021, lung cancer screening was associated with earlier-stage diagnosis and improved overall survival compared with no screening."
+    },
+    {
+      "title": "Experts seek wider access to advanced lung cancer treatment in PH",
+      "url": "https://manilatimes.net/2026/12/03/news/%20/experts-seek-wider-access-to-advanced-lung-cancer-treatment-in-ph/2482934",
+      "publisher": "The Manila Times",
+      "published_date": "2026-12-03",
+      "topic": "lung_cancer",
+      "summary": "A Philippines Lung Cancer Care Continuum Policy Forum called for a national lung cancer screening programme, routine biomarker testing and wider access to advanced treatment. The Philippines records about 23,700 new lung cancer cases and nearly 21,000 deaths a year."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-04-insurance-coverage-edged-out-biomarkers-in-biologic-choice-at-asthma-a",
+  "headline": "Insurance coverage edged out biomarkers in biologic choice at asthma and COPD clinical forum",
+  "dek": "Clinicians at a virtual forum moderated by Igor Barjaktarevic said coverage, biomarkers and comorbidities shape biologic selection in asthma and COPD, HCPLive reported.",
+  "body": "Insurance coverage edged out biomarkers as the leading driver of biologic choice in polling at a virtual clinical forum on asthma and COPD, according to HCPLive. Clinical phenotype and comorbidities followed. The forum was held in November 2026 and moderated by Igor Barjaktarevic, MD, PhD, medical director of the COPD program at UCLA Health.\n\nParticipants were pulmonologists, nurse practitioners and physician assistants from practices in California, New York and Oregon. HCPLive noted that severe asthma clinicians can now choose among 7 biologics, and that COPD gained its first biologic options in 2024 and 2025, including dupilumab and mepolizumab for eosinophilic COPD.\n\nParticipants said they check a complete blood count with differential and IgE at the first visit. Several said primary care referrals often arrive without biomarkers. Multiple oral corticosteroid bursts and worsening exacerbation patterns were the most common triggers for reviewing steroid exposure. One participant said electronic health record dispense histories and pharmacy-linked records help identify courses prescribed outside the health system.\n\nOne participant described a biomarker-led approach: tezepelumab when biomarkers are low, omalizumab for isolated IgE elevation, an anti-IL-5 agent for eosinophilia, and dupilumab when IgE, eosinophils and fractional exhaled nitric oxide are all elevated. Several described dupilumab as a go-to agent, while others reported joint pain, conjunctivitis and patient questions about cutaneous T-cell lymphoma. One participant reported favourable early responses to depemokimab in fewer than 10 patients.\n\nIn COPD, participants said a type 2 signal lowers their threshold for triple therapy and a biologic. They described exacerbation and corticosteroid reductions with dupilumab and mepolizumab as more modest than in asthma.",
+  "key_quote": "How clinicians weigh biomarkers, dosing intervals, comorbidities, and coverage often determines which of these agents a patient receives.",
+  "tags": [
+    "asthma",
+    "copd",
+    "therapeutics",
+    "primary-care"
+  ],
+  "people": [
+    "Igor Barjaktarevic"
+  ],
+  "for_patients": "Clinicians at a forum said insurance coverage, blood test results and other health conditions all influence which biologic medicine people with severe asthma or COPD are given. COPD gained its first biologic options in 2024 and 2025.",
+  "category": "research",
+  "score": 5.0,
+  "created_at": "2026-12-04T08:09:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d28d9fb34b9d3659",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+    "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "Pulmonary clinicians discussed how biomarkers, dosing intervals, comorbidities and coverage shape biologic choice in asthma and COPD. In polling, insurance coverage edged out biomarkers as the leading driver of biologic selection in severe asthma.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

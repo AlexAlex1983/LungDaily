@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur",
+  "headline": "Lung cancer screening linked to earlier-stage diagnosis and better survival in small cell lung cancer",
+  "dek": "A retrospective study of 17,099 Medicare beneficiaries found screened patients with small cell lung cancer were less likely to have distant disease and had higher 3-year survival.",
+  "body": "Lung cancer screening was associated with earlier-stage diagnosis and improved overall survival in people with small cell lung cancer (SCLC), according to a retrospective cohort study published by Potter et al in JAMA Oncology.\n\nThe investigators noted that earlier randomised trials had shown low-dose CT screening enables earlier lung cancer detection and reduces mortality, but its effect on SCLC had remained unclear. They wrote that growing adoption of screening in the United States offered a chance to reassess its benefits for this aggressive subtype in a larger, more contemporary population.\n\nUsing Medicare data linked to the Surveillance, Epidemiology, and End Results Program cancer registry, the team identified 17,099 patients aged 65 to 78 years who were diagnosed with SCLC between 2015 and 2021, with follow-up through 2022. Median age was 72.0 years and 52.6% were female. Patients who had at least one low-dose CT screening examination within 12 months before diagnosis formed the screened group (n = 949; 5.5%). All others were classed as unscreened (n = 16,150; 94.5%).\n\nScreened patients were significantly less likely to be diagnosed with distant disease than unscreened patients (44.2% vs 70.4%; P < .001). The 3-year overall survival rate was also significantly higher in the screened group (28.0% vs 10.8%; P < .001). Both findings remained consistent in a propensity score–matched analysis, the investigators said.\n\nChi-Fu Jeffrey Yang, MD, of Mass General Brigham, Boston, is the corresponding author. The study was supported by the National Institutes of Health and others.",
+  "key_quote": "lung cancer screening was associated with diagnosis of SCLC at an earlier stage and improved survival when compared with patients who did not undergo lung cancer screening",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Chi-Fu Jeffrey Yang",
+    "Potter"
+  ],
+  "for_patients": "A large US study of older adults with small cell lung cancer found that those who had had a low-dose CT screening scan before diagnosis were more often diagnosed earlier and were more likely to be alive after three years. The study shows an association, not proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-04T08:08:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://ascopost.com/articles/2026/12-december/low-dose-ct-screening-may-improve-outcomes-in-small-cell-lung-cancer/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:65daef3f0a7af76c",
+    "source": "rss",
+    "url": "https://ascopost.com/articles/2026/12-december/low-dose-ct-screening-may-improve-outcomes-in-small-cell-lung-cancer/",
+    "title": "Low-Dose CT Screening May Improve Outcomes in Small Cell Lung Cancer",
+    "author_name": "The ASCO Post",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "In a retrospective JAMA Oncology cohort of Medicare beneficiaries diagnosed with small cell lung cancer from 2015 to 2021, lung cancer screening was associated with earlier-stage diagnosis and improved overall survival compared with no screening.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

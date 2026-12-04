@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s",
+  "headline": "Benmelstobart-anlotinib regimen extends progression-free survival in squamous NSCLC in phase 3 trial",
+  "dek": "Sino Biopharmaceutical said phase 3 data showed median progression-free survival of 11.20 months with benmelstobart, anlotinib and chemotherapy, against 8.28 months for tislelizumab plus chemotherapy.",
+  "body": "Sino Biopharmaceutical (01177.HK) announced positive phase 3 results for a first-line combination developed by its subsidiary Chia Tai Tianqing. The regimen combines benmelstobart (Andewei) and anlotinib (Focus V) with chemotherapy for squamous non-small cell lung cancer. The data were presented at the 2026 ESMO Asia Congress as a Proffered Paper.\n\nThe multicentre, randomised, double-blind trial enrolled patients with advanced squamous NSCLC who had not previously received systemic treatment. As of 2 February 2026, 570 patients had been randomised 1:1: 283 to the trial group and 287 to the control group. The trial group received four cycles of benmelstobart plus paclitaxel and carboplatin, followed by benmelstobart and anlotinib. The control group received four cycles of tislelizumab plus paclitaxel and carboplatin, followed by tislelizumab maintenance. The primary endpoint was progression-free survival (PFS) assessed by an independent review committee.\n\nMedian PFS was 11.20 months in the trial group versus 8.28 months in the control group (hazard ratio 0.68, 95% CI 0.53–0.88, P=0.0026). According to the report, the PFS benefit was consistent across subgroups, including PD-L1 expression, ECOG score, smoking status and clinical stage. For overall survival, a key secondary endpoint, the median had not been reached in the trial group versus 26.45 months in the control group (HR 0.75, P=0.0199).\n\nThe objective response rate was 76.33% versus 71.78%, and median duration of response was 13.14 months versus 11.07 months. The most common grade 3 or higher treatment-related adverse events were decreased neutrophil count (75.27% vs 72.82%) and decreased white blood cell count (31.80% vs 31.71%). Permanent discontinuation due to adverse events occurred in 5.65% and 3.83% of patients, respectively, and treatment-related deaths in 1.41% and 1.39%.",
+  "key_quote": "no new safety signals identified",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "In a trial of people with advanced squamous non-small cell lung cancer who had not yet been treated, a three-part combination delayed disease progression for longer than a comparison immunotherapy-plus-chemotherapy regimen. The results were reported by the company.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-04T08:08:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.biggo.com/news/9a7535f1-4578-4ae1-988d-6189554afd88"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1ca5c7bfc4647ae5",
+    "source": "rss",
+    "url": "https://finance.biggo.com/news/9a7535f1-4578-4ae1-988d-6189554afd88",
+    "title": "Sino Biopharmaceutical's First-Line Lung Cancer Therapy Posts Strong Phase 3 Results: 11.2-Month Progression-Free Survival, 32% Risk Reduction",
+    "author_name": "BigGo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T05:05:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment",
+  "headline": "Philippine experts urge wider access to advanced lung cancer treatment at policy forum",
+  "dek": "The Philippines Lung Cancer Care Continuum Policy Forum called for earlier diagnosis, funded biomarker testing and a national screening programme, citing late diagnosis and financial barriers.",
+  "body": "Health experts and patient advocates in the Philippines are calling for wider access to advanced lung cancer treatments, citing late diagnosis, limited healthcare infrastructure and financial barriers, according to The Manila Times. The call was made at the Philippines Lung Cancer Care Continuum Policy Forum, co-hosted by the Asia Pacific Policy Review and Engagement (ASPIRE) for Lung Cancer and the Philippine Cancer Society (PCS).\n\nFigures cited in the forum materials showed that the country records approximately 23,700 new lung cancer cases and nearly 21,000 deaths annually. Dr Corazon A. Ngelangel, PCS president, said about 60 per cent of patients are diagnosed at advanced stages, limiting treatment options and chances of survival. \"Our challenge is to ensure that these innovations are not limited to patients who can afford them,\" she said.\n\nProposed measures included advancing the proposed PhilHealth lung cancer Z Benefit package, funding routine biomarker testing, expanding regional healthcare capacity and improving access to clinical trials. The forum also discussed reviewing screening eligibility, strengthening diagnostic capacity and using tuberculosis screening infrastructure through AI-assisted chest X-rays. Dr Catherine Teh, chair of the Philippine College of Surgeons Cancer Commission, called for regular multidisciplinary team meetings in hospitals.\n\nOn tobacco control, figures presented showed that taxation reforms contributed to a 34 per cent reduction in adult smoking and a nearly sixfold increase in tax revenues over about a decade. Atty. Fina Ong of Health Justice Philippines called for continued tax increases, stronger youth protection, higher taxes on vaping and heated tobacco products, and funding for smoking cessation. Participants also raised concerns about vaping's popularity among young Filipinos.\n\nBuilding on the National Integrated Cancer Control Act, participants identified priorities for the next 12 to 24 months: a national lung cancer screening programme, timelines for diagnosis and treatment, standardised multidisciplinary team implementation and institutionalised patient navigation. Ngelangel also proposed a national lung cancer dataset and an annual public performance scorecard. ASPIRE and PCS said they would engage the Department of Health, the National Integrated Cancer Control Council, PhilHealth and other institutions.",
+  "key_quote": "Our challenge is to ensure that these innovations are not limited to patients who can afford them, but are made accessible through sustainable healthcare financing and supportive public policies",
+  "tags": [
+    "lung-cancer",
+    "policy",
+    "screening",
+    "tobacco",
+    "equity"
+  ],
+  "people": [
+    "Corazon A. Ngelangel",
+    "Catherine Teh",
+    "Fina Ong"
+  ],
+  "for_patients": "At a policy forum in the Philippines, experts called for easier access to newer lung cancer treatments, earlier diagnosis and more financial support for patients. These are proposals, and the organisers said they would take them to government bodies.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-04T08:08:42+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.manilatimes.net/2026/12/03/news/%20/experts-seek-wider-access-to-advanced-lung-cancer-treatment-in-ph/2482934"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:abb638212bf260c2",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/03/news/%20/experts-seek-wider-access-to-advanced-lung-cancer-treatment-in-ph/2482934",
+    "title": "Experts seek wider access to advanced lung cancer treatment in PH",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A Philippines Lung Cancer Care Continuum Policy Forum called for a national lung cancer screening programme, routine biomarker testing and wider access to advanced treatment. The Philippines records about 23,700 new lung cancer cases and nearly 21,000 deaths a year.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
