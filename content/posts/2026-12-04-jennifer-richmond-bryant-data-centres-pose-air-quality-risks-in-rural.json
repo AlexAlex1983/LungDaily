@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural",
+  "headline": "Jennifer Richmond-Bryant: data centres pose air quality risks in rural areas without monitors",
+  "dek": "An NC State associate professor says data centre power demand and backup generators may raise air pollution, and that rural sites often lack monitoring to check compliance.",
+  "body": "Jennifer Richmond-Bryant, an associate professor in the Department of Forestry and Environmental Resources at North Carolina State University, has raised concerns about the effects of the US data centre building boom on air quality and public health. She studies human exposure to air pollution.\n\nAccording to the university, the US has more than 3,000 operational data centres and at least 1,500 more in development. They draw electricity from regional grids, which requires power plants to ramp up output. Natural gas supplies more than 40% of their electricity demand. Gas-fired plants emit nitrogen oxides, fine particulate matter, carbon monoxide, carbon dioxide and volatile organic compounds, while coal-fired plants emit those pollutants plus sulphur dioxide and hazardous air pollutants such as mercury. Richmond-Bryant said research shows these pollutants may raise the risk of premature death, cardiovascular disease and respiratory conditions such as asthma.\n\nBackup diesel generators, used during outages, emit many of the same pollutants. \"Depending on the scale of the facility, those emissions can lead to increased concentrations in the direct vicinity of the data center,\" she said.\n\nRichmond-Bryant noted that state agencies, which monitor air pollution under the Clean Air Act, often focus limited resources on densely populated areas. Developers plan more than 60% of new US data centres in sparsely populated rural areas, she said, where there are likely no monitors and agencies may assume compliance without evidence.\n\nShe pointed to Amazon Web Services' Energy Way Tech Campus in Richmond County, North Carolina, a 21-building site under construction. She found that its air quality permits underestimated the generators' total potential pollution. The North Carolina Department of Environmental Quality approved the permits while acknowledging it lacks resources to install local monitors. Richmond-Bryant, who formerly worked for the US Environmental Protection Agency, said agencies should strive to monitor air quality in affected communities despite resource constraints.",
+  "key_quote": "If these areas get data centers, there are likely no monitors to test for compliance with the standards",
+  "tags": [
+    "air-pollution",
+    "asthma",
+    "policy"
+  ],
+  "people": [
+    "Jennifer Richmond-Bryant"
+  ],
+  "for_patients": "An air pollution researcher says emissions linked to data centres may raise the risk of respiratory conditions such as asthma. She says rural areas where many are planned often have no air monitors.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-04T14:29:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://cnr.ncsu.edu/news/2026/12/data-centers-impact-air-quality-public-health/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:77e28cf0d3670187",
+    "source": "rss",
+    "url": "https://cnr.ncsu.edu/news/2026/12/data-centers-impact-air-quality-public-health/",
+    "title": "Data Centers Are Hurting Air Quality and Putting Public Health at Risk",
+    "author_name": "NC State University College of Natural Resources",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "An NC State professor warns that emissions from data-centre electricity demand and backup diesel generators can contribute to respiratory and cardiovascular disease. Rural communities near data centres may be exposed with limited air-quality monitoring, and one project's permits underestimated generator pollution.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

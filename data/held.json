@@ -3947,5 +3947,60 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-04-divarasib-improves-progression-free-survival-over-sotorasib-or-adagras",
+    "headline": "Divarasib improves progression-free survival over sotorasib or adagrasib in phase III Krascendo 1 trial",
+    "dek": "Results presented at ESMO 2026 show divarasib met its primary endpoint in previously treated KRAS G12C-mutant advanced or metastatic NSCLC, according to IASLC's ILCN.",
+    "body": "Divarasib met the primary endpoint of the phase III Krascendo 1 trial, according to an International Lung Cancer News (ILCN) report shared by IASLC on X. Ferdinandos Skoulidis, MD, PhD, MRCP, presented the primary results at the 2026 European Society for Medical Oncology Congress in Madrid.\n\nThe global, open-label, randomised trial compared divarasib, a next-generation oral inactive-state KRAS G12C inhibitor, head-to-head with either sotorasib or adagrasib. Participants had previously treated advanced or metastatic KRAS G12C-mutant non-small cell lung cancer (NSCLC) and had received one to three prior lines of systemic therapy, including platinum-based chemotherapy and a PD-(L)1 inhibitor. They had to be KRAS G12C inhibitor-naïve and have no active or untreated brain metastases.\n\nAt the data cut-off on 19 May 2026, 338 patients had been randomly assigned 1:1 to divarasib 400 mg once daily (n = 167) or to the control group (n = 171). Controls received sotorasib 960 mg once daily (n = 156) or adagrasib 600 mg twice daily (n = 15). Crossover was not permitted.\n\nThe primary endpoint was progression-free survival (PFS) assessed by blinded independent central review. \"Median progression-free survival with divarasib was 9.8 months, compared with 5.7 months with sotorasib or adagrasib,\" Skoulidis said. He reported 12-month PFS rates of 43.9% with divarasib and 24% with the control drugs. Investigator-assessed PFS was consistent, at 11.1 months versus 5.6 months.\n\nILCN reported statistically significant and clinically meaningful improvements with divarasib in overall survival and objective response rate as well. The median patient age was 66 years, around 30% had a history of brain metastases and about 20% had a detected KEAP1 mutation.",
+    "key_quote": "Median progression-free survival with divarasib was 9.8 months, compared with 5.7 months with sotorasib or adagrasib",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Ferdinandos Skoulidis"
+    ],
+    "for_patients": "In a trial of people with previously treated advanced KRAS G12C-mutant lung cancer, the newer drug divarasib kept cancer from progressing for longer than sotorasib or adagrasib, the two drugs already in use.",
+    "category": "approvals",
+    "score": 8.0,
+    "created_at": "2026-12-04T14:28:52+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article expands ILCN as \"International Lung Cancer News\". The source only gives the abbreviation \"ILCN\" and never says what it stands for, so the name is unsupported. ILCN is IASLC's own news outlet, so the expansion is probably wrong."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2128809083599765976",
+      "url": "https://x.com/IASLC/status/2128809083599765976"
+    },
+    "mentions": [
+      "FSkoulidis"
+    ],
+    "source": {
+      "id": "x:2128809083599765976",
+      "source": "x",
+      "url": "https://x.com/IASLC/status/2128809083599765976",
+      "title": "",
+      "author_name": "IASLC",
+      "author_handle": "IASLC",
+      "author_url": "https://x.com/IASLC",
+      "published_at": "2026-12-04T11:10:11+00:00",
+      "extra": {
+        "tweet_id": "2128809083599765976",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/4iZEQRt"
+        ],
+        "author_followers": 21338,
+        "author_id": "61241883",
+        "page_fetched": true,
+        "linked_url": "https://www.ilcn.org/divarasib-hits-key-high-notes-in-phase-iii-krascendo-1-trial/?utm_source=twitter&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-twitter-share&utm_content=link-share"
+      }
+    },
+    "status": "held"
   }
 ]

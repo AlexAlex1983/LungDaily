@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-04-lung-on-a-chip-study-links-mechanical-stress-from-asthma-attacks-to-ai",
+  "headline": "Lung-on-a-chip study links mechanical stress from asthma attacks to airway tissue remodelling",
+  "dek": "Binghamton University-led researchers report that repeated mechanical forces from asthma attacks drive extracellular matrix overproduction and blood vessel overgrowth, independently of inflammation alone.",
+  "body": "Researchers led by Binghamton University have used lung-on-a-chip technology to show how the mechanical forces of asthma attacks permanently alter airway tissue, according to a university news item. The work was published in Nature Biomedical Engineering.\n\nThe team reported that repeated mechanical stress from asthma attacks causes overproduction of extracellular matrix proteins, which join cells together, and overgrowth of blood vessels, known as angiogenesis. Over time, both factors thicken airway tissue and constrict breathing. The university describes this damage as occurring independently of inflammation alone.\n\nThe researchers built a microfluidic device in which tissue could be structurally deformed by pressurising or evacuating a connecting chamber. Organ-on-a-chip systems use microfabrication techniques borrowed from the semiconductor industry to reproduce conditions in the human body with a small culture of cells. As part of their observations, the team tested the potential for medication delivery to modulate the cells' activity, which the university says lays the foundation for possible future asthma treatments.\n\nAssistant Professor Jungwook \"Jay\" Paek of Binghamton's Department of Electrical and Computer Engineering collaborated with colleagues at Binghamton, the University of Pennsylvania, the University of Toledo and the Pacific Northwest National Laboratory. The paper continues postdoctoral research he carried out at Penn with Professor Dan Huh before joining Binghamton in 2023.\n\nPaek said it was the first time anyone had demonstrated the effect of a mechanical process on tissue remodelling, including both fibrosis and angiogenesis, in asthma patients. Doctoral student Anika Alim, who contributed to the project, said the technology allows researchers to see how the human body functions when asthma attacks happen.",
+  "key_quote": "This is the first time that anyone has demonstrated the effect of a mechanical process on tissue remodeling — including both fibrosis and angiogenesis — in asthma patients,",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Jungwook Paek",
+    "Dan Huh",
+    "Anika Alim"
+  ],
+  "for_patients": "Researchers using a lung-on-a-chip model report that the physical forces of asthma attacks may permanently thicken airway tissue, separately from inflammation. The study was laboratory-based, and the team says it lays groundwork for possible future treatments.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-04T14:29:02+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.binghamton.edu/news/story/6320/new-research-looks-at-how-asthma-attacks-permanently-alter-airway-tissues"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:14bf1df25b2eb224",
+    "source": "rss",
+    "url": "https://www.binghamton.edu/news/story/6320/new-research-looks-at-how-asthma-attacks-permanently-alter-airway-tissues",
+    "title": "New research looks at how asthma attacks permanently alter airway tissues",
+    "author_name": "Binghamton University",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "Using lung-on-a-chip technology, Binghamton researchers showed that repeated mechanical stress from asthma attacks drives overproduction of extracellular matrix proteins and blood-vessel overgrowth, independently of inflammation. The work points to possible future treatments targeting this remodelling.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

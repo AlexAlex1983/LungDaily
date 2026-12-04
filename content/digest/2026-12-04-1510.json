@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Friday, 4 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients",
+      "url": "https://medicalxpress.com/news/2026-12-strong-pain-meds-linked-higher.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-03",
+      "topic": "copd",
+      "summary": "A University of Leicester analysis found that adults with COPD recently using opioids or neuropathic pain medications had higher odds of respiratory infections and exacerbations. Adjusted odds of pneumonia hospitalisation were about 80% higher with opioids and 83% higher with neuropathic pain drugs. The data are observational and do not prove causation."
+    },
+    {
+      "title": "New research looks at how asthma attacks permanently alter airway tissues",
+      "url": "https://www.binghamton.edu/news/story/6320/new-research-looks-at-how-asthma-attacks-permanently-alter-airway-tissues",
+      "publisher": "Binghamton University",
+      "published_date": "2026-12-03",
+      "topic": "asthma",
+      "summary": "Using lung-on-a-chip technology, Binghamton researchers showed that repeated mechanical stress from asthma attacks drives overproduction of extracellular matrix proteins and blood-vessel overgrowth, independently of inflammation. The work points to possible future treatments targeting this remodelling."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using self-reported ZOE app data from 11,535 adults with asthma, five variables common in primary care (younger age, female sex, higher BMI, allergic rhinitis, former smoking) predicted higher odds of respiratory symptoms. Predictive performance was modest, limiting use for prioritising patient review."
+    },
+    {
+      "title": "Data Centers Are Hurting Air Quality and Putting Public Health at Risk",
+      "url": "https://cnr.ncsu.edu/news/2026/12/data-centers-impact-air-quality-public-health/",
+      "publisher": "NC State University College of Natural Resources",
+      "published_date": "2026-12-04",
+      "topic": "air_pollution",
+      "summary": "An NC State professor warns that emissions from data-centre electricity demand and backup diesel generators can contribute to respiratory and cardiovascular disease. Rural communities near data centres may be exposed with limited air-quality monitoring, and one project's permits underestimated generator pollution."
+    },
+    {
+      "title": "Summit Therapeutics says its lung cancer drug delays progression longer than Keytruda",
+      "url": "https://www.washingtontimes.com/news/2026/dec/1/summit-therapeutics-says-lung-cancer-drug-delays-progression-longer/",
+      "publisher": "The Washington Times",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "In the squamous cohort of the phase 3 HARMONi-3 trial, ivonescimab plus chemotherapy cut the risk of progression or death by 30% versus pembrolizumab plus chemotherapy in first-line metastatic squamous NSCLC, extending median PFS by four months. Overall survival showed only a favourable trend at interim analysis, and the drug is not approved in the US or Europe."
+    }
+  ]
+}
