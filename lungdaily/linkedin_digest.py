@@ -160,6 +160,17 @@ def review_notes(recs: list[dict], base: str) -> list[str]:
     return out
 
 
+def due_day(today: dt.date, days: list[str], last_date: str | None) -> str | None:
+    """The round-up day to make now: today if it is a round-up day, or yesterday's if GitHub started
+    the scheduled run late (after midnight) and yesterday's round-up wasn't made yet."""
+    if WEEKDAYS[today.weekday()] in days:
+        return WEEKDAYS[today.weekday()]
+    yday = today - dt.timedelta(days=1)
+    if WEEKDAYS[yday.weekday()] in days and (last_date or "") < yday.isoformat():
+        return WEEKDAYS[yday.weekday()]
+    return None
+
+
 def run(force: bool = False) -> bool:
     cfg_all = settings()
     cfg = cfg_all.get("linkedin_digest") or {}
@@ -171,11 +182,13 @@ def run(force: bool = False) -> bool:
         today = now().astimezone(ZoneInfo("Europe/Berlin")).date()
     except Exception:
         today = now().astimezone(dt.timezone(dt.timedelta(hours=1))).date()
-    day = WEEKDAYS[today.weekday()]
-    if day not in [d.lower()[:3] for d in cfg.get("days") or ["tue", "fri"]] and not force:
-        log.info("LinkedIn digest: not a round-up day (%s)", day)
-        return False
+    days = [d.lower()[:3] for d in cfg.get("days") or ["tue", "fri"]]
     state = read_json(STATE, {})
+    day = due_day(today, days, state.get("last_date"))
+    if not day and not force:
+        log.info("LinkedIn digest: not a round-up day (%s)", WEEKDAYS[today.weekday()])
+        return False
+    day = day or WEEKDAYS[today.weekday()]
     if state.get("last_date") == today.isoformat() and not force:
         log.info("LinkedIn digest: already made today")
         return False

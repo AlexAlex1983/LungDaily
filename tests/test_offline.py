@@ -416,6 +416,13 @@ _f = _nl._filters([("not_contains", "lang-es"), ("not_contains", "patients")], {
 assert _f["filters"] == [{"operator": "not_contains", "field": "subscriber.tags", "value": "tag_123"}], _f
 assert _nl._filters([("not_contains", "patients")], {}) is None
 assert _nl._filters([("contains", "lang-fr")], {"lang-fr": "tag_9"})["filters"][0]["value"] == "tag_9"
+# LinkedIn round-up: a scheduled run GitHub starts after midnight still makes yesterday's round-up
+import datetime as _dt
+from lungdaily import linkedin_digest as _ld
+assert _ld.due_day(_dt.date(2026, 12, 2), ["tue", "fri"], "2026-11-27") == "tue"
+assert _ld.due_day(_dt.date(2026, 12, 2), ["tue", "fri"], "2026-12-01") is None
+assert _ld.due_day(_dt.date(2026, 12, 4), ["tue", "fri"], "2026-12-01") == "fri"
+assert _ld.due_day(_dt.date(2026, 12, 3), ["tue", "fri"], "2026-11-27") is None
 # LinkedIn round-up draft: pick, bullets checked against the story, compose (no SMTP -> composed only)
 from lungdaily import linkedin_digest as _ld
 _lr = _ld.pick(_now() - _dt.timedelta(days=30), set())
