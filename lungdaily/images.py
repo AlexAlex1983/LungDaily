@@ -428,3 +428,126 @@ def render_day(day: dict, out: Path) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, "PNG", optimize=True)
     return out
+
+
+# ---------------------------------------------------------------- LinkedIn round-up cards (square)
+ROUNDUP_BG = (11, 74, 80)
+ROUNDUP_LIGHT = (150, 214, 216)
+
+
+def _roundup_frame(tag: str, size: int = 1200):
+    img = Image.new("RGB", (size, size), ROUNDUP_BG)
+    d = ImageDraw.Draw(img)
+    pad = 80
+    kf = font("SemiBold", 26)
+    d.rounded_rectangle([pad, 70, pad + kf.getlength(tag.upper()) + 44, 120], radius=25, fill=CORAL)
+    d.text((pad + 22, 95), tag.upper(), font=kf, fill=WHITE, anchor="lm")
+    return img, d, pad
+
+
+def _roundup_footer(d, size: int, pad: int, right: str) -> None:
+    fy = size - 60
+    d.line([pad, fy - 38, size - pad, fy - 38], fill=WHITE, width=1)
+    draw_mark(d, pad + 20, fy, 20, fill=WHITE, bg=ROUNDUP_BG)
+    nf = font("SemiBold", 30)
+    d.text((pad + 54, fy), "Lung", font=nf, fill=WHITE, anchor="lm")
+    d.text((pad + 54 + nf.getlength("Lung"), fy), "Daily", font=font("Regular", 30), fill=SOFT, anchor="lm")
+    if right:
+        rf = font("Medium", 22)
+        while rf.getlength(right) > size - 2 * pad - 260 and len(right) > 10:
+            right = right.rstrip("… ")[:-1].rstrip() + "…"
+        d.text((size - pad, fy), right, font=rf, fill=SOFT, anchor="rm")
+
+
+def _fmt(v: float, unit: str) -> str:
+    s = f"{v:g}" if abs(v) < 1e6 else f"{v:,.0f}"
+    return f"{s}{unit}"
+
+
+def render_roundup_chart(spec: dict, tag: str, out: Path) -> Path:
+    """Square chart card for the round-up: one study, grouped bars (1-2 series, 2-4 groups) and an
+    optional row of up to 3 headline figures. All numbers come from the spec, which the caller has
+    checked against the published article."""
+    S = 1200
+    img, d, pad = _roundup_frame(tag, S)
+    y = 150
+    tf = font("Bold", 56)
+    for i, line in enumerate(wrap(spec["title"], tf, S - 2 * pad)[:2]):
+        d.text((pad, y), line, font=tf, fill=WHITE if i == 0 else SOFT)
+        y += 70
+    if spec.get("subtitle"):
+        sf = font("Medium", 24)
+        for line in wrap(spec["subtitle"], sf, S - 2 * pad)[:2]:
+            d.text((pad, y + 8), line, font=sf, fill=SOFT)
+            y += 32
+    stats = spec.get("stats") or []
+    y += 40
+    series, groups, unit = spec["series"], spec["groups"], spec.get("unit") or ""
+    colors = [CORAL, ROUNDUP_LIGHT]
+    hf = font("SemiBold", 30)
+    d.text((pad, y), spec.get("bars_title") or "", font=hf, fill=WHITE)
+    lx = pad + hf.getlength(spec.get("bars_title") or "") + 50
+    lf = font("Medium", 24)
+    if len(series) > 1:
+        for name, c in zip(series, colors):
+            if lx + 40 + lf.getlength(name) > S - pad:
+                break
+            d.rectangle([lx, y + 10, lx + 22, y + 32], fill=c)
+            d.text((lx + 32, y + 21), name, font=lf, fill=WHITE, anchor="lm")
+            lx += 32 + lf.getlength(name) + 40
+    base = 760 if stats else 960
+    top = y + 110
+    vmax = max(v for g in groups for v in g["values"]) or 1
+    gw = (S - 2 * pad) / len(groups)
+    bw = min(96, (gw - 60) / len(series))
+    vf, pf = font("Bold", 30), font("Medium", 24)
+    for i, g in enumerate(groups):
+        cx = pad + gw * i + gw / 2
+        x0 = cx - (bw * len(series) + 12 * (len(series) - 1)) / 2
+        for j, v in enumerate(g["values"]):
+            bx = x0 + j * (bw + 12)
+            by = base - (base - top) * (v / vmax)
+            d.rounded_rectangle([bx, min(by, base - 4), bx + bw, base], radius=8, fill=colors[j])
+            d.text((bx + bw / 2, by - 10), _fmt(v, unit), font=vf, fill=WHITE, anchor="mb")
+        d.text((cx, base + 16), g["label"], font=pf, fill=SOFT, anchor="mt")
+    d.line([pad, base, S - pad, base], fill=WHITE, width=2)
+    if stats:
+        y0 = 840
+        d.text((pad, y0), spec.get("stats_title") or "", font=hf, fill=WHITE)
+        sw = (S - 2 * pad) / len(stats)
+        bf = font("Bold", 64)
+        for i, s in enumerate(stats):
+            cx = pad + sw * i + sw / 2
+            d.text((cx, y0 + 60), s["value"], font=bf, fill=CORAL if i == len(stats) - 1 else WHITE, anchor="mt")
+            d.text((cx, y0 + 136), s.get("label") or "", font=pf, fill=SOFT, anchor="mt")
+            if spec.get("stats_arrows") and i < len(stats) - 1:
+                d.text((pad + sw * (i + 1), y0 + 92), "→", font=font("Medium", 40), fill=SOFT, anchor="mm")
+    _roundup_footer(d, S, pad, f"Source: {spec['source_label']}" if spec.get("source_label") else "lungdaily.org")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out, "PNG", optimize=True)
+    return out
+
+
+def render_roundup_list(title: str, tag: str, labels: list[str], out: Path) -> Path:
+    """Fallback square card for the round-up when no study has chartable figures: the story labels."""
+    S = 1200
+    img, d, pad = _roundup_frame(tag, S)
+    layer = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    draw_mark(ImageDraw.Draw(layer), 1040, 1010, 420, fill=(255, 255, 255, 18), bg=(0, 0, 0, 0), accent=(255, 255, 255, 0))
+    img.paste(layer, (0, 0), layer)
+    d = ImageDraw.Draw(img)
+    tf = font("Bold", 76)
+    head, _, rest = title.partition(":")
+    d.text((pad, 170), head + (":" if rest else ""), font=tf, fill=WHITE)
+    if rest:
+        d.text((pad, 260), rest.strip(), font=tf, fill=SOFT)
+    y, bf = 420, font("Medium", 38)
+    for lab in labels[:8]:
+        line = wrap(lab, bf, S - 2 * pad - 40)[0]
+        d.ellipse([pad + 2, y + 16, pad + 14, y + 28], fill=WHITE)
+        d.text((pad + 34, y), line, font=bf, fill=WHITE)
+        y += 64
+    _roundup_footer(d, S, pad, "lungdaily.org")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out, "PNG", optimize=True)
+    return out

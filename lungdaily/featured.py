@@ -143,7 +143,7 @@ def smtp_ready(cfg: dict | None = None) -> bool:
                 and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD"))
 
 
-def send(to: str, subject: str, text: str, html: str, cfg: dict) -> bool:
+def send(to: str, subject: str, text: str, html: str, cfg: dict, attachments=None) -> bool:
     msg = EmailMessage()
     msg["From"] = formataddr((cfg.get("from_name", "LungDaily"), cfg.get("from_address", "editor@lungdaily.org")))
     msg["To"] = to
@@ -154,6 +154,8 @@ def send(to: str, subject: str, text: str, html: str, cfg: dict) -> bool:
         msg["Bcc"] = cfg["bcc"]
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
+    for a in attachments or []:   # PNG cards (LinkedIn round-up)
+        msg.add_attachment(open(a, "rb").read(), maintype="image", subtype="png", filename=os.path.basename(str(a)))
     host = os.environ.get("SMTP_HOST") or cfg.get("smtp_host")
     port = int(os.environ.get("SMTP_PORT") or cfg.get("smtp_port") or 587)
     try:

@@ -160,6 +160,110 @@ def review_notes(recs: list[dict], base: str) -> list[str]:
     return out
 
 
+CHART_SYSTEM = """You design ONE chart card for a LinkedIn round-up of respiratory health news.
+You get up to 3 published LungDaily articles (slug, headline, body). Pick the ONE study whose body gives
+the clearest comparable figures (e.g. a rate in two groups, over periods, or before/after), or return
+{"slug": null} if none has at least 4 comparable figures.
+STRICT RULES: every number on the card must appear in that article's body exactly as written (same
+value; do not compute, round, convert or combine numbers). No new claims. British English.
+Return ONLY JSON:
+{"slug": "...",
+ "title": "max 60 characters, plain statement of the main finding, no numbers unless in the headline",
+ "subtitle": "max 100 characters: study design / population, figures only if in the body",
+ "bars_title": "max 30 characters, what the bars show (e.g. 'Five-year survival')",
+ "unit": "%" or "",
+ "series": ["1 or 2 short names, max 22 characters each"],
+ "groups": [{"label": "max 14 characters", "values": [one number per series]}],   (2 to 4 groups)
+ "stats_title": "max 55 characters or empty",
+ "stats": [{"value": "number as text, e.g. 1.24", "label": "max 14 characters"}],  (0 to 3; empty if none)
+ "stats_arrows": true if the stats are the same measure over time,
+ "source_label": "first author et al., journal year — only if all three are in the body, else the journal or publisher named in the body"}"""
+
+
+def _article_text(r: dict) -> str:
+    return " ".join([r.get("headline", ""), r.get("dek", ""), r.get("body", "")])
+
+
+def _num(v) -> str:
+    return f"{float(v):g}"
+
+
+def check_chart(spec: dict, r: dict) -> str | None:
+    """None if the spec is usable; otherwise the reason it is not. Every figure must be in the article."""
+    try:
+        series = [str(x).strip() for x in spec["series"]][:2]
+        groups = spec["groups"]
+        if not series or not 2 <= len(groups) <= 4:
+            return "needs 1-2 series and 2-4 groups"
+        allowed = _numbers(_article_text(r))
+        allowed |= {_num(a.replace(",", "")) for a in allowed if re.fullmatch(r"\d+(\.\d+)?", a.replace(",", ""))}
+        for g in groups:
+            if len(g["values"]) != len(series):
+                return "a group has the wrong number of values"
+            for v in g["values"]:
+                if _num(v) not in allowed:
+                    return f"value {v} is not in the article"
+        for st in spec.get("stats") or []:
+            if not _numbers(str(st["value"])) or not _numbers(str(st["value"])) <= allowed:
+                return f"figure {st['value']} is not in the article"
+        words = " ".join(str(spec.get(k) or "") for k in ("title", "subtitle", "bars_title", "stats_title"))
+        words += " " + " ".join(str(g["label"]) for g in groups) + " " + " ".join(str(st.get("label") or "") for st in spec.get("stats") or [])
+        if not _numbers(words) <= allowed:
+            return "a label has a number that is not in the article"
+        if not (spec.get("title") or "").strip():
+            return "no title"
+    except (KeyError, TypeError, ValueError) as e:
+        return f"malformed spec ({e})"
+    return None
+
+
+def chart_spec(recs: list[dict]) -> tuple[dict | None, dict | None]:
+    """Ask Claude for a chart of one study in the round-up; (spec, article) or (None, None)."""
+    from .llm import ask_json
+    cands = [r for r in recs if r.get("category") == "research" and len(_numbers(r.get("body", ""))) >= 4][:3]
+    if not cands:
+        return None, None
+    user = json.dumps([{"slug": r["slug"], "headline": r["headline"], "body": r.get("body", "")} for r in cands],
+                      ensure_ascii=False)
+    try:
+        spec = ask_json("writer", CHART_SYSTEM, user, fake={"slug": None})
+    except Exception as e:
+        log.warning("LinkedIn digest: chart spec failed (%s)", e)
+        return None, None
+    r = next((c for c in cands if c["slug"] == (spec or {}).get("slug")), None)
+    if not r:
+        return None, None
+    why = check_chart(spec, r)
+    if why:
+        log.info("LinkedIn digest: chart for %s not used — %s", r["slug"], why)
+        return None, None
+    spec["series"] = [str(x).strip()[:22] for x in spec["series"]][:2]
+    spec["groups"] = [{"label": str(g["label"])[:14], "values": [float(v) for v in g["values"]]} for g in spec["groups"]]
+    spec["stats"] = [{"value": str(s["value"]), "label": str(s.get("label") or "")[:14]} for s in (spec.get("stats") or [])][:3]
+    return spec, r
+
+
+def card(recs: list[dict], items: list[dict], friday: bool, today: dt.date, out_dir) -> tuple:
+    """The square image for the post: a chart from one study, or the list of story labels.
+    Returns (path, note for the email)."""
+    from pathlib import Path
+    from . import images
+    name = "Week in Review" if friday else "The Week So Far"
+    tag = f"{name} · {today.day} {today.strftime('%b %Y')}"
+    out = Path(out_dir) / f"LungDaily {name} {today.isoformat()}.png"
+    try:
+        spec, r = chart_spec(recs)
+        if spec:
+            images.render_roundup_chart(spec, tag, out)
+            return out, f"Card attached: chart from \"{r['headline']}\" — check the figures against the article before posting."
+        images.render_roundup_list(f"Respiratory Health: {'The Week in Review' if friday else 'The Week So Far'}",
+                                   tag, [b["label"] for b in items], out)
+        return out, "Card attached: list of this round-up's stories (no study had chartable figures)."
+    except Exception as e:   # a card must never stop the draft
+        log.warning("LinkedIn digest: card failed (%s)", e)
+        return None, ""
+
+
 def due_day(today: dt.date, days: list[str], last_date: str | None) -> str | None:
     """The round-up day to make now: today if it is a round-up day, or yesterday's if GitHub started
     the scheduled run late (after midnight) and yesterday's round-up wasn't made yet."""
@@ -206,11 +310,14 @@ def run(force: bool = False) -> bool:
     post = compose(recs, intro, items, base, friday=(day == "fri"))
     orgs = sorted({o for b in items for o in b["orgs"]})
     notes = review_notes(recs, base)
+    import tempfile
+    pic, pic_note = card(recs, items, day == "fri", today, tempfile.mkdtemp(prefix="roundup-"))
     text = ("LinkedIn round-up draft — check, tag, then post it yourself.\n\n"
             + (f"Tag these pages (type @ and pick the page from LinkedIn's list): {', '.join(orgs)}\n\n" if orgs else "")
             + "=========== COPY FROM HERE ===========\n\n" + post + "\n\n=========== TO HERE ===========\n\n"
             + "Stories and sources:\n" + "\n".join(notes) + "\n\n"
-            + "Bullets are written from each article's headline and summary only; check figures against the articles.\n")
+            + "Bullets are written from each article's headline and summary only; check figures against the articles.\n"
+            + (f"\n{pic_note}\n" if pic_note else ""))
     subject = f"LinkedIn draft: {'The Week in Review' if day == 'fri' else 'The Week So Far'} ({today.strftime('%a %-d %b')})"
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
@@ -224,7 +331,7 @@ def run(force: bool = False) -> bool:
     if featured.smtp_ready(fe):
         html = ("<pre style='white-space:pre-wrap;font-family:-apple-system,Segoe UI,Arial,sans-serif;font-size:15px'>"
                 + _html.escape(text) + "</pre>")
-        sent = featured.send(to, subject, text, html, fe)
+        sent = featured.send(to, subject, text, html, fe, attachments=[pic] if pic else None)
         log.info("LinkedIn digest emailed to %s: %s", to, sent)
     else:
         log.info("LinkedIn digest: SMTP secrets missing — composed only (see run summary)")

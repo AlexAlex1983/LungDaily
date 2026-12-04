@@ -438,6 +438,22 @@ _llm.ask_json = lambda *a, **k: {"intro": "x", "bullets": [{"slug": _r0["slug"],
 assert _ld.bullets([_r0])[1][0]["text"] == "Drug cuts flare-ups."    # invented figure -> plain headline
 _llm.ask_json = lambda *a, **k: {"intro": "x", "bullets": [{"slug": _r0["slug"], "label": "COPD", "text": "A drug cuts flare-ups.", "orgs": ["Made Up Pharma"]}]}
 assert _ld.bullets([_r0])[1][0]["orgs"] == []                        # org not named in the story -> not tagged
+# round-up card: chart figures must all be in the article; otherwise the list card is used
+_rc = dict(_lr[0], category="research", body="Five-year survival rose from 46% to 61% in COPD and from 61% to 81% in comparators. HR 1.24 in 1983-1993 and 1.91 in 2008-2018.")
+_spec = {"slug": _rc["slug"], "title": "Survival rose, gap widened", "subtitle": "", "bars_title": "Five-year survival", "unit": "%",
+         "series": ["COPD", "Comparators"], "groups": [{"label": "1983-1993", "values": [46, 61]}, {"label": "2008-2018", "values": [61, 81]}],
+         "stats_title": "Adjusted HR", "stats": [{"value": "1.24", "label": "1983-1993"}, {"value": "1.91", "label": "2008-2018"}], "stats_arrows": True}
+assert _ld.check_chart(_spec, _rc) is None
+assert "not in the article" in _ld.check_chart(dict(_spec, groups=[{"label": "a", "values": [56, 68]}, {"label": "b", "values": [61, 81]}]), _rc)
+assert "not in the article" in _ld.check_chart(dict(_spec, stats=[{"value": "2.5", "label": "x"}]), _rc)
+import tempfile as _tf
+_cd = _tf.mkdtemp()
+_llm.ask_json = lambda *a, **k: _spec
+_pc, _pn = _ld.card([_rc], [{"label": "COPD"}], True, _dt.date(2026, 12, 4), _cd)
+assert _pc and _pc.exists() and "chart from" in _pn, _pn
+_llm.ask_json = lambda *a, **k: dict(_spec, groups=[{"label": "a", "values": [99, 61]}, {"label": "b", "values": [61, 81]}])
+_pc, _pn = _ld.card([_rc], [{"label": "COPD"}], False, _dt.date(2026, 12, 1), _cd)
+assert _pc and _pc.exists() and "list of this round-up" in _pn, _pn
 _llm.ask_json = _orig
 _o.environ["LUNGDAILY_NOW"] = "2026-11-10T07:00:00+00:00"            # a Tuesday
 assert _ld.run() is False and not (DATA / "linkedin_digest.json").exists()   # no SMTP: composed only, state untouched
