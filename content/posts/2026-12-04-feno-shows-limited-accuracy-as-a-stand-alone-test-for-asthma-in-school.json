@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-04-feno-shows-limited-accuracy-as-a-stand-alone-test-for-asthma-in-school",
+  "headline": "FeNO shows limited accuracy as a stand-alone test for asthma in school-age children",
+  "dek": "A Swiss cohort study of 1979 referred children found fractional exhaled nitric oxide had poor overall discrimination for asthma, though it may help rule in the diagnosis in specialist settings.",
+  "body": "Fractional exhaled nitric oxide (FeNO) has limited diagnostic performance as a stand-alone test for asthma in school-age children, according to a study published in The European Respiratory Journal.\n\nThe researchers noted that recent guidelines differ on its use: one approach treats FeNO as one of several tests with a cut-off of 25 ppb, while another uses it as a single rule-in test at 35 ppb. They said evidence on its performance, including in subgroups, remains limited.\n\nThe team analysed data from 1979 school-age children in the Swiss Paediatric Airway Cohort who had been referred for suspected asthma. They used paediatric pulmonologists' diagnosis as the primary reference standard and objective tests as alternative reference standards. Subgroup analyses considered the combination of allergic sensitisation and allergic rhinitis, and recent inhaled corticosteroid (ICS) use.\n\nAsthma was diagnosed in 70% of the cohort. Overall, FeNO showed poor discrimination (AUC 0.66; 95% CI 0.64-0.68). At 25 ppb, sensitivity was 43% (95% CI 40-46) and specificity 84% (95% CI 81-87). At 35 ppb, sensitivity was 31% (95% CI 29-34) and specificity 90% (95% CI 87-92). The positive predictive value at 35 ppb was 88% (95% CI 85-91). Results were similar across the alternative reference standards.\n\nFeNO had no diagnostic value in non-sensitised children. In sensitised children with allergic rhinitis, performance was lower than in those without (AUC 0.59 versus 0.68). Recent ICS use did not influence performance.\n\nThe authors concluded that FeNO may help rule in asthma in specialist settings, with performance differing according to allergic status. The study was authored by Mari Sasaki, Myrofora Goutaki, Carmen C M de Jong and colleagues.",
+  "key_quote": "FeNO has limited diagnostic performance as a stand-alone test for school-age asthma, but may help rule in asthma in specialist settings",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [
+    "Mari Sasaki",
+    "Myrofora Goutaki",
+    "Carmen C M de Jong"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-04T05:09:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132434/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43132434",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132434/",
+    "title": "Diagnostic performance of fractional exhaled nitric oxide for asthma in children.",
+    "author_name": "Mari Sasaki, Myrofora Goutaki, Carmen C M de Jong et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.01653-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mari Sasaki"
+    }
+  },
+  "status": "ready"
+}

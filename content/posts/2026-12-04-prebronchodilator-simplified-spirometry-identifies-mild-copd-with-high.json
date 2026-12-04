@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-04-prebronchodilator-simplified-spirometry-identifies-mild-copd-with-high",
+  "headline": "Prebronchodilator simplified spirometry identifies mild COPD with high accuracy, outperforming questionnaire",
+  "dek": "In two diagnostic studies, simplified spirometry without bronchodilator showed AUROCs above 0.95 for mild COPD and performed better than the COPD-SQ screening questionnaire.",
+  "body": "Prebronchodilator simplified spirometry showed excellent discriminative accuracy for identifying mild COPD and was superior to the COPD screening questionnaire (COPD-SQ), according to a study published in The European Respiratory Journal.\n\nThe authors noted that mild COPD involves subtle lung function impairment and few chronic respiratory symptoms, which leads to underdiagnosis, and that the performance of existing screening tools in this group remains unclear. They drew on two independent diagnostic studies: a small proof-of-concept study (ECOPD) and a large, multicentre, population-based diagnostic accuracy study (the Respiratory Health Cohort study). Participants completed the COPD-SQ, prebronchodilator simplified spirometry and postbronchodilator routine spirometry. Mild COPD was defined as postbronchodilator FEV1/FVC below 0.70 with FEV1 of at least 80% predicted.\n\nThe ECOPD study included 503 participants, 90 of whom (17.9%) had mild COPD. Simplified spirometry achieved an area under the receiver operating characteristic curve (AUROC) of 0.953 (95% CI 0.931-0.970), with sensitivity of 93.3%, specificity of 86.0%, positive predictive value (PPV) of 59.2% and negative predictive value (NPV) of 98.3%.\n\nThe Respiratory Health Cohort study included 136,773 participants, of whom 3,078 (2.3%) had mild COPD. Simplified spirometry yielded an AUROC of 0.984 (95% CI 0.983-0.985), sensitivity of 90.4%, specificity of 96.6%, PPV of 37.7% and NPV of 99.8%.\n\nThe authors reported that simplified spirometry performed consistently better than the COPD-SQ and remained robust across subgroups. They concluded that it represents a practical tool for detecting mild COPD in primary care.",
+  "key_quote": "Prebronchodilator simplified spirometry demonstrated excellent discriminative accuracy for detecting mild COPD and was superior to the COPD-SQ",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "screening",
+    "primary-care"
+  ],
+  "people": [
+    "Fan Wu",
+    "Gaoying Tang",
+    "Qi Wan"
+  ],
+  "for_patients": "A study found that a simplified breathing test, done without first giving an airway-opening medicine, was good at picking up mild COPD and did better than a screening questionnaire. The authors suggest it could be useful in primary care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-04T05:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132438/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43132438",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132438/",
+    "title": "Discriminative accuracy of prebronchodilator simplified spirometry for identifying mild chronic obstructive pulmonary disease.",
+    "author_name": "Fan Wu, Gaoying Tang, Qi Wan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.01935-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Fan Wu"
+    }
+  },
+  "status": "ready"
+}
