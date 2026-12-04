@@ -811,5 +811,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-04T10:00:20+00:00"
+  },
+  "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s": {
+    "kind": "readout",
+    "body": "Sino Biopharmaceutical",
+    "subject": "benmelstobart, anlotinib and chemotherapy",
+    "condition": "squamous non-small cell lung cancer",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-04",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-04T10:30:28+00:00"
   }
 }

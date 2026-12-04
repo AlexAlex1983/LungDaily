@@ -291,7 +291,8 @@
     "2026-12-04-feno-shows-limited-accuracy-as-a-stand-alone-test-for-asthma-in-school": "asthma/asthma-03.jpg",
     "2026-12-04-lung-cancer-screening-linked-to-earlier-stage-diagnosis-and-better-sur": "ctscan/ctscan-13.jpg",
     "2026-12-04-belarus-to-offer-genetic-test-for-asthma-risk-in-young-children-from-1": "research/research-19.jpg",
-    "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment": "ctscan/ctscan-16.jpg"
+    "2026-12-04-philippine-experts-urge-wider-access-to-advanced-lung-cancer-treatment": "ctscan/ctscan-16.jpg",
+    "2026-12-04-benmelstobart-anlotinib-regimen-extends-progression-free-survival-in-s": "pharma/pharma-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -447,7 +448,7 @@
     "tobacco/tobacco-05.jpg": 152,
     "pollution/pollution-06.jpg": 153,
     "research/research-02.jpg": 154,
-    "pharma/pharma-08.jpg": 155,
+    "pharma/pharma-08.jpg": 293,
     "airways/airways-28.jpg": 156,
     "airways/airways-30.jpg": 157,
     "research/research-10.jpg": 158,
@@ -494,5 +495,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 292
+  "counter": 293
 }
