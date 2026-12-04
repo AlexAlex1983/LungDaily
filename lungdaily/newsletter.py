@@ -202,6 +202,7 @@ def ensure_tags(key: str, names: list[str]) -> dict[str, str]:
         for _ in range(20):   # follow pagination
             r = requests.get(url, headers=h, timeout=30)
             if not r.ok:
+                log.warning("Newsletter: Buttondown tag list refused (%s): %s", r.status_code, r.text[:300])
                 break
             data = r.json()
             ids.update({t["name"]: t["id"] for t in (data.get("results") or []) if t.get("name") and t.get("id")})
@@ -214,8 +215,12 @@ def ensure_tags(key: str, names: list[str]) -> dict[str, str]:
                                   json={"name": n, "color": "#0B6E73", "description": "Newsletter edition / audience"})
                 if r.ok and r.json().get("id"):
                     ids[n] = r.json()["id"]
+                else:
+                    log.warning("Newsletter: could not create tag %s (%s): %s", n, r.status_code, r.text[:300])
     except (requests.RequestException, ValueError) as e:
         log.warning("Newsletter: could not check tags: %s", e)
+    log.info("Newsletter: Buttondown tag IDs found for %s (missing: %s)", sorted(ids)[:12],
+             [n for n in names if n not in ids])
     return ids
 
 
