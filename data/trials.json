@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T20:07:41+00:00",
+  "fetched_at": "2026-12-04T16:21:16+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -120,20 +120,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910006",
-          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
-          "phase": "N/A",
-          "sponsor": "Universitas Padjadjaran",
-          "countries": [
-            "Indonesia"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 45,
-          "url": "https://clinicaltrials.gov/study/NCT07910006"
-        },
-        {
           "nct": "NCT07910409",
           "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
           "phase": "—",
@@ -148,14 +134,29 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
+          "nct": "NCT07910006",
+          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
+          "phase": "N/A",
+          "sponsor": "Universitas Padjadjaran",
+          "countries": [
+            "Indonesia"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 45,
+          "url": "https://clinicaltrials.gov/study/NCT07910006"
+        },
+        {
           "nct": "NCT07908381",
           "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
           "phase": "Phase 2 / Phase 3",
           "sponsor": "Enanta Pharmaceuticals, Inc",
           "countries": [
+            "Puerto Rico",
             "United States"
           ],
-          "n_countries": 1,
+          "n_countries": 2,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
           "enrollment": 860,
@@ -281,20 +282,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
-          "nct": "NCT07903805",
-          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
-          "phase": "—",
-          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
-          "countries": [
-            "Italy"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 74,
-          "url": "https://clinicaltrials.gov/study/NCT07903805"
-        },
-        {
           "nct": "NCT07904195",
           "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
           "phase": "Phase 3",
@@ -308,6 +295,20 @@
           "status": "RECRUITING",
           "enrollment": 250,
           "url": "https://clinicaltrials.gov/study/NCT07904195"
+        },
+        {
+          "nct": "NCT07903805",
+          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
+          "phase": "—",
+          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
+          "countries": [
+            "Italy"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 74,
+          "url": "https://clinicaltrials.gov/study/NCT07903805"
         },
         {
           "nct": "NCT07899996",
@@ -373,6 +374,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
+          "nct": "NCT07969689",
+          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
+          "phase": "—",
+          "sponsor": "Hunan Province Tumor Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 15000,
+          "url": "https://clinicaltrials.gov/study/NCT07969689"
+        },
+        {
           "nct": "NCT07969234",
           "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
           "phase": "Early Phase 1",
@@ -385,20 +400,6 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07969234"
-        },
-        {
-          "nct": "NCT07969260",
-          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
-          "phase": "N/A",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969260"
         },
         {
           "nct": "NCT07968974",
@@ -415,18 +416,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07968974"
         },
         {
-          "nct": "NCT07969689",
-          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
-          "phase": "—",
-          "sponsor": "Hunan Province Tumor Hospital",
+          "nct": "NCT07969260",
+          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
+          "phase": "N/A",
+          "sponsor": "Huashan Hospital",
           "countries": [
             "China"
           ],
           "n_countries": 1,
           "first_posted": "2026-12-02",
           "status": "RECRUITING",
-          "enrollment": 15000,
-          "url": "https://clinicaltrials.gov/study/NCT07969689"
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969260"
         },
         {
           "nct": "NCT07966582",
@@ -471,6 +472,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
+          "nct": "NCT07956065",
+          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
+          "phase": "—",
+          "sponsor": "University of Foggia",
+          "countries": [
+            "Italy"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-24",
+          "status": "RECRUITING",
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07956065"
+        },
+        {
           "nct": "NCT07957820",
           "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
           "phase": "Phase 1",
@@ -497,20 +512,6 @@
           "status": "RECRUITING",
           "enrollment": 133,
           "url": "https://clinicaltrials.gov/study/NCT07955051"
-        },
-        {
-          "nct": "NCT07956065",
-          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
-          "phase": "—",
-          "sponsor": "University of Foggia",
-          "countries": [
-            "Italy"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-24",
-          "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07956065"
         },
         {
           "nct": "NCT07953699",
@@ -673,20 +674,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07885410"
         },
         {
-          "nct": "NCT07867730",
-          "title": "Effects of Inspiratory Muscle Training and Positive Expiratory Pressure on Mechanically Ventilated Restrictive Lung Disease Patients",
-          "phase": "N/A",
-          "sponsor": "Foundation University Islamabad",
-          "countries": [
-            "Pakistan"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07867730"
-        },
-        {
           "nct": "NCT07869147",
           "title": "Study of ORJ-001 for the Treatment of IPF",
           "phase": "Phase 2",
@@ -699,6 +686,20 @@
           "status": "RECRUITING",
           "enrollment": 95,
           "url": "https://clinicaltrials.gov/study/NCT07869147"
+        },
+        {
+          "nct": "NCT07867730",
+          "title": "Effects of Inspiratory Muscle Training and Positive Expiratory Pressure on Mechanically Ventilated Restrictive Lung Disease Patients",
+          "phase": "N/A",
+          "sponsor": "Foundation University Islamabad",
+          "countries": [
+            "Pakistan"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-09",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07867730"
         }
       ]
     },
@@ -706,6 +707,20 @@
       "slug": "bronchiectasis",
       "label": "Bronchiectasis",
       "rows": [
+        {
+          "nct": "NCT07975916",
+          "title": "Impact of Structured Respiratory Physical Therapy Follow-Up on Quality of Life and Exacerbations in Patients With Bronchial Dilatation",
+          "phase": "N/A",
+          "sponsor": "Centre Hospitalier Universitaire, Amiens",
+          "countries": [
+            "France"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-04",
+          "status": "RECRUITING",
+          "enrollment": 142,
+          "url": "https://clinicaltrials.gov/study/NCT07975916"
+        },
         {
           "nct": "NCT07944183",
           "title": "The PRECISION Partners Platform (P3) Study",
@@ -859,20 +874,6 @@
           "status": "RECRUITING",
           "enrollment": 300,
           "url": "https://clinicaltrials.gov/study/NCT07720375"
-        },
-        {
-          "nct": "NCT07708116",
-          "title": "First in Human Trial of CTX-187 in Healthy Volunteers and Chronically Infected Patients",
-          "phase": "Phase 1",
-          "sponsor": "Centauri Therapeutics Limited",
-          "countries": [
-            "Netherlands"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-07-16",
-          "status": "RECRUITING",
-          "enrollment": 104,
-          "url": "https://clinicaltrials.gov/study/NCT07708116"
         }
       ]
     },
