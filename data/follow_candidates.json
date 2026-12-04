@@ -18,10 +18,10 @@
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 44,
+    "seen": 45,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33518
+    "followers": 33521
   },
   "iaslc": {
     "id": "61241883",
@@ -170,7 +170,7 @@
   "tmmrespiratory": {
     "id": "2853906195",
     "username": "tmmRESPIRATORY",
-    "seen": 5,
+    "seen": 6,
     "name": "touchRESPIRATORY",
     "bio": "Intended for use by Healthcare Professionals (HCPs) only. It should not be considered medical advice, diagnosis, or treatment recommendations.",
     "followers": 1739
@@ -362,18 +362,18 @@
   "pftrust": {
     "id": "1488883112",
     "username": "PFTrust",
-    "seen": 2,
+    "seen": 3,
     "name": "PF Trust",
     "bio": "The aim of the Pulmonary Fibrosis Trust is to provide personal support to people affected by Pulmonary Fibrosis, a very debilitating and life-limiting illness.",
-    "followers": 2196
+    "followers": 2198
   },
   "allergyeaaci": {
     "id": "1006875688903888896",
     "username": "AllergyEaaci",
-    "seen": 6,
+    "seen": 7,
     "name": "Allergy EAACI",
     "bio": "Allergy is a monthly scientific journal covering #allergy #immunology #asthma #atopicdermatitis #urticaria #rhinitis #biologicals #foodallergy #drugallergy",
-    "followers": 6074
+    "followers": 6083
   },
   "drewmoghanaki": {
     "id": "1322269645",
@@ -858,10 +858,10 @@
   "respiratoryzone": {
     "id": "3279936032",
     "username": "RespiratoryZone",
-    "seen": 5,
+    "seen": 6,
     "name": "Respiratory Therapy Zone",
     "bio": "Top #RespiratoryTherapy Education Platform | Lung Health 🫁 | Lung Diseases 🦠 | Respiratory System | Medical Education ⚕️",
-    "followers": 13716
+    "followers": 13743
   },
   "bmjopen_resp": {
     "id": "1620561504",
@@ -950,5 +950,21 @@
     "name": "Jeremy Murphy",
     "bio": "@RRCAnational #RunningCoach, #HealthCoach, #Asthmatic Runner, Husband, Adoptive Father, Musician, #JuicePlus, Catholic, Blogger, #WeKhan #positivity #GenX",
     "followers": 14995
+  },
+  "tbchampions_ke": {
+    "id": "1333752496326643718",
+    "username": "TBChampions_ke",
+    "seen": 1,
+    "name": "Network of TB Champions Kenya",
+    "bio": "Network of TB Champions in Kenya is a Network that brings together TB Affected communities in Kenya, it's an Advocacy Group.",
+    "followers": 646
+  },
+  "stoptbke": {
+    "id": "3889890747",
+    "username": "StopTBKe",
+    "seen": 1,
+    "name": "Stop TB Partnership Kenya",
+    "bio": "Optimise partnerships towards end of TB. \nAlign advocacy strategies to Kenya TB national strategic plan and the global end TB strategy.",
+    "followers": 2886
   }
 }
