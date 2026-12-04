@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-04-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother",
+  "headline": "AstraZeneca reports five-year FLAURA2 data for Tagrisso plus chemotherapy in EGFR-mutated NSCLC",
+  "dek": "Updated exploratory analysis shows a 28% lower risk of death with Tagrisso plus chemotherapy than with Tagrisso alone, AstraZeneca said.",
+  "body": "AstraZeneca reported on Friday that combining Tagrisso (osimertinib) with platinum-pemetrexed chemotherapy delivers a sustained, clinically meaningful overall survival benefit at five years in advanced lung cancer. The data come from the Phase 3 FLAURA2 trial in patients with locally advanced or metastatic epidermal growth factor receptor-mutated (EGFRm) non-small cell lung cancer (NSCLC).\n\nAccording to the company, the updated exploratory data show the combination reduced the risk of death by 28% compared with Tagrisso monotherapy as a first-line treatment. The hazard ratio was 0.72, an improvement on the 0.77 reported in the previously announced planned final analysis.\n\nAt five years, an estimated 41% of patients receiving Tagrisso with chemotherapy were alive, compared with 27% of those taking Tagrisso alone.\n\nIn September 2025, AstraZeneca released the final overall survival analysis of FLAURA2. That analysis covered previously untreated patients with locally advanced (Stage IIIB-IIIC) or metastatic (Stage IV) NSCLC whose tumours have EGFR exon 19 deletions or exon 21 L858R mutations.\n\nPatients in the combination arm received Tagrisso with chemotherapy, using cisplatin or carboplatin, every three weeks for four cycles. This was followed by Tagrisso with pemetrexed maintenance every three weeks.",
+  "key_quote": "delivers a sustained, clinically meaningful overall survival benefit at five years in advanced lung cancer patients",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "In a trial of people with advanced EGFR-mutated non-small cell lung cancer, adding chemotherapy to Tagrisso was linked with longer survival than Tagrisso alone. An estimated 41% were alive at five years, versus 27%.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-04T20:39:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.tradingview.com/news/benzinga:27f6510c5094b:0-astrazeneca-shares-five-year-survival-data-for-tagrisso-combination-in-lung-cancer-trial/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f583a59a6cf1ba6d",
+    "source": "rss",
+    "url": "https://www.tradingview.com/news/benzinga:27f6510c5094b:0-astrazeneca-shares-five-year-survival-data-for-tagrisso-combination-in-lung-cancer-trial/",
+    "title": "AstraZeneca Shares Five-Year Survival Data for Tagrisso Combination in Lung Cancer Trial",
+    "author_name": "TradingView",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T13:38:22+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

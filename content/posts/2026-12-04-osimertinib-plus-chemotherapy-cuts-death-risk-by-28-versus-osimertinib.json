@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-04-osimertinib-plus-chemotherapy-cuts-death-risk-by-28-versus-osimertinib",
+  "headline": "Osimertinib plus chemotherapy cuts death risk by 28% versus osimertinib alone at five years in FLAURA2",
+  "dek": "Updated exploratory FLAURA2 results show a sustained overall survival benefit for first-line Tagrisso plus chemotherapy in EGFR-mutated non-small cell lung cancer, according to AstraZeneca.",
+  "body": "Updated exploratory results from the FLAURA2 Phase III trial showed that AstraZeneca's Tagrisso (osimertinib) plus platinum-pemetrexed chemotherapy gave a sustained overall survival (OS) benefit over Tagrisso alone at five years. The trial covers first-line treatment of locally advanced or metastatic EGFR-mutated non-small cell lung cancer (NSCLC).\n\nThe combination reduced the risk of death by 28% (hazard ratio 0.72; 95% confidence interval 0.59-0.88). The hazard ratio was 0.77 at the previously reported planned final OS analysis. An estimated 41% of patients on the combination were alive at five years, against 27% on Tagrisso monotherapy. The data cut-off for the analysis was 28 September 2026. The results are being presented at the European Society for Medical Oncology Asia Congress 2026 in Singapore (abstract LBA14).\n\nAccording to the company, the safety profile of the combination remained manageable and consistent with the known profiles of the individual medicines, with no new safety concerns. Grade 3 or higher adverse events from all causes occurred in 73% of patients in the combination arm, which AstraZeneca said was driven by well-characterised chemotherapy-related events, versus 36% with monotherapy. Discontinuation of Tagrisso because of adverse events and on-target toxicities was low in both arms (13% versus 8%).\n\nPasi A. Jänne, principal investigator for FLAURA2 at Dana-Farber Cancer Institute, said the data \"further cement this regimen as the preferred 1st-line standard of care\". Susan Galbraith, Executive Vice President, Oncology Haematology R&D at AstraZeneca, said the results reinforce the company's combination strategy in EGFR-mutated lung cancer.",
+  "key_quote": "It is remarkable to see more than 40 percent of patients with advanced EGFR -mutated lung cancer alive at five years",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Pasi A. Jänne",
+    "Susan Galbraith"
+  ],
+  "for_patients": "In a trial of people with advanced EGFR-mutated non-small cell lung cancer, adding chemotherapy to osimertinib was linked to longer survival at five years than osimertinib alone. Serious side effects were more common with the combination.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-04T20:40:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.stocktitan.net/news/AZN/tagrisso-osimertinib-plus-chemotherapy-demonstrated-unprecedented-g3vb8bnxnu91.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:68f9a95950c704ce",
+    "source": "rss",
+    "url": "https://www.stocktitan.net/news/AZN/tagrisso-osimertinib-plus-chemotherapy-demonstrated-unprecedented-g3vb8bnxnu91.html",
+    "title": "A lung cancer drug-and-chemo combo cut death risk by 28% versus the drug alone.",
+    "author_name": "Stock Titan",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T12:00:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

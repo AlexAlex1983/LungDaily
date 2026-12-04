@@ -4063,5 +4063,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-04-david-gandara-8-year-os-difference-in-adaura-exceeds-my-own-expectatio",
+    "headline": "David Gandara: 8-year OS difference in ADAURA exceeds my own expectations",
+    "dek": "David Gandara shared Jordi Remon's analysis of eight-year overall survival data from the ADAURA trial, suggesting a statistical term for a dropout observation.",
+    "body": "David Gandara, Co-Director of the Center for Experimental Therapeutics at the UC Davis Comprehensive Cancer Center, shared a post by Jordi Remon on X, according to Oncodaily.\n\nGandara described Remon's work as an \"insightful analysis of 8 year OS in ADAURA trial\". He wrote that the statistical term related to Remon's dropout observation is likely \"Confounding by Severity\". He added that the difference in overall survival at eight years \"exceeds my own expectations\".\n\nRemon, Chair of the Lung Cancer Group at EORTC, said the eight-year overall survival data from ADAURA endorsed the survival benefit of adjuvant osimertinib. He noted that it was an exploratory follow-up analysis. In his words, the next challenge is to understand how best to translate that benefit to the individual patient.\n\nRemon's full article is published in the Journal of Thoracic Oncology, according to the Oncodaily item.",
+    "key_quote": "The statistical term related to your dropout observation is likely ‘Confounding by Severity’.",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "David Gandara",
+      "Jordi Remon"
+    ],
+    "for_patients": "",
+    "category": "voices",
+    "score": 7.0,
+    "created_at": "2026-12-04T20:39:39+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says \"Remon's full article is published in the Journal of Thoracic Oncology.\" The source only says \"Read the full article on Journal of Thoracic Oncology.\" It does not say whose article that is. It could be Remon's commentary or the ADAURA 8-year OS paper itself, so the attribution to Remon is unsupported.",
+        "The piece is thin. It only relays two short social-media remarks. It gives no ADAURA 8-year OS figures, no detail on what the dropout observation was, and no explanation of what \"Confounding by Severity\" means. A reader learns little beyond the headline."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://oncodaily.com/blog/david-gandara-adaura-trial-646994"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:ab5cbbbabf6c8c49",
+      "source": "rss",
+      "url": "https://oncodaily.com/blog/david-gandara-adaura-trial-646994",
+      "title": "David Gandara: Insightful Analysis of 8 Year OS in ADAURA Trial",
+      "author_name": "Oncodaily",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-04T19:38:07+00:00",
+      "extra": {
+        "feed": "Google News — respiratory approvals",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
