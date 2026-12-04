@@ -4002,5 +4002,66 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-04-nick-hopkinson-jama-paper-adds-to-evidence-that-smoking-raises-flu-ris",
+    "headline": "Nick Hopkinson: JAMA paper adds to evidence that smoking raises flu risk",
+    "dek": "The respiratory medicine professor said on X that further evidence in JAMA links smoking to a higher risk of getting flu, and called smoking cessation key to getting well for winter.",
+    "body": "Nick Hopkinson, Professor of Respiratory Medicine, said on X that new work published in JAMA adds to the evidence that smoking increases the risk of getting flu.\n\nHopkinson wrote that \"smoking cessation is a key element of getting well for winter\". He shared a link to the JAMA item and used the #RespEd hashtag.\n\nHis post also tagged the accounts of the WHO Framework Convention on Tobacco Control (@FCTCofficial), Asthma + Lung UK (@asthmalunguk) and Action on Smoking and Health (@AshOrg and @AshOrgUK). Hopkinson's X profile lists COPD, tobacco control, social justice and lung health among his interests.",
+    "key_quote": "Smoking cessation is a key element of getting well for winter.",
+    "tags": [
+      "tobacco",
+      "policy",
+      "primary-care"
+    ],
+    "people": [
+      "Nick Hopkinson"
+    ],
+    "for_patients": "A respiratory medicine professor said new research in JAMA adds to evidence that smoking increases the risk of getting flu. He described stopping smoking as a key part of getting well for winter.",
+    "category": "voices",
+    "score": 6.0,
+    "created_at": "2026-12-04T17:11:27+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Unsupported fact: the article says \"new work published in JAMA\" and the headline calls it a \"JAMA paper\". The source only says \"further evidence in @JAMA_current\" with a link. It does not say the item is new, or that it is a paper or a study.",
+        "Unsupported affiliations: the source gives only the handles @FCTCofficial, @asthmalunguk, @AshOrg and @AshOrgUK. The article expands them to the WHO Framework Convention on Tobacco Control, Asthma + Lung UK and Action on Smoking and Health. The source does not state these names.",
+        "Thin: the source is one sentence with no details of the JAMA item, such as design, size or findings. The article pads that with the hashtag, the list of tagged accounts and the author's profile interests, so a reader learns almost nothing beyond the headline.",
+        "for_patients: it says \"new research in JAMA\", but the source does not say the research is new or what kind of item it is. It also gives no detail on the finding."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2128881153637777875",
+      "url": "https://x.com/COPDdoc/status/2128881153637777875"
+    },
+    "mentions": [
+      "JAMA_current",
+      "FCTCofficial",
+      "asthmalunguk",
+      "AshOrg",
+      "AshOrgUK"
+    ],
+    "source": {
+      "id": "x:2128881153637777875",
+      "source": "x",
+      "url": "https://x.com/COPDdoc/status/2128881153637777875",
+      "title": "",
+      "author_name": "Nick Hopkinson",
+      "author_handle": "COPDdoc",
+      "author_url": "https://x.com/COPDdoc",
+      "published_at": "2026-12-04T15:56:34+00:00",
+      "extra": {
+        "tweet_id": "2128881153637777875",
+        "query_kind": "voices",
+        "links": [
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857235"
+        ],
+        "author_followers": 8674,
+        "author_id": "356203202",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
