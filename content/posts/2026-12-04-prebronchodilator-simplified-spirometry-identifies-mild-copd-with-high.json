@@ -46,5 +46,9 @@
       "first_author": "Fan Wu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-04T06:00:15+00:00",
+  "shared": {
+    "x": "2128732794369036311"
+  }
 }
