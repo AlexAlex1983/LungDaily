@@ -835,5 +835,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-04T14:45:37+00:00"
+  },
+  "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother": {
+    "kind": "readout",
+    "body": "AstraZeneca",
+    "subject": "FLAURA2",
+    "condition": "",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-05",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-05T06:00:16+00:00"
   }
 }

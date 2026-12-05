@@ -297,7 +297,8 @@
     "2026-12-04-lung-on-a-chip-study-links-mechanical-stress-from-asthma-attacks-to-ai": "asthma/asthma-13.jpg",
     "2026-12-04-fda-grants-fast-track-designation-to-jnj-1900-for-locally-advanced-non": "pharma/pharma-10.jpg",
     "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural": "pollution/pollution-08.jpg",
-    "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo": "ctscan/ctscan-12.jpg"
+    "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo": "ctscan/ctscan-12.jpg",
+    "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother": "ctscan/ctscan-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -379,7 +380,7 @@
     "asthma/asthma-03.jpg": 289,
     "globe/globe-04.jpg": 78,
     "ctscan/ctscan-12.jpg": 298,
-    "ctscan/ctscan-09.jpg": 224,
+    "ctscan/ctscan-09.jpg": 299,
     "airways/airways-20.jpg": 288,
     "research/research-03.jpg": 210,
     "asthma/asthma-05.jpg": 294,
@@ -500,5 +501,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 298
+  "counter": 299
 }

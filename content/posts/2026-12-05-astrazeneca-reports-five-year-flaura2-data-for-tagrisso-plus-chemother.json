@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-04-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother",
+  "slug": "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother",
   "headline": "AstraZeneca reports five-year FLAURA2 data for Tagrisso plus chemotherapy in EGFR-mutated NSCLC",
   "dek": "Updated exploratory analysis shows a 28% lower risk of death with Tagrisso plus chemotherapy than with Tagrisso alone, AstraZeneca said.",
   "body": "AstraZeneca reported on Friday that combining Tagrisso (osimertinib) with platinum-pemetrexed chemotherapy delivers a sustained, clinically meaningful overall survival benefit at five years in advanced lung cancer. The data come from the Phase 3 FLAURA2 trial in patients with locally advanced or metastatic epidermal growth factor receptor-mutated (EGFRm) non-small cell lung cancer (NSCLC).\n\nAccording to the company, the updated exploratory data show the combination reduced the risk of death by 28% compared with Tagrisso monotherapy as a first-line treatment. The hazard ratio was 0.72, an improvement on the 0.77 reported in the previously announced planned final analysis.\n\nAt five years, an estimated 41% of patients receiving Tagrisso with chemotherapy were alive, compared with 27% of those taking Tagrisso alone.\n\nIn September 2025, AstraZeneca released the final overall survival analysis of FLAURA2. That analysis covered previously untreated patients with locally advanced (Stage IIIB-IIIC) or metastatic (Stage IV) NSCLC whose tumours have EGFR exon 19 deletions or exon 21 L858R mutations.\n\nPatients in the combination arm received Tagrisso with chemotherapy, using cisplatin or carboplatin, every three weeks for four cycles. This was followed by Tagrisso with pemetrexed maintenance every three weeks.",
@@ -37,5 +37,9 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-05T06:00:14+00:00",
+  "shared": {
+    "x": "2129095259342692536"
+  }
 }
