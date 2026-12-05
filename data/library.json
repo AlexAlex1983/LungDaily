@@ -304,7 +304,8 @@
     "2026-12-05-osimertinib-plus-chemotherapy-cuts-death-risk-by-28-versus-osimertinib": "pharma/pharma-22.jpg",
     "2026-12-05-bengaluru-study-finds-pm2-5-rose-2-4-fold-after-monsoon-across-five-mo": "pollution/pollution-06.jpg",
     "2026-12-05-lahore-s-record-pm2-5-peak-linked-to-stagnant-air-not-farm-fires-or-co": "globe/globe-21.jpg",
-    "2026-12-05-afatinib-and-osimertinib-show-similar-survival-in-uncommon-egfr-mutati": "research/research-13.jpg"
+    "2026-12-05-afatinib-and-osimertinib-show-similar-survival-in-uncommon-egfr-mutati": "research/research-13.jpg",
+    "2026-12-05-nccn-adds-zidesamtinib-to-guidelines-for-pretreated-ros1-positive-nscl": "ctscan/ctscan-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -392,7 +393,7 @@
     "asthma/asthma-05.jpg": 294,
     "asthma/asthma-13.jpg": 295,
     "pharma/pharma-11.jpg": 247,
-    "ctscan/ctscan-14.jpg": 225,
+    "ctscan/ctscan-14.jpg": 306,
     "pharma/pharma-24.jpg": 248,
     "cells/cells-02.jpg": 88,
     "events/events-05.jpg": 89,
@@ -509,5 +510,5 @@
     "data/data-12.jpg": 301,
     "globe/globe-21.jpg": 304
   },
-  "counter": 305
+  "counter": 306
 }
