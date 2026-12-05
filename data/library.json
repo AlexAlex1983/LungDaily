@@ -298,7 +298,8 @@
     "2026-12-04-fda-grants-fast-track-designation-to-jnj-1900-for-locally-advanced-non": "pharma/pharma-10.jpg",
     "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural": "pollution/pollution-08.jpg",
     "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo": "ctscan/ctscan-12.jpg",
-    "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother": "ctscan/ctscan-09.jpg"
+    "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother": "ctscan/ctscan-09.jpg",
+    "2026-12-05-blood-inflammatory-phenotype-changes-in-adults-with-asthma-linked-to-d": "asthma/asthma-20.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -390,7 +391,7 @@
     "pharma/pharma-24.jpg": 248,
     "cells/cells-02.jpg": 88,
     "events/events-05.jpg": 89,
-    "asthma/asthma-20.jpg": 90,
+    "asthma/asthma-20.jpg": 300,
     "ctscan/ctscan-01.jpg": 228,
     "pollution/pollution-04.jpg": 243,
     "cells/cells-15.jpg": 93,
@@ -501,5 +502,5 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282
   },
-  "counter": 299
+  "counter": 300
 }

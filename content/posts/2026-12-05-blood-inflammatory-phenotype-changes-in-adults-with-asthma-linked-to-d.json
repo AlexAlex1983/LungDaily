@@ -45,5 +45,9 @@
       "first_author": "Tajidine Tsiavia"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-05T08:05:32+00:00",
+  "shared": {
+    "x": "2129126878544109700"
+  }
 }
