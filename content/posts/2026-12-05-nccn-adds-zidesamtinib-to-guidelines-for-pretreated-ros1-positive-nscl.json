@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-05-nccn-adds-zidesamtinib-to-guidelines-for-pretreated-ros1-positive-nscl",
+  "headline": "NCCN adds zidesamtinib to guidelines for pretreated ROS1-positive NSCLC",
+  "dek": "The brain-penetrant ROS1 inhibitor is now a subsequent-therapy option in NCCN's non-small cell lung cancer guidelines, including a preferred choice when disease progresses in the brain.",
+  "body": "Zidesamtinib (Jideytro; GSK), a next-generation, brain-penetrant ROS1 inhibitor, has been added to the National Comprehensive Cancer Network (NCCN) Guidelines for non-small cell lung cancer (NSCLC), according to AJMC. It is listed as a subsequent therapy option for ROS1-positive disease, and as a preferred choice for patients whose cancer has progressed in the brain. The change appears in version 7.2026.\n\nThe update follows the FDA approval of zidesamtinib on 22 July 2026 for adults with locally advanced or metastatic ROS1-positive NSCLC who have received at least one prior ROS1 tyrosine kinase inhibitor (TKI).\n\nThe addition is supported by the phase 1/2 ARROS-1 trial, which included 117 previously treated patients. The objective response rate was 44%, and 78% of responders were still responding at 12 months and 62% at 18 months. The response rate was 54% in G2032R-mutant disease. The intracranial response rate was 48%, including 20% complete intracranial responses. Dose reductions due to adverse events occurred in 10% of patients and 2% discontinued treatment. The recommended dose is 100 mg once daily.\n\nThe drug was designed to avoid inhibiting the tropomyosin receptor kinase family, which has been linked to central nervous system adverse effects with other ROS1 TKIs.\n\nEstelamari Rodriguez, MD, MPH, of Sylvester Comprehensive Cancer Center, which took part in ARROS-1, told AJMC she expects zidesamtinib to \"probably go at the top as a second-line option\". She said monitoring is still needed, as CNS adverse reactions, interstitial lung disease, myalgia, creatine phosphokinase elevations, pancreatic toxicity and QTc prolongation have been reported or are class concerns. Few trial participants had received repotrectinib or taletrectinib, she said, so it is unclear how well zidesamtinib works after those agents.",
+  "key_quote": "ROS1 fusion–positive lung cancer is still a small subset of patients, but a really important one",
+  "tags": [
+    "lung-cancer",
+    "guidelines",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Estelamari Rodriguez"
+  ],
+  "for_patients": "A newly approved targeted drug, zidesamtinib, has been added to US cancer guidelines for ROS1-positive lung cancer that has progressed after earlier targeted treatment, including cancer that has spread to the brain.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-05T17:08:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/zidesamtinib-added-to-nccn-guidelines-for-pretreated-ros1-nsclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:47455d8b2cfa1db6",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/zidesamtinib-added-to-nccn-guidelines-for-pretreated-ros1-nsclc",
+    "title": "Zidesamtinib Is Added to NCCN Guidelines for Pretreated ROS1-Positive NSCLC",
+    "author_name": "AJMC",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T19:02:11+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
