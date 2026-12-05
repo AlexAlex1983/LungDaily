@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-21T11:08:35+00:00",
-    "id": "rss:441cf2742d1580bd",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "BioSpace",
-    "title": "Summit Therapeutics Further Expands Ivonescimab Global Development Program with Phase III HARMONi-10 Study in Unresectable Stage III Non-Small Cell Lung Cancer",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSG9IRlNZeUxjdGdHZHlBRFJmNGFzQks3WHhfWDJ5YjRMUjNPaXczM0ZrRDlLbTI1ck9wTm5BSEdIQThKY0hRTl9JNVFnaGtnY3Q2Zm5LSWxpOFlwakZZN1VsY293THRsYTBVcHV1cjh5QkdCZW45ZkxzWGJSN0ltdFRCTmJLb3NaejQwNDVjcVotTmFhZnRqOTJUS21JY3hseXp3bmNTUG93RDRtOGNxSHRmUnZNUXgwajZjRHRTRVhXWFNFd0F3MnNWWXZwWHhMWnVmMDF1RzB2ZVJ0ZkhncXdfVm9SMnBtS1l3UTBwTmJ2RUt3Uk5MSnBfcWpWWXpROG5kNUZ4X0poM3dCc3lBNmZiN3k5N2cwMzJoVkdDQk1Cb0lEcmc?oc=5",
-    "why": "source too thin (24 words of text)"
-  },
-  {
     "at": "2026-11-21T16:13:06+00:00",
     "id": "rss:44b40010217b5ed8",
     "kind": "thin",
@@ -922,5 +911,16 @@
     "title": "ERJ Open Research: Antimicrobial resistance is a global priority, yet data in chronic lung disease remain limited. The PRESIDE prospective study has the potenti",
     "url": "https://x.com/ERSpublications/status/2129093468442017879",
     "why": "writer: Teaser post with no study findings, design or data to report."
+  },
+  {
+    "at": "2026-12-05T11:09:09+00:00",
+    "id": "x:2129153918277910533",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Review: Aerobic training benefits COPD, but trial reports often lack essential intervention and participant details, limiting reproducibili",
+    "url": "https://x.com/ERSpublications/status/2129153918277910533",
+    "why": "writer: Single-sentence teaser with no data, methods or study details to expand on."
   }
 ]

@@ -18,10 +18,10 @@
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 47,
+    "seen": 49,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33526
+    "followers": 33528
   },
   "iaslc": {
     "id": "61241883",
@@ -858,7 +858,7 @@
   "respiratoryzone": {
     "id": "3279936032",
     "username": "RespiratoryZone",
-    "seen": 6,
+    "seen": 7,
     "name": "Respiratory Therapy Zone",
     "bio": "Top #RespiratoryTherapy Education Platform | Lung Health 🫁 | Lung Diseases 🦠 | Respiratory System | Medical Education ⚕️",
     "followers": 13743
@@ -966,5 +966,21 @@
     "name": "Stop TB Partnership Kenya",
     "bio": "Optimise partnerships towards end of TB. \nAlign advocacy strategies to Kenya TB national strategic plan and the global end TB strategy.",
     "followers": 2886
+  },
+  "respiratorydec": {
+    "id": "206287352",
+    "username": "respiratorydec",
+    "seen": 1,
+    "name": "Respiratory Decade",
+    "bio": "We are committed to promoting your #Respiratory, #Allergy and #Sleep research to a wide-reaching audience! Tweets by @ACorlateanu",
+    "followers": 4101
+  },
+  "acorlateanu": {
+    "id": "58138246",
+    "username": "ACorlateanu",
+    "seen": 1,
+    "name": "Corlateanu Alexandru",
+    "bio": "Professor, head of department #Respiratory #Medicine, author of @respiratorydec, Assistant Editor of Current Respiratory Medicine Reviews",
+    "followers": 1215
   }
 }

@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-05-lahore-s-record-pm2-5-peak-linked-to-stagnant-air-not-farm-fires-or-co",
+  "headline": "Lahore's record PM2.5 peak linked to stagnant air, not farm fires or cold, preliminary report says",
+  "dek": "A preliminary report by Dr Sawaid Abbas of Punjab University attributes Lahore's early December pollution spike to weak winds and poor ventilation rather than crop burning or temperature.",
+  "body": "A preliminary analytical report dated 4 December 2026, titled \"Lahore is suffocating\", examines why air pollution rose sharply across Lahore and the wider airshed in late November and early December. The report is by Dr Sawaid Abbas of the Smart Sensing for Climate and Development group at Punjab University's Centre for Geographical Information Systems. It was summarised in a post on X by Roshan Din Diameri.\n\nAccording to the report, modelled PM2.5 in Lahore reached 280 micrograms per cubic metre on 2 December. This was the highest peak in the 2021–2026 record and 150 per cent (2.5 times) above the 2021–2025 mean for 30 November to 2 December.\n\nDr Abbas questioned the view that farm fires or an unusually cold spell were responsible. MODIS satellite fire detections had peaked around 11 November and were 43 per cent lower between 27 November and 2 December than in 2021–2025. Mean airport temperature was 16.9°C, against a historical average of 17.0°C.\n\nHe instead pointed to atmospheric stagnation. Between 30 November and 2 December, airport wind speed fell 52 per cent to 0.5 metres per second and early-morning ventilation dropped 72 per cent. Relative humidity rose by 11.7 percentage points to 77.5 per cent, and visibility fell 45 per cent to 1.78 kilometres. The report says this trapped local pollution near the ground. Changes in PM2.5, ventilation and NO2 also spanned cities across the airshed, including Faisalabad, Gujranwala, Multan, Rawalpindi, Sheikhupura, Kasur, Amritsar and Delhi.\n\nDr Abbas noted that repeated PM2.5 exposure harms children's lung development and raises asthma, respiratory and cardiovascular risks for older adults, with effects persisting for days or weeks. He argued that authorities cannot rely solely on wind and rain. He recommended using 48-to-72-hour poor-dispersion forecasts to trigger \"smart lockdowns\" aimed at high-emitting traffic, industry and open burning. He also called for clean-air classrooms, hospital readiness, livelihood protections, impact monitoring and permanent emission cuts. As evidence that cuts make a difference, he cited a 42.9 per cent drop in Lahore's NO2 during the 2020 lockdown.",
+  "key_quote": "authorities cannot rely solely on wind and rain",
+  "tags": [
+    "air-pollution",
+    "asthma",
+    "paediatrics",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Sawaid Abbas",
+    "Roshan Din Diameri"
+  ],
+  "for_patients": "A preliminary report on Lahore's pollution spike in early December says weak winds, not farm fires or cold, trapped fine-particle pollution near the ground. Its author notes that repeated exposure can harm children's lung development and raise respiratory risks for older adults.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-05T11:08:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2129150615515455678",
+    "url": "https://x.com/Rohshan_Din/status/2129150615515455678"
+  },
+  "mentions": [
+    "MaryamNSharif",
+    "javerias"
+  ],
+  "source": {
+    "id": "x:2129150615515455678",
+    "source": "x",
+    "url": "https://x.com/Rohshan_Din/status/2129150615515455678",
+    "title": "",
+    "author_name": "Roshan Din Diameri",
+    "author_handle": "Rohshan_Din",
+    "author_url": "https://x.com/Rohshan_Din",
+    "published_at": "2026-12-05T09:47:19+00:00",
+    "extra": {
+      "tweet_id": "2129150615515455678",
+      "query_kind": "keywords",
+      "links": [
+        "https://x.com/Rohshan_Din/status/2129150615515455678/photo/1",
+        "https://x.com/Rohshan_Din/status/2129150615515455678/photo/2",
+        "https://x.com/Rohshan_Din/status/2129150615515455678/photo/3",
+        "https://x.com/Rohshan_Din/status/2129150615515455678/photo/4"
+      ],
+      "author_followers": 38342,
+      "author_id": "3113665054"
+    }
+  },
+  "status": "ready"
+}

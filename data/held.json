@@ -4221,5 +4221,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-05-systematic-review-switching-biologics-linked-to-improvement-in-severe",
+    "headline": "Systematic review: switching biologics linked to improvement in severe asthma, but evidence is uncontrolled",
+    "dek": "A review of 21 observational studies covering 956 patients found most reported improvement after a biologic switch, though the authors say the findings are descriptive and cannot show causation.",
+    "body": "A systematic review published in BMC Pulmonary Medicine has examined what happens when patients with severe asthma switch biologic therapy after an inadequate response to their first biologic. The authors, led by Zikun Fang, Jun Gao and Qiongling Sun, also set out to estimate how common certain comorbidities and characteristics are in these patients.\n\nThe team searched PubMed, Embase, Web of Science, the Cochrane Library and CNKI from inception to 10 April 2026, with an update on 27 July 2026. Twenty-one studies involving 956 patients were included. Methodological quality was assessed using MINORS. Substantial heterogeneity meant a meta-analysis of treatment efficacy outcomes was not feasible, but random-effects single-arm meta-analyses were carried out for baseline prevalence.\n\nThe estimated prevalence of current or former smoking was 35%. Estimates for other characteristics were 53% for chronic rhinosinusitis, 47% for nasal polyps, 32% for allergic rhinitis and 10% for atopic dermatitis. Atopy, defined by a positive skin prick test and/or specific IgE, was estimated at 83%.\n\nMost studies reported improvement in one or more clinical outcomes after switching to an alternative biologic. However, all included studies were uncontrolled observational designs. The authors state that the findings are descriptive and do not support inferring a causal link between specific comorbidities and the need to switch.\n\nThey concluded that available observational evidence suggests switching may be associated with improvement in multiple clinical outcomes. Upper airway comorbidities were common among switchers with an insufficient initial response, but the authors said these descriptive findings lack predictive value and warrant comparative validation. The review was registered retrospectively with PROSPERO (CRD420261376157) on 22 April 2026.",
+    "key_quote": "Upper airway comorbidities were common in biologic switchers with insufficient initial response, but their descriptive findings lack predictive value and warrant comparative validation.",
+    "tags": [
+      "asthma",
+      "therapeutics",
+      "primary-care"
+    ],
+    "people": [
+      "Zikun Fang",
+      "Jun Gao",
+      "Qiongling Sun"
+    ],
+    "for_patients": "A review of 21 studies in 956 people with severe asthma found that most studies reported improvement after switching to a different biologic medicine. The studies were not controlled comparisons, so the authors say they cannot prove the switch caused the improvement.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-05T11:09:07+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: says the authors state the studies 'cannot prove the switch caused the improvement'. The source's causal caveat is narrower: the findings give no basis for inferring a causal link between specific comorbidities and the need for biologic switching. The authors do not make a claim about whether switching caused the improvement. The patient box therefore attributes to the authors a statement they did not make.",
+        "The dek says the findings 'cannot show causation', which has the same problem. It is framed as the authors' statement about the improvement after switching, when the source's caveat concerns comorbidities and the need to switch."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140101/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43140101",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140101/",
+      "title": "Effectiveness and clinical characteristics of biologic switching in severe asthma patients with inadequate response to initial biologic therapy: a systematic review.",
+      "author_name": "Zikun Fang, Jun Gao, Qiongling Sun et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-09-16T00:00:00+00:00",
+      "extra": {
+        "journal": "BMC pulmonary medicine",
+        "doi": "10.1186/s12890-026-04722-0",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "first_author": "Zikun Fang"
+      }
+    },
+    "status": "held"
   }
 ]
