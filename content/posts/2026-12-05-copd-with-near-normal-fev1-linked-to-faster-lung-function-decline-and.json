@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-05-copd-with-near-normal-fev1-linked-to-faster-lung-function-decline-and",
+  "headline": "COPD with near-normal FEV1 linked to faster lung function decline and more exacerbations",
+  "dek": "A Chest cohort study found people with COPD and FEV1 of at least 90% predicted had more emphysema and worse 3-year respiratory outcomes than those with normal spirometry.",
+  "body": "People with chronic obstructive pulmonary disease (COPD) whose forced expiratory volume in 1 second (FEV1) is at least 90% predicted have worse respiratory outcomes than people with normal spirometry, according to a prospective cohort study published in Chest.\n\nThe authors noted that major randomised clinical trials in COPD have excluded patients with FEV1 of 90% predicted or higher, because their lung function is barely impaired, and that outcomes in this group remain poorly understood. The analysis drew on a prospective, community-based cohort and included 940 participants with postbronchodilator FEV1 of at least 90% predicted: 210 with COPD and 730 with normal spirometry. All had baseline chest CT scans.\n\nAt baseline, participants with COPD showed more severe emphysema and air trapping than those with normal spirometry. Over 3 years of follow-up, the COPD group had faster annual decline in prebronchodilator FEV1 (-48±4 vs -28±2 mL/year; adjusted difference 21 mL/year, 95% CI 11-31, P<0.001) and in postbronchodilator FEV1 (-47±4 vs -37±2 mL/year; adjusted difference 12 mL/year, 95% CI 1-22, P=0.026). They also had a higher risk of total acute exacerbations (rate ratio 1.22, 95% CI 1.05-1.42; P=0.012).\n\nSensitivity analyses using the lower limit of normal for FEV1/forced vital capacity gave consistent results, although total exacerbation risk did not differ significantly between participants with COPD defined this way and those with normal spirometry. The authors concluded that the findings highlight the need for future clinical trials to investigate whether pharmacological interventions can benefit these participants.",
+  "key_quote": "participants with COPD and FEV1 ≥90% predicted exhibited more structural lung abnormalities and worse respiratory outcomes than participants with normal spirometry and FEV1 ≥90% predicted",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "trial"
+  ],
+  "people": [
+    "Xiaohui Wu",
+    "Fan Wu",
+    "Gaoying Tang"
+  ],
+  "for_patients": "A study of people with COPD whose lung function test results were still near normal found they had more lung damage on scans, faster loss of lung function and more flare-ups over 3 years than people without COPD.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-05T05:09:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139267/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43139267",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139267/",
+    "title": "Respiratory Outcomes in COPD with FEV1 ≥90% Predicted: Results from a Prospective Cohort Study.",
+    "author_name": "Xiaohui Wu, Fan Wu, Gaoying Tang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.11.035",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Xiaohui Wu"
+    }
+  },
+  "status": "ready"
+}

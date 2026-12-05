@@ -922,5 +922,38 @@
     "title": "TAGRISSO® (osimertinib) plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive",
     "url": "https://www.businesswire.com/news/home/20261204784195/en/TAGRISSO-osimertinib-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-EGFR-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years",
     "why": "source too thin (26 words of text)"
+  },
+  {
+    "at": "2026-12-05T05:09:00+00:00",
+    "id": "rss:fda96ff58a39939b",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "AllSci",
+    "title": "CSPC’s EGFR ADC extends median PFS to 10.1 months vs 5.7 with chemo",
+    "url": "https://allsci.com/news/clinical-trials/sys6010-lung-cancer-cspc-pharmaceuticals-egfr-adc/",
+    "why": "source too thin (17 words of text)"
+  },
+  {
+    "at": "2026-12-05T05:09:01+00:00",
+    "id": "rss:1f0ca086e9b152cc",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Clinical Oncology News",
+    "title": "Broad Genomic Testing Linked to Modest Survival Gain in NSCLC",
+    "url": "https://www.clinicaloncology.com/Lung-Cancer/Article/12-26/Genomic-Testing-Linked-to-Modest-Survival-Gain-in-NSCLC/82311",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-05T05:09:04+00:00",
+    "id": "rss:1099905d7cf571dc",
+    "kind": "writer",
+    "score": 9.0,
+    "source": "rss",
+    "author": "The Cancer Letter",
+    "title": "FDA grants an accelerated approval to neladalkib for ALK+ NSCLC",
+    "url": "https://cancerletter.com/drugs-and-targets/20261204_10a/",
+    "why": "writer: Paywalled snippet; indication truncated, too little factual content for an article"
   }
 ]

@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-05-blood-inflammatory-phenotype-changes-in-adults-with-asthma-linked-to-d",
+  "headline": "Blood inflammatory phenotype changes in adults with asthma linked to distinct clinical features, French cohort finds",
+  "dek": "In the CONSTANCES cohort, paucigranulocytic and eosinophilic blood phenotypes were the most stable over about five years, and shifts in phenotype were associated with different asthma outcomes.",
+  "body": "Changes in blood inflammatory phenotypes are associated with distinct clinical expressions of asthma in adults, according to a study published in Chest. The authors, led by Tajidine Tsiavia, Joseph Henny and Marcel Goldberg, say such changes have been poorly investigated in non-severe asthma in population-based studies.\n\nThe researchers analysed adults from the French CONSTANCES cohort who had current asthma at inclusion, defined by asthma attacks, symptoms or asthma medication reported in the previous 12 months. Of 15,994 such participants, 2,691 were included, with a mean follow-up of five years, a mean age of 52 years and 55% women. Blood eosinophil (cut-off 0.25x10^9/L) and neutrophil (cut-off 5x10^9/L) counts were used to define four inflammatory phenotypes: paucigranulocytic, neutrophilic, eosinophilic and mixed.\n\nFrom inclusion to follow-up, 80.2% of participants retained the same paucigranulocytic phenotype, 21.7% the neutrophilic, 58.3% the eosinophilic and 11% the mixed phenotype. Participants with a high neutrophil count at either time point reported chronic bronchitis more often than those with low counts at both (odds ratios between 2.26 and 7.11).\n\nParticipants with persistently high eosinophils reported asthma attacks more frequently than those with persistently low eosinophils (OR=1.41, 95% CI 1.09-1.81). Those whose eosinophils were high at inclusion and low at follow-up, or high at both, reported dyspnoea less often (OR=0.65 and 0.72 respectively). Asthma symptom scores tended to be lower in the first group and higher in those moving from low to high eosinophils, though the confidence intervals reached or crossed 1.\n\nModels were adjusted for age, sex, smoking, education level, body mass index, asthma treatment and the French deprivation index. The authors concluded that the paucigranulocytic and eosinophilic phenotypes were the most stable, and that changes in phenotype highlight their importance in managing the disease.",
+  "key_quote": "Paucigranulocytic and eosinophilic phenotypes were the most stable.",
+  "tags": [
+    "asthma",
+    "diagnostics",
+    "primary-care"
+  ],
+  "people": [
+    "Tajidine Tsiavia",
+    "Joseph Henny",
+    "Marcel Goldberg"
+  ],
+  "for_patients": "A French study of adults with asthma found that the type of inflammation seen in blood tests can change over about five years, and that these changes were linked to different asthma experiences, such as attacks or chronic bronchitis.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-05T05:09:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139272/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43139272",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139272/",
+    "title": "Changes in blood inflammatory phenotypes were associated with distinct clinical expressions of asthma in adults: the CONSTANCES cohort.",
+    "author_name": "Tajidine Tsiavia, Joseph Henny, Marcel Goldberg et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.11.034",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Tajidine Tsiavia"
+    }
+  },
+  "status": "ready"
+}

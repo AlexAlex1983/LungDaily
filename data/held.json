@@ -4110,5 +4110,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-05-combining-genetic-ct-and-clinical-data-improves-machine-learning-detec",
+    "headline": "Combining genetic, CT and clinical data improves machine-learning detection of COPD",
+    "dek": "An ensemble model integrating polygenic risk scores, quantitative CT metrics and clinical risk factors reached an AUC of 0.85 in COPDGene data, outperforming single-modality models.",
+    "body": "A machine-learning model that combines genetic risk scores, quantitative CT imaging features and clinical risk factors detected chronic obstructive pulmonary disease (COPD) more accurately than models using a single type of data, according to a study published in Chest.\n\nThe researchers, led by Roan E Zaied, Joyce John and Catriona Miller, analysed data from 7,024 participants in the COPDGene cohort: 3,214 cases with moderate-to-severe disease and 3,810 controls. Polygenic risk scores (PRS) for lung function were derived from approximately two million imputed single-nucleotide polymorphisms. The quantitative CT (QCT) metrics included Quadtree Decomposition, which measures tissue heterogeneity in low-density regions (emphysema), medium-density regions (normal-appearing lung tissue) and the whole lung.\n\nThe team built random forest sub-models using PRS, QCT features and clinical risk factors, then constructed an ensemble model integrating all predictors. The ensemble achieved an area under the receiver operating characteristic curve (AUC) of 0.85, surpassing the individual sub-models. QCT features contributed most to performance, followed by clinical risk factors and then PRS.\n\nThe authors also applied a clustering method, HDBSCAN, to clinical, genetic and imaging features to explore how risk factors contribute to disease heterogeneity. It identified six clusters with a trend towards greater symptom burden, emphysema and functional impairment.\n\nThe authors concluded that the findings support a multidimensional assessment of COPD, in which genetics captures early susceptibility, imaging detects subtle structural changes, and clinical risk reflects evolving risk over time.",
+    "key_quote": "genetics captures early susceptibility, imaging detects subtle structural changes, and clinical risk reflects evolving risk over time",
+    "tags": [
+      "copd",
+      "ai",
+      "diagnostics",
+      "screening"
+    ],
+    "people": [
+      "Roan E Zaied",
+      "Joyce John",
+      "Catriona Miller"
+    ],
+    "for_patients": "A computer model that combined genetic information, CT scan measurements and clinical risk factors was better at identifying COPD than models using just one of these. The study analysed data from about 7,000 people in a research cohort.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-05T05:09:26+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says the study was \"led by Roan E Zaied, Joyce John and Catriona Miller\". The source only lists them as the first three authors, followed by \"et al.\" It does not say they led the research, so this role claim is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139271/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43139271",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139271/",
+      "title": "Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease.",
+      "author_name": "Roan E Zaied, Joyce John, Catriona Miller et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "extra": {
+        "journal": "Chest",
+        "doi": "10.1016/j.chest.2026.11.032",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Roan E Zaied"
+      }
+    },
+    "status": "held"
   }
 ]
