@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Saturday, 5 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+      "url": "https://hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "Pulmonary clinicians at a clinical forum discussed how biomarkers, dosing intervals, comorbidities and coverage shape biologic choice in asthma and COPD. In polling, insurance coverage edged out biomarkers as the leading driver of biologic selection. Mucus-plugging data for dupilumab and tezepelumab have not yet changed prescribing."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using ZOE app data from 11,535 adults with asthma, younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted higher odds of respiratory symptoms. Predictive performance was modest (top-decile review PPV 20.3%, sensitivity 19.4%)."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A study in the International Journal of Environment and Climate Change analysed about 38,000 hourly readings from five Bengaluru stations and found average PM2.5 rose 2.4-fold after the monsoon (18.4 to 43.7 µg/m3). Clinicians warned of respiratory and cardiovascular risks, especially for outdoor workers."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "German Diabetes Study data published in Diabetologia linked long-term air pollution exposure with higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "AstraZeneca Shares Five-Year Survival Data for Tagrisso Combination in Lung Cancer Trial",
+      "url": "https://www.benzinga.com/markets/biotech/26/12/63866982/astrazeneca-shares-five-year-survival-data-for-tagrisso-combination-in-lung-cancer-trial",
+      "publisher": "Benzinga",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "Updated exploratory FLAURA2 data show first-line osimertinib plus platinum-pemetrexed reduced risk of death by 28% versus osimertinib alone in advanced EGFR-mutated NSCLC. Estimated five-year survival was 41% with the combination versus 27% with monotherapy."
+    },
+    {
+      "title": "November Roundup of FDA Approvals in Oncology: Decisions to Know",
+      "url": "https://www.onclive.com/view/november-roundup-of-fda-approvals-in-oncology-decisions-to-know",
+      "publisher": "OncLive",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "On 17 November the FDA granted accelerated approval to neladalkib (Nelkarmi) for previously treated locally advanced or metastatic ALK-positive NSCLC. The roundup also notes fast track designation for JNJ-1900 with chemoradiotherapy and durvalumab in unresectable stage IIB/III NSCLC."
+    }
+  ]
+}

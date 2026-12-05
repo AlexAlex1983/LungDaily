@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-05-bengaluru-study-finds-pm2-5-rose-2-4-fold-after-monsoon-across-five-mo",
+  "headline": "Bengaluru study finds PM2.5 rose 2.4-fold after monsoon across five monitoring stations",
+  "dek": "A study in the International Journal of Environment and Climate Change analysed nearly 38,000 hourly readings and found marked variation in particulate pollution by location and season.",
+  "body": "A Bengaluru-based study has reported significant variations in particulate pollution across locations and seasons in the city. It was published in the International Journal of Environment and Climate Change.\n\nThe researchers analysed nearly 38,000 hourly air-quality observations from five monitoring stations: Hebbal, Jayanagar, Kavika, Nimhans and Silk Board. Average PM2.5 concentrations rose 2.4 times in the post-monsoon period compared with the monsoon, from 18.4 to 43.7 micrograms per cubic metre.\n\nSilk Board recorded the highest average PM10 concentration, at 95 micrograms per cubic metre, while Kavika reported the highest PM2.5 level, at 47.9 micrograms per cubic metre. PM10 pollution, which is associated with construction dust and industrial emissions, was also found to be higher than other pollutants.\n\nDoctors quoted by Deccan Herald commented on the health implications. Dr Koushik N, a consultant pulmonologist and sleep medicine specialist, said PM10 particles mainly affect the upper and larger airways, causing irritation, coughing, sneezing and worsening asthma, while smaller PM2.5 particles can penetrate deep into the lungs, triggering inflammation and reducing lung function. He said traffic police personnel, street vendors, construction workers and delivery personnel face greater risks because of prolonged outdoor exposure.\n\nDr Sudarshan KS, a consultant pulmonologist, said prolonged exposure could worsen chronic obstructive pulmonary disease (COPD), trigger frequent exacerbations and accelerate the decline in lung function. Dr Naushad Ahmed Peeran, a senior consultant in interventional cardiology, said prolonged PM2.5 exposure can trigger oxidative stress and inflammation, impair blood vessel function and raise blood pressure, and over time may increase the risk of heart attacks, stroke and heart failure.",
+  "key_quote": "Average PM2.5 concentrations rose 2.4 times during the post-monsoon period compared with the monsoon, increasing from 18.4 to 43.7 micrograms per cubic metre.",
+  "tags": [
+    "air-pollution",
+    "copd",
+    "asthma",
+    "global-health"
+  ],
+  "people": [
+    "Koushik N",
+    "Sudarshan KS",
+    "Naushad Ahmed Peeran"
+  ],
+  "for_patients": "A study of air quality in Bengaluru found fine particle pollution was more than twice as high after the monsoon as during it. Doctors quoted in the report said such pollution can worsen lung conditions such as COPD and asthma.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-05T08:17:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:da0248bf2048e007",
+    "source": "rss",
+    "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+    "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+    "author_name": "Deccan Herald",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A study in the International Journal of Environment and Climate Change analysed about 38,000 hourly readings from five Bengaluru stations and found average PM2.5 rose 2.4-fold after the monsoon (18.4 to 43.7 µg/m3). Clinicians warned of respiratory and cardiovascular risks, especially for outdoor workers.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
