@@ -54,5 +54,9 @@
       "author_id": "3113665054"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-05T11:16:31+00:00",
+  "shared": {
+    "x": "2129174894898299385"
+  }
 }
