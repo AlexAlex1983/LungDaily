@@ -299,7 +299,8 @@
     "2026-12-04-jennifer-richmond-bryant-data-centres-pose-air-quality-risks-in-rural": "pollution/pollution-08.jpg",
     "2026-12-04-ai-read-ct-screening-detects-lung-cancer-in-1-9-of-high-risk-never-smo": "ctscan/ctscan-12.jpg",
     "2026-12-05-astrazeneca-reports-five-year-flaura2-data-for-tagrisso-plus-chemother": "ctscan/ctscan-09.jpg",
-    "2026-12-05-blood-inflammatory-phenotype-changes-in-adults-with-asthma-linked-to-d": "asthma/asthma-20.jpg"
+    "2026-12-05-blood-inflammatory-phenotype-changes-in-adults-with-asthma-linked-to-d": "asthma/asthma-20.jpg",
+    "2026-12-05-copd-with-near-normal-fev1-linked-to-faster-lung-function-decline-and": "data/data-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -500,7 +501,8 @@
     "cells/cells-10.jpg": 237,
     "globe/globe-24.jpg": 251,
     "lungs/lungs-06.jpg": 260,
-    "data/data-07.jpg": 282
+    "data/data-07.jpg": 282,
+    "data/data-12.jpg": 301
   },
-  "counter": 300
+  "counter": 301
 }
