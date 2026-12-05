@@ -847,5 +847,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-05T06:00:16+00:00"
+  },
+  "2026-12-05-osimertinib-plus-chemotherapy-cuts-death-risk-by-28-versus-osimertinib": {
+    "kind": "readout",
+    "body": "AstraZeneca",
+    "subject": "FLAURA2",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-05",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-05T09:30:17+00:00"
   }
 }
