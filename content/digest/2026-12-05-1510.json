@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Saturday, 5 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+      "url": "https://hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "At a clinician forum on biologics in asthma and COPD, polling showed insurance coverage edged out biomarkers as the leading driver of biologic choice. Participants said mucus-plugging data for dupilumab and tezepelumab has not yet changed their prescribing."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using app data from 11,535 adults with asthma, researchers tested whether five routine primary-care variables could prioritise patients for review. Younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted symptoms, but predictive performance was modest."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A Bengaluru study found average PM2.5 rose about 2.4-fold in the post-monsoon period compared with the monsoon. Doctors warned of respiratory and cardiovascular risks, particularly for outdoor workers."
+    },
+    {
+      "title": "Data Centers Are Hurting Air Quality — and Putting Public Health at Risk",
+      "url": "https://cnr.ncsu.edu/news/2026/12/data-centers-impact-air-quality-public-health/",
+      "publisher": "NC State University College of Natural Resources",
+      "published_date": "2026-12-04",
+      "topic": "air_pollution",
+      "summary": "An NC State researcher found that air permits for a data center project underestimated the total potential pollution from backup generators. She warns that rural communities near data centers may face health risks without adequate air quality monitoring."
+    },
+    {
+      "title": "FDA clears 2 new AI tools for assessing chest CT scans",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
+      "publisher": "Radiology Business",
+      "published_date": "2026-12-01",
+      "topic": "lung_cancer",
+      "summary": "The FDA granted 510(k) clearance to Qure.ai's qCT Lung, which detects and characterises 4–30 mm pulmonary nodules, alongside a coronary calcium tool. Both can be applied to routine chest CTs, enabling opportunistic lung assessment."
+    }
+  ]
+}

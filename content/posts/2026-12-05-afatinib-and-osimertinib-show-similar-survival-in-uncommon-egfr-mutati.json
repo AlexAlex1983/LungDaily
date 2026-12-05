@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-afatinib-and-osimertinib-show-similar-survival-in-uncommon-egfr-mutati",
+  "headline": "Afatinib and osimertinib show similar survival in uncommon EGFR mutations in Japanese real-world study",
+  "dek": "The SPIRAL-Uncommon study of 214 patients found similar overall survival with first-line afatinib and osimertinib, but longer progression-free survival with afatinib, according to Stephen V Liu.",
+  "body": "Stephen V Liu, chief of hematology and oncology at Georgetown and MedStar Georgetown University Hospital, summarised the SPIRAL-Uncommon study in a post on X. He tagged the journal account @JCOPO_ASCO.\n\nAccording to Liu, the real-world study from Japan compared first-line afatinib with osimertinib in 214 patients with uncommon EGFR mutations.\n\nOverall survival was similar between the two drugs, Liu wrote: 26.2 months with afatinib and 25.7 months with osimertinib.\n\nProgression-free survival was longer with afatinib, at 11.3 months versus 8 months with osimertinib. Liu said the difference was significant in the PACC group, where progression-free survival was 8.7 months with afatinib versus 6.8 months with osimertinib.\n\nLiu's post gave no further figures from the study.",
+  "key_quote": "OS similar (afatinib 26.2m, osimertinib 25.7)",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A study in Japan of 214 people with uncommon EGFR gene changes (mutations) found similar overall survival with the first-line drugs afatinib and osimertinib. Time before the cancer progressed was longer with afatinib.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-05T14:28:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2129215240940445750",
+    "url": "https://x.com/StephenVLiu/status/2129215240940445750"
+  },
+  "mentions": [
+    "JCOPO_ASCO"
+  ],
+  "source": {
+    "id": "x:2129215240940445750",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2129215240940445750",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-05T14:04:07+00:00",
+    "extra": {
+      "tweet_id": "2129215240940445750",
+      "query_kind": "voices",
+      "links": [
+        "https://ascopubs.org/doi/10.1200/PO-26-00557"
+      ],
+      "author_followers": 30922,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
