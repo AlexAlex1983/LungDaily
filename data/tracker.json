@@ -900,5 +900,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-06T13:00:18+00:00"
+  },
+  "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": {
+    "kind": "readout",
+    "body": "The Lancet",
+    "subject": "SYNSTAR01",
+    "condition": "non-small-cell lung cancer",
+    "country": "China",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-04",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T20:52:21+00:00"
   }
 }

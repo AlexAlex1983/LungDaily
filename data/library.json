@@ -311,7 +311,8 @@
     "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality": "data/data-03.jpg",
     "2026-12-06-who-brief-about-600-000-deaths-in-european-region-attributable-to-air": "pollution/pollution-09.jpg",
     "2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a": "asthma/asthma-14.jpg",
-    "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r": "city/city-05.jpg"
+    "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r": "city/city-05.jpg",
+    "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": "pharma/pharma-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -483,7 +484,7 @@
     "xray/xray-08.jpg": 169,
     "airways/airways-01.jpg": 170,
     "airways/airways-32.jpg": 171,
-    "pharma/pharma-07.jpg": 172,
+    "pharma/pharma-07.jpg": 313,
     "airways/airways-17.jpg": 173,
     "asthma/asthma-09.jpg": 176,
     "globe/globe-18.jpg": 178,
@@ -518,5 +519,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 312
+  "counter": 313
 }
