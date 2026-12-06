@@ -306,7 +306,8 @@
     "2026-12-05-lahore-s-record-pm2-5-peak-linked-to-stagnant-air-not-farm-fires-or-co": "globe/globe-21.jpg",
     "2026-12-05-afatinib-and-osimertinib-show-similar-survival-in-uncommon-egfr-mutati": "research/research-13.jpg",
     "2026-12-05-nccn-adds-zidesamtinib-to-guidelines-for-pretreated-ros1-positive-nscl": "ctscan/ctscan-14.jpg",
-    "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer": "ctscan/ctscan-01.jpg"
+    "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer": "ctscan/ctscan-01.jpg",
+    "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu": "ctscan/ctscan-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -409,7 +410,7 @@
     "pollution/pollution-10.jpg": 273,
     "asthma/asthma-14.jpg": 99,
     "tobacco/tobacco-14.jpg": 100,
-    "ctscan/ctscan-04.jpg": 229,
+    "ctscan/ctscan-04.jpg": 308,
     "globe/globe-09.jpg": 102,
     "globe/globe-15.jpg": 103,
     "research/research-15.jpg": 216,
@@ -511,5 +512,5 @@
     "data/data-12.jpg": 301,
     "globe/globe-21.jpg": 304
   },
-  "counter": 307
+  "counter": 308
 }

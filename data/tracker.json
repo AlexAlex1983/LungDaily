@@ -876,5 +876,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-06T06:00:21+00:00"
+  },
+  "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu": {
+    "kind": "readout",
+    "body": "Verastem Oncology",
+    "subject": "TARGET-D 101",
+    "condition": "",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-05",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T08:00:16+00:00"
   }
 }
