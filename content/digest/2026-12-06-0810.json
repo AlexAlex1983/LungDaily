@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Sunday, 6 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Verducatib Targets Low-Eosinophil COPD: MeiLan Han, MD, MS",
+      "url": "https://www.ajmc.com/compendium/copd",
+      "publisher": "AJMC",
+      "published_date": "2026-12-01",
+      "topic": "copd",
+      "summary": "MeiLan Han discusses the phase 3 AIRWARD trial of verducatib in COPD patients with blood eosinophil counts below 300 cells/µL."
+    },
+    {
+      "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+      "url": "https://hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "At a pulmonology clinical forum, participants reported that insurance coverage edged out biomarkers as the leading driver of biologic choice. Mucus-plugging data for dupilumab and tezepelumab had not yet changed their asthma prescribing."
+    },
+    {
+      "title": "New research looks at how asthma attacks permanently alter airway tissues",
+      "url": "https://www.binghamton.edu/news/story/6320/new-research-looks-at-how-asthma-attacks-permanently-alter-airway-tissues",
+      "publisher": "Binghamton University",
+      "published_date": "2026-12-03",
+      "topic": "asthma",
+      "summary": "A lung-on-a-chip study in Nature Biomedical Engineering shows that repeated mechanical stress from asthma attacks drives extracellular matrix overproduction and angiogenesis, independent of inflammation."
+    },
+    {
+      "title": "New study links air pollution to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "Analysis of the German Diabetes Study published in Diabetologia links long-term air pollution exposure to higher HbA1c, poorer physical fitness and early kidney damage in adults with newly diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A study of nearly 38,000 hourly readings from five Bengaluru monitoring stations found marked variation in particulate pollution across sites and seasons. Doctors warn outdoor workers face respiratory and cardiovascular risks."
+    },
+    {
+      "title": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+      "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+      "publisher": "Medical Xpress / ESMO",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "Baseline LC-SHIELD results presented at ESMO Asia 2026: AI-assisted low-dose CT detected lung cancer in 34 of 1,788 Hong Kong never-smokers with a first-degree family history (1.9%), 31 at stage I."
+    },
+    {
+      "title": "New test could detect early-stage lung cancer by analysing a patient's breath",
+      "url": "https://ecancer.org/en/news/29303-new-test-could-detect-early-stage-lung-cancer-by-analysing-a-patients-breath",
+      "publisher": "ecancer",
+      "published_date": "2026-12-02",
+      "topic": "lung_cancer",
+      "summary": "Binghamton University researchers isolate extracellular vesicles from exhaled breath and analyse their DNA, a method they say may outperform blood or urine tests for early-stage lung cancer detection. Published in the Journal of Extracellular Vesicles."
+    },
+    {
+      "title": "Starting January, health insurers to cover follow-up lung cancer screenings and diagnostic services at no cost to patients",
+      "url": "https://nystateofpolitics.com/state-of-politics/new-york/politics/2026/12/03/lung-cancer-screening-",
+      "publisher": "Spectrum News State of Politics",
+      "published_date": "2026-12-03",
+      "topic": "lung_cancer",
+      "summary": "A New York law taking effect in January 2027 requires insurers to cover follow-up lung cancer screening and diagnostic services without patient cost-sharing."
+    }
+  ]
+}
