@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a",
+  "headline": "GINA 2026 strategy report expands anti-inflammatory reliever options and updates severe and acute asthma guidance",
+  "dek": "The annual Global Initiative for Asthma report restates ICS-containing treatment for nearly all patients and updates guidance on reliever therapy, biologics and acute care.",
+  "body": "The 2026 Global Initiative for Asthma (GINA) strategy report, published as an executive summary in the American Journal of Respiratory and Critical Care Medicine, sets out the latest annually updated, evidence-based approach to asthma diagnosis, assessment, treatment and prevention across the lifespan. The summary is authored by Helen K Reddel, Keith Allan, Leonard B Bacharier and colleagues.\n\nAccording to the report, care should be personalised and iterative, following an Assess-Adjust-Review cycle that addresses both symptom control and future risk, including severe exacerbations, persistent airflow limitation and treatment-related harm. GINA emphasises objective confirmation of diagnosis wherever possible, and regular assessment of lung function, inhaler technique, adherence, multimorbidity, risk factors (including type 2 biomarkers) and patient goals and preferences.\n\nGINA strongly recommends that all adults, adolescents, children and most preschoolers with asthma receive treatment containing inhaled corticosteroids (ICS), and recommends against treatment with short-acting β2-agonists (SABA) alone. For adults and adolescents, its preferred approach is Track 1: low-dose ICS-formoterol as an anti-inflammatory reliever (AIR), used either as needed only or as maintenance-and-reliever therapy. The report cites a substantial reduction in severe exacerbations compared with SABA-based regimens, and the approach's simplicity, as the reasons. Age-specific pathways for children also emphasise ICS-containing therapy and exacerbation prevention.\n\nFor difficult-to-treat and severe asthma, the report provides structured guidance covering diagnostic verification, optimisation of modifiable factors, inflammatory phenotyping, biologic therapy selection and systemic corticosteroid stewardship. Acute exacerbation care includes long-term preventive treatment, with reassessment of management and the action plan after discharge.\n\nKey 2026 updates include expanded AIR options for adults and children, revised guidance on severe asthma and the selection of biologic treatment, and substantial updates to acute asthma management. GINA also integrates shared decision making, self-management education, implementation and global advocacy, with the aim of reducing preventable asthma morbidity and mortality.",
+  "key_quote": "GINA strongly recommends that all adults, adolescents, children, and most preschoolers with asthma should receive inhaled corticosteroid (ICS)-containing treatment.",
+  "tags": [
+    "asthma",
+    "guidelines",
+    "therapeutics",
+    "paediatrics"
+  ],
+  "people": [
+    "Helen K Reddel",
+    "Keith Allan",
+    "Leonard B Bacharier"
+  ],
+  "for_patients": "The 2026 GINA asthma report recommends that nearly everyone with asthma, including children, receives treatment containing an inhaled steroid, and advises against relying on a quick-relief inhaler alone. It also updates guidance on severe asthma and on treating asthma attacks.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-06T12:34:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42847657/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:42847657",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42847657/",
+    "title": "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes. From population evidence to personalized asthma care.",
+    "author_name": "Helen K Reddel, Keith Allan, Leonard B Bacharier et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "American journal of respiratory and critical care medicine",
+      "doi": "10.1093/ajrccm/aamag542",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Helen K Reddel",
+      "feed": "Submitted",
+      "submitted": true
+    }
+  },
+  "status": "ready"
+}
