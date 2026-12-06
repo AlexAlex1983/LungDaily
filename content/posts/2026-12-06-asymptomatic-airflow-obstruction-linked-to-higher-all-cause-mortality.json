@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality",
+  "headline": "Asymptomatic airflow obstruction linked to higher all-cause mortality in NHANES III analysis",
+  "dek": "Adults with airflow obstruction but no chronic cough, sputum or breathlessness had a higher adjusted risk of death than those with normal spirometry, according to a cohort analysis.",
+  "body": "Adults with airflow obstruction who reported no respiratory symptoms had a higher risk of death from any cause than adults with normal spirometry, according to a study in *Chronic Obstructive Pulmonary Diseases (Miami, Fla.)*.\n\nThe authors, led by Yuyan Hou, Fan Wu and Mingkai Huang, said evidence on the prognosis of asymptomatic airflow obstruction is limited. They analysed data from the Third National Health and Nutrition Examination Survey (NHANES III), including participants with qualified spirometry data, complete physical measurements and mortality follow-up. In total, 12,474 participants were included.\n\nAsymptomatic airflow obstruction was defined as a prebronchodilator FEV1/FVC ratio below 0.70 without chronic cough, chronic sputum or dyspnoea. Normal spirometry was defined as a prebronchodilator FEV1/FVC ratio of 0.70 or above and FEV1 of at least 80% predicted.\n\nAfter adjustment for confounding factors, participants with asymptomatic airflow obstruction had a higher all-cause mortality risk than those with normal spirometry (adjusted hazard ratio 1.23, 95% confidence interval 1.08–1.39; P<0.001).\n\nThe authors concluded that baseline asymptomatic airflow obstruction was independently associated with higher all-cause mortality in this prospective, population-based cohort. They suggested that it may require early follow-up and comprehensive management.",
+  "key_quote": "Baseline asymptomatic airflow obstruction was independently associated with higher all-cause mortality risk in the prospective population-based cohort",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Yuyan Hou",
+    "Fan Wu",
+    "Mingkai Huang"
+  ],
+  "for_patients": "In a large population survey, people whose breathing tests showed airflow obstruction but who had no chronic cough, phlegm or breathlessness were more likely to die during follow-up than people with normal results.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-06T12:09:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138555/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43138555",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138555/",
+    "title": "Association Between Asymptomatic Airflow Obstruction and All-Cause Mortality in Adults: Evidence from the National Health and Nutrition Examination Survey III.",
+    "author_name": "Yuyan Hou, Fan Wu, Mingkai Huang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "extra": {
+      "journal": "Chronic obstructive pulmonary diseases (Miami, Fla.)",
+      "doi": "10.15326/jcopdf.2026.0838",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yuyan Hou",
+      "feed": "Submitted",
+      "submitted": true
+    }
+  },
+  "status": "ready"
+}
