@@ -259,6 +259,25 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     return "\n\n".join(parts)[:2900]
 
 
+def image_ready(image_url: str, tries: int = 3, wait: int = 20) -> bool:
+    """True when the card image is live on the site. Make stops the whole scenario if it cannot
+    download the image (GitHub Pages can lag a minute or two after deploy), so check first."""
+    import time
+    for i in range(tries):
+        try:
+            r = requests.get(image_url, timeout=20, stream=True)
+            ok = r.status_code == 200 and r.headers.get("Content-Type", "").startswith("image/")
+            r.close()
+            if ok:
+                return True
+            log.info("LinkedIn: card image not live yet (%s), try %d of %d", r.status_code, i + 1, tries)
+        except requests.RequestException as e:
+            log.info("LinkedIn: card image check failed (%s), try %d of %d", e, i + 1, tries)
+        if i + 1 < tries:
+            time.sleep(wait)
+    return False
+
+
 def post_via_make(rec: dict, url: str, image_url: str, hashtags: list[str], max_mentions: int = 3) -> str | None:
     text = plain_text(rec, url, hashtags)
     mentions = linkedin_mentions(rec, max_mentions)
@@ -340,8 +359,13 @@ def run_pending() -> int:
         tags = [h[1:] for h in hashtags_for(rec)[:1]]
         tags = (tags + [HASHTAGS[t][1:] for t in rec.get("tags") or [] if t in HASHTAGS])[: int(acfg.get("linkedin_hashtags", 3))]
         if use_make:
-            res = post_via_make(rec, url, f"{base}/cards/{rec['slug']}.png?v={stamp}", tags,
-                                int(acfg.get("linkedin_max_mentions", 3)))
+            image_url = f"{base}/cards/{rec['slug']}.png?v={stamp}"
+            if not image_ready(image_url, int(acfg.get("linkedin_image_tries", 3)),
+                               int(acfg.get("linkedin_image_wait", 20))):
+                # not sent, not counted as a failed attempt: the same post goes out at the next run
+                log.warning("LinkedIn: card image for %s is not live yet, waiting for the next run", rec["slug"])
+                break
+            res = post_via_make(rec, url, image_url, tags, int(acfg.get("linkedin_max_mentions", 3)))
         else:
             res = post(rec, url, acfg, tags)
         shared = rec.setdefault("shared", {})

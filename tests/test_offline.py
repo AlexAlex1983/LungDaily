@@ -187,6 +187,15 @@ def _post3(url, **kw):
 linkedin_share.requests.post = _post3
 for f in _POSTS.glob("*.json"):
     d = _json.loads(f.read_text()); d.pop("shared", None); f.write_text(_json.dumps(d))
+# card image not live yet (GitHub Pages lag) -> nothing sent to Make, no failed attempt counted
+class _G(_R):
+    def close(self): pass
+linkedin_share.requests.get = lambda url, **kw: _G(404, headers={"Content-Type": "text/html"})
+import time as _time; _real_sleep = _time.sleep; _time.sleep = lambda s: None
+assert linkedin_share.run_pending() == 0 and not hooks
+assert not any(_json.loads(f.read_text()).get("linkedin_attempts") for f in _POSTS.glob("*.json"))
+_time.sleep = _real_sleep
+linkedin_share.requests.get = lambda url, **kw: _G(200, headers={"Content-Type": "image/png"})
 n_li = linkedin_share.run_pending()
 assert n_li >= 3 and len(hooks) == n_li, (n_li, len(hooks))
 u, pl = hooks[0]
