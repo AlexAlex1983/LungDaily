@@ -4320,5 +4320,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-fda-grants-fast-track-designation-to-nanoparticle-injection-jnj-1900-f",
+    "headline": "FDA grants fast track designation to nanoparticle injection JNJ-1900 for unresectable lung cancer",
+    "dek": "The designation covers JNJ-1900 (NBTXR3) in locally advanced, unresectable stage 2B and 3 non-small cell lung cancer; the product is not FDA-approved.",
+    "body": "The US Food and Drug Administration (FDA) has granted fast track designation to JNJ-1900, an experimental nanoparticle injection designed to make radiation more effective against lung tumours that cannot be removed with surgery, according to a report by Investing.com on 3 December.\n\nThe designation covers locally advanced, unresectable stage 2B and 3 non-small cell lung cancer. The setting specified is treatment with chemotherapy and radiation, followed by the immunotherapy durvalumab.\n\nThe product, also called NBTXR3, is not approved by the FDA. No new lung cancer trial results were released with the announcement.\n\nThe news was carried by the aggregator inkl, which relayed the Investing.com report.",
+    "key_quote": "No new lung cancer trial results were released with the announcement.",
+    "tags": [
+      "lung-cancer",
+      "therapeutics",
+      "policy"
+    ],
+    "people": [],
+    "for_patients": "An experimental injection that aims to make radiation work better has received FDA fast track status for stage 2B and 3 non-small cell lung cancer that cannot be removed by surgery. It is not approved, and no new results were released.",
+    "category": "approvals",
+    "score": 6.0,
+    "created_at": "2026-12-06T20:43:19+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It repeats the headline and dek (FDA fast track for JNJ-1900/NBTXR3 in unresectable stage 2B/3 NSCLC, not approved) and adds only the durvalumab setting and the 'no new results' note. A reader learns almost nothing beyond the headline.",
+        "The article gives no substantive details about the product, the evidence behind it, the sponsor, or what fast track status means. The last paragraph, about inkl relaying the Investing.com report, is filler.",
+        "The key_quote is just the source's statement that no results were released. It does not add information."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.inkl.com/news/nanoparticle-injection-meant-to-boost-radiation-in-inoperable-lung-cancer-wins-fda-fast-track-without-new-data"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:44e4a36cf19e4a70",
+      "source": "rss",
+      "url": "https://www.inkl.com/news/nanoparticle-injection-meant-to-boost-radiation-in-inoperable-lung-cancer-wins-fda-fast-track-without-new-data",
+      "title": "Nanoparticle Injection Meant to Boost Radiation in Inoperable Lung Cancer Wins FDA Fast Track Without New Data",
+      "author_name": "inkl",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-06T15:02:06+00:00",
+      "extra": {
+        "feed": "Google News — respiratory trial results",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
