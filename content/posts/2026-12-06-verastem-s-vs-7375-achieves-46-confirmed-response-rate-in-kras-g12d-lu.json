@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu",
+  "headline": "Verastem's VS-7375 achieves 46% confirmed response rate in KRAS G12D lung cancer cohort",
+  "dek": "Verastem Oncology reported a 46 per cent confirmed response rate for VS-7375 at 600 mg daily in previously treated KRAS G12D NSCLC, in a single-arm Phase 1/2 cohort.",
+  "body": "Verastem Oncology said on Saturday 5 December that 12 of 26 previously treated patients with KRAS G12D metastatic non-small cell lung cancer (NSCLC) had a confirmed response to VS-7375 at 600 mg a day, a rate of 46 per cent. The data cutoff was 13 November. The figures were presented in a late-breaking oral session at the IASLC/ASCO North America Conference on Lung Cancer in Scottsdale, Arizona.\n\nThe cohort is part of the open-label Phase 1/2 TARGET-D 101 study and has no comparison arm. The disease control rate was 88 per cent (23 of 26 patients) over a median follow-up of 4.9 months, and two patients had a 100 per cent reduction in target lesions. The six-month landmark progression-free survival rate was 64 per cent. Verastem's 14 October release had reported 10 confirmed responses among 23 patients (43 per cent) and a six-month rate of 72 per cent.\n\nTreatment-related adverse events were mostly low-grade and gastrointestinal, according to the release. Seven patients (27 per cent) had a grade 3 treatment-related event, and no grade 4 or 5 events were reported. One patient stopped treatment because of grade 2 nausea and vomiting, and five (19 per cent) had a dose reduction.\n\nVerastem's registration-directed Phase 2 trial, TARGET-D 202, is enrolling patients at 900 mg once daily. Michael G. Kauffman, president of development at Verastem, said in the release that in the broader programme data the 900 mg dose reached target plasma levels in most patients, associated with deeper tumour reductions and higher response rates with comparable tolerability.\n\nVerastem says no FDA-approved therapy specifically targets KRAS G12D mutations, which it estimates occur in about 5 per cent of non-squamous NSCLC cases, or about 10,000 new US cases a year. GenFleet Therapeutics, which licensed VS-7375 to Verastem for markets outside mainland China, Hong Kong, Macau and Taiwan, reported a 52.1 per cent confirmed response rate in a separate Phase 2 study of the same molecule, GFH375, at 600 mg.",
+  "key_quote": "the 900 mg dose level achieved target plasma levels in most patients which were associated with deeper tumor reductions and higher response rates",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Michael G. Kauffman"
+  ],
+  "for_patients": "In an early trial with no comparison group, 12 of 26 previously treated people with KRAS G12D lung cancer responded to the experimental drug VS-7375. It remains under study and is not an approved treatment.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-06T05:09:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://mugglehead.com/verastem-oncology-vs-7375-kras-g12d-lung-cancer-update/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:03ed0b5b199c4f90",
+    "source": "rss",
+    "url": "https://mugglehead.com/verastem-oncology-vs-7375-kras-g12d-lung-cancer-update/",
+    "title": "Verastem Oncology's KRAS G12D inhibitor shows 46% confirmed response rate in lung cancer",
+    "author_name": "Mugglehead Investment Magazine",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T22:43:28+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

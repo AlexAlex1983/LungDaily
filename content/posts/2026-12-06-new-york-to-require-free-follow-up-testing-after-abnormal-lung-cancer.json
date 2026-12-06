@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer",
+  "headline": "New York to require free follow-up testing after abnormal lung cancer scans from January 2027",
+  "dek": "A law signed by Gov. Kathy Hochul will bar out-of-pocket charges for follow-up screening and diagnostic services after an abnormal initial low-dose CT scan, according to press reports.",
+  "body": "New York insurers will have to cover follow-up lung cancer screening and diagnostic services at no cost to patients under a law due to take effect on 1 January 2027. Gov. Kathy Hochul signed the legislation, S2000A/A1195A, on 4 December 2025. It applies once a provider recommends further testing after an abnormal initial low-dose CT scan.\n\nAccording to Becker's Payer, the measure amends state insurance law covering individual, group and HMO policies. Insurers must cover follow-up services when a provider recommends them and they align with nationally recognised clinical practice guidelines. Radiology Business notes that the law prohibits out-of-pocket charges for follow-up services after an abnormal initial scan. Becker's Payer also reports that medical management and utilisation review, including prior authorisation, remain permitted. For people in high-deductible health plans, coverage may stay subject to the annual deductible if removing cost sharing would disqualify members from HSA eligibility.\n\nAt the signing press conference, Hochul said a cancer screening, particularly for lung cancer, is what gives you a new lease on life, according to Spectrum News. She also said early diagnosis raises the chance of survival. The governor's office said about 7,400 people in the state die from lung cancer each year, and the New York State Department of Health puts annual diagnoses at about 13,000 to 14,000.\n\nMichael Davoli, speaking for the American Cancer Society Cancer Action Network, said earlier detection provides more treatment options and can reduce lung cancer mortality, and that the law ensures costs do not prevent patients from completing screening or delay treatment.\n\nFigures on screening uptake differ between sources. Radiology Business reports that 22% of high-risk adults in New York have been screened, while the American Lung Association puts the figure at 29.8%, against 24.4% nationally. The American Lung Association reports that 34.0% of cases in the state are caught early, versus 29.3% nationally, and that the five-year survival rate is 37.0%, compared with 31.0% nationally.",
+  "key_quote": "",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "policy",
+    "equity"
+  ],
+  "people": [
+    "Kathy Hochul",
+    "Michael Davoli"
+  ],
+  "for_patients": "From 1 January 2027, New York insurers must cover follow-up tests at no cost when a provider recommends them after an abnormal first low-dose CT lung scan. Some high-deductible plans may still apply the annual deductible.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-06T05:09:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://hoodline.com/2026/12/new-york-insurers-must-cover-follow-up-lung-cancer-scans-free-starting-january-2027/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e109fec7ae00dee3",
+    "source": "rss",
+    "url": "https://hoodline.com/2026/12/new-york-insurers-must-cover-follow-up-lung-cancer-scans-free-starting-january-2027/",
+    "title": "NY Law Covers Follow-Up Lung Cancer Screenings in 2027",
+    "author_name": "Hoodline",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T21:50:40+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
