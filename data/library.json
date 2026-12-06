@@ -307,7 +307,8 @@
     "2026-12-05-afatinib-and-osimertinib-show-similar-survival-in-uncommon-egfr-mutati": "research/research-13.jpg",
     "2026-12-05-nccn-adds-zidesamtinib-to-guidelines-for-pretreated-ros1-positive-nscl": "ctscan/ctscan-14.jpg",
     "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer": "ctscan/ctscan-01.jpg",
-    "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu": "ctscan/ctscan-04.jpg"
+    "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu": "ctscan/ctscan-04.jpg",
+    "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality": "data/data-03.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -510,7 +511,8 @@
     "lungs/lungs-06.jpg": 260,
     "data/data-07.jpg": 282,
     "data/data-12.jpg": 301,
-    "globe/globe-21.jpg": 304
+    "globe/globe-21.jpg": 304,
+    "data/data-03.jpg": 309
   },
-  "counter": 308
+  "counter": 309
 }

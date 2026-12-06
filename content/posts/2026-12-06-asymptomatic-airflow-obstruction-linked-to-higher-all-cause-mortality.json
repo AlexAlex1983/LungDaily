@@ -47,5 +47,8 @@
       "submitted": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-06T12:45:15+00:00",
+  "shared": {},
+  "x_attempts": 1
 }
