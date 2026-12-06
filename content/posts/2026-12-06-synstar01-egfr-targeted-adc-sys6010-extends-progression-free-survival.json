@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival",
+  "headline": "SYNSTAR01: EGFR-targeted ADC SYS6010 extends progression-free survival after EGFR-TKI failure",
+  "dek": "In a Lancet-published phase III trial of 399 patients in China, SYS6010 reduced the hazard of progression or death by 64% versus platinum–pemetrexed chemotherapy.",
+  "body": "The phase III SYNSTAR01 trial found a progression-free survival advantage for SYS6010, an investigational EGFR-targeted antibody–drug conjugate (ADC), over platinum–pemetrexed chemotherapy. Patients had EGFR-mutated advanced non-small-cell lung cancer (NSCLC) that had progressed after treatment with an EGFR tyrosine kinase inhibitor (TKI), according to Oncodaily's report. The results were published in The Lancet on 4 December 2026.\n\nThe randomised study enrolled 399 patients at 65 hospitals in China. Median progression-free survival was 10.1 months with SYS6010 and 5.7 months with chemotherapy (HR 0.36; P < 0.0001). The trial met its primary endpoint at a prespecified interim analysis, and objective responses were more frequent with SYS6010.\n\nGrade 3 or higher treatment-related adverse events occurred in 65% of patients receiving SYS6010 and 34% of those receiving chemotherapy. Overall survival data remain immature.\n\nThe study was led by Ziming Li, Zhangzhou Huang and colleagues, with Shun Lu as principal investigator. SYS6010 consists of a humanised EGFR-directed antibody linked to JS-1, a topoisomerase I inhibitor payload. Oncodaily reported that after the conjugate binds EGFR and is internalised, it releases its cytotoxic component. The article noted that resistance to a kinase inhibitor does not necessarily mean tumour cells have lost EGFR protein expression, which provides the rationale for EGFR-targeted ADCs.",
+  "key_quote": "Overall survival remains immature, leaving the long-term benefit–risk profile unresolved.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Ziming Li",
+    "Zhangzhou Huang",
+    "Shun Lu"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-06T20:10:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://oncodaily.com/lung-oncology/synstar01"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a23ba60dbd00cf62",
+    "source": "rss",
+    "url": "https://oncodaily.com/lung-oncology/synstar01",
+    "title": "SYNSTAR01 Phase III: EGFR-Targeted ADC SYS6010 Reduces Risk of Progression or Death by 64% After EGFR-TKI Failure",
+    "author_name": "Oncodaily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T19:04:41+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

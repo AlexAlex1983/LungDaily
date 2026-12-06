@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-06-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be",
+  "headline": "Zongertinib reaches median PFS of 16.5 months in updated first-line Beamion LUNG-1 data",
+  "dek": "Boehringer Ingelheim reported updated Phase Ib results at ESMO Asia Congress 2026 for HERNEXEOS in treatment-naïve patients with HER2-mutant advanced NSCLC.",
+  "body": "Boehringer Ingelheim has reported updated results from the Phase Ib Beamion LUNG-1 trial at the ESMO Asia Congress 2026 in Singapore. The data concern HERNEXEOS (zongertinib tablets) in treatment-naïve patients (N=74) with advanced non-small cell lung cancer (NSCLC) with HER2 (ERBB2) activating mutations in the tyrosine kinase domain. The company said the analysis builds on first-line results published earlier this year in The New England Journal of Medicine.\n\nAt the data cut-off of 7 April 2026, the confirmed objective response rate was 78% (95% CI: 68-86). Eleven per cent of patients achieved a complete response, 68% a partial response and 96% disease control. Median duration of response was 16.7 months (95% CI: 9.8-not calculable), up 1.5 months from the previous analysis (15.2 months). Median progression-free survival reached 16.5 months (95% CI: 11.1-not calculable), about two months longer than the earlier estimate of 14.4 months. Thirty-five per cent of patients remained on treatment at data cut-off.\n\nWith longer follow-up, no new safety findings were identified, and the company said the safety profile remained consistent with earlier observations.\n\nProfessor Yi-Long Wu of Guangdong Provincial People's Hospital, the presenting author and Chairman of the Chinese Thoracic Oncology Group, said the updated data mark \"an important clinical advancement in this hard-to-treat population\".\n\nHERNEXEOS is also being studied in two Phase III trials. Beamion LUNG-2 (NCT06151574) is comparing it with standard of care as first-line therapy in unresectable, locally advanced or metastatic HER2-mutant NSCLC; target enrolment has been reached. Beamion LUNG-3 (NCT07195695) is testing it as adjuvant monotherapy against standard of care in early-stage, resectable HER2-mutant NSCLC and is ongoing.",
+  "key_quote": "mark an important clinical advancement in this hard-to-treat population",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Yi-Long Wu",
+    "Itziar Canamasas"
+  ],
+  "for_patients": "Updated trial results show that the tablet zongertinib (HERNEXEOS) kept cancer under control for a median of 16.5 months in people with previously untreated advanced lung cancer with a HER2 mutation. Larger trials are still under way.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-06T20:10:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.wboc.com/online_features/press_releases/hernexeos-reached-median-pfs-of-16-5-months-in-updated-phase-ib-beamion-lung-1/article_ea417e90-1c0a-5067-b1a7-0f94b1fadbe0.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:541ea0e443722971",
+    "source": "rss",
+    "url": "https://www.wboc.com/online_features/press_releases/hernexeos-reached-median-pfs-of-16-5-months-in-updated-phase-ib-beamion-lung-1/article_ea417e90-1c0a-5067-b1a7-0f94b1fadbe0.html",
+    "title": "HERNEXEOS® reached median PFS of 16.5 months in updated Phase Ib Beamion LUNG-1 results for HER2-mutant advanced NSCLC as first-line treatment",
+    "author_name": "WBOC TV",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T01:00:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
