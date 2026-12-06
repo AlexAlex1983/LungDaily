@@ -17,11 +17,15 @@ import urllib.parse
 
 import requests
 
-from .util import DATA, POSTS, log, read_json, settings, write_json
+import datetime as dt
+
+from .util import DATA, POSTS, log, now, parse_date, read_json, settings, write_json
 
 AMPLIFY_QUEUE = DATA / "amplify_queue.json"
 HELD = DATA / "held.json"
 TWEET_URL = "https://api.x.com/2/tweets"
+NO_CREDITS = "__x_no_credits__"   # post_x result when the X account is out of pay-per-use credits
+X_BACKLOG_HOURS = 48                # keep unposted articles queued this long while X is unavailable
 
 
 def _env(name: str) -> str:
@@ -126,7 +130,7 @@ def post_x(rec: dict, url: str, cfg: dict) -> str | None:
     r = requests.post(TWEET_URL, json=body, headers={"Authorization": _oauth1_header("POST", TWEET_URL)}, timeout=30)
     if r.status_code == 402:
         log.error("X posting: 402 — credits exhausted")
-        return None
+        return NO_CREDITS
     if r.status_code >= 400 and "quote_tweet_id" in body:
         body.pop("quote_tweet_id")  # quoted post may be protected/deleted — retry as a plain post
         r = requests.post(TWEET_URL, json=body, headers={"Authorization": _oauth1_header("POST", TWEET_URL)}, timeout=30)
@@ -191,6 +195,7 @@ def run(stats: dict | None = None) -> None:
     acfg, base = cfg["amplify"], cfg["site"]["base_url"].rstrip("/")
     queue = read_json(AMPLIFY_QUEUE, [])
     done = []
+    no_credits, x_posted, max_x = False, 0, int(acfg.get("x_max_posts_per_run", 2))
     for slug in queue:
         path = POSTS / f"{slug}.json"
         rec = read_json(path, None)
@@ -201,10 +206,21 @@ def run(stats: dict | None = None) -> None:
         shared = rec.setdefault("shared", {})
         retry = False
         if acfg["x_post"] and "x" not in shared:
-            tid = post_x(rec, url, acfg)
-            if tid:
+            pub = parse_date(rec.get("published_at"))
+            fresh = pub is None or now() - pub < dt.timedelta(hours=X_BACKLOG_HOURS)
+            if no_credits or x_posted >= max_x:
+                # X out of credits, or this run's posting cap reached: wait in the queue without
+                # counting an attempt, so a backlog goes out a few per run once X works again
+                retry = fresh
+                tid = None
+            else:
+                tid = post_x(rec, url, acfg)
+            if tid == NO_CREDITS:
+                no_credits, tid, retry = True, None, fresh
+            elif tid:
                 shared["x"] = tid
-            elif os.environ.get("X_ACCESS_TOKEN"):
+                x_posted += 1
+            elif not retry and os.environ.get("X_ACCESS_TOKEN") and not no_credits and x_posted < max_x:
                 attempts = rec.get("x_attempts", 0) + 1
                 rec["x_attempts"] = attempts
                 retry = attempts < 4  # try again on the next runs, then give up

@@ -125,6 +125,7 @@ pictures:
 
 amplify:
   x_post: true                    # post each article from the site's X account
+  x_max_posts_per_run: 2          # cap per run so a backlog (e.g. after X credits run out) goes out gradually
   x_quote_source_tweet: true      # for X-sourced items, quote the original post (author gets notified)
   x_mention_authors: true         # tag the source author, accounts they tagged, and followed voices named in the article
   x_max_mentions: 3               # at most this many @tags per post
