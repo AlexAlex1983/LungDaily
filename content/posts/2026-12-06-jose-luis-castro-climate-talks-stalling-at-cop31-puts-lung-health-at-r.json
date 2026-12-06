@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r",
+  "headline": "José Luis Castro: Climate talks stalling at COP31 puts lung health at risk",
+  "dek": "In a Jamaica Gleaner commentary, José Luis Castro argues that the lack of agreement at COP31 in Antalya has direct consequences for people with chronic respiratory disease.",
+  "body": "Writing in the Jamaica Gleaner, José Luis Castro said that when climate diplomacy fails, \"our lungs pay the price\". He noted that COP31 ended without consensus on the proposed Antalya Pact, with disagreements over the transition away from fossil fuels and adaptation finance unresolved. Progress was made on the just transition and adaptation indicators.\n\nCastro cited the World Health Organization's estimate that household and ambient air pollution are associated with around seven million premature deaths a year. He also pointed to Southern California research involving more than 2,000 children, which found that lung function improved significantly between ages 11 and 15 as levels of fine particles and nitrogen dioxide fell.\n\nHe wrote that wildfire smoke can become a health emergency hundreds of kilometres from the fires, and that hot, sunny weather speeds the formation of ground-level ozone, worsening asthma and other respiratory conditions. Flooded roads can stop people collecting medication, he said, and power cuts can interrupt oxygen therapy.\n\nCastro said most asthma deaths occur in low- and lower-middle-income countries. He quoted Tedros Adhanom Ghebreyesus, who described the COP31 outcome as a grave setback and said at a Health Day press conference on 9 November that finance, capacity and coordination to apply health tools at scale are too often missing.",
+  "key_quote": "What is missing too often is the finance, capacity and coordination to apply them at scale.",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "asthma",
+    "copd"
+  ],
+  "people": [
+    "José Luis Castro",
+    "Tedros Adhanom Ghebreyesus",
+    "Geeta Chaudhary"
+  ],
+  "for_patients": "A commentary argues that delays in cutting emissions affect people with asthma and COPD, through wildfire smoke, heat-driven ozone, and disruption to access to medication and oxygen.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-06T14:29:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://jamaica-gleaner.com/article/commentary/20261206/jose-luis-castro-when-climate-diplomacy-fails-our-lungs-pay-price"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4545b1542f04c238",
+    "source": "rss",
+    "url": "https://jamaica-gleaner.com/article/commentary/20261206/jose-luis-castro-when-climate-diplomacy-fails-our-lungs-pay-price",
+    "title": "José Luis Castro | When climate diplomacy fails, our lungs pay the price",
+    "author_name": "Jamaica Gleaner",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T06:06:12+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

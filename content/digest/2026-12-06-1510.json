@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Sunday, 6 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Real-World Biologic Use in Asthma and COPD: Clinical Forum Perspectives",
+      "url": "https://hcplive.com/view/real-world-biologic-use-asthma-copd-clinical-forum-perspectives",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "Pulmonary clinicians at an HCPLive forum discussed how biomarkers, dosing intervals, comorbidities and coverage shape biologic choice in asthma and COPD. In polling, insurance coverage edged out biomarkers as the leading driver of biologic selection in severe asthma, and mucus-plugging data have not yet changed prescribing."
+    },
+    {
+      "title": "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes",
+      "url": "https://academic.oup.com/ajrccm/article/212/12/2919/8885525",
+      "publisher": "American Journal of Respiratory and Critical Care Medicine",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Executive summary of the 2026 GINA report in the December issue of AJRCCM. Key changes include expanded anti-inflammatory reliever options for adults and children, revised guidance on severe asthma and biologic selection, substantial updates to acute asthma management and oxygen therapy, and giving epinephrine first when anaphylaxis accompanies asthma."
+    },
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using self-reported ZOE app data from 11,535 adults with asthma, researchers tested whether five routinely available primary-care variables could prioritise patients for review. Younger age, female sex, higher BMI, allergic rhinitis and former smoking predicted symptoms, but overall predictive performance was modest."
+    },
+    {
+      "title": "Premature births, deformities: The newborn victims of New Delhi's toxic air",
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air",
+      "publisher": "Al Jazeera",
+      "published_date": "2026-12-06",
+      "topic": "air_pollution",
+      "summary": "Doctors at New Delhi hospitals report concern about congenital abnormalities, premature births and other newborn complications, pointing to the city's severe air pollution as a possible contributing factor and citing growing research on the link."
+    },
+    {
+      "title": "Regional perspectives on air quality and health: WHO European Region: technical brief",
+      "url": "https://www.who.int/publications/i/item/B09568",
+      "publisher": "World Health Organization",
+      "published_date": "2026-12-02",
+      "topic": "air_pollution",
+      "summary": "WHO technical brief examining air pollution and its health impacts in the WHO European Region, reviewing regional evidence, policy responses such as the Budapest Declaration, transboundary cooperation and the revised EU Ambient Air Quality Directive, and priorities for implementing WHO air quality guidelines."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A Bengaluru study highlights respiratory risks of prolonged particulate exposure, including persistent cough, wheezing and breathlessness. A pulmonologist explains that PM10 mainly irritates the upper airways and worsens asthma, while PM2.5 penetrates deep into the lungs and contributes to respiratory and cardiovascular disease."
+    },
+    {
+      "title": "AstraZeneca Shares Five-Year Survival Data for Tagrisso Combination in Lung Cancer Trial",
+      "url": "https://www.benzinga.com/markets/biotech/26/12/63866982/astrazeneca-shares-five-year-survival-data-for-tagrisso-combination-in-lung-cancer-trial",
+      "publisher": "Benzinga",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "Updated exploratory FLAURA2 data presented at ESMO Asia 2026 show first-line osimertinib plus platinum-pemetrexed chemotherapy reduced the risk of death by 28% versus osimertinib alone in advanced EGFR-mutated NSCLC. An estimated 41% of patients on the combination were alive at five years versus 27% on monotherapy."
+    },
+    {
+      "title": "November Roundup of FDA Approvals in Oncology: Decisions to Know",
+      "url": "https://www.onclive.com/view/november-roundup-of-fda-approvals-in-oncology-decisions-to-know",
+      "publisher": "OncLive",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "OncLive's November roundup includes the FDA accelerated approval of neladalkib (Nelkarmi) for previously treated locally advanced or metastatic ALK-positive NSCLC and fast track designation for JNJ-1900 with chemoradiotherapy followed by durvalumab in unresectable stage IIB/III NSCLC."
+    }
+  ]
+}
