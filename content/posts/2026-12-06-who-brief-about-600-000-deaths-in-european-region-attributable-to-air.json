@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-06-who-brief-about-600-000-deaths-in-european-region-attributable-to-air",
+  "headline": "WHO brief: about 600,000 deaths in European Region attributable to air pollution",
+  "dek": "A WHO technical brief says 96% of cities and towns in the European Region exceed the annual PM2.5 guideline level, despite improvements in air quality.",
+  "body": "A new technical brief from the World Health Organization (WHO) examines air pollution and its health impacts in the WHO European Region, covering regional evidence, policy responses and priorities for action.\n\nAccording to the brief, approximately 600 000 deaths in the region are attributable to air pollution, despite improvements in air quality. It states that 96% of cities and towns exceed the WHO annual guideline level for fine particulate matter (PM2.5). The brief also points to persistent inequalities in exposure and energy access that particularly affect disadvantaged populations, and says fossil fuel dependence and climate change compound regional challenges.\n\nThe document reviews regional initiatives, including the Budapest Declaration, transboundary cooperation and the revised European Union Ambient Air Quality Directive. National and local examples illustrate emission reduction measures, monitoring systems and health impact assessments.\n\nPriority actions listed in the brief include strengthening air quality standards, accelerating equitable access to renewable and clean household energy, improving indoor air quality and enhancing intersectoral collaboration. WHO says these efforts aim to reduce health inequalities and advance implementation of its air quality guidelines.\n\nThe brief forms part of the WHO Air Quality, Energy, and Health Science and Policy Summaries (SPS), which provide concise overviews of current knowledge on air quality, energy access, climate change and health to support decision-makers. The summaries are developed through a multistakeholder consultation involving experts from WHO advisory groups, including the Scientific Advisory Group on Air Pollution and Health and the Global Air Pollution and Health – Technical Advisory Group, as well as WHO Collaborating Centres, UN agencies, academia and civil society.",
+  "key_quote": "approximately 600 000 deaths are attributable to air pollution, and 96% of cities and towns exceed the WHO annual guideline level for fine particulate matter (PM2.5)",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "equity"
+  ],
+  "people": [],
+  "for_patients": "A WHO report says air pollution is linked to about 600,000 deaths in the European Region and that most cities and towns exceed WHO's yearly guideline level for fine particles. It says people in disadvantaged groups are particularly affected.",
+  "category": "policy",
+  "score": 9.5,
+  "created_at": "2026-12-06T12:18:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.who.int/publications/i/item/B09568"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-f378471be8148aba",
+    "source": "rss",
+    "url": "https://www.who.int/publications/i/item/B09568",
+    "title": "Regional perspectives on air quality and health: WHO European Region: technical brief",
+    "author_name": "who.int",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T12:18:01.884227+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
