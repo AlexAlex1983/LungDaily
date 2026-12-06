@@ -308,7 +308,8 @@
     "2026-12-05-nccn-adds-zidesamtinib-to-guidelines-for-pretreated-ros1-positive-nscl": "ctscan/ctscan-14.jpg",
     "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer": "ctscan/ctscan-01.jpg",
     "2026-12-06-verastem-s-vs-7375-achieves-46-confirmed-response-rate-in-kras-g12d-lu": "ctscan/ctscan-04.jpg",
-    "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality": "data/data-03.jpg"
+    "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality": "data/data-03.jpg",
+    "2026-12-06-who-brief-about-600-000-deaths-in-european-region-attributable-to-air": "pollution/pollution-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -472,7 +473,7 @@
     "globe/globe-19.jpg": 160,
     "asthma/asthma-01.jpg": 161,
     "asthma/asthma-18.jpg": 162,
-    "pollution/pollution-09.jpg": 163,
+    "pollution/pollution-09.jpg": 310,
     "research/research-05.jpg": 165,
     "research/research-18.jpg": 166,
     "pharma/pharma-22.jpg": 302,
@@ -514,5 +515,5 @@
     "globe/globe-21.jpg": 304,
     "data/data-03.jpg": 309
   },
-  "counter": 309
+  "counter": 310
 }

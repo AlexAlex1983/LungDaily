@@ -888,5 +888,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-06T08:00:16+00:00"
+  },
+  "2026-12-06-who-brief-about-600-000-deaths-in-european-region-attributable-to-air": {
+    "kind": "air",
+    "body": "World Health Organization (WHO)",
+    "subject": "WHO Air Quality, Energy, and Health Science and Policy Summaries (SPS)",
+    "condition": "air pollution",
+    "country": "European Region",
+    "outcome": "strategy / report published",
+    "date": "2026-12-06",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-06T13:00:18+00:00"
   }
 }
