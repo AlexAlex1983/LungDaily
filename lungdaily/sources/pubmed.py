@@ -35,6 +35,21 @@ def collect() -> list[dict]:
     return parse_efetch(r.text)
 
 
+def fetch_one(pmid: str) -> dict | None:
+    """One PubMed record by PMID through E-utilities (the PubMed web page shows bots a browser check)."""
+    params = {"db": "pubmed", "tool": "lungdaily", "id": pmid, "retmode": "xml"}
+    if os.environ.get("NCBI_API_KEY"):
+        params["api_key"] = os.environ["NCBI_API_KEY"]
+    try:
+        r = requests.get(f"{EUTILS}/efetch.fcgi", params=params, timeout=60)
+        r.raise_for_status()
+        items = parse_efetch(r.text)
+    except (requests.RequestException, ET.ParseError) as e:
+        log.warning("PubMed %s failed: %s", pmid, e)
+        return None
+    return items[0] if items else None
+
+
 def parse_efetch(xml_text: str) -> list[dict]:
     items = []
     root = ET.fromstring(xml_text)

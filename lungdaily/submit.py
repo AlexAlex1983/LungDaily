@@ -55,6 +55,15 @@ def item_from_text(url: str, raw: str) -> dict | None:
 
 def item_from_url(url: str) -> dict | None:
     url = real_url(url.strip())
+    pm = re.match(r"https?://(?:www\.)?pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", url)
+    if pm:   # PubMed pages show bots a browser check: read the record (abstract) via E-utilities
+        from .sources.pubmed import fetch_one
+        item = fetch_one(pm.group(1))
+        if not item:
+            log.error("From URL: PubMed record %s could not be read", pm.group(1))
+            return None
+        item.setdefault("extra", {}).update({"feed": "Submitted", "submitted": True})
+        return item
     try:
         r = requests.get(url, timeout=30, headers={"User-Agent": UA, "Accept-Language": "en"})
         r.raise_for_status()
