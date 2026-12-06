@@ -33,7 +33,22 @@ jobs:
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          X_TOKEN_KEY: ${{ secrets.X_TOKEN_KEY }}
         run: python -m lungdaily.run follow
+      # X OAuth 2.0 refresh tokens change on every use: keep the new (encrypted) one even if the run failed.
+      - name: Save X token
+        if: ${{ always() }}
+        run: |
+          git config user.name "lungdaily-bot"
+          git config user.email "lungdaily-bot@users.noreply.github.com"
+          if [ -f data/x_oauth.enc ] && [ -n "$(git status --porcelain data/x_oauth.enc)" ]; then
+            git add data/x_oauth.enc
+            git commit -m "x token: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash -q origin main && git push
+          fi
+
       - name: Save state
         run: |
           git config user.name "lungdaily-bot"

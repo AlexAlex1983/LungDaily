@@ -1,6 +1,7 @@
 """Share new articles on X and Telegram (LinkedIn runs after deploy: linkedin_share.run), and send a run report to your private Telegram chat.
 
-X posting uses OAuth 1.0a user context: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET
+X posting uses OAuth 2.0 user context (x_oauth2.py: X_CLIENT_ID, X_TOKEN_KEY, X_REFRESH_TOKEN) when set up,
+else OAuth 1.0a (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET; retired by X in early 2027)
 (the site's own X account). Telegram: TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL (e.g. @lungdaily),
 TELEGRAM_ADMIN_CHAT_ID (your user id, for reports).
 """
@@ -120,20 +121,40 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
         head = head[: max(20, len(head) - (len(prefix) + 23 - 280) - 1)].rstrip() + "…"
 
 
+def _oauth1_ok() -> bool:
+    return all(os.environ.get(k) for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"))
+
+
+def x_configured() -> bool:
+    from . import x_oauth2
+    return x_oauth2.configured() or _oauth1_ok()
+
+
+def x_auth(method: str, url: str) -> str | None:
+    """Authorization header for the @LungDaily account: OAuth 2.0 user token (X_CLIENT_ID + X_TOKEN_KEY +
+    refresh token) when set up, else the OAuth 1.0a keys (retired by X in early 2027)."""
+    from . import x_oauth2
+    if x_oauth2.configured():
+        h = x_oauth2.auth_header()
+        if h:
+            return h
+    return _oauth1_header(method, url) if _oauth1_ok() else None
+
+
 def post_x(rec: dict, url: str, cfg: dict) -> str | None:
-    if not all(os.environ.get(k) for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")):
+    if not x_configured():
         log.info("X posting: credentials missing, skipping")
         return None
     body = {"text": x_text(rec, url, cfg, settings()["site"])}
     if cfg["x_quote_source_tweet"] and rec["embed"].get("type") == "x" and rec["embed"].get("tweet_id"):
         body["quote_tweet_id"] = rec["embed"]["tweet_id"]
-    r = requests.post(TWEET_URL, json=body, headers={"Authorization": _oauth1_header("POST", TWEET_URL)}, timeout=30)
+    r = requests.post(TWEET_URL, json=body, headers={"Authorization": x_auth("POST", TWEET_URL) or ""}, timeout=30)
     if r.status_code == 402:
         log.error("X posting: 402 — credits exhausted")
         return NO_CREDITS
     if r.status_code >= 400 and "quote_tweet_id" in body:
         body.pop("quote_tweet_id")  # quoted post may be protected/deleted — retry as a plain post
-        r = requests.post(TWEET_URL, json=body, headers={"Authorization": _oauth1_header("POST", TWEET_URL)}, timeout=30)
+        r = requests.post(TWEET_URL, json=body, headers={"Authorization": x_auth("POST", TWEET_URL) or ""}, timeout=30)
     if r.status_code >= 400:
         detail = " ".join(r.text.split())[:400]
         hint = (" — check that the Access Token/Secret were generated AFTER setting the app to Read and write, "
@@ -220,7 +241,7 @@ def run(stats: dict | None = None) -> None:
             elif tid:
                 shared["x"] = tid
                 x_posted += 1
-            elif not retry and os.environ.get("X_ACCESS_TOKEN") and not no_credits and x_posted < max_x:
+            elif not retry and x_configured() and not no_credits and x_posted < max_x:
                 attempts = rec.get("x_attempts", 0) + 1
                 rec["x_attempts"] = attempts
                 retry = attempts < 4  # try again on the next runs, then give up

@@ -16,7 +16,7 @@ import re
 
 import requests
 
-from .amplify import _env, _oauth1_header
+from .amplify import _env, x_auth, x_configured
 from .util import DATA, load_yaml, log, now, parse_date, read_json, settings, write_json
 
 CANDIDATES = DATA / "follow_candidates.json"
@@ -48,14 +48,14 @@ def note_candidates(users: list[dict]) -> None:
 
 
 def _creds_ok() -> bool:
-    return all(_env(k) for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"))
+    return x_configured()
 
 
 def _me(state: dict) -> str | None:
     if state.get("me_id"):
         return state["me_id"]
     url = f"{API}/users/me"
-    r = requests.get(url, headers={"Authorization": _oauth1_header("GET", url)}, timeout=30)
+    r = requests.get(url, headers={"Authorization": x_auth("GET", url) or ""}, timeout=30)
     if r.ok:
         state["me_id"] = r.json()["data"]["id"]
         state["me_username"] = r.json()["data"]["username"]
@@ -75,13 +75,13 @@ def _lookup_id(username: str) -> str | None:
 def _follow(me: str, target_id: str) -> tuple[bool, str]:
     url = f"{API}/users/{me}/following"
     r = requests.post(url, json={"target_user_id": target_id},
-                      headers={"Authorization": _oauth1_header("POST", url)}, timeout=30)
+                      headers={"Authorization": x_auth("POST", url) or ""}, timeout=30)
     return r.ok, f"{r.status_code} {' '.join(r.text.split())[:200]}"
 
 
 def _unfollow(me: str, target_id: str) -> tuple[bool, str]:
     url = f"{API}/users/{me}/following/{target_id}"
-    r = requests.delete(url, headers={"Authorization": _oauth1_header("DELETE", url)}, timeout=30)
+    r = requests.delete(url, headers={"Authorization": x_auth("DELETE", url) or ""}, timeout=30)
     return r.ok, f"{r.status_code} {' '.join(r.text.split())[:200]}"
 
 
