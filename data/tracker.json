@@ -864,5 +864,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-05T17:16:45+00:00"
+  },
+  "2026-12-06-new-york-to-require-free-follow-up-testing-after-abnormal-lung-cancer": {
+    "kind": "policy",
+    "body": "Gov. Kathy Hochul",
+    "subject": "S2000A/A1195A",
+    "condition": "lung cancer",
+    "country": "New York",
+    "outcome": "adopted / enacted",
+    "date": "2025-12-04",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-06T06:00:21+00:00"
   }
 }
