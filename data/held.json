@@ -4274,5 +4274,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-06-ilya-gipp-remembering-claudia-henschke-and-her-work-on-lung-cancer-scr",
+    "headline": "Ilya Gipp: Remembering Claudia Henschke and her work on lung cancer screening",
+    "dek": "GE HealthCare's Chief Medical Officer for Oncology paid tribute on LinkedIn to Claudia Henschke, saying her 1999 Lancet paper shaped his view of radiology.",
+    "body": "Ilya Gipp, Chief Medical Officer – Oncology at GE HealthCare, wrote on LinkedIn that Claudia Henschke had passed away earlier on the day of his post.\n\nGipp said he recalled 1999, when he was still in medical school and moving towards radiology. He read the paper that Henschke, David Yankelevitz and colleagues had published in The Lancet on the Early Lung Cancer Action Project. He described the idea as bold: that a CT scan could detect lung cancer through a screening study while a cure was still possible. He wrote that it changed what he thought a radiologist could do for a patient.\n\nGipp said he later got to know Henschke personally and saw \"the talent and perseverance behind the work that had inspired me\". He wrote that her professionalism set an example he still tries to follow, and that he remembered her sense of humour with a smile.\n\nHe closed by offering condolences to David Yankelevitz, her close ones and everyone who loved her.",
+    "key_quote": "A CT scan could detect lung cancer through the screening study, while a cure was still possible.",
+    "tags": [
+      "lung-cancer",
+      "screening"
+    ],
+    "people": [
+      "Ilya Gipp",
+      "Claudia Henschke",
+      "David Yankelevitz"
+    ],
+    "for_patients": "",
+    "category": "people",
+    "score": 8.0,
+    "created_at": "2026-12-06T11:08:19+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "key_quote is not verbatim from source"
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://oncodaily.com/voices/ilya-gipp-648138"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:4ec92b173d7e1d28",
+      "source": "rss",
+      "url": "https://oncodaily.com/voices/ilya-gipp-648138",
+      "title": "Ilya Gipp: Remembering Claudia Henschke and Her Pioneering Work in Lung Cancer Screening",
+      "author_name": "Oncodaily",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-06T09:52:45+00:00",
+      "extra": {
+        "feed": "Google News — lung cancer screening",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
