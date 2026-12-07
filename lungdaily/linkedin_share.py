@@ -201,11 +201,12 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
     """Pages and people to tag on LinkedIn: the source author, then voices named in the article.
     Organisations need voices.yaml linkedin_id; people need linkedin_person_urn (the member id from
     LinkedIn's vanity-URL lookup, urn:li:person:...) and linkedin_name EXACTLY as on their profile
-    (LinkedIn shows a mismatched name as plain text). People are tagged only when
+    (LinkedIn shows a mismatched name as plain text). People learned from the editor's own
+    page-post tags (data/linkedin_people.json, see learn_tags) count too. People are tagged only when
     settings.yaml amplify.linkedin_tag_people is true. Returns [(name, urn, is_source)]."""
     from .util import load_yaml, settings
     people_on = bool((settings().get("amplify") or {}).get("linkedin_tag_people"))
-    voices = [v for v in load_yaml("voices.yaml").get("voices", [])
+    voices = [v for v in load_yaml("voices.yaml").get("voices", []) + (learned_voices() if people_on else [])
               if v.get("linkedin_id") or (people_on and v.get("linkedin_person_urn"))]
     opt = load_yaml("optout.yaml")
     blocked = {u.lower().rstrip("/") for u in opt.get("linkedin_urls") or []} | {n.lower() for n in opt.get("names") or []}
@@ -407,3 +408,180 @@ def send_test() -> bool:
                        f"{base}/cards/{rec['slug']}.png?v={now().strftime('%Y%m%d%H%M')}", tags)
     log.info("LinkedIn test sent to Make: %s (%s)", bool(ok), rec["slug"])
     return bool(ok)
+
+
+# --- Learning people's LinkedIn ids from the editor's own "Featured: @name" tags -----------------
+# LinkedIn only turns "@Name" into a real tag when the post carries the person's hidden member id
+# (urn:li:person:...), and there is no public way to look that id up. But every time the editor tags
+# someone by hand, LinkedIn stores that id with the text. Make's LinkedIn connection may NOT read
+# comments (403, tested 7 Dec 2026), but it can read the page's own posts. So the editor adds a
+# @Name tag to the post itself (e.g. "Featured: @Name") (Edit post), and the Make reader scenario
+# "LungDaily tag reader (posts)" (secret MAKE_LINKEDIN_READ_WEBHOOK, answers with a Webhook response)
+# returns the page's recent posts. Each person found is saved in data/linkedin_people.json, and from
+# then on every article that names them tags them automatically, like the voices.yaml people.
+
+PEOPLE_FILE = "linkedin_people.json"
+_LITTLE = re.compile(r"@\[((?:\\.|[^\]\\])+)\]\((urn:li:person:(?:\\.|[^)\\])+)\)")
+_UNESC = re.compile(r"\\(.)")
+_TITLES = re.compile(r"^(?:(?:dr|prof|professor|mr|mrs|ms|mx|sir|dame)\.?\s+)+", re.I)
+
+
+def learned_voices() -> list[dict]:
+    """People learned from tagged comments, in voices.yaml shape (name for matching articles,
+    linkedin_name exactly as LinkedIn showed it in the tag)."""
+    from .util import DATA, read_json
+    out = []
+    for urn, p in sorted(read_json(DATA / PEOPLE_FILE, {}).items()):
+        full = p.get("linkedin_name") or ""
+        out.append({"name": match_name(full), "linkedin_name": full, "linkedin_person_urn": urn,
+                    "aliases": [a for a in p.get("aliases") or [] if a]})
+    return out
+
+
+def match_name(full: str) -> str:
+    """'Prof. Jane Roe, MD, PhD' -> 'Jane Roe' (the form articles use)."""
+    return _TITLES.sub("", full.split(",")[0]).strip()
+
+
+def _first_person_urn(obj) -> str | None:
+    if isinstance(obj, str):
+        return obj if obj.startswith("urn:li:person:") else None
+    vals = obj.values() if isinstance(obj, dict) else obj if isinstance(obj, list) else []
+    for v in vals:
+        u = _first_person_urn(v)
+        if u:
+            return u
+    return None
+
+
+def _maybe_json(s: str):
+    import json
+    t = s.strip()
+    if t[:1] in "[{":
+        try:
+            return json.loads(t)
+        except ValueError:
+            return None
+    return None
+
+
+def parse_tags(obj, marker: str = "") -> list[tuple[str, str]]:
+    """[(exact LinkedIn name, urn:li:person:...)] from whatever Make sends back: LinkedIn comment
+    objects (message.text + attributes with start/length) or text in LinkedIn's @[Name](urn) form.
+    With a `marker`, only texts that contain it count; empty = every tag in the page's posts."""
+    found: list[tuple[str, str]] = []
+    mk = marker.lower()
+
+    def walk(o):
+        if isinstance(o, str):
+            inner = _maybe_json(o)
+            if inner is not None:
+                return walk(inner)
+            if mk in o.lower():
+                for name, urn in _LITTLE.findall(o):
+                    found.append((_UNESC.sub(r"\1", name), _UNESC.sub(r"\1", urn)))
+            return
+        if isinstance(o, dict):
+            text, attrs = o.get("text"), o.get("attributes")
+            if isinstance(text, str) and isinstance(attrs, list) and mk in text.lower():
+                for a in attrs:
+                    if not isinstance(a, dict):
+                        continue
+                    urn = _first_person_urn(a.get("value"))
+                    try:
+                        start, length = int(a.get("start")), int(a.get("length"))
+                    except (TypeError, ValueError):
+                        continue
+                    if urn:
+                        found.append((text[start:start + length].strip(), urn))
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+
+    walk(obj)
+    out, seen = [], set()
+    for name, urn in found:
+        name = name.lstrip("@").strip()
+        # a tag shortened to one word ("@Jane") is not the exact profile name, and LinkedIn would
+        # show it as plain text in our posts, so only full names are learned
+        if len(match_name(name).split()) < 2 or urn in seen:
+            continue
+        seen.add(urn)
+        out.append((name, urn))
+    return out
+
+
+def _tag_hash(value: str) -> str:
+    """First 16 hex chars of sha256(value): lets linkedin_never_tag list someone (e.g. the owner)
+    without writing their name or LinkedIn id in this public repository."""
+    import hashlib
+    return hashlib.sha256(value.encode("utf-8")).hexdigest()[:16]
+
+
+def remember_tags(tags: list[tuple[str, str]]) -> int:
+    """Save new people (skips opt-outs and amplify.linkedin_never_tag). Returns how many are new."""
+    from .util import DATA, load_yaml, now, read_json, settings, write_json
+    never = {str(x).strip().lower() for x in (settings().get("amplify") or {}).get("linkedin_never_tag") or []}
+    opt = load_yaml("optout.yaml")
+    blocked = never | {n.lower() for n in opt.get("names") or []}
+    path = DATA / PEOPLE_FILE
+    people = read_json(path, {})
+    new = 0
+    for name, urn in tags:
+        keys = {urn, name, match_name(name)}
+        if {k.lower() for k in keys} & blocked or {_tag_hash(k) for k in keys} & blocked:
+            continue
+        if urn in people:
+            if people[urn].get("linkedin_name") != name:     # profile renamed: keep the newest exact name
+                people[urn]["linkedin_name"] = name
+            continue
+        people[urn] = {"linkedin_name": name, "learned_at": now().isoformat(timespec="seconds")}
+        new += 1
+        log.info("LinkedIn: learned tag for %s", name)
+    if tags:
+        write_json(path, people)
+    return new
+
+
+def learn_tags(source: str | None = None) -> int:
+    """Ask the Make reader scenario for recent comments (or read a saved JSON/text file) and remember
+    the people tagged in page posts. Returns the number of new people."""
+    from .util import settings
+    acfg = settings().get("amplify") or {}
+    marker = str(acfg.get("linkedin_learn_marker") or "")
+    if source:
+        from pathlib import Path
+        raw = Path(source).read_text(encoding="utf-8")
+        data = _maybe_json(raw)
+        return remember_tags(parse_tags(data if data is not None else raw, marker))
+    hook = _env("MAKE_LINKEDIN_READ_WEBHOOK")
+    if not hook or not acfg.get("linkedin_learn_tags", True):
+        return 0
+    # each call costs Make credits (~4) and the pipeline runs many times a day, so only every few hours
+    import datetime as dt
+    from .util import DATA, now, parse_date, read_json, write_json
+    state_path = DATA / "linkedin_learn.json"
+    last = parse_date(read_json(state_path, {}).get("last"))
+    if last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
+        return 0
+    write_json(state_path, {"last": now().isoformat(timespec="seconds")})
+    try:
+        r = requests.post(hook, json={"org_urn": f"urn:li:organization:{org_id()}",
+                                      "posts": int(acfg.get("linkedin_learn_posts", 20))}, timeout=120)
+    except requests.RequestException as e:
+        log.warning("LinkedIn tag reader: %s", e)
+        return 0
+    if r.status_code >= 400:
+        log.warning("LinkedIn tag reader failed: %s %s", r.status_code, " ".join(r.text.split())[:300])
+        return 0
+    try:
+        data = r.json()
+    except ValueError:
+        data = r.text
+    if data == "Accepted":
+        log.warning("LinkedIn tag reader: Make answered 'Accepted' — the scenario needs a Webhook response module")
+        return 0
+    return remember_tags(parse_tags(data, marker))
+
