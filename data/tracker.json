@@ -924,5 +924,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-07T08:00:18+00:00"
+  },
+  "2026-12-07-european-commission-eu-on-track-for-2030-air-pollution-health-target-b": {
+    "kind": "air",
+    "body": "European Commission",
+    "subject": "Fifth Clean Air Outlook",
+    "condition": "air pollution",
+    "country": "EU",
+    "outcome": "strategy / report published",
+    "date": "2026-12-07",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-07T15:00:15+00:00"
   }
 }
