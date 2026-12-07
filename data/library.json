@@ -314,7 +314,8 @@
     "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r": "city/city-05.jpg",
     "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": "pharma/pharma-07.jpg",
     "2026-12-07-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease": "tobacco/tobacco-13.jpg",
-    "2026-12-07-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be": "ctscan/ctscan-07.jpg"
+    "2026-12-07-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be": "ctscan/ctscan-07.jpg",
+    "2026-12-07-taletrectinib-phase-i-study-in-ros1-positive-nsclc-reports-50-response": "ctscan/ctscan-15.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -452,7 +453,7 @@
     "pollution/pollution-08.jpg": 297,
     "pharma/pharma-04.jpg": 268,
     "data/data-08.jpg": 135,
-    "ctscan/ctscan-15.jpg": 239,
+    "ctscan/ctscan-15.jpg": 316,
     "xray/xray-06.jpg": 137,
     "lungs/lungs-18.jpg": 138,
     "globe/globe-07.jpg": 140,
@@ -521,5 +522,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 315
+  "counter": 316
 }
