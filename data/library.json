@@ -317,7 +317,8 @@
     "2026-12-07-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be": "ctscan/ctscan-07.jpg",
     "2026-12-07-taletrectinib-phase-i-study-in-ros1-positive-nsclc-reports-50-response": "ctscan/ctscan-15.jpg",
     "2026-12-07-updated-ers-guideline-on-pah-treatment-addresses-sotatercept-and-right": "pharma/pharma-03.jpg",
-    "2026-12-07-european-commission-eu-on-track-for-2030-air-pollution-health-target-b": "pollution/pollution-13.jpg"
+    "2026-12-07-european-commission-eu-on-track-for-2030-air-pollution-health-target-b": "pollution/pollution-13.jpg",
+    "2026-12-07-kayak-therapeutics-receives-fda-fast-track-designation-for-kt-300-in-p": "pharma/pharma-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -333,7 +334,7 @@
     "airways/airways-11.jpg": 238,
     "airways/airways-07.jpg": 241,
     "airways/airways-10.jpg": 242,
-    "pharma/pharma-01.jpg": 186,
+    "pharma/pharma-01.jpg": 319,
     "pharma/pharma-13.jpg": 187,
     "pollution/pollution-11.jpg": 211,
     "tobacco/tobacco-12.jpg": 246,
@@ -524,5 +525,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 318
+  "counter": 319
 }
