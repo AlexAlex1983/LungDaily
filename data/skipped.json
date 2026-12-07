@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-11-23T20:08:37+00:00",
-    "id": "x:2124918706241159200",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "The latest CHEST clinical practice guideline offers eight evidence-based recommendations for tobacco treatment in the inpatient setting.\nRead the recommendation",
-    "url": "https://x.com/accpchest/status/2124918706241159200",
-    "why": "writer: Teaser post with a link; no actual recommendations or findings stated"
-  },
-  {
-    "at": "2026-11-23T20:08:41+00:00",
-    "id": "x:2124922926893863294",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "Global Initiative for Asthma (GINA)",
-    "title": "Learn more about childhood asthma in low- and middle-income countries with Prof Refiloe Masekela on the latest episode of Asthma with Experts.\n\nGINA Website Pod",
-    "url": "https://x.com/ginasthma/status/2124922926893863294",
-    "why": "writer: Podcast promo post; no statements from the guest or episode content"
-  },
-  {
     "at": "2026-11-24T05:09:32+00:00",
     "id": "linkedin:7530676569137278976",
     "kind": "writer",
@@ -856,5 +834,16 @@
     "title": "INSIDE LOOK 👀 Read more of the latest research from the upcoming issue (December 8): Reviewing Veterans Health Administration data from 2015 to 2021, original r",
     "url": "https://x.com/accpchest/status/2129960696901242991",
     "why": "writer: Teaser post with one-sentence finding; too thin for a useful article"
+  },
+  {
+    "at": "2026-12-07T20:09:36+00:00",
+    "id": "x:2129969346290008249",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Review: Respiratory morbidity was commonly reported among the included studies, but current evidence remains heterogeneous and insufficient",
+    "url": "https://x.com/ERSpublications/status/2129969346290008249",
+    "why": "writer: Single-sentence teaser with no study details to support an article"
   }
 ]
