@@ -948,5 +948,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-07T15:30:18+00:00"
+  },
+  "2026-12-07-fda-approvals-and-trial-readouts-lead-hcplive-s-most-read-allergy-pipe": {
+    "kind": "approval",
+    "body": "US Food & Drug Administration",
+    "subject": "remibrutinib (Rhapsido)",
+    "condition": "symptomatic dermographism",
+    "country": "US",
+    "outcome": "label expanded",
+    "date": "2026-10-07",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-07T15:45:18+00:00"
   }
 }
