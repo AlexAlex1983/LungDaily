@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-06-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease",
+  "slug": "2026-12-07-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease",
   "headline": "Alexey Kulikov: Lung cancer is not only a smokers' disease",
   "dek": "The WHO technical officer highlighted JAMA Network Open data showing 13.3% of US lung cancer patients diagnosed in 2023 had never smoked.",
   "body": "Dr Alexey Kulikov, a Technical Officer in the WHO Department of NCDs and Mental Health, wrote on X that lung cancer \"is not only a smokers' disease\". He cited a new study in JAMA Network Open.\n\nAccording to Kulikov's summary, the study covered 106,029 people diagnosed with lung cancer in the US in 2023. Of these, 13.3% had never smoked, including 17.6% of women and 8.8% of men.\n\nHe said the share of never-smokers differed by group. Among Asian patients it was 49.1%, and about 78% among Asian women. It was 30% among Hispanic patients, and 57% among patients aged 18 to 39 had never smoked.\n\nKulikov also reported an air pollution finding: 30.7% of never-smokers lived in areas in the top 25% of PM2.5 concentrations, compared with about 24% of smokers.\n\nThe post links to the study.",
@@ -48,5 +48,7 @@
       "author_id": "737362108397060096"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-07T06:00:15+00:00",
+  "shared": {}
 }

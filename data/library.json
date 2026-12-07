@@ -312,7 +312,8 @@
     "2026-12-06-who-brief-about-600-000-deaths-in-european-region-attributable-to-air": "pollution/pollution-09.jpg",
     "2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a": "asthma/asthma-14.jpg",
     "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r": "city/city-05.jpg",
-    "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": "pharma/pharma-07.jpg"
+    "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": "pharma/pharma-07.jpg",
+    "2026-12-07-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease": "tobacco/tobacco-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -379,7 +380,7 @@
     "events/events-02.jpg": 62,
     "airways/airways-03.jpg": 281,
     "airways/airways-15.jpg": 287,
-    "tobacco/tobacco-13.jpg": 65,
+    "tobacco/tobacco-13.jpg": 314,
     "tobacco/tobacco-16.jpg": 66,
     "ctscan/ctscan-13.jpg": 290,
     "tobacco/tobacco-10.jpg": 68,
@@ -519,5 +520,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 313
+  "counter": 314
 }
