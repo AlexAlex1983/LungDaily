@@ -22,10 +22,11 @@ import datetime as dt
 from .util import DATA, POSTS, log, now, parse_date, read_json, settings, write_json
 
 AMPLIFY_QUEUE = DATA / "amplify_queue.json"
+X_SLOTS = DATA / "x_slots.json"
 HELD = DATA / "held.json"
 TWEET_URL = "https://api.x.com/2/tweets"
 NO_CREDITS = "__x_no_credits__"   # post_x result when the X account is out of pay-per-use credits
-X_BACKLOG_HOURS = 48                # keep unposted articles queued this long while X is unavailable
+X_BACKLOG_HOURS = 36                # default for amplify.x_max_age_hours: unposted articles older than this are not posted
 
 
 def _env(name: str) -> str:
@@ -107,17 +108,25 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             parts.append(tags)
         if hs:
             parts.append(" ".join(hs))
+        if not with_link:
+            if cta:
+                parts.append(cta)
+            return "\n\n".join(parts), "\n\n".join(parts)
         return "\n\n".join(parts) + "\n\n", "\n\n".join(parts) + "\n\n" + url
 
+    # X charges ~13x more for a post that contains a link, so the link is optional (amplify.x_include_link)
+    with_link = bool(cfg.get("x_include_link", True))
+    cta = (cfg.get("x_cta") or "").strip()
+    link_len = 23 if with_link else 0
     head = rec["headline"]
     while True:
         prefix, full = compose(head, hashtags)
-        if len(prefix) + 23 <= 280:
+        if len(prefix) + link_len <= 280:
             return full
         if hashtags:
             hashtags = hashtags[:-1]
             continue
-        head = head[: max(20, len(head) - (len(prefix) + 23 - 280) - 1)].rstrip() + "…"
+        head = head[: max(20, len(head) - (len(prefix) + link_len - 280) - 1)].rstrip() + "…"
 
 
 def post_x(rec: dict, url: str, cfg: dict) -> str | None:
@@ -190,48 +199,73 @@ def write_github_summary(done: list, stats: dict | None, base: str) -> None:
         f.write("\n".join(lines) + "\n")
 
 
+def _x_room(acfg: dict, cfg: dict) -> tuple[int, dict]:
+    """How many X posts this run may make. With amplify.x_slots (local times) it is one per due,
+    unused slot (so at most len(x_slots) a day, spread out); without slots, x_max_posts_per_run."""
+    slots = sorted(str(t) for t in (acfg.get("x_slots") or []))
+    if not slots:
+        return int(acfg.get("x_max_posts_per_run", 2)), {}
+    from zoneinfo import ZoneInfo
+    local = now().astimezone(ZoneInfo(cfg.get("publishing", {}).get("timezone", "Europe/Berlin")))
+    today, hhmm = local.date().isoformat(), local.strftime("%H:%M")
+    st = read_json(X_SLOTS, {})
+    used = st.get("count", 0) if st.get("date") == today else 0
+    due = sum(1 for t in slots if t <= hhmm)
+    return min(1, max(0, due - used)), {"date": today, "count": used}
+
+
 def run(stats: dict | None = None) -> None:
     cfg = settings()
     acfg, base = cfg["amplify"], cfg["site"]["base_url"].rstrip("/")
     queue = read_json(AMPLIFY_QUEUE, [])
-    done = []
-    no_credits, x_posted, max_x = False, 0, int(acfg.get("x_max_posts_per_run", 2))
+    max_age = dt.timedelta(hours=float(acfg.get("x_max_age_hours", X_BACKLOG_HOURS)))
+    done, recs, cands = [], {}, []
     for slug in queue:
         path = POSTS / f"{slug}.json"
         rec = read_json(path, None)
         if not rec:
             done.append(slug)
             continue
+        recs[slug] = rec
         url = f"{base}/news/{slug}/"
         shared = rec.setdefault("shared", {})
-        retry = False
-        if acfg["x_post"] and "x" not in shared:
-            pub = parse_date(rec.get("published_at"))
-            fresh = pub is None or now() - pub < dt.timedelta(hours=X_BACKLOG_HOURS)
-            if no_credits or x_posted >= max_x:
-                # X out of credits, or this run's posting cap reached: wait in the queue without
-                # counting an attempt, so a backlog goes out a few per run once X works again
-                retry = fresh
-                tid = None
-            else:
-                tid = post_x(rec, url, acfg)
-            if tid == NO_CREDITS:
-                no_credits, tid, retry = True, None, fresh
-            elif tid:
-                shared["x"] = tid
-                x_posted += 1
-            elif not retry and os.environ.get("X_ACCESS_TOKEN") and not no_credits and x_posted < max_x:
-                attempts = rec.get("x_attempts", 0) + 1
-                rec["x_attempts"] = attempts
-                retry = attempts < 4  # try again on the next runs, then give up
         channel = os.environ.get("TELEGRAM_CHANNEL") or cfg["site"].get("telegram_channel")
         if acfg["telegram_post"] and "telegram" not in shared and channel:
             msg = f"<b>{html.escape(rec['headline'])}</b>\n\n{html.escape(rec['dek'])}\n\n{url}"
             if tg_send(channel, msg):
                 shared["telegram"] = True
-        write_json(path, rec)
-        if not retry:
+        pub = parse_date(rec.get("published_at"))
+        if acfg["x_post"] and "x" not in shared and (pub is None or now() - pub < max_age):
+            cands.append(slug)       # waits in the queue until posted, or too old
+        else:
             done.append(slug)
+
+    # X: best article first (score, then newest); X charges per post, so only the best go out
+    cands.sort(key=lambda s: recs[s].get("published_at") or "", reverse=True)
+    cands.sort(key=lambda s: -float(recs[s].get("score") or 0))
+    room, slot_state = _x_room(acfg, cfg)
+    failures = 0
+    for slug in cands:
+        if room <= 0 or failures >= 2:
+            break
+        rec = recs[slug]
+        tid = post_x(rec, f"{base}/news/{slug}/", acfg)
+        if tid == NO_CREDITS:
+            break                    # everything stays queued; no attempt counted
+        if tid:
+            rec["shared"]["x"] = tid
+            done.append(slug)
+            room -= 1
+            if slot_state:
+                slot_state["count"] += 1
+                write_json(X_SLOTS, slot_state)
+        elif os.environ.get("X_ACCESS_TOKEN"):
+            failures += 1
+            rec["x_attempts"] = rec.get("x_attempts", 0) + 1
+            if rec["x_attempts"] >= 4:   # give up on this one
+                done.append(slug)
+    for slug, rec in recs.items():
+        write_json(POSTS / f"{slug}.json", rec)
     write_json(AMPLIFY_QUEUE, [s for s in queue if s not in done])
 
     write_github_summary(done, stats, base)

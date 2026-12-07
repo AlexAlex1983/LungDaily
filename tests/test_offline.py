@@ -637,16 +637,18 @@ assert "Jane Expert" not in [e["name"] for e in _c2]   # suggested 3 weeks ago: 
 _txt = _qi.compose(_c[:1], "https://lungdaily.org", _dt.date(2026, 12, 4))
 assert "Dear Jane Expert" in _txt and "4 December 2026" in _txt and "in COPD most" in _txt and "https://x.com/jane" in _txt
 assert _qi.run() is False         # no SMTP in tests: composed only, state not marked as sent
-# X out of credits (402): articles stay queued (no attempt counted) and go out max 2 per run once X works again
+# X: no link (X charges ~13x more for posts with a URL); one post per due x_slot, best score first;
+# out of credits (402): articles stay queued, no attempt counted
 from lungdaily.util import write_json
 _o.environ.update(X_API_KEY="k", X_API_SECRET="s", X_ACCESS_TOKEN="t", X_ACCESS_SECRET="a")
-_o.environ["LUNGDAILY_NOW"] = "2026-12-06T18:00:00+00:00"
+_o.environ["LUNGDAILY_NOW"] = "2026-12-06T12:00:00+00:00"     # 13:00 Berlin: x_slots 09:45 and 12:15 due
+write_json(DATA / "x_slots.json", {})
 _xq = []
-for _i in range(3):
-    _r = dict(_tp, status="published", slug=f"2026-12-06-x-backlog-{_i}", published_at="2026-12-06T10:00:00+00:00", embed={"type": "link"})
+for _i, _sc in enumerate([6, 9, 7]):
+    _r = dict(_tp, status="published", slug=f"2026-12-06-x-backlog-{_i}", score=_sc, published_at="2026-12-06T08:00:00+00:00", embed={"type": "link"})
     _r.pop("shared", None); _r.pop("x_attempts", None)
     (POSTS / f"{_r['slug']}.json").write_text(json.dumps(_r)); _xq.append(_r["slug"])
-_old = dict(_r, slug="2026-12-03-x-backlog-old", published_at="2026-12-03T10:00:00+00:00")
+_old = dict(_r, slug="2026-12-03-x-backlog-old", score=10, published_at="2026-12-03T10:00:00+00:00")
 (POSTS / f"{_old['slug']}.json").write_text(json.dumps(_old)); _xq.append(_old["slug"])
 write_json(DATA / "amplify_queue.json", _xq)
 class _XR:
@@ -654,20 +656,27 @@ class _XR:
     def json(self): return {"data": {"id": "999"}}
 _xcalls = []
 def _xpost(url, **kw):
-    _xcalls.append(url); return _XR(_xcode[0])
+    _xcalls.append(kw["json"]["text"]); return _XR(_xcode[0])
 _real_xpost = amplify.requests.post; amplify.requests.post = _xpost
 _xcode = [402]
-for _ in range(5):
+for _ in range(3):
     amplify.run()
-assert read_json(DATA / "amplify_queue.json", []) == _xq[:3], read_json(DATA / "amplify_queue.json", [])  # old one dropped
-assert len(_xcalls) == 5                                    # one probe per run, not one per article
+assert read_json(DATA / "amplify_queue.json", []) == _xq[:3], read_json(DATA / "amplify_queue.json", [])  # too old: dropped
+assert len(_xcalls) == 3                                    # one try per run, not one per article
 assert not any(json.loads((POSTS / f"{s}.json").read_text()).get("x_attempts") for s in _xq[:3])
 _xcode = [201]
 amplify.run()
-assert read_json(DATA / "amplify_queue.json", []) == _xq[2:3]   # two posted, one waits for the next run
+assert read_json(DATA / "amplify_queue.json", []) == [_xq[0], _xq[2]]   # best (score 9) went first
+assert "http" not in _xcalls[-1] and "link in profile" in _xcalls[-1], _xcalls[-1]
+amplify.run()
+assert read_json(DATA / "amplify_queue.json", []) == [_xq[0]]           # then score 7
+amplify.run()
+assert read_json(DATA / "amplify_queue.json", []) == [_xq[0]] and len(_xcalls) == 5   # no slot left until 14:45
+_o.environ["LUNGDAILY_NOW"] = "2026-12-06T13:50:00+00:00"
 amplify.run()
 assert read_json(DATA / "amplify_queue.json", []) == []
 assert all(json.loads((POSTS / f"{s}.json").read_text())["shared"]["x"] == "999" for s in _xq[:3])
+assert amplify.x_text(_r, "https://lungdaily.org/x", {"x_include_link": True}).endswith("https://lungdaily.org/x")
 amplify.requests.post = _real_xpost
 for _k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"):
     _o.environ.pop(_k)

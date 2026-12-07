@@ -59,7 +59,7 @@ figures:                          # one data figure (chart/graph/map) from openl
   public_domain_domains: [cdc.gov, epa.gov, cancer.gov, fda.gov]   # not nih.gov: PubMed/PMC host publishers' figures
 
 limits:
-  x_max_results_per_query: 25     # X pay-per-use: each tweet read costs credits (halved 18 Nov 2026: was 50)
+  x_max_results_per_query: 15     # X pay-per-use: each tweet read costs credits (was 50, 25 on 18 Nov, 15 on 7 Dec 2026)
   x_max_queries_per_run: 6
   x_max_results_by_kind:          # per query kind (voices / keywords / people); others use the line above
     people: 10                    # People search: ~10 reads x 6 runs a day (was 20)
@@ -125,7 +125,13 @@ pictures:
 
 amplify:
   x_post: true                    # post each article from the site's X account
-  x_max_posts_per_run: 2          # cap per run so a backlog (e.g. after X credits run out) goes out gradually
+  x_max_posts_per_run: 2          # cap per run when x_slots is empty
+  # X pay-per-use (7 Dec 2026): a post WITH a link costs $0.20, without $0.015. So: no link, and only the
+  # best articles: one post at each of these local times = max 5 a day, highest-scoring unposted article first.
+  x_slots: ["09:45", "12:15", "14:45", "16:45", "18:15"]
+  x_max_age_hours: 36             # articles older than this are not posted to X
+  x_include_link: false           # true = add the article link (costs ~13x more per post)
+  x_cta: "Full story on LungDaily (link in profile)"   # plain text, no URL, when x_include_link is false
   x_quote_source_tweet: true      # for X-sourced items, quote the original post (author gets notified)
   x_mention_authors: true         # tag the source author, accounts they tagged, and followed voices named in the article
   x_max_mentions: 3               # at most this many @tags per post

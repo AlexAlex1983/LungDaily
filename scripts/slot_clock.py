@@ -32,6 +32,7 @@ def load():
     tz = ZoneInfo(pub.get("timezone", "Europe/Berlin"))
     # LinkedIn times also need a run (its social step posts one LinkedIn item per due slot)
     li = [str(t) for t in ((cfg.get("amplify") or {}).get("linkedin_slots") or [])]
+    li += [str(t) for t in ((cfg.get("amplify") or {}).get("x_slots") or [])]
     slots = sorted(set(pub.get("slots") or []) | set(li))
     return tz, slots, sorted(pub.get("write_times") or [])
 
