@@ -319,7 +319,8 @@
     "2026-12-07-updated-ers-guideline-on-pah-treatment-addresses-sotatercept-and-right": "pharma/pharma-03.jpg",
     "2026-12-07-european-commission-eu-on-track-for-2030-air-pollution-health-target-b": "pollution/pollution-13.jpg",
     "2026-12-07-kayak-therapeutics-receives-fda-fast-track-designation-for-kt-300-in-p": "pharma/pharma-01.jpg",
-    "2026-12-07-fda-approvals-and-trial-readouts-lead-hcplive-s-most-read-allergy-pipe": "pharma/pharma-13.jpg"
+    "2026-12-07-fda-approvals-and-trial-readouts-lead-hcplive-s-most-read-allergy-pipe": "pharma/pharma-13.jpg",
+    "2026-12-07-hcplive-ranks-top-five-pulmonology-pipeline-stories-of-2026-led-by-cop": "airways/airways-27.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -416,7 +417,7 @@
     "pollution/pollution-04.jpg": 243,
     "cells/cells-15.jpg": 93,
     "pollution/pollution-07.jpg": 259,
-    "airways/airways-27.jpg": 95,
+    "airways/airways-27.jpg": 321,
     "pollution/pollution-16.jpg": 270,
     "data/data-02.jpg": 97,
     "pollution/pollution-10.jpg": 273,
@@ -526,5 +527,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 320
+  "counter": 321
 }

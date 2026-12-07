@@ -960,5 +960,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-07T15:45:18+00:00"
+  },
+  "2026-12-07-hcplive-ranks-top-five-pulmonology-pipeline-stories-of-2026-led-by-cop": {
+    "kind": "readout",
+    "body": "AstraZeneca",
+    "subject": "",
+    "condition": "COPD",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-07",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-07T17:19:54+00:00"
   }
 }
