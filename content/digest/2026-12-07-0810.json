@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Monday, 7 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Using low burden clinical data to identify symptomatic asthma population in the ZOE study app",
+      "url": "https://www.nature.com/articles/s41533-026-00532-3",
+      "publisher": "npj Primary Care Respiratory Medicine (Nature)",
+      "published_date": "2026-12-01",
+      "topic": "asthma",
+      "summary": "Using self-reported ZOE app data from 11,535 adults with asthma, five variables available in primary care (age, sex, BMI, allergic rhinitis, former smoking) predicted respiratory symptoms. Predictive performance was modest, limiting use for prioritising patient review."
+    },
+    {
+      "title": "Regional perspectives on air quality and health: WHO European Region: technical brief",
+      "url": "https://www.who.int/publications/i/item/B09568",
+      "publisher": "World Health Organization",
+      "published_date": "2026-12-02",
+      "topic": "air_pollution",
+      "summary": "WHO technical brief on air pollution and its health impacts in the European Region, covering regional evidence and policy responses such as the revised EU Ambient Air Quality Directive. Priorities include stronger air quality standards, clean household energy, better indoor air and intersectoral collaboration."
+    },
+    {
+      "title": "Premature births, deformities: The newborn victims of New Delhi's toxic air",
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air",
+      "publisher": "Al Jazeera",
+      "published_date": "2026-12-06",
+      "topic": "air_pollution",
+      "summary": "Doctors in New Delhi hospitals report concern about congenital abnormalities and other birth complications they suspect are linked to the city's air pollution. Some advise pregnant women to leave the city temporarily during severe pollution episodes."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A study in the International Journal of Environment and Climate Change analysed about 38,000 hourly readings from five Bengaluru monitoring stations and found significant variation in particulate pollution by location and season, with implications for respiratory and cardiovascular health."
+    },
+    {
+      "title": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+      "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+      "publisher": "Medical Xpress (European Society for Medical Oncology)",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "Baseline results of the Hong Kong LC-SHIELD study, presented at ESMO Asia 2026, found AI-assisted low-dose CT detected lung cancer in 34 of 1,788 never-smokers with a first-degree family history (1.9%), 31 of them stage I."
+    },
+    {
+      "title": "Small pulmonary nodules may warrant closer monitoring than currently recommended",
+      "url": "https://medicalxpress.com/news/2026-12-small-pulmonary-nodules-warrant-closer.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "A cluster-randomized trial in Annals of Internal Medicine of nodules up to 15 mm found similar 27-month lung cancer diagnosis rates with less vs more intensive follow-up (1.5% vs 1.4%). However, less intensive follow-up was associated with more cancers larger than 20 mm at diagnosis after adjustment."
+    }
+  ]
+}

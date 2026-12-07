@@ -4414,5 +4414,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-07-chinese-thoracic-society-issues-2026-adult-community-acquired-pneumoni",
+    "headline": "Chinese Thoracic Society issues 2026 adult community-acquired pneumonia guidelines with 41 recommendations",
+    "dek": "The guidelines, revised from the 2016 version, span prevention, diagnosis, treatment and long-term health management, and introduce a three-tier prevention system.",
+    "body": "The Chinese Thoracic Society has published its 2026 clinical practice guidelines on the management of community-acquired pneumonia (CAP) in adults, in the Chinese Journal of Tuberculosis and Respiratory Diseases (Zhonghua jie he he hu xi za zhi). The document revises the 2016 version.\n\nAccording to the abstract, the society convened experts to formulate 41 key clinical questions covering prevention, diagnosis, treatment and long-term health management. The authors cite population ageing, a growing number of people with underlying diseases, changes in the pathogen spectrum and antimicrobial resistance patterns, and the wider clinical use of molecular diagnostics and new anti-infective agents in China as reasons for the update. Recommendations follow a \"key question-recommendation\" format and are graded using the 2011 levels of evidence and grades of recommendation.\n\nThe guideline aims to move CAP management towards a whole-disease-course model. It proposes a three-tier prevention system, standardises the clinical use of molecular pathogen diagnostics, updates empiric anti-infective regimens with an emphasis on individualised assessment, highlights monitoring and prevention of extrapulmonary complications, and makes long-term health management part of CAP care.\n\nAmong the specific recommendations, the guideline advises pneumococcal vaccination for people at high risk, annual influenza vaccination for adults aged 60 and over and those with chronic comorbidities, and RSV vaccination for adults aged 60 and over with at least one high-risk condition. It recommends the CURB-65 score as the primary tool for deciding whether admission is needed, and sets out diagnostic criteria for severe CAP. Routine microbiological testing is not recommended for outpatients with mild CAP, except in clustered cases. For non-severe CAP in outpatients and inpatients, antimicrobial therapy of 5-7 days is recommended, and corticosteroids are recommended against in hospitalised patients with non-severe CAP. Short-course systemic corticosteroids are recommended for severe CAP with septic shock or requiring respiratory support.\n\nThe guideline also covers oxygen targets, respiratory support and ventilation strategies for severe CAP, prevention of complications such as venous thromboembolism and acute kidney injury, discharge criteria, individualised exercise training during recovery, and palliative care for selected patients with recurrent CAP.",
+    "key_quote": "To promote a shift in CAP management toward a whole-disease-course model, this guideline proposes a three-tier prevention system and its goals for CAP",
+    "tags": [
+      "guidelines",
+      "primary-care",
+      "therapeutics",
+      "diagnostics",
+      "rehab"
+    ],
+    "people": [],
+    "for_patients": "Chinese lung specialists have updated their national guidance on treating pneumonia acquired outside hospital in adults. It covers vaccination, testing, antibiotic choice, hospital care and recovery, including exercise training for people with lasting symptoms.",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-07T08:11:05+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline says the guidelines have \"41 recommendations\", but the source says the society formulated 41 key clinical questions. Many of those questions have several sub-recommendations (for example 2.1-2.3 and 12.1-12.2), so the count of recommendations is unsupported. The headline misstates the source."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43144860",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/",
+      "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
+      "author_name": "",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "extra": {
+        "journal": "Zhonghua jie he he hu xi za zhi = Zhonghua jiehe he huxi zazhi = Chinese journal of tuberculosis and respiratory diseases",
+        "doi": "10.3760/cma.j.cn112147-20260930-00594",
+        "pub_types": [
+          "Journal Article",
+          "Practice Guideline",
+          "English Abstract"
+        ],
+        "first_author": ""
+      }
+    },
+    "status": "held"
   }
 ]
