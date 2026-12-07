@@ -391,6 +391,11 @@ assert "badge code" in (site / "featured" / "index.html").read_text().lower()
 # reshare tracking
 from lungdaily import reshares as _rs
 assert _rs.slugs_in("see https://lungdaily.org/news/2026-11-07-abc/?utm_source=x") == ["2026-11-07-abc"]
+# X recent search rejects since_id older than 7 days (400): stale ids are dropped
+_sf = lambda iso: str((int(_dt.datetime.fromisoformat(iso).timestamp() * 1000) - 1288834974657) << 22)
+assert _rs._since_id_ok(_sf("2026-11-06T10:00:00+00:00"))
+assert not _rs._since_id_ok(_sf("2026-10-30T09:00:00+00:00"))
+assert not _rs._since_id_ok("not-an-id")
 _rs.note_featured(_ers["slug"], "European Respiratory Society", "press@ersnet.org")
 assert _rs.record(_ers["slug"], "ERS", "ERSpublications", "x", "https://x.com/ERSpublications/status/9")
 assert not _rs.record(_ers["slug"], "ERS", "ERSpublications", "x", "https://x.com/ERSpublications/status/9")   # dedupe

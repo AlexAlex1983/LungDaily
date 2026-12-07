@@ -72,6 +72,17 @@ def from_linkedin_rows(rows: list[dict]) -> int:
     return n
 
 
+def _since_id_ok(tweet_id, max_age_days: float = 6.5) -> bool:
+    """X recent search rejects (400) a since_id older than 7 days. Tweet ids are snowflakes:
+    (id >> 22) + 1288834974657 is the creation time in ms."""
+    try:
+        ms = (int(tweet_id) >> 22) + 1288834974657
+    except (TypeError, ValueError):
+        return False
+    created = dt.datetime.fromtimestamp(ms / 1000, tz=dt.timezone.utc)
+    return now() - created < dt.timedelta(days=max_age_days)
+
+
 def check_x(force: bool = False) -> int:
     """Once a day: X posts linking lungdaily.org by anyone but @LungDaily."""
     token = (os.environ.get("X_BEARER_TOKEN") or "").strip()
@@ -84,7 +95,7 @@ def check_x(force: bool = False) -> int:
     own = (settings()["site"].get("x_handle") or "LungDaily")
     params = {"query": f'url:"lungdaily.org" -from:{own} -is:retweet', "max_results": 50,
               "tweet.fields": "created_at,entities,author_id", "expansions": "author_id", "user.fields": "name,username"}
-    if s.get("x_since_id"):
+    if s.get("x_since_id") and _since_id_ok(s["x_since_id"]):
         params["since_id"] = s["x_since_id"]
     try:
         r = requests.get(SEARCH_URL, headers={"Authorization": f"Bearer {token}"}, params=params, timeout=30)
