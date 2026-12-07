@@ -790,5 +790,27 @@
     "title": "Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC",
     "url": "https://oncodaily.com/science/benjamin-besse-sclc-648585",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-07T11:10:14+00:00",
+    "id": "rss:d8dc047495d74007",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Voice of Healthcare",
+    "title": "FDA Grants Fast Track Status to ArriVent's ARR-217",
+    "url": "https://vohnetwork.com/news/precision-medicine/arrivent-biopharma-fda-fast-track-arr-217-colorectal-cancer?from=daily-newsletter",
+    "why": "writer: Source gives only a headline and one-sentence teaser; too thin for an article."
+  },
+  {
+    "at": "2026-12-07T11:10:17+00:00",
+    "id": "x:2129606911301456172",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "Identifying treatable features of COPD and ensuring that both pharmacological and non-pharmacological care for them is optimised, is an essential step in clinic",
+    "url": "https://x.com/ERSpublications/status/2129606911301456172",
+    "why": "writer: Single-sentence teaser with a link; no study details, data or findings."
   }
 ]

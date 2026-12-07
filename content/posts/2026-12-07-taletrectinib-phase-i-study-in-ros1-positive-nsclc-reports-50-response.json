@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-07-taletrectinib-phase-i-study-in-ros1-positive-nsclc-reports-50-response",
+  "headline": "Taletrectinib phase I study in ROS1-positive NSCLC reports 50% response rate and 61.2-month median response duration",
+  "dek": "Long-term data from 15 patients with advanced ROS1 fusion-positive NSCLC show durable responses, with three patients on treatment for more than nine years, Stephen V Liu reported.",
+  "body": "Long-term results from a phase I study of taletrectinib (J102) in patients with advanced ROS1 fusion-positive non-small cell lung cancer (NSCLC) have been reported, according to a post on X by thoracic oncologist Stephen V Liu. He tagged the journal Clinical Lung Cancer in his post.\n\nThe analysis included 15 patients. Liu wrote that the response rate was 50% and the median duration of response was 61.2 months. Three patients remained on treatment for more than nine years.\n\nOn safety, Liu listed liver function test abnormalities (87%), nausea (60%) and diarrhoea (53%) among the adverse events.",
+  "key_quote": "",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "In a small early-phase study of 15 people with advanced ROS1-positive lung cancer, half responded to taletrectinib, and responses lasted a median of 61.2 months. Three people stayed on treatment for more than nine years.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-07T11:10:12+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2129578607374639111",
+    "url": "https://x.com/StephenVLiu/status/2129578607374639111"
+  },
+  "mentions": [
+    "ClinicalLung"
+  ],
+  "source": {
+    "id": "x:2129578607374639111",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2129578607374639111",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-06T14:08:00+00:00",
+    "extra": {
+      "tweet_id": "2129578607374639111",
+      "query_kind": "voices",
+      "links": [
+        "https://www.clinical-lung-cancer.com/article/S1525-7304(26)00159-2/fulltext"
+      ],
+      "author_followers": 30936,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
