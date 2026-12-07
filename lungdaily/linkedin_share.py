@@ -307,13 +307,17 @@ def run_pending() -> int:
         log.info("LinkedIn: no MAKE_LINKEDIN_WEBHOOK or LinkedIn API credentials, skipping")
         return 0
     window = now() - dt.timedelta(hours=int(acfg.get("linkedin_window_hours", 36)))
-    day_ago = now() - dt.timedelta(hours=24)
     recs = []
     for p in POSTS.glob("*.json"):
         rec = read_json(p, {})
         if rec.get("status") == "published":
             recs.append((p, rec))
-    done_24h = sum(1 for _, r in recs if (parse_date((r.get("shared") or {}).get("linkedin_at")) or window) > day_ago)
+    # The cap counts posts since local midnight (same day as the slots), not a rolling 24 h:
+    # with a rolling window, late-evening posts used up the next day's whole allowance.
+    from zoneinfo import ZoneInfo
+    _tz = ZoneInfo(cfg.get("publishing", {}).get("timezone", "Europe/Berlin"))
+    day_ago = now().astimezone(_tz).replace(hour=0, minute=0, second=0, microsecond=0)
+    done_24h = sum(1 for _, r in recs if (parse_date((r.get("shared") or {}).get("linkedin_at")) or window) >= day_ago)
     cap = int(acfg.get("linkedin_max_per_day", 8))
     todo = [(p, r) for p, r in recs
             if "linkedin" not in (r.get("shared") or {}) and r.get("linkedin_attempts", 0) < 4
