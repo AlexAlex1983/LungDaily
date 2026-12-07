@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-07-european-commission-eu-on-track-for-2030-air-pollution-health-target-b",
+  "headline": "European Commission: EU on track for 2030 air pollution health target, but ammonia and ecosystem goals lag",
+  "dek": "The Fifth Clean Air Outlook says the EU should exceed its 2030 target on health impacts of air pollution if existing law is fully implemented, though 84% of Europeans would still face PM2.5 above WHO levels.",
+  "body": "Air pollutant emissions continue to fall across the EU, according to the Fifth Clean Air Outlook, a report published by the European Commission on 7 December. It was released at the first Zero Pollution Forum in Brussels.\n\nThe Commission said the EU is on track to exceed its 2030 Zero Pollution Action Plan target of cutting the health impacts of air pollution, expressed as premature deaths, by more than 55%, provided existing legislation is fully implemented. It added that more effort is needed to protect ecosystems and ensure cleaner air for all Europeans.\n\nAccording to the most recent data, 94% of national emission reduction commitments for 2020-2029 have been met. Ammonia remains a particular challenge, with five Member States still failing to meet their commitments. The Commission said further cuts are needed, particularly in agriculture, the main source of ammonia emissions.\n\nThe report also assesses the revised Ambient Air Quality Directive. With existing policies alone, around 78% of monitoring sites are expected to meet the new PM2.5 limit value by 2030, and 95% the new nitrogen dioxide limit value.\n\nEven so, more than 84% of Europeans would still be exposed to fine particulate matter above the World Health Organisation's recommended levels, with damages of between €202 billion and €584 billion annually, the Commission said.\n\nOn ecosystems, the EU is not on track to meet its 2030 target of a 25% reduction, against 2005 levels, in ecosystems where air pollution endangers biodiversity. The Commission said meeting it would require deploying nearly all available emission reduction measures at considerable cost. It said it will continue to support Member States in meeting their commitments and the new air quality standards.",
+  "key_quote": "more than 84% of Europeans would still be exposed to concentrations of fine particulate matter above the World Health Organisation’s recommended levels",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who"
+  ],
+  "people": [],
+  "for_patients": "A European Commission report says air pollution in the EU is still falling and its health impacts are expected to drop. It also says more than 84% of Europeans would still be exposed to fine particle levels above WHO recommendations.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-07T14:35:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:83729064c16b1504",
+    "source": "rss",
+    "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en",
+    "title": "EU air pollution continues to fall, but further action needed",
+    "author_name": "https://environment.ec.europa.eu/index_en",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T10:08:32+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

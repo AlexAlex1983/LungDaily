@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-07-kayak-therapeutics-receives-fda-fast-track-designation-for-kt-300-in-p",
+  "headline": "Kayak Therapeutics receives FDA Fast Track designation for KT-300 in previously treated RAS-mutated NSCLC",
+  "dek": "The US regulator has granted the designation to the investigational oral TRIM7 inhibitor, which has yet to enter human trials, according to the company.",
+  "body": "Kayak Therapeutics announced on 7 December 2026 that the US Food and Drug Administration (FDA) has granted Fast Track designation to KT-300, an investigational oral small-molecule inhibitor of TRIM7. The designation covers adults with advanced RAS-mutated non-small cell lung cancer (NSCLC) whose disease has progressed after one prior systemic therapy.\n\nJosiah Hornblower, Kayak's Chief Executive Officer, said the designation reflects the strength of the company's preclinical data. He said KT-300 is designed to inhibit TRIM7, a downstream mediator of RTK-RAS signalling, independent of the underlying RAS-pathway mutation, and that it retains anti-tumour activity in preclinical models of KRAS inhibitor resistance.\n\nThe company said NSCLC is one of the indications to be evaluated in a first-in-human Phase 1 dose-escalation trial, which it expects to start in late 2026. The trial is designed to assess safety, tolerability, pharmacokinetics and preliminary anti-tumour activity in patients with advanced RAS-mutant solid tumours, including NSCLC, pancreatic ductal adenocarcinoma and colorectal cancer. Initial clinical data are anticipated in 2027.\n\nKayak said Fast Track-designated products are eligible for more frequent interactions with the FDA and may be eligible for rolling review of a New Drug Application, Accelerated Approval and Priority Review if applicable criteria are met. The company noted that the designation does not guarantee a faster development timeline or eventual approval.\n\nKayak describes KT-300 as a potentially first-in-class inhibitor of the E3 ubiquitin ligase TRIM7. The company said its preclinical studies show tumour growth inhibition in both in vitro and in vivo models.",
+  "key_quote": "KT-300 retains anti-tumor activity in preclinical tumor models of KRAS inhibitor resistance.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [
+    "Josiah Hornblower"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-07T14:35:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/kayak-therapeutics-receives-fda-fast-track-designation-for-kt-300-a-potential-first-in-class-trim7-inhibitor-for-the-treatment-of-previously-treated-advanced-ras-mutated-non-small-cell-lung-cancer/2485011"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4a4850ad24945393",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/kayak-therapeutics-receives-fda-fast-track-designation-for-kt-300-a-potential-first-in-class-trim7-inhibitor-for-the-treatment-of-previously-treated-advanced-ras-mutated-non-small-cell-lung-cancer/2485011",
+    "title": "Kayak Therapeutics Receives FDA Fast Track Designation for KT-300, a Potential First-in-Class TRIM7 Inhibitor, for the Treatment of Previously Treated Advanced RAS-Mutated Non-Small Cell Lung Cancer",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T13:44:45+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

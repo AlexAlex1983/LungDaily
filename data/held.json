@@ -4465,5 +4465,113 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-07-analysis-of-140-studies-links-pm2-5-exposure-to-about-half-of-global-t",
+    "headline": "Analysis of 140 studies links PM2.5 exposure to about half of global TB cases in 2023",
+    "dek": "A pooled analysis estimates 49.9% of TB cases worldwide in 2023 were associated with PM2.5 exposure, according to a post by WHO's Dr Alexey Kulikov.",
+    "body": "A new analysis pooling 140 studies has estimated that about 49.9% of tuberculosis (TB) cases worldwide in 2023 were associated with exposure to fine particulate matter (PM2.5), according to a summary posted on X by Dr Alexey Kulikov, a Technical Officer in the WHO Department of NCDs and Mental Health.\n\nThe figures correspond to roughly 4.15 million cases and 535,000 deaths, Kulikov wrote. The source does not name the journal or the authors of the analysis.\n\nPeople living in homes where wood, charcoal or coal was burned had an 82% higher risk of TB, he said, and the association was stronger among women and children under 15. For outdoor air, each 10 µg/m³ rise in short-term PM2.5 was associated with a roughly 3% increase in TB risk.\n\nKulikov stressed that the figures are population-level estimates and that air pollution alone does not cause TB, since a person must first be infected. He added that clean household energy and cleaner air are part of TB prevention.",
+    "key_quote": "air pollution alone does not cause TB: a person must first be infected",
+    "tags": [
+      "tb",
+      "air-pollution",
+      "who",
+      "global-health"
+    ],
+    "people": [
+      "Alexey Kulikov"
+    ],
+    "for_patients": "A pooled analysis of 140 studies linked exposure to polluted air, including smoke from burning wood, charcoal or coal at home, to a higher risk of TB. Air pollution does not cause TB by itself; a person must first be infected.",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-07T14:34:33+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "key_quote is not verbatim from source",
+        "thin article: says the source lacks detail ('the source does not')"
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2129579805901258789",
+      "url": "https://x.com/KulikovUNIATF/status/2129579805901258789"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2129579805901258789",
+      "source": "x",
+      "url": "https://x.com/KulikovUNIATF/status/2129579805901258789",
+      "title": "",
+      "author_name": "Dr Alexey Kulikov",
+      "author_handle": "KulikovUNIATF",
+      "author_url": "https://x.com/KulikovUNIATF",
+      "published_at": "2026-12-06T14:12:46+00:00",
+      "extra": {
+        "tweet_id": "2129579805901258789",
+        "query_kind": "voices",
+        "links": [
+          "https://x.com/KulikovUNIATF/status/2129579805901258789/photo/1"
+        ],
+        "author_followers": 63335,
+        "author_id": "737362108397060096"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-07-larotracking-french-real-world-ntrk-cohort-n-26-reports-69-response-ra",
+    "headline": "LAROTRACKING: French real-world NTRK+ cohort (n=26) reports 69% response rate",
+    "dek": "Stephen V Liu highlighted results from a French national cohort of NTRK-positive cancers, including response rate, survival outcomes and grade 3 adverse events.",
+    "body": "Thoracic oncologist Stephen V Liu shared results from the LAROTRACKING study on X, tagging the @JCOPO_ASCO account. He described it as a real-world cohort for NTRK-positive cancers, run by the French National Agency for Medicines and Health Products Safety.\n\nAccording to Liu's summary, the cohort included 26 patients. The response rate was 69%, and the duration of response was 18.7 months. Median progression-free survival was 16.3 months, and overall survival was 38.3 months.\n\nLiu wrote that grade 3 adverse events involved liver function tests and dizziness.\n\nThe figures are as reported in Liu's post, which links to the publication.",
+    "key_quote": "a real world cohort for NTRK+ cancers by the French National Agency for Medicines and Health Products Safety (n=26) showed RR 69%, DOR 18.7m, PFS 16.3m, OS 38.3m",
+    "tags": [
+      "therapeutics",
+      "ncds"
+    ],
+    "people": [
+      "Stephen V Liu"
+    ],
+    "for_patients": "A French real-world study of 26 people with cancers carrying a particular gene change (NTRK) found that 69% responded to treatment. Serious side effects included abnormal liver tests and dizziness.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-07T14:34:49+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says 'Median progression-free survival was 16.3 months'. The source gives 'PFS 16.3m' and never says it is a median, so 'median' is unsupported.",
+        "The article says Liu's post 'links to the publication'. The source contains only a shortened t.co link, and nothing says what it points to.",
+        "The article says the cohort was 'run by' the French agency. The source says only 'by the French National Agency', which could mean it was run, sponsored or authored by the agency, so this is a slight overreach."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2129908531084374196",
+      "url": "https://x.com/StephenVLiu/status/2129908531084374196"
+    },
+    "mentions": [
+      "JCOPO_ASCO"
+    ],
+    "source": {
+      "id": "x:2129908531084374196",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2129908531084374196",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-07T11:59:00+00:00",
+      "extra": {
+        "tweet_id": "2129908531084374196",
+        "query_kind": "voices",
+        "links": [
+          "https://ascopubs.org/doi/10.1200/PO-26-00443"
+        ],
+        "author_followers": 30937,
+        "author_id": "377425889",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

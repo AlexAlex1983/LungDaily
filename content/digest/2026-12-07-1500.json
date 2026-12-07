@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Monday, 7 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "COPD disease stability emerges as a treatment target in GOLD 2026",
+      "url": "https://www.ajmc.com/view/copd-disease-stability-emerges-as-a-treatment-target-in-gold-2026",
+      "publisher": "AJMC",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "Speakers at a GOLD International COPD Conference session said disease stability (no exacerbations, no symptom worsening, no excess lung-function decline) should be the benchmark for judging COPD treatment and escalating therapy. A cited analysis found patients stable at week 28 had a 51.7% lower subsequent risk of all-cause mortality."
+    },
+    {
+      "title": "Verekitug reduces annual asthma flare-ups in phase 2 VALIANT trial (Allergy drug pipeline 2026 roundup)",
+      "url": "https://hcplive.com/view/allergy-drug-pipeline-2026-top-fda-clinical-trial-updates",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-05",
+      "topic": "asthma",
+      "summary": "The TSLP-receptor antibody verekitug cut annualized severe asthma exacerbation rates by 56% at 100 mg every 12 weeks and 39% at 400 mg every 24 weeks versus placebo. Less frequent dosing could differentiate it from current biologics."
+    },
+    {
+      "title": "Premature births, deformities: the newborn victims of New Delhi's toxic air",
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air",
+      "publisher": "Al Jazeera",
+      "published_date": "2026-12-06",
+      "topic": "air_pollution",
+      "summary": "Doctors at New Delhi hospitals report concerns about congenital abnormalities, premature births and other newborn complications, pointing to the city's severe air pollution as a possible contributor. They cite growing research linking maternal exposure to adverse birth outcomes."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A Bengaluru study recorded high particulate levels at busy locations such as Silk Board and Kavika. Clinicians warned that prolonged exposure can worsen COPD, trigger exacerbations and raise cardiovascular risk, with outdoor workers most vulnerable."
+    },
+    {
+      "title": "Lung cancer screening gaps for people who never smoked",
+      "url": "https://www.onclive.com/view/lung-cancer-screening-gaps-for-people-who-never-smoked",
+      "publisher": "OncLive",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "Experts note that lung cancer screening eligibility is tied to smoking history, so many never-smokers with EGFR-mutated NSCLC do not qualify. They say there is not yet a defined risk-based screening strategy for never-smokers, with family history emerging as a possible risk factor."
+    }
+  ]
+}

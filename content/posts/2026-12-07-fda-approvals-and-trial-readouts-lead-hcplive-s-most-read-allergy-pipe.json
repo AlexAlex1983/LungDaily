@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-07-fda-approvals-and-trial-readouts-lead-hcplive-s-most-read-allergy-pipe",
+  "headline": "FDA approvals and trial readouts lead HCPLive's most-read allergy pipeline stories of 2026",
+  "dek": "HCPLive's ranking includes the remibrutinib approval for symptomatic dermographism, a labelling change for epinephrine nasal spray and a phase 2 severe asthma trial of verekitug.",
+  "body": "HCPLive has listed its five most-read allergy pipeline stories of 2026, based on views from 1 January to 30 November.\n\nThe US Food & Drug Administration (FDA) approved remibrutinib (Rhapsido) on 7 October 2026 for adults with symptomatic dermographism inadequately controlled by H1 antihistamines. HCPLive described it as the first therapy approved for this form of chronic inducible urticaria. In the phase 3 RemIND trial, 29.3% of patients on remibrutinib reached a complete response at week 12, compared with 14.0% on placebo. The oral BTK inhibitor was approved in chronic spontaneous urticaria in September 2025.\n\nOn 27 March 2026 the FDA approved a labelling update removing the minimum age requirement for epinephrine nasal spray 1 mg (neffy) in type I allergic reactions, including anaphylaxis. The 1-mg dose is now indicated for any patient weighing 33 lbs to under 66 lbs; the March 2025 approval had limited it to patients aged 4 years or older. According to HCPLive, about 25% of paediatric patients in this weight range who may need epinephrine are younger than 4 years.\n\nIn asthma, Upstream Bio reported on 11 February 2026 that verekitug, an investigational antibody targeting the thymic stromal lymphopoietin receptor, met the primary endpoint of the phase 2 VALIANT trial in 478 adults with severe asthma. Annualised exacerbation rates fell 56% with 100 mg every 12 weeks (P <.0003) and 39% with 400 mg every 24 weeks, versus placebo. HCPLive wrote that the less frequent dosing schedule could distinguish verekitug from currently available biologics.\n\nThe list also covers phase 3 HAELO data for the one-time CRISPR therapy lonvoguran ziclumeran in hereditary angioedema, presented at EAACI 2026 in Istanbul, and an interview with David Golden, MD, ahead of the FDA decision on epinephrine sublingual film (Anaphylm).",
+  "key_quote": "The less frequent dosing schedule could distinguish verekitug from currently available biologics.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [
+    "Aleena Banerji",
+    "David Golden"
+  ],
+  "for_patients": "In a phase 2 trial of 478 adults with severe asthma, an experimental antibody called verekitug reduced yearly asthma flare-ups compared with placebo. It is still being tested and is not an approved treatment.",
+  "category": "approvals",
+  "score": 5.0,
+  "created_at": "2026-12-07T14:35:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/allergy-drug-pipeline-2026-top-fda-clinical-trial-updates"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:442c564bd2e2b806",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/allergy-drug-pipeline-2026-top-fda-clinical-trial-updates",
+    "title": "Verekitug reduces annual asthma flare-ups in phase 2 VALIANT trial (Allergy drug pipeline 2026 roundup)",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "The TSLP-receptor antibody verekitug cut annualized severe asthma exacerbation rates by 56% at 100 mg every 12 weeks and 39% at 400 mg every 24 weeks versus placebo. Less frequent dosing could differentiate it from current biologics.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-23T14:29:08+00:00",
-    "id": "x:2124865727781814578",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERR: Artificial intelligence has the potential to transform NIV and HFNT monitoring by enabling predictive and personalised care, but remains limited by data qu",
-    "url": "https://x.com/ERSpublications/status/2124865727781814578",
-    "why": "writer: Single-sentence teaser with no study details, data or methods."
-  },
-  {
     "at": "2026-11-23T20:08:37+00:00",
     "id": "x:2124918706241159200",
     "kind": "writer",
@@ -812,5 +801,27 @@
     "title": "Identifying treatable features of COPD and ensuring that both pharmacological and non-pharmacological care for them is optimised, is an essential step in clinic",
     "url": "https://x.com/ERSpublications/status/2129606911301456172",
     "why": "writer: Single-sentence teaser with a link; no study details, data or findings."
+  },
+  {
+    "at": "2026-12-07T14:34:02+00:00",
+    "id": "rss:e71b90a0cce9f7b0",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "PharmaDispatch",
+    "title": "GSK's RSV vaccine approved for at-risk Australian adults from age 18",
+    "url": "https://pharmadispatch.com/news/rsv-vaccine-arexvy-approved-for-at-risk-australian-adults-from-age-18",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-07T14:34:24+00:00",
+    "id": "rss:87cd6ff6913c4fb8",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Nasdaq",
+    "title": "CSPC Pharmaceutical(CSPCY) Gets China Clinical Trial Approval For SYH2099 In Bronchiectasis",
+    "url": "https://www.nasdaq.com/articles/cspc-pharmaceuticalcspcy-gets-china-clinical-trial-approval-syh2099-bronchiectasis",
+    "why": "source too thin (13 words of text)"
   }
 ]
