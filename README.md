@@ -57,9 +57,16 @@ After each deploy, the pipeline sends new articles (published in the last 36 h, 
 
 Payload fields: `text` (headline, summary, source, "Read more" link, hashtags), `text_escaped` (same, LinkedIn-escaped), `image_url`, `url`, `title`, `summary`, `slug`, `category`.
 
-Setup: Make scenario = **Webhooks › Custom webhook** → **HTTP › Download a file** (`image_url`) → **LinkedIn › Create a Company Image Post** (LungDaily page, text = `text`, image = the downloaded file). Put the webhook URL in the GitHub secret `MAKE_LINKEDIN_WEBHOOK`. To let Make learn the data structure, run the workflow with `linkedin-test` (sends the newest article once, marks nothing).
+Setup: Make scenario = **Webhooks › Custom webhook** → **HTTP › Download a file** (`image_url`) → **LinkedIn › Create a Company Image Post** (page chosen from the article link, Content = `text_escaped` so tags and hashtags work, image by link = `image_url`). Put the webhook URL in the GitHub secret `MAKE_LINKEDIN_WEBHOOK`. To let Make learn the data structure, run the workflow with `linkedin-test` (sends the newest article once, marks nothing).
 
-**Tagging organisations on LinkedIn:** add `linkedin_id` (the page's numeric id) to a voice in `config/voices.yaml`, and optionally `linkedin_name` (the exact page name). The post then tags the source organisation ("Source: @…") and up to 2 more organisations named in the article ("Featuring: @…"). LinkedIn's API cannot tag individual people. To find a page's id: open the page, click "See all … employees", and copy the number in the address after `currentCompany=%5B%22`.
+**Tagging organisations on LinkedIn:** add `linkedin_id` (the page's numeric id) to a voice in `config/voices.yaml`, and optionally `linkedin_name` (the exact page name). The post then tags the source organisation ("Source: @…") and up to 2 more organisations named in the article ("Featuring: @…"). To find a page's id: open the page, click "See all … employees", and copy the number in the address after `currentCompany=%5B%22`.
+
+**Tagging people on LinkedIn:** a person tag needs their hidden LinkedIn member id (`urn:li:person:…`) plus their name exactly as on their profile; there is no public lookup for the id. People come from two places:
+
+1. `config/voices.yaml`: `linkedin_person_urn` + `linkedin_name` on a person.
+2. Learned automatically from the editor's own hand tags: open a LungDaily page post, click **Edit**, type **@Name** anywhere (e.g. "Featured: @Name") and pick the person from LinkedIn's list. Every 6 hours (`amplify.linkedin_learn_every_hours`) the `social` run asks the Make scenario **"LungDaily tag reader (posts)"** (secret `MAKE_LINKEDIN_READ_WEBHOOK`) for the page's last 30 posts, and every full-name tag in them is saved to `data/linkedin_people.json`. Any later article that names that person then tags them. One-word (shortened) tags are skipped. Never-tag list: `amplify.linkedin_never_tag` and `config/optout.yaml` names. Tags in comments cannot be learned: Make's LinkedIn connection is refused on comments (403, tested 7 Dec 2026).
+
+   Make reader: **Webhooks › Custom webhook** → **LinkedIn › Make an API call** `GET /rest/posts?q=author&author=urn%3Ali%3Aorganization%3A146950505&count=30` → **JSON › Transform to JSON** (`2.body`) → **Webhooks › Webhook response** (200, body = `3.json`). About 4 credits per read. Manual: `python -m lungdaily.run linkedin-learn file.json`.
 
 ### Posting via our own LinkedIn app (alternative; needs LinkedIn approval of a registered business)
 

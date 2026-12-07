@@ -242,6 +242,35 @@ assert "Source: @[Jane Roe, MD](urn:li:person:AbC\\_123)" in linkedin_share.litt
 _sd["amplify"]["linkedin_tag_people"] = False
 _sp.write_text(_y.safe_dump(_sd))
 
+# people learned from the editor's hand-tagged "Featured: @name" comments (ids LinkedIn stores in the comment)
+_cm = {"elements": [
+    {"message": {"text": "Featured: Prof. John Smith, PhD and Ann Lee",
+                 "attributes": [{"start": 10, "length": 21, "value": {"person": {"person": "urn:li:person:Js_1"}}},
+                                {"start": 36, "length": 7, "value": {"com.linkedin.common.MemberAttributedEntity": {"member": "urn:li:person:AL2"}}}]}},
+    {"message": {"text": "Great work @Mia Wong", "attributes": [{"start": 12, "length": 8, "value": {"person": {"person": "urn:li:person:MW3"}}}]}},
+    {"message": {"text": "Featured: @Bob", "attributes": [{"start": 11, "length": 3, "value": {"person": {"person": "urn:li:person:B4"}}}]}},
+    {"commentary": "Featured: @[Kim Park, MD](urn:li:person:KP\\_5)"}]}
+assert ("Mia Wong", "urn:li:person:MW3") in linkedin_share.parse_tags(_cm), "no marker: every tag counts"
+_tg = linkedin_share.parse_tags(_cm, "Featured")
+assert _tg == [("Prof. John Smith, PhD", "urn:li:person:Js_1"), ("Ann Lee", "urn:li:person:AL2"),
+               ("Kim Park, MD", "urn:li:person:KP_5")], _tg   # not other people's comments, not one-word tags
+assert linkedin_share.parse_tags(json.dumps(_cm), "Featured") == _tg      # Make may send the JSON as a string
+import hashlib as _hl
+_sd["amplify"]["linkedin_never_tag"] = [_hl.sha256(b"Ann Lee").hexdigest()[:16]]   # hashed form
+_sp.write_text(_y.safe_dump(_sd))
+assert linkedin_share.remember_tags(_tg) == 2
+assert linkedin_share.remember_tags(_tg) == 0, "no duplicates"
+_r4 = dict(_r, headline="Kidney study", body="John Smith and Ann Lee led it.", source={"author_name": "Kim Park"})
+assert linkedin_share.linkedin_mentions(_r4) == [], "people tags stay off with linkedin_tag_people false"
+_sd["amplify"]["linkedin_tag_people"] = True
+_sp.write_text(_y.safe_dump(_sd))
+_m4 = linkedin_share.linkedin_mentions(_r4)
+assert _m4 == [("Kim Park, MD", "urn:li:person:KP_5", True), ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)], _m4
+assert "Featuring: @[Prof. John Smith, PhD](urn:li:person:Js\\_1)" in linkedin_share.little_text(_r4, "u", [], _m4)
+_sd["amplify"]["linkedin_tag_people"] = False
+_sp.write_text(_y.safe_dump(_sd))
+(DATA / "linkedin_people.json").unlink()
+
 # fair selection: one per author per run, boosts for people/approvals and individuals
 def _it(i, h, score, cat="research", at="organisation"):
     return {"id": str(i), "author_handle": h, "source": "x", "metrics": {}, "extra": {},

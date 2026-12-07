@@ -68,8 +68,16 @@ def main(argv: list[str]) -> int:
         linkedin_share.run_pending()
     elif cmd == "follow":
         follow.run()
+    elif cmd == "linkedin-learn":
+        from . import linkedin_share
+        n = linkedin_share.learn_tags(argv[1] if len(argv) > 1 else None)
+        log.info("LinkedIn: %d new people learned from page-post tags", n)
     elif cmd == "social":
         from . import bluesky, featured, linkedin_share
+        try:   # learn people tagged by hand in page posts, so new posts tag them too
+            linkedin_share.learn_tags()
+        except Exception as e:
+            log.error("LinkedIn tag learning failed: %s", e)
         for name, fn in (("LinkedIn", linkedin_share.run_pending), ("Bluesky", bluesky.run_pending)):
             try:
                 fn()
