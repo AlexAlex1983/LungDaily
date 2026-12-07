@@ -4365,5 +4365,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-07-emphysema-on-lung-cancer-screening-ct-is-often-missed-interview-study",
+    "headline": "Emphysema on lung cancer screening CT is often missed, interview study finds",
+    "dek": "MeiLan Han reports that interviews with 30 primary care clinicians and 30 patients found emphysema findings easily overlooked and poorly communicated after lung cancer screening.",
+    "body": "Emphysema seen on lung cancer screening CT scans is easily missed and rarely communicated to patients, according to a new interview study published in Annals of the American Thoracic Society. MeiLan Han, Chief of Pulmonary & Critical Care Medicine at the University of Michigan, described the findings in a LinkedIn post.\n\nThe researchers interviewed 30 primary care clinicians and 30 patients about how they interpret and communicate screening results. Han said four themes emerged. Emphysema was easy to miss in the report, because clinicians relied on the radiology impression and findings mentioned only in the body of the report often went unnoticed. Even when clinicians did see emphysema, the next step was unclear: they were often unsure what to do with \"mild\" emphysema and generally used symptoms to decide whether to order spirometry.\n\nHan also said most patients knew little about COPD, with many unfamiliar with what it was, how it was diagnosed, or what emphysema on CT might mean. Finally, the way results were communicated reinforced a focus on cancer alone. One clinician described sending a message such as \"Looks good, this is normal, repeat in one year\", which Han said could leave patients unaware that their scan had shown emphysema.\n\nHan wrote that the authors recommend emphysema be mentioned in lung cancer CT screening reports as a key finding. They advise that the report should include a recommendation for further clinical evaluation and spirometry for patients with no known COPD diagnosis. She said the 2027 GOLD update agrees with this recommendation.",
+    "key_quote": "The scan is already being done. We can use what it shows to help identify COPD earlier.",
+    "tags": [
+      "copd",
+      "lung-cancer",
+      "screening",
+      "primary-care",
+      "diagnostics"
+    ],
+    "people": [
+      "MeiLan Han"
+    ],
+    "for_patients": "A study found that emphysema, a lung condition linked to COPD, can be missed or go unmentioned when people get lung cancer screening scan results. It also found many patients knew little about COPD.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-07T05:09:41+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body's first sentence says emphysema is \"rarely communicated to patients\". The source gives no frequency. It says only that a portal message like \"Looks good, this is normal\" could leave patients unaware of emphysema. This is a qualitative interview finding, and \"rarely\" overstates it as a measured rate."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7535437235341684736",
+      "url": "https://www.linkedin.com/posts/meilan-han-03753133_why-copd-is-missed-during-lung-cancer-screening-activity-7535475361967550464-6A22"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7535475361967550464",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/meilan-han-03753133_why-copd-is-missed-during-lung-cancer-screening-activity-7535475361967550464-6A22",
+      "title": "",
+      "author_name": "MeiLan Han",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/in/meilan-han-03753133",
+      "published_at": "2026-12-06T22:48:48+00:00",
+      "extra": {
+        "urn": "urn:li:share:7535437235341684736",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]
