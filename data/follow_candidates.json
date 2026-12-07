@@ -10,18 +10,18 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 61,
+    "seen": 62,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47412
+    "followers": 47413
   },
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 50,
+    "seen": 51,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33536
+    "followers": 33542
   },
   "iaslc": {
     "id": "61241883",
@@ -50,10 +50,10 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 41,
+    "seen": 42,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42206
+    "followers": 42210
   },
   "eurorespsoc": {
     "id": "121685027",
@@ -130,7 +130,7 @@
   "stephenvliu": {
     "id": "377425889",
     "username": "StephenVLiu",
-    "seen": 37,
+    "seen": 38,
     "name": "Stephen V Liu, MD",
     "bio": "Chief of Hematology & Oncology @Georgetown @MedStarGUH, Head of Developmental Therapeutics @LombardiCancer, Thoracic Oncologist #TexasLung27 #DCLung27 #HereWeGo",
     "followers": 30937
@@ -618,10 +618,10 @@
   "interasma": {
     "id": "147594153",
     "username": "Interasma",
-    "seen": 1,
+    "seen": 2,
     "name": "Interasma",
     "bio": "Interasma is the Global Asthma Association focused on all aspects of asthma which bridges the gap between academia and the world of clinical practice.",
-    "followers": 2454
+    "followers": 2457
   },
   "life_asthma": {
     "id": "1122698466575077376",
@@ -722,7 +722,7 @@
   "medwayasthma": {
     "id": "3618549029",
     "username": "MedwayAsthma",
-    "seen": 1,
+    "seen": 2,
     "name": "Medway Asthma Self-Help (MASH)",
     "bio": "Medway Asthma Self-Help helps people & families with asthma with info & advice & raises asthma awareness. \n\nRetweets/sharing are not endorsements.",
     "followers": 342

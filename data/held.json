@@ -4573,5 +4573,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-07-cairo-meeting-discusses-modern-lung-cancer-treatment-in-low-income-cou",
+    "headline": "Cairo meeting discusses modern lung cancer treatment in low-income countries",
+    "dek": "Fred Hirsch of Mount Sinai's Tisch Cancer Institute said a meeting in Egypt addressed the challenges of implementing modern lung cancer treatment, with Egyptian health authorities taking part.",
+    "body": "Fred Hirsch, Executive Director of the Center for Thoracic Oncology at the Tisch Cancer Institute at Mount Sinai, wrote on LinkedIn about a meeting in Cairo, Egypt. He said it discussed the challenges of implementing modern lung cancer treatment in low-income countries.\n\nHirsch described the meeting as \"great\" and said it featured \"great debates\". He thanked Professor Ola Khorshid and her group for putting the discussions together.\n\nAccording to Hirsch, the discussions also included health authorities in Egypt.\n\nThe post was reported by Oncodaily.",
+    "key_quote": "Discussions also included health authorities in Egypt.",
+    "tags": [
+      "lung-cancer",
+      "global-health",
+      "equity",
+      "therapeutics"
+    ],
+    "people": [
+      "Fred Hirsch",
+      "Ola Khorshid"
+    ],
+    "for_patients": "",
+    "category": "events",
+    "score": 7.0,
+    "created_at": "2026-12-07T17:10:41+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 85 words outside limits",
+        "Thin: the source is a brief LinkedIn post with no details, and the article only restates it. It gives no information on the meeting's date, organizers, participants, findings or outcomes, so a reader learns almost nothing beyond the headline.",
+        "Minor: the quote \"great debates\" is taken from the source but the article says Hirsch described the meeting as \"great\", which is fine; however, the article's tags (therapeutics, equity) are not supported by the source."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://oncodaily.com/voices/fred-hirsch-lung-cancer-648997"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:01af50f8bc498600",
+      "source": "rss",
+      "url": "https://oncodaily.com/voices/fred-hirsch-lung-cancer-648997",
+      "title": "Fred Hirsch: Egypt Hosts Discussions on Improving Lung Cancer Treatment in Low-Income Countries",
+      "author_name": "Oncodaily",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-07T14:10:02+00:00",
+      "extra": {
+        "feed": "Google News — lung cancer screening",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

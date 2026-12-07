@@ -823,5 +823,38 @@
     "title": "CSPC Pharmaceutical(CSPCY) Gets China Clinical Trial Approval For SYH2099 In Bronchiectasis",
     "url": "https://www.nasdaq.com/articles/cspc-pharmaceuticalcspcy-gets-china-clinical-trial-approval-syh2099-bronchiectasis",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-07T17:10:13+00:00",
+    "id": "rss:2ddf94fe7af1caa9",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "아시아경제",
+    "title": "Konkuk University Medical Center Professor Lee Jinguk Named First Korean to Join 'GOLD' Scientific Committee",
+    "url": "https://www.asiae.co.kr/en/article/2026120709292722283",
+    "why": "source too thin (16 words of text)"
+  },
+  {
+    "at": "2026-12-07T17:10:44+00:00",
+    "id": "x:2129970496661803486",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "In carefully selected patients, indications for lung volume reduction surgery can be extended beyond the NETT framework. Criteria such as homogenous emphysema a",
+    "url": "https://x.com/ERSpublications/status/2129970496661803486",
+    "why": "writer: Single-sentence teaser with no study details, journal or data."
+  },
+  {
+    "at": "2026-12-07T17:10:47+00:00",
+    "id": "x:2129960696901242991",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "INSIDE LOOK 👀 Read more of the latest research from the upcoming issue (December 8): Reviewing Veterans Health Administration data from 2015 to 2021, original r",
+    "url": "https://x.com/accpchest/status/2129960696901242991",
+    "why": "writer: Teaser post with one-sentence finding; too thin for a useful article"
   }
 ]

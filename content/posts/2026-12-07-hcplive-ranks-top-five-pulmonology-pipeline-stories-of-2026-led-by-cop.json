@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-07-hcplive-ranks-top-five-pulmonology-pipeline-stories-of-2026-led-by-cop",
+  "headline": "HCPLive ranks top five pulmonology pipeline stories of 2026, led by COPD and IPF trials",
+  "dek": "HCPLive's most-read pulmonology pipeline stories of 2026 cover phase 2 and 3 results in COPD and idiopathic pulmonary fibrosis, alongside FDA actions.",
+  "body": "HCPLive has published its list of the five most-read pulmonology pipeline stories of 2026, based on views from 1 January to 30 November. It said idiopathic pulmonary fibrosis (IPF) and COPD drew the most attention.\n\nThe most-read story covered AstraZeneca's investigational IL-33 antibody tozorakimab. According to HCPLive, it met its primary endpoint in the replicate phase 3 OBERON and TITANIA trials, reducing the annualised rate of moderate-to-severe COPD exacerbations versus placebo. The trials randomised 2,306 adults to tozorakimab 300 mg subcutaneously every four weeks or placebo, added to inhaled maintenance therapy, for 52 weeks.\n\nSecond was an exploratory pooled analysis of the phase 3 METREX, METREO and MATINEE trials, presented at AAAAI 2026. Mepolizumab (Nucala) reduced moderate or severe COPD exacerbations regardless of blood eosinophil count variability. Patients with the most variable counts had a 36% relative risk reduction (rate ratio 0.64; 95% CI 0.45-0.89). HCPLive noted that the FDA approved mepolizumab in May 2025 as add-on maintenance treatment for COPD with an eosinophilic phenotype.\n\nIn IPF, GRI Bio's oral GRI-0621 met its primary safety and tolerability endpoint in a 35-patient phase 2a trial over 12 weeks, with placebo-adjusted forced vital capacity (FVC) rising by 99 mL. Tvardi Therapeutics reported additional phase 2 REVERT IPF data for its oral STAT3 inhibitor TTI-101 on 8 January 2026, after the trial missed its primary objectives in October 2025. High-resolution CT fibrosis scores fell 9.4% with TTI-101 versus 2.4% with placebo in a secondary analysis of 40 patients.\n\nFifth was inhaled treprostinil (Tyvaso) in the phase 3 TETON-1 trial, presented at ATS 2026. It reduced FVC decline by 130 mL and clinical worsening risk by 33% over 52 weeks in 598 patients, most of whom were on background antifibrotic therapy. Steven D. Nathan, MD, of Inova Fairfax Hospital and chair of the TETON Steering Committee, discussed the results, including a planned supplemental NDA for IPF.",
+  "key_quote": "The pulmonology pipeline brought a wave of late-stage trial readouts in 2026",
+  "tags": [
+    "copd",
+    "ild",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Steven D. Nathan"
+  ],
+  "for_patients": "Several investigational treatments for COPD and idiopathic pulmonary fibrosis reported trial results in 2026, some reducing flare-ups or slowing lung function decline. These are trial findings, and most of these treatments are not yet approved.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-07T17:10:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/pulmonology-drug-pipeline-2026-top-trial-updates-copd-ipf"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:90d977f4f686fa0e",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/pulmonology-drug-pipeline-2026-top-trial-updates-copd-ipf",
+    "title": "Pulmonology Drug Pipeline 2026: Top 5 Phase 2 and 3 Trial Updates in COPD and IPF",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "extra": {
+      "feed": "Google News — COPD",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

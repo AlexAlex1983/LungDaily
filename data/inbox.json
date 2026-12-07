@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "x:2129969346290008249",
+    "source": "x",
+    "url": "https://x.com/ERSpublications/status/2129969346290008249",
+    "title": "",
+    "text": "European Respiratory Review: Respiratory morbidity was commonly reported among the included studies, but current evidence remains heterogeneous and insufficient to predict which children develop progressive aspiration-associated lung disease https://t.co/gxfFl7tigv https://t.co/uPFtI4msc8",
+    "author_name": "ERS publications",
+    "author_handle": "ERSpublications",
+    "author_url": "https://x.com/ERSpublications",
+    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
+    "published_at": "2026-12-07T16:00:39+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2129969346290008249",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4xvBF7U",
+        "https://x.com/ERSpublications/status/2129969346290008249/photo/1"
+      ],
+      "author_followers": 33542,
+      "author_id": "424241621"
+    },
+    "collected_at": "2026-12-07T17:09:23+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "ERR systematic review on paediatric aspiration-associated lung disease evidence",
+      "at": "2026-12-07T17:09:33+00:00"
+    }
+  }
+]
