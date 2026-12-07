@@ -313,7 +313,8 @@
     "2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a": "asthma/asthma-14.jpg",
     "2026-12-06-jose-luis-castro-climate-talks-stalling-at-cop31-puts-lung-health-at-r": "city/city-05.jpg",
     "2026-12-06-synstar01-egfr-targeted-adc-sys6010-extends-progression-free-survival": "pharma/pharma-07.jpg",
-    "2026-12-07-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease": "tobacco/tobacco-13.jpg"
+    "2026-12-07-alexey-kulikov-lung-cancer-is-not-only-a-smokers-disease": "tobacco/tobacco-13.jpg",
+    "2026-12-07-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be": "ctscan/ctscan-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -430,7 +431,7 @@
     "pharma/pharma-21.jpg": 249,
     "tobacco/tobacco-02.jpg": 113,
     "tobacco/tobacco-01.jpg": 114,
-    "ctscan/ctscan-07.jpg": 230,
+    "ctscan/ctscan-07.jpg": 315,
     "airways/airways-16.jpg": 116,
     "pollution/pollution-01.jpg": 284,
     "research/research-01.jpg": 256,
@@ -520,5 +521,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 314
+  "counter": 315
 }

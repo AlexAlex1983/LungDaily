@@ -912,5 +912,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-06T20:52:21+00:00"
+  },
+  "2026-12-07-zongertinib-reaches-median-pfs-of-16-5-months-in-updated-first-line-be": {
+    "kind": "readout",
+    "body": "Boehringer Ingelheim",
+    "subject": "Beamion LUNG-1",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-07",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-07T08:00:18+00:00"
   }
 }
