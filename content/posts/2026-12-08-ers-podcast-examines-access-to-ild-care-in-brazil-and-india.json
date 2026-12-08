@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-08-ers-podcast-examines-access-to-ild-care-in-brazil-and-india",
+  "headline": "ERS podcast examines access to ILD care in Brazil and India",
+  "dek": "The second part of the European Respiratory Society's Pulmonology Across Borders series on the global burden of interstitial lung disease focuses on access to care.",
+  "body": "The European Respiratory Society (ERS) has published part two of its Pulmonology Across Borders podcast on the global burden of interstitial lung disease (ILD), announcing it in a post on X. This episode focuses on access to care.\n\nDr Nazia Chaudhuri, Secretary of ERS Group 12.01, speaks with two respiratory physicians: Dr Asmita Mehta, based in Kerala, India, and Dr Alexandre Franco Amaral, based in São Paulo, Brazil. According to the episode description, they discuss community care and access to specialist nurses, oxygen, pulmonary rehabilitation and palliative care in their home countries.\n\nThe ERS invited listeners to \"gain insight to access to care of ILD through the eyes of respiratory professionals based in Brazil and India respectively\".\n\nThe ERS describes the Pulmonology Across Borders podcast as bringing together experts from different parts of the world to discuss specific disease areas. The series looks at the lived experience in different regions, and at the systems, policies and practices that affect how those diseases are diagnosed and treated.",
+  "key_quote": "Gain insight to access to care of ILD through the eyes of respiratory professionals based in Brazil and India respectively",
+  "tags": [
+    "ild",
+    "global-health",
+    "rehab",
+    "equity"
+  ],
+  "people": [
+    "Asmita Mehta",
+    "Alexandre Franco Amaral",
+    "Nazia Chaudhuri"
+  ],
+  "for_patients": "A European Respiratory Society podcast looks at how people with interstitial lung disease, a group of conditions affecting the lung tissue, access care in India and Brazil, including oxygen, pulmonary rehabilitation and palliative care.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-08T20:11:36+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2130309932591321437",
+    "url": "https://x.com/EuroRespSoc/status/2130309932591321437"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2130309932591321437",
+    "source": "x",
+    "url": "https://x.com/EuroRespSoc/status/2130309932591321437",
+    "title": "",
+    "author_name": "ERS",
+    "author_handle": "EuroRespSoc",
+    "author_url": "https://x.com/EuroRespSoc",
+    "published_at": "2026-12-08T14:34:01+00:00",
+    "extra": {
+      "tweet_id": "2130309932591321437",
+      "query_kind": "voices",
+      "links": [
+        "https://channel.ersnet.org/channel-593-pulmonology-across-borders?contId=122722",
+        "https://x.com/EuroRespSoc/status/2130309932591321437/photo/1"
+      ],
+      "author_followers": 31671,
+      "author_id": "121685027",
+      "page_fetched": true,
+      "linked_url": "https://channel.ersnet.org/channel-593-pulmonology-across-borders?contId=122722"
+    }
+  },
+  "status": "ready"
+}
