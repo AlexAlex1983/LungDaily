@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Tuesday, 8 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "COPD disease stability emerges as a treatment target in GOLD 2026",
+      "url": "https://www.ajmc.com/view/copd-disease-stability-emerges-as-a-treatment-target-in-gold-2026",
+      "publisher": "AJMC",
+      "published_date": "2026-12-04",
+      "topic": "copd",
+      "summary": "Speakers at a GOLD International COPD Conference session said disease stability (no exacerbations, no worsening symptoms, no excess lung function decline) is now a treatment target in the GOLD report. They argued that escalating therapy when stability is not reached should be routine. An analysis cited found patients stable at week 28 had a 51.7% lower subsequent all-cause mortality risk."
+    },
+    {
+      "title": "Real-world biologic use in asthma and COPD: clinical forum perspectives",
+      "url": "https://www.hcplive.com/clinical/copd",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-03",
+      "topic": "copd",
+      "summary": "Igor Barjaktarevic and pulmonary clinicians discussed how biomarkers, dosing intervals, comorbidities and insurance coverage shape the choice of biologic therapy for asthma and COPD in practice."
+    },
+    {
+      "title": "Air pollution during mother's and grandmother's pregnancies linked to childhood asthma",
+      "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A nationwide Swedish study of 85,963 children found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma. Asthma was defined as at least two asthma medication prescriptions before age six."
+    },
+    {
+      "title": "EU air pollution continues to fall, but further action needed (Fifth Clean Air Outlook)",
+      "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en",
+      "publisher": "European Commission",
+      "published_date": "2026-12-07",
+      "topic": "air_pollution",
+      "summary": "The European Commission's Fifth Clean Air Outlook reports continued declines in EU air pollutant emissions. The EU is on track to exceed its 2030 Zero Pollution target of cutting air-pollution-related premature deaths by more than 55%, provided existing legislation is fully implemented. The report was published at the first Zero Pollution Forum in Brussels."
+    },
+    {
+      "title": "Long-term air pollution exposure linked to poorer metabolic markers and diabetes complications",
+      "url": "https://medicalxpress.com/news/2026-12-links-air-pollution-poorer-metabolic.html",
+      "publisher": "MedicalXpress (German Center for Diabetes Research)",
+      "published_date": "2026-12-01",
+      "topic": "air_pollution",
+      "summary": "A study in Diabetologia found long-term air pollution exposure associated with higher HbA1c, poorer physical fitness and early kidney damage in adults with recently diagnosed type 1 or type 2 diabetes."
+    },
+    {
+      "title": "Bengaluru study flags health risks of prolonged exposure to air pollution",
+      "url": "https://www.deccanherald.com/health/bengaluru-study-flags-health-risks-of-prolonged-exposure-to-air-pollution-4242707",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-05",
+      "topic": "air_pollution",
+      "summary": "A Bengaluru study found average PM2.5 concentrations rose 2.4 times in the post-monsoon period versus the monsoon at high-traffic sites. Clinicians warned of respiratory and cardiovascular risks for outdoor workers such as traffic police, street vendors and delivery staff."
+    },
+    {
+      "title": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+      "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+      "publisher": "MedicalXpress (European Society for Medical Oncology)",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "In the LC-SHIELD study in Hong Kong, presented at ESMO Asia 2026, AI-assisted low-dose CT detected lung cancer in 34 of 1,788 never-smokers with a first-degree family history (1.9%), with 31 cases at stage I. The detection rate exceeded the roughly 1% typically seen in screening-eligible smokers."
+    }
+  ]
+}
