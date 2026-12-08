@@ -329,7 +329,8 @@
     "2026-12-08-asthma-lung-uk-marmot-review-shows-housing-air-quality-and-deprivation": "pollution/pollution-05.jpg",
     "2026-12-08-ers-and-esc-announce-partnership-to-strengthen-patient-voice-in-lung-a": "lungs/lungs-14.jpg",
     "2026-12-08-study-links-older-adults-respiratory-infection-severity-to-inflammator": "cells/cells-12.jpg",
-    "2026-12-08-safety-concern-found-in-37-of-114-llm-answers-on-asthma-in-pregnancy-s": "research/research-05.jpg"
+    "2026-12-08-safety-concern-found-in-37-of-114-llm-answers-on-asthma-in-pregnancy-s": "research/research-05.jpg",
+    "2026-12-08-bronchiectasis-exacerbations-vary-by-patient-subgroup-and-about-15-fal": "airways/airways-26.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -437,7 +438,7 @@
     "globe/globe-15.jpg": 103,
     "research/research-15.jpg": 216,
     "tobacco/tobacco-06.jpg": 105,
-    "airways/airways-26.jpg": 106,
+    "airways/airways-26.jpg": 331,
     "asthma/asthma-15.jpg": 322,
     "research/research-16.jpg": 218,
     "asthma/asthma-07.jpg": 109,
@@ -539,5 +540,5 @@
     "lungs/lungs-14.jpg": 328,
     "cells/cells-12.jpg": 329
   },
-  "counter": 330
+  "counter": 331
 }
