@@ -49,5 +49,7 @@
       "first_author": "Miao He"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-08T08:00:18+00:00",
+  "shared": {}
 }
