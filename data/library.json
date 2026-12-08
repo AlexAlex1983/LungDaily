@@ -328,7 +328,8 @@
     "2026-12-08-european-meta-analysis-links-long-term-pm2-5-exposure-to-higher-cardio": "pollution/pollution-15.jpg",
     "2026-12-08-asthma-lung-uk-marmot-review-shows-housing-air-quality-and-deprivation": "pollution/pollution-05.jpg",
     "2026-12-08-ers-and-esc-announce-partnership-to-strengthen-patient-voice-in-lung-a": "lungs/lungs-14.jpg",
-    "2026-12-08-study-links-older-adults-respiratory-infection-severity-to-inflammator": "cells/cells-12.jpg"
+    "2026-12-08-study-links-older-adults-respiratory-infection-severity-to-inflammator": "cells/cells-12.jpg",
+    "2026-12-08-safety-concern-found-in-37-of-114-llm-answers-on-asthma-in-pregnancy-s": "research/research-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -493,7 +494,7 @@
     "asthma/asthma-01.jpg": 161,
     "asthma/asthma-18.jpg": 162,
     "pollution/pollution-09.jpg": 310,
-    "research/research-05.jpg": 165,
+    "research/research-05.jpg": 330,
     "research/research-18.jpg": 166,
     "pharma/pharma-22.jpg": 302,
     "pollution/pollution-13.jpg": 318,
@@ -538,5 +539,5 @@
     "lungs/lungs-14.jpg": 328,
     "cells/cells-12.jpg": 329
   },
-  "counter": 329
+  "counter": 330
 }
