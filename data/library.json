@@ -325,7 +325,8 @@
     "2026-12-08-remote-monitoring-may-cut-copd-hospitalisations-but-evidence-is-low-ce": "research/research-02.jpg",
     "2026-12-08-bharat-biotech-and-biofabri-to-start-late-stage-mtbvac-tuberculosis-va": "research/research-10.jpg",
     "2026-12-08-chris-brightling-receives-2026-british-thoracic-society-president-s-aw": "events/events-13.jpg",
-    "2026-12-08-european-meta-analysis-links-long-term-pm2-5-exposure-to-higher-cardio": "pollution/pollution-15.jpg"
+    "2026-12-08-european-meta-analysis-links-long-term-pm2-5-exposure-to-higher-cardio": "pollution/pollution-15.jpg",
+    "2026-12-08-asthma-lung-uk-marmot-review-shows-housing-air-quality-and-deprivation": "pollution/pollution-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -513,7 +514,7 @@
     "pollution/pollution-15.jpg": 326,
     "airways/airways-29.jpg": 200,
     "tobacco/tobacco-08.jpg": 204,
-    "pollution/pollution-05.jpg": 208,
+    "pollution/pollution-05.jpg": 327,
     "airways/airways-22.jpg": 214,
     "globe/globe-12.jpg": 215,
     "events/events-11.jpg": 219,
@@ -533,5 +534,5 @@
     "city/city-05.jpg": 312,
     "events/events-13.jpg": 325
   },
-  "counter": 326
+  "counter": 327
 }
