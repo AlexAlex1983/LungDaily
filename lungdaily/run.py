@@ -22,6 +22,7 @@
   python -m lungdaily.run reshares         check X for shares of LungDaily now and print the sharing-loop report
   python -m lungdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
   python -m lungdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
+  python -m lungdaily.run visits           save website visitor counts from GoatCounter to data/visits.json
   python -m lungdaily.run release <slug> publish a held article
   python -m lungdaily.run discard <slug> drop a held article
 """
@@ -149,6 +150,8 @@ def main(argv: list[str]) -> int:
         collect.run()
         stats = process.run()
         _tracker()
+        from . import visits
+        visits.safe_update()
         build.build()
         amplify.run(stats)
     elif cmd == "publish-slot":
@@ -156,6 +159,9 @@ def main(argv: list[str]) -> int:
         _tracker()
         build.build()
         amplify.run()
+    elif cmd == "visits":
+        from . import visits
+        visits.safe_update()
     elif cmd == "add-image" and len(argv) > 2:
         images.add_image(argv[1], argv[2], argv[3] if len(argv) > 3 else "")
     elif cmd in ("release", "discard") and len(argv) > 1:

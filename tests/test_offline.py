@@ -714,6 +714,30 @@ assert amplify.x_text(_r, "https://lungdaily.org/x", {"x_include_link": True}).e
 amplify.requests.post = _real_xpost
 for _k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"):
     _o.environ.pop(_k)
+# Visitor counts: no key -> nothing; with key -> GoatCounter totals + top pages saved
+from lungdaily import visits as _vis
+assert _vis.update() is None and not (DATA / "visits.json").exists()
+_o.environ["GOATCOUNTER_API_KEY"] = "test"
+class _VR:
+    def __init__(self, d): self.d = d
+    def raise_for_status(self): pass
+    def json(self): return self.d
+_vcalls = []
+def _vget(url, params=None, headers=None, **kw):
+    _vcalls.append(url); assert headers["Authorization"] == "Bearer test"
+    if url.endswith("/stats/total"):
+        return _VR({"total": 60, "stats": [{"day": "2026-11-01", "daily": 20}, {"day": "2026-12-05", "daily": 15},
+                                           {"day": "2026-12-06", "daily": 25}]})
+    return _VR({"hits": [{"count": 9, "path": "/a.html", "title": "A"}], "more": False})
+_real_vget = _vis.requests.get; _vis.requests.get = _vget
+_v = _vis.update()
+assert _vcalls[0] == "https://lungdaily.goatcounter.com/api/v0/stats/total", _vcalls
+assert _v["today"] == 25 and _v["last_7_days"] == 40 and _v["last_30_days"] == 60, _v
+assert read_json(DATA / "visits.json", {})["top_pages_7d"] == [{"path": "/a.html", "title": "A", "visitors": 9}]
+def _vfail(*a, **k): raise _vis.requests.ConnectionError("down")
+_vis.requests.get = _vfail
+assert _vis.update() is None and read_json(DATA / "visits.json", {})["today"] == 25   # failure keeps last numbers
+_vis.requests.get = _real_vget; _o.environ.pop("GOATCOUNTER_API_KEY")
 print("OK — articles built:", n, "| example:", slug)
 '''
 
