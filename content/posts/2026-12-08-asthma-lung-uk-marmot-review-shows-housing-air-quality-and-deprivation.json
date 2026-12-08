@@ -43,5 +43,13 @@
   },
   "status": "published",
   "published_at": "2026-12-08T15:00:17+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-08T15:09:27+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n464xcoj7e2d",
+    "featured_email": {
+      "to": "press@asthmaandlung.org.uk",
+      "at": "2026-12-08T15:09:30+00:00"
+    }
+  }
 }
