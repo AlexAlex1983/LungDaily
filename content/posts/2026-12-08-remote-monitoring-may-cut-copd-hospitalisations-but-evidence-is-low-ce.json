@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-08-remote-monitoring-may-cut-copd-hospitalisations-but-evidence-is-low-ce",
+  "headline": "Remote monitoring may cut COPD hospitalisations, but evidence is low certainty, meta-analysis finds",
+  "dek": "A systematic review of randomised trials found fewer COPD-related hospitalisations with remote monitoring, but small-study effects cannot be excluded and quality-of-life results were inconclusive.",
+  "body": "Remote health monitoring added to usual care may reduce the number of COPD-related hospitalisations, according to a systematic review and meta-analysis by Miao He, Yan Liu and Lining Wang, published in The Clinical Respiratory Journal. The authors rated the certainty of this evidence as low.\n\nThe researchers searched nine databases and registries, including PubMed, Embase, CENTRAL, Web of Science and several Chinese databases, from inception to 7 November 2026. They included randomised controlled trials comparing remote monitoring plus usual care with usual care alone in adults with COPD. Twenty trials contributed to the primary analyses, including three found through an updated search. The analysis separated the frequency of hospitalisation events from the patient-level risk of at least one hospitalisation.\n\nAcross 12 trials with 1,440 patients, remote monitoring was associated with fewer COPD-related hospitalisations (rate ratio 0.77, 95% CI 0.64 to 0.92). The authors noted funnel plot asymmetry; a trim-and-fill estimate was 0.87 (95% CI 0.71 to 1.05).\n\nFor disease-specific quality of life (9 trials, 1,168 patients), the pooled effect favoured remote monitoring but did not reach statistical significance (Hedges' g = 0.22, 95% CI -0.01 to 0.46; very low certainty). For the risk of at least one hospitalisation (3 trials, 623 patients), no clear difference emerged (risk ratio 0.84, 95% CI 0.43 to 1.63; low certainty).\n\nThe authors concluded that the clinical value of a programme is likely to depend on patient risk, programme design, and the capacity of the clinical team to respond to transmitted data.",
+  "key_quote": "Remote health monitoring may reduce the number of COPD-related hospitalizations, but the certainty of this evidence is low and small-study effects cannot be excluded.",
+  "tags": [
+    "copd",
+    "trial",
+    "diagnostics",
+    "primary-care"
+  ],
+  "people": [
+    "Miao He",
+    "Yan Liu",
+    "Lining Wang"
+  ],
+  "for_patients": "A review of 20 trials found that remote health monitoring may reduce how many times people with COPD are admitted to hospital, but the evidence is low certainty. Its effect on quality of life was unclear.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T05:10:37+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145852/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43145852",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145852/",
+    "title": "Effects of Remote Health Monitoring on Quality of Life and Hospitalization Outcomes in Patients With Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis.",
+    "author_name": "Miao He, Yan Liu, Lining Wang",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "extra": {
+      "journal": "The clinical respiratory journal",
+      "doi": "10.1111/crj.70257",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Miao He"
+    }
+  },
+  "status": "ready"
+}

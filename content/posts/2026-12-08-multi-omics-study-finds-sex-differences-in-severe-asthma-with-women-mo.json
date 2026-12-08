@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-08-multi-omics-study-finds-sex-differences-in-severe-asthma-with-women-mo",
+  "headline": "Multi-omics study finds sex differences in severe asthma, with women more symptomatic and men showing poorer lung function",
+  "dek": "An analysis of 568 adult non-current smokers in the U-BIOPRED cohort found women with severe asthma had more exacerbations and distinct immune and microbiome profiles.",
+  "body": "Women with severe asthma had more frequent exacerbations, a greater symptom burden and distinct molecular features, while men tended to have poorer lung function, according to a multi-omics study published in The European Respiratory Journal.\n\nThe researchers, led by Jiashu Shen, Nazanin Zounemat-Kermani and Valentyna Yasinska, analysed clinical and multi-omics data from 568 adult non-current smokers in the U-BIOPRED asthma cohort. The data covered bronchial biopsy and blood transcriptome, blood proteome, urine metabolome and sputum microbiome. Key findings were validated in the RASP-UK and Leicester cohorts. The study was prompted by the observation that women have a higher prevalence and greater severity of asthma than men, with mechanisms that remain poorly understood.\n\nIn mild/moderate asthma, clinical characteristics were largely comparable between the sexes, although women had a higher prevalence of non-type 2 phenotypes (p=0.01). Among never-smoking patients with severe asthma, men had a lower FEV₁ (p<0.001) and FEV₁/FVC ratio (p=0.003). Women with severe asthma had a higher BMI (p=0.03), more frequent exacerbations (p=0.02), greater symptom burden (p=0.04) and a higher overall prevalence of comorbidities, including allergic rhinitis, gastroesophageal reflux disease and psychiatric disorders, but less nasal polyposis.\n\nIn women with severe asthma, the bronchial biopsy transcriptome showed enhanced epithelial remodelling and impaired mitochondrial and ciliary function. The blood proteome showed enhanced adaptive immune responses, characterised by increased expression of TSLP, CCL11 and GZMB, alongside higher numbers of submucosal T cells in the airways. Sputum microbiome analysis showed a higher relative abundance of Haemophilus and Moraxella in women with severe asthma than in men with severe asthma.",
+  "key_quote": "Women with severe asthma were more likely to exhibit more frequent exacerbations and symptoms, enhanced adaptive immune activation and greater abundance of Haemophilus and Moraxella, whereas men tended to have poorer lung function.",
+  "tags": [
+    "asthma",
+    "trial",
+    "diagnostics"
+  ],
+  "people": [
+    "Jiashu Shen",
+    "Nazanin Zounemat-Kermani",
+    "Valentyna Yasinska"
+  ],
+  "for_patients": "A study of 568 adults found that women with severe asthma had more flare-ups and symptoms, while men with severe asthma tended to have poorer lung function. The two groups also differed in immune activity and in the bacteria found in their sputum.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-08T05:10:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149339/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43149339",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149339/",
+    "title": "Sex differences in asthma: a multi-omics study.",
+    "author_name": "Jiashu Shen, Nazanin Zounemat-Kermani, Valentyna Yasinska et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.00635-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jiashu Shen"
+    }
+  },
+  "status": "ready"
+}

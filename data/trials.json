@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T05:16:54+00:00",
+  "fetched_at": "2026-12-08T05:18:27+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -120,20 +120,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910409",
-          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
-          "phase": "—",
-          "sponsor": "Beijing Chao Yang Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 2800,
-          "url": "https://clinicaltrials.gov/study/NCT07910409"
-        },
-        {
           "nct": "NCT07910006",
           "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
           "phase": "N/A",
@@ -146,6 +132,20 @@
           "status": "RECRUITING",
           "enrollment": 45,
           "url": "https://clinicaltrials.gov/study/NCT07910006"
+        },
+        {
+          "nct": "NCT07910409",
+          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
+          "phase": "—",
+          "sponsor": "Beijing Chao Yang Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 2800,
+          "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
           "nct": "NCT07908381",
@@ -267,21 +267,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07904052",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
-          "phase": "Phase 3",
-          "sponsor": "Inmunotek S.L.",
-          "countries": [
-            "Portugal",
-            "Spain"
-          ],
-          "n_countries": 2,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904052"
-        },
-        {
           "nct": "NCT07904195",
           "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
           "phase": "Phase 3",
@@ -309,6 +294,21 @@
           "status": "RECRUITING",
           "enrollment": 74,
           "url": "https://clinicaltrials.gov/study/NCT07903805"
+        },
+        {
+          "nct": "NCT07904052",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
+          "phase": "Phase 3",
+          "sponsor": "Inmunotek S.L.",
+          "countries": [
+            "Portugal",
+            "Spain"
+          ],
+          "n_countries": 2,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
           "nct": "NCT07899996",
@@ -360,6 +360,20 @@
       "label": "Lung cancer",
       "rows": [
         {
+          "nct": "NCT07977437",
+          "title": "Lattice Adaptive Radiotherapy Protocol (LARP) for Symptomatic, Bulky Tumors",
+          "phase": "Phase 2",
+          "sponsor": "University of California, Irvine",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-07",
+          "status": "RECRUITING",
+          "enrollment": 15,
+          "url": "https://clinicaltrials.gov/study/NCT07977437"
+        },
+        {
           "nct": "NCT07972237",
           "title": "Evaluation of Liquid Biopsy oncRNA Assay for Lung Cancer Detection",
           "phase": "—",
@@ -372,20 +386,6 @@
           "status": "RECRUITING",
           "enrollment": 660,
           "url": "https://clinicaltrials.gov/study/NCT07972237"
-        },
-        {
-          "nct": "NCT07969689",
-          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
-          "phase": "—",
-          "sponsor": "Hunan Province Tumor Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 15000,
-          "url": "https://clinicaltrials.gov/study/NCT07969689"
         },
         {
           "nct": "NCT07969234",
@@ -414,6 +414,20 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07968974"
+        },
+        {
+          "nct": "NCT07969689",
+          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
+          "phase": "—",
+          "sponsor": "Hunan Province Tumor Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 15000,
+          "url": "https://clinicaltrials.gov/study/NCT07969689"
         },
         {
           "nct": "NCT07969260",
@@ -472,18 +486,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
-          "nct": "NCT07956065",
-          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
-          "phase": "—",
-          "sponsor": "University of Foggia",
+          "nct": "NCT07955051",
+          "title": "A Trial of KJ-103 in Solid Cancers",
+          "phase": "Phase 1 / Phase 2",
+          "sponsor": "Cancer Research UK",
           "countries": [
-            "Italy"
+            "United Kingdom"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07956065"
+          "enrollment": 133,
+          "url": "https://clinicaltrials.gov/study/NCT07955051"
         },
         {
           "nct": "NCT07957820",
@@ -500,32 +514,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07957820"
         },
         {
-          "nct": "NCT07955051",
-          "title": "A Trial of KJ-103 in Solid Cancers",
-          "phase": "Phase 1 / Phase 2",
-          "sponsor": "Cancer Research UK",
+          "nct": "NCT07956065",
+          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
+          "phase": "—",
+          "sponsor": "University of Foggia",
           "countries": [
-            "United Kingdom"
+            "Italy"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 133,
-          "url": "https://clinicaltrials.gov/study/NCT07955051"
-        },
-        {
-          "nct": "NCT07953699",
-          "title": "Prospective Multi-omics Study in Advanced Lung Cancer",
-          "phase": "—",
-          "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-23",
-          "status": "RECRUITING",
-          "enrollment": 50,
-          "url": "https://clinicaltrials.gov/study/NCT07953699"
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07956065"
         }
       ]
     },
@@ -688,18 +688,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07869147"
         },
         {
-          "nct": "NCT07867730",
-          "title": "Effects of Inspiratory Muscle Training and Positive Expiratory Pressure on Mechanically Ventilated Restrictive Lung Disease Patients",
-          "phase": "N/A",
-          "sponsor": "Foundation University Islamabad",
+          "nct": "NCT07868419",
+          "title": "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets",
+          "phase": "Phase 3",
+          "sponsor": "Trevi Therapeutics",
           "countries": [
-            "Pakistan"
+            "United States"
           ],
           "n_countries": 1,
           "first_posted": "2026-10-09",
           "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07867730"
+          "enrollment": 201,
+          "url": "https://clinicaltrials.gov/study/NCT07868419"
         }
       ]
     },
@@ -750,20 +750,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915011",
-          "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07915011"
-        },
-        {
           "nct": "NCT07915024",
           "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
           "phase": "Phase 1",
@@ -776,6 +762,20 @@
           "status": "RECRUITING",
           "enrollment": 47,
           "url": "https://clinicaltrials.gov/study/NCT07915024"
+        },
+        {
+          "nct": "NCT07915011",
+          "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 24,
+          "url": "https://clinicaltrials.gov/study/NCT07915011"
         },
         {
           "nct": "NCT07913009",

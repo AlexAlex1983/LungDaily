@@ -4622,5 +4622,161 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-08-roflumilast-does-not-improve-quality-of-life-in-bronchiectasis-in-smal",
+    "headline": "Roflumilast does not improve quality of life in bronchiectasis in small crossover trial",
+    "dek": "A double-blind trial in Brazil found no difference in SGRQ score with roflumilast versus placebo, though forced vital capacity improved and adverse events were more frequent.",
+    "body": "Roflumilast did not significantly improve quality of life in people with non-cystic fibrosis bronchiectasis, according to a double-blind, placebo-controlled crossover trial published in Lung. The study was led by Blenda Nunes Endlich, Samia Zahi Rached, Regina Maria Carvalho-Pinto and colleagues.\n\nRoflumilast is a phosphodiesterase-4 inhibitor with anti-inflammatory properties that has shown clinical benefits in COPD. Its role in bronchiectasis remains unclear. The trial, conducted at a tertiary hospital in Brazil, randomised patients to roflumilast or placebo for 12 weeks, followed by crossover. The primary outcome was change in quality of life measured by the Saint George's Respiratory Questionnaire (SGRQ).\n\nOf 30 randomised patients, 22 completed the study. There was no difference in SGRQ total score between roflumilast and placebo (adjusted mean difference: -2.13 points; 95% CI: -8.61 to 4.36; p = 0.502). Other quality-of-life questionnaires also showed no significant changes.\n\nRoflumilast was associated with a greater improvement in forced vital capacity (FVC) than placebo, with an adjusted mean difference of 169.5 mL (95% CI: 30.3-308.7; p = 0.020). A reduction in sputum MUC5AC was seen with roflumilast, but this was not confirmed in the adjusted analysis. Adverse events were more frequent with roflumilast, mainly fatigue and gastrointestinal symptoms.\n\nThe authors concluded that the findings support a potential anti-inflammatory role for roflumilast in bronchiectasis, warranting larger and longer trials. The trial was registered on ClinicalTrials.gov (NCT03988816) on 12 June 2019.",
+    "key_quote": "Roflumilast did not improve overall quality of life in bronchiectasis but demonstrated beneficial effects on FVC and sputum MUC5AC.",
+    "tags": [
+      "bronchiectasis",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Blenda Nunes Endlich",
+      "Samia Zahi Rached",
+      "Regina Maria Carvalho-Pinto"
+    ],
+    "for_patients": "In a small trial of people with bronchiectasis, the tablet roflumilast did not improve quality of life compared with placebo, although lung capacity measures improved. Side effects such as tiredness and stomach or bowel symptoms were more common with the drug.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-08T05:10:29+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: calls roflumilast \"the tablet\", but the source never says how the drug is given, so this adds a fact the source lacks.",
+        "for_patients: \"lung capacity measures improved\" is plural and broader than the source, which reports a gain in one measure only (FVC). It also leaves out the other lung function results and does not say the sputum MUC5AC finding was not confirmed after adjustment.",
+        "The article says the study \"was led by\" Endlich, Rached and Carvalho-Pinto. The source only lists them as authors (\"et al.\") and does not say who led the study. This is a minor point."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147331/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43147331",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147331/",
+      "title": "Efficacy and Safety of Roflumilast in Bronchiectasis Patients: A Cross-Over, Double-Blinded Placebo-Controlled Trial.",
+      "author_name": "Blenda Nunes Endlich, Samia Zahi Rached, Regina Maria Carvalho-Pinto et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "journal": "Lung",
+        "doi": "10.1007/s00408-026-00969-w",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "first_author": "Blenda Nunes Endlich"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-08-camrelizumab-regimen-improved-survival-in-limited-stage-sclc-in-phase",
+    "headline": "Camrelizumab regimen improved survival in limited-stage SCLC in phase 2 trial",
+    "dek": "A randomised phase 2 trial found that adding camrelizumab before, during and after chemoradiotherapy improved progression-free and overall survival in previously untreated limited-stage small cell lung cancer.",
+    "body": "Induction camrelizumab plus etoposide/platinum chemotherapy, followed by concurrent chemoradiotherapy (CRT) and camrelizumab consolidation, significantly improved survival compared with concurrent CRT alone in previously untreated limited-stage small cell lung cancer (LS-SCLC). The results come from a randomised phase 2 trial (ChiCTR2000032275) published in Signal Transduction and Targeted Therapy.\n\nThe primary end point was 1-year progression-free survival (PFS), which was 65.5% in the camrelizumab group versus 47.4% in the CRT-alone group (P = .029). Two-year PFS was 45.9% versus 10.5%. Median PFS was 24.0 months versus 11.8 months (HR, 0.44; 95% CI, 0.21-0.95). Median overall survival was not reached with camrelizumab versus 23.9 months with CRT alone (HR, 0.31; 95% CI, 0.10-0.94; P = .042). Two-year overall survival was 79.6% versus 40.9%. At a median follow-up of 32.1 months, 17 deaths had occurred (data maturity, 42.5%).\n\nAny-grade adverse events occurred in 95.2% of the camrelizumab group and 94.7% of the CRT-alone group. Grade 3/4 events occurred in 66.7% and 63.2% respectively. Neither arm had fatal or serious treatment-related adverse events. Immune-related adverse events, seen only with camrelizumab, occurred in 47.6% of patients, most commonly reactive capillary endothelial proliferation (33.3%). Grade 3 or higher immune-related events occurred in 4.8%. Grade 1/2 radiation pneumonitis occurred in 38.1% versus 42.1%.\n\nThe single-centre, open-label trial enrolled 41 patients at Shanghai Pulmonary Hospital between November 2020 and April 2024, randomised 1:1 (21 to camrelizumab, 20 to CRT alone). One patient in the CRT-alone group withdrew. Corresponding author Caicun Zhou, of Shanghai Pulmonary Hospital, and co-investigators wrote that the findings warrant further validation.",
+    "key_quote": "demonstrates promising efficacy, favorable tolerability, and meaningful survival advantages over standard CRT alone in LS-SCLC",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Caicun Zhou"
+    ],
+    "for_patients": "In a small trial of 41 people with limited-stage small cell lung cancer, those given the immunotherapy camrelizumab alongside chemotherapy and radiotherapy went longer without their cancer progressing than those given chemoradiotherapy alone. The authors say the findings need further validation.",
+    "category": "approvals",
+    "score": 7.0,
+    "created_at": "2026-12-08T05:10:53+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says camrelizumab was added \"before, during and after chemoradiotherapy\". The source describes camrelizumab only as induction (with chemotherapy) and as consolidation after CRT. The concurrent CRT phase is described without camrelizumab, so \"during\" is unsupported."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.cancernetwork.com/view/camrelizumab-combo-shows-meaningful-survival-advantages-in-ls-sclc"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:218076eeda8d5215",
+      "source": "rss",
+      "url": "https://www.cancernetwork.com/view/camrelizumab-combo-shows-meaningful-survival-advantages-in-ls-sclc",
+      "title": "Camrelizumab Combo Shows Meaningful Survival Advantages in LS-SCLC",
+      "author_name": "CancerNetwork",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-07T20:07:46+00:00",
+      "extra": {
+        "feed": "Google News — respiratory trial results",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-08-kathryn-l-taylor-and-randi-m-williams-integrate-smoking-cessation-into",
+    "headline": "Kathryn L. Taylor and Randi M. Williams: integrate smoking cessation into lung cancer screening",
+    "dek": "Writing in the IASLC's ILCN, the two doctors propose priorities for health systems building smoking cessation support into lung cancer screening, drawing on experience in the US, UK and Canada.",
+    "body": "Drs Kathryn L. Taylor and Randi M. Williams have set out a framework for integrating smoking cessation support (SCS) into lung cancer screening (LCS) programmes, according to an IASLC post on X linking to the International Lung Cancer News (ILCN) site. The framework builds on data from the US, UK and Canada.\n\nThe authors write that national LCS guidelines in several countries, largely in Europe, North America and Australia, typically recommend SCS for screening participants who smoke but do not specify how to deliver it. They argue that this gap is a growing missed opportunity to reduce tobacco-related and lung cancer-related disparities in incidence and mortality.\n\nThey cite modelling studies informed by clinical trials, which they say show that SCS delivered alongside screening further reduces overall and lung cancer-specific mortality, and smoking-related illness, compared with screening alone, even with modest cessation rates. They also write that SCS interventions are cost-effective.\n\nBarriers identified from existing programmes include a lack of best-practice recommendations, limited capacity to provide tobacco treatment, and limited capacity among referring providers to prescribe cessation medications. The authors also note that protected funding for SCS is rare.\n\nThey propose early-stage and later-stage priorities for health systems, and recommend implementing as many components as infrastructure and funding allow. The ILCN piece summarises a manuscript by Taylor, Williams, Meza, Smith and Murray.",
+    "key_quote": "As additional countries roll out LCS programs, we urge simultaneous planning and funding for integrated SCS programs",
+    "tags": [
+      "lung-cancer",
+      "screening",
+      "tobacco",
+      "policy"
+    ],
+    "people": [
+      "Kathryn L. Taylor",
+      "Randi M. Williams"
+    ],
+    "for_patients": "Two doctors say that offering help to quit smoking as part of lung cancer screening could help reduce lung cancer deaths. Their proposals are aimed at health systems that run or are planning screening programmes.",
+    "category": "voices",
+    "score": 6.0,
+    "created_at": "2026-12-08T05:11:07+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article expands ILCN as \"International Lung Cancer News\". The source never gives this expansion and only uses the abbreviation \"ILCN\". The name is therefore unsupported, and the IASLC publication is actually called IASLC Lung Cancer News."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2130082493659337202",
+      "url": "https://x.com/IASLC/status/2130082493659337202"
+    },
+    "mentions": [
+      "RandiMWilliams2"
+    ],
+    "source": {
+      "id": "x:2130082493659337202",
+      "source": "x",
+      "url": "https://x.com/IASLC/status/2130082493659337202",
+      "title": "",
+      "author_name": "IASLC",
+      "author_handle": "IASLC",
+      "author_url": "https://x.com/IASLC",
+      "published_at": "2026-12-07T23:30:16+00:00",
+      "extra": {
+        "tweet_id": "2130082493659337202",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/3Vy5w2N"
+        ],
+        "author_followers": 21346,
+        "author_id": "61241883",
+        "page_fetched": true,
+        "linked_url": "https://www.ilcn.org/reducing-lung-cancer-mortality-by-providing-scs-in-the-lcs-setting-missed-opportunities-and-lessons-learned/?utm_source=twitter&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-twitter-share&utm_content=link-share"
+      }
+    },
+    "status": "held"
   }
 ]

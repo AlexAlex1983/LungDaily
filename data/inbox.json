@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:2a04e7121dc2430d",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlUwWDFGbk9mc3FQNlpobmIwb3doQ0dFTTR0dnd4UDgzYTNaTFdNMUhpOWc4TzFnWFdOU2JFTnZYUVRJUVQzeEZUOFFnU2Y1Y05wdFhEM0VtYjFJeDRVRGxPSEhRRWk5T0VWZ0RVeEYzaTJrMDk4NWphQjlVMlc5QWU0RVJpM2o4WjdwSXZJWFg2U0haRmVyMURJcXFUaHNQWjlGODFKbV84TktNSVRKUXZrdjl1ZXVLRzAzNw?oc=5",
+    "title": "Different air pollutants may be linked to different types of lung cancer",
+    "text": "Different air pollutants may be linked to different types of lung cancer News-Medical",
+    "author_name": "News-Medical",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-07T23:43:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — air pollution studies"
+    },
+    "collected_at": "2026-12-08T05:09:12+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Notable study linking pollutants to lung cancer subtypes",
+      "at": "2026-12-08T05:09:58+00:00"
+    }
+  }
+]

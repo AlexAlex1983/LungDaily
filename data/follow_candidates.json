@@ -2,18 +2,18 @@
   "gaapporg": {
     "id": "1593280809007566849",
     "username": "gaapporg",
-    "seen": 40,
+    "seen": 41,
     "name": "Global Allergy & Airways Patient Platform",
     "bio": "GAAPP represents more than 150 organizations working to improve the quality of life of people who have #allergies, #airways, or #atopic diseases world-wide.",
-    "followers": 1841
+    "followers": 1842
   },
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 62,
+    "seen": 63,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47413
+    "followers": 47417
   },
   "erspublications": {
     "id": "424241621",
@@ -26,10 +26,10 @@
   "iaslc": {
     "id": "61241883",
     "username": "IASLC",
-    "seen": 33,
+    "seen": 34,
     "name": "IASLC",
     "bio": "The International Association for the Study of Lung Cancer is the only global organization dedicated solely to the study of lung cancer. #LCSM",
-    "followers": 21343
+    "followers": 21346
   },
   "europeanlung": {
     "id": "121759520",
@@ -138,10 +138,10 @@
   "narjustflorezmd": {
     "id": "855372288455311360",
     "username": "NarjustFlorezMD",
-    "seen": 15,
+    "seen": 16,
     "name": "Narjust Florez, MD, FASCO",
     "bio": "Thoracic Medical Oncologist @DanaFarberNews & @Harvardmed | Young Lung Cancer | Editor @Jamaonc | Co-founder @LatinasInMed | Personal views only.",
-    "followers": 25569
+    "followers": 25573
   },
   "pulmcrit": {
     "id": "873314053",
@@ -982,5 +982,13 @@
     "name": "Corlateanu Alexandru",
     "bio": "Professor, head of department #Respiratory #Medicine, author of @respiratorydec, Assistant Editor of Current Respiratory Medicine Reviews",
     "followers": 1215
+  },
+  "dokutah_vyew": {
+    "id": "1674949351204962304",
+    "username": "Dokutah_Vyew",
+    "seen": 1,
+    "name": "Vinson Yew",
+    "bio": "🇭🇰Respiratory🫁/IM resident, Ex-NHS Dr, MRCP🇬🇧 Lung US beats CXR (sometimes) 😛 POCUS/pleural 🗡️/PHYSICAL EXAM ISN’T DEAD!!!",
+    "followers": 466
   }
 }

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-24T05:09:32+00:00",
-    "id": "linkedin:7530676569137278976",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "linkedin",
-    "author": "American College of Chest Physicians",
-    "title": "The latest CHEST clinical practice guideline offers eight evidence-based recommendations for tobacco treatment in the inpatient setting.\nRead the recommendation",
-    "url": "https://www.linkedin.com/posts/american-college-of-chest-physicians_smokingcessation-activity-7530676569137278976-kpeL",
-    "why": "writer: Teaser post with a link; no recommendation details or findings stated."
-  },
-  {
     "at": "2026-11-24T14:29:10+00:00",
     "id": "rss:8d4ec1817b612126",
     "kind": "thin",
@@ -845,5 +834,27 @@
     "title": "European Respiratory Review: Respiratory morbidity was commonly reported among the included studies, but current evidence remains heterogeneous and insufficient",
     "url": "https://x.com/ERSpublications/status/2129969346290008249",
     "why": "writer: Single-sentence teaser with no study details to support an article"
+  },
+  {
+    "at": "2026-12-08T05:10:02+00:00",
+    "id": "rss:a1da4dbfb4819956",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "Could the air your grandmother breathed affect your risk of asthma?",
+    "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-08T05:10:17+00:00",
+    "id": "x:2130098549933392257",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "Narjust Florez, MD, FASCO",
+    "title": "What should clinicians consider when caring for younger adults with lung cancer?\nIn this collaborative clinical study, we explore the journey from initial diagn",
+    "url": "https://x.com/NarjustFlorezMD/status/2130098549933392257",
+    "why": "writer: Teaser post with a link; no findings, journal or study details."
   }
 ]
