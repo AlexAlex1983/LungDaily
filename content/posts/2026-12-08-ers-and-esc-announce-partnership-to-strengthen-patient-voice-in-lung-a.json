@@ -53,5 +53,13 @@
   },
   "status": "published",
   "published_at": "2026-12-08T15:30:17+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-08T15:39:01+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n466m6l4fm2b",
+    "featured_email": {
+      "to": "info@europeanlung.org",
+      "at": "2026-12-08T15:39:03+00:00"
+    }
+  }
 }
