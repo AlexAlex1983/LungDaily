@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-08-bharat-biotech-and-biofabri-to-start-late-stage-mtbvac-tuberculosis-va",
+  "headline": "Bharat Biotech and Biofabri to start late-stage MTBVAC tuberculosis vaccine trial in India",
+  "dek": "Bharat Biotech's executive director told Reuters the efficacy study of about 26,000 participants is planned for early next year, with a launch targeted by 2031.",
+  "body": "Bharat Biotech is preparing to begin a late-stage efficacy trial of its tuberculosis vaccine candidate, MTBVAC, in adolescents and adults in India, according to a Reuters report published on 8 December. The company is aiming to launch the vaccine by 2031.\n\nThe study, run in partnership with Spain's Biofabri, which developed the vaccine, is planned to start early next year. \"It is a very large study, almost close to 26,000 subjects and would go on for the next three years,\" said Bharat Biotech Executive Director Sai Prasad. He added that the trial budget is estimated at 5 billion rupees ($53.93 million).\n\nBharat Biotech acquired the vaccine technology through a transfer agreement with Biofabri. The company is targeting an efficacy rate of at least 50% versus placebo in adults. The primary goal is prevention of pulmonary tuberculosis. MTBVAC is a single-dose formulation that requires no adjuvant and is administered in a 0.1 mL volume. It has completed earlier-stage studies in India and overseas.\n\nPrasad said that, while BCG is routinely given to children, MTBVAC is being evaluated for adolescents and adults. Subject to successful trial results and regulatory approvals, the company plans to manufacture 100 million doses initially and eventually supply the vaccine to low-income countries beyond India.\n\nSerum Institute of India is also working on an experimental late-stage vaccine candidate, M72/AS01E, backed by the Gates Medical Research Institute. According to the World Health Organization, India accounts for roughly a quarter of global tuberculosis cases. The WHO estimates that 10.6 million people developed the disease globally and 1.13 million died from it in 2025.",
+  "key_quote": "It is a very large study, almost close to 26,000 subjects and would go on for the next three years",
+  "tags": [
+    "tb",
+    "trial",
+    "global-health"
+  ],
+  "people": [
+    "Sai Prasad"
+  ],
+  "for_patients": "A large trial of a new single-dose tuberculosis vaccine, MTBVAC, is planned in India for adolescents and adults, starting early next year. It is intended to prevent lung TB, and it will only be launched if trial results and regulatory approvals allow.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-08T11:08:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://srnnews.com/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:43b6cf65c6c9100a",
+    "source": "rss",
+    "url": "https://srnnews.com/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch/",
+    "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch",
+    "author_name": "SRN News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T10:26:53+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
