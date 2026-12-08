@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-08-ers-and-esc-announce-partnership-to-strengthen-patient-voice-in-lung-a",
+  "headline": "ERS and ESC announce partnership to strengthen patient voice in lung and heart health",
+  "dek": "The European Lung Foundation said the new European Respiratory Society and European Society of Cardiology partnership will bring patient perspectives into both societies' activities.",
+  "body": "A new partnership between the European Respiratory Society (ERS) and the European Society of Cardiology (ESC) is intended to boost collaboration between the heart and lung health communities, according to the European Lung Foundation (ELF).\n\nELF said it will work alongside the ESC Patient Forum under the agreement to ensure meaningful patient representation across educational, scientific and advocacy activities. In a post on X, the organisation wrote that lung and heart health are closely connected and that it will help bring patient perspectives into conversations that shape both.\n\nELF said the announcement coincides with a keynote speech by its Director, Pippa Powell, at an ESC-hosted workshop of medical societies. The session, \"20 Years of Patient Engagement – My Lessons Learned\", took place on 26 November at the AC Forum: Workshop on Patient Engagement in Nice, France. Powell shared ELF's experience of embedding patient involvement across research, education and advocacy within the ERS over the last 20 years.\n\nELF said it has developed a structured approach to patient involvement across guidelines, research projects and clinical practice standards. It runs Patient Advisory Groups in multiple disease areas, gathers views through multilingual surveys, discussion groups and interviews, and trains patients through the European Patient Ambassador Programme (EPAP). Its Patient Organisation Network includes more than 200 respiratory organisations across Europe, working with people living with over 40 different lung conditions.\n\nELF noted that respiratory and cardiovascular conditions are interconnected and that people living with lung disease often face heart-related complications.",
+  "key_quote": "Lung and heart health are closely connected.",
+  "tags": [
+    "policy",
+    "equity",
+    "primary-care"
+  ],
+  "people": [
+    "Pippa Powell"
+  ],
+  "for_patients": "A new partnership between two European medical societies, for lung and heart health, aims to make sure patients' views are included in their educational, scientific and advocacy work. It concerns people living with lung and heart conditions.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-08T14:29:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2130306159819047359",
+    "url": "https://x.com/EuropeanLung/status/2130306159819047359"
+  },
+  "mentions": [
+    "EuroRespSoc",
+    "escardio"
+  ],
+  "source": {
+    "id": "x:2130306159819047359",
+    "source": "x",
+    "url": "https://x.com/EuropeanLung/status/2130306159819047359",
+    "title": "",
+    "author_name": "European Lung Foundation",
+    "author_handle": "EuropeanLung",
+    "author_url": "https://x.com/EuropeanLung",
+    "published_at": "2026-12-08T14:19:02+00:00",
+    "extra": {
+      "tweet_id": "2130306159819047359",
+      "query_kind": "voices",
+      "links": [
+        "https://europeanlung.org/en/news-and-blog/new-ers-esc-partnership-strengthens-patient-voice-across-lung-and-heart-health/",
+        "https://x.com/EuropeanLung/status/2130306159819047359/photo/1"
+      ],
+      "author_followers": 13823,
+      "author_id": "121759520",
+      "page_fetched": true,
+      "linked_url": "https://europeanlung.org/en/news-and-blog/new-ers-esc-partnership-strengthens-patient-voice-across-lung-and-heart-health/"
+    }
+  },
+  "status": "ready"
+}

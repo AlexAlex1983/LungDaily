@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-08-european-meta-analysis-links-long-term-pm2-5-exposure-to-higher-cardio",
+  "headline": "European meta-analysis links long-term PM2.5 exposure to higher cardiovascular morbidity",
+  "dek": "A systematic review of European adult studies reports higher cardiovascular risk with PM2.5, PM10 and NO2, and associations with PM10 for respiratory morbidity.",
+  "body": "A systematic review and meta-analysis in the Journal of Exposure Science & Environmental Epidemiology has pooled recent European evidence on ambient air pollution and cardiovascular and respiratory morbidity. The authors searched PubMed, Web of Science and Scopus for observational studies of European adults published between January 2020 and March 2026, following PRISMA 2020 and MOOSE guidance.\n\nFifty-four studies met the inclusion criteria. Of these, 26 reported quantitative associations and 22 entered the primary meta-analyses. Estimates were harmonised to a 10 μg/m³ increase (1 μg/m³ for black carbon) and pooled with random-effects models.\n\nFor cardiovascular morbidity, each 10 μg/m³ increase in PM2.5 was associated with a pooled relative risk of 1.23 (95% CI 1.08–1.39). The corresponding figures were 1.14 (1.01–1.29) for PM10 and 1.07 (1.02–1.11) for NO2. For respiratory morbidity, the pooled relative risk was 1.13 (0.99–1.29) for PM2.5 and 1.04 (1.01–1.08) for PM10.\n\nThe authors report that the contrast between long-term cohort studies and short-term acute-event studies accounted for much of the heterogeneity between studies. They say chronic PM2.5 exposure was associated with the greatest increase in cardiovascular morbidity. The synthesis includes recent European cohorts, among them the Italian BEEP and BIGEPI projects.\n\nAn illustrative model-based analysis suggested that reducing annual PM2.5 to the WHO 2021 guideline level of 5 μg/m³ could correspond to an estimated 17% lower cardiovascular morbidity risk. The authors stress that this is not a causal or policy-effect estimate.",
+  "key_quote": "Recent European evidence links ambient air pollution, particularly long-term PM 2.5 exposure, with increased cardiovascular morbidity, supporting further exposure reductions.",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "A review of European studies found that air pollution, especially fine particles known as PM2.5, was linked to more heart and circulation illness. For breathing and lung illness, the pooled link with PM2.5 was less clear-cut.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T14:29:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41370-026-01001-2"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3b472965316acbcc",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41370-026-01001-2",
+    "title": "Ambient air pollution, cardiovascular and respiratory morbidity in European populations: a systematic review and meta-analysis",
+    "author_name": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A systematic review and meta-analysis of 54 European observational studies published 2020-2026, conducted within the BEEP and BIGEPI projects, found ambient air pollution consistently associated with higher cardiovascular and respiratory morbidity. The authors also assess public-health implications of current and future European air-quality targets. Open access.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

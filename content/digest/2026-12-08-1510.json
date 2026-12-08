@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Tuesday, 8 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "url": "https://www.medscape.com/viewarticle/staph-bacteria-can-signal-worse-copd-flare-outcomes-2026a1001bee",
+      "publisher": "Medscape",
+      "published_date": "2026-12-08",
+      "topic": "copd",
+      "summary": "Among more than 14,000 hospitalisations for acute COPD exacerbations, detection of Staphylococcus aureus in respiratory cultures was associated with higher risk of ICU admission or in-hospital death. Pseudomonas aeruginosa was not associated with critical exacerbation. Source study: BMJ Open Respiratory Research."
+    },
+    {
+      "title": "Could the air your grandmother breathed affect your risk of asthma?",
+      "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A nationwide Swedish study of 85,963 children found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma. Asthma was defined as at least two asthma medication prescriptions before age six."
+    },
+    {
+      "title": "Ambient air pollution, cardiovascular and respiratory morbidity in European populations: a systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/s41370-026-01001-2",
+      "publisher": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "A systematic review and meta-analysis of 54 European observational studies published 2020-2026, conducted within the BEEP and BIGEPI projects, found ambient air pollution consistently associated with higher cardiovascular and respiratory morbidity. The authors also assess public-health implications of current and future European air-quality targets. Open access."
+    },
+    {
+      "title": "MIT study says air pollution from AI data centers killed 650 people in 2023",
+      "url": "https://washingtontimes.com/news/2026/dec/7/mit-study-says-air-pollution-ai-data-centers-killed-650-people-2023",
+      "publisher": "The Washington Times",
+      "published_date": "2026-12-07",
+      "topic": "air_pollution",
+      "summary": "An MIT-led study estimates that air pollution from power generation serving US data-centre electricity demand caused about 650 premature deaths in 2023, roughly 5.3% of US electricity-related mortality. Health effects extended to downwind states with relatively few data centres."
+    }
+  ]
+}
