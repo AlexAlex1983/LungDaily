@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-08-umbrella-review-finds-high-prevalence-of-sleep-apnoea-and-reflux-in-ip",
+  "headline": "Umbrella review finds high prevalence of sleep apnoea and reflux in IPF, with heavy overlap across reviews",
+  "dek": "An umbrella review of 24 systematic reviews found a high comorbidity burden in idiopathic pulmonary fibrosis, but very high primary-study overlap and frequent high risk of bias.",
+  "body": "An umbrella review published in Frontiers in medicine has synthesised evidence on the burden and clinical impact of comorbidities in idiopathic pulmonary fibrosis (IPF). The authors, led by Xunxun Yuan, Chongxiao Ning and Jiayang Han, said the growing body of review literature may not reflect additional independent primary evidence, so they accounted for methodological quality and primary-study overlap.\n\nThe prospectively registered review searched six databases from inception through 31 August 2026 and included 24 systematic reviews, 21 of them with meta-analyses. All seven clinically comparable multi-review clusters showed very high primary-study overlap (corrected covered area above 15%), and 17 reviews (70.8%) were at high overall risk of bias.\n\nPrincipal evidence sources reported pooled prevalences in IPF of 71% for obstructive sleep apnoea and 47.0% for gastro-oesophageal reflux disease. Compared with non-IPF populations, IPF was associated with higher lung cancer incidence, greater venous thromboembolism risk, and higher odds of diabetes mellitus and several cardiovascular conditions. Anxiety and depression estimates were reported separately for recorded clinical diagnoses and for screening-positive symptoms.\n\nLow muscle mass or sarcopenia was associated with lower forced vital capacity and diffusing capacity for carbon monoxide. Five independent IPF cohort families involving 306 participants yielded a pooled sarcopenia prevalence of 24.1% (95% confidence interval 10.8%-45.4%), with a 95% prediction interval of 2.7%-78.7%.\n\nThe authors concluded that the evidence was heterogeneous and predominantly observational, and that extensive primary-study overlap indicated substantial reuse of underlying evidence across reviews. The review is registered with PROSPERO (CRD420261500426).",
+  "key_quote": "extensive primary-study overlap indicated substantial reuse of underlying evidence across reviews",
+  "tags": [
+    "ild",
+    "lung-cancer",
+    "diagnostics"
+  ],
+  "people": [
+    "Xunxun Yuan",
+    "Chongxiao Ning",
+    "Jiayang Han"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T17:12:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151422/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43151422",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151422/",
+    "title": "Evidence on the burden and clinical impact of comorbidities in idiopathic pulmonary fibrosis: an umbrella review.",
+    "author_name": "Xunxun Yuan, Chongxiao Ning, Jiayang Han et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-23T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2005287",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "first_author": "Xunxun Yuan"
+    }
+  },
+  "status": "ready"
+}

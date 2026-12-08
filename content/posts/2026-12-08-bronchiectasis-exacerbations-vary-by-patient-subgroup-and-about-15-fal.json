@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-08-bronchiectasis-exacerbations-vary-by-patient-subgroup-and-about-15-fal",
+  "headline": "Bronchiectasis exacerbations vary by patient subgroup, and about 15% fall outside the consensus definition",
+  "dek": "A multicentre Italian study of 367 adults found cough and sputum changes dominated exacerbations, with symptom patterns differing by comorbidity and infection status.",
+  "body": "Exacerbations of bronchiectasis present differently from patient to patient, according to a multicentre cross-sectional study published in ERJ Open Research. The authors, led by Angela Tramontano, Mattia Nigro and Edoardo Simonetta, set out to assess the clinical heterogeneity of signs and symptoms in a real-world setting.\n\nThe study involved nine bronchiectasis centres in Italy and enrolled 367 consecutive adults (79% female; median age 65 years). Participants reported their symptoms during stable state and during typical exacerbations over the previous two years. The researchers assessed how often symptoms occurred, their impact on daily life, and how well events matched the 2017 definition proposed by a European Multicentre Bronchiectasis Audit and Research Collaboration (EMBARC)/Bronchiectasis Research Registry (BRR) task force.\n\nDuring exacerbations, cough (87%), increased sputum volume (81%) and purulence (77%) predominated, and clustered with fatigue (72%) and exertional dyspnoea (64%). Patients ranked cough and sputum changes as having the highest impact. Overall, 85% of typical exacerbations met the EMBARC/BRR criteria. Events that did not match the criteria were more frequent in patients with nontuberculous mycobacterial pulmonary disease (p=0.004).\n\nSymptom patterns also differed between subgroups. Patients with asthma or COPD as a comorbidity reported more dyspnoea and wheezing, while those with chronic Pseudomonas aeruginosa infection more frequently reported haemoptysis and nocturnal dyspnoea.\n\nThe authors concluded that about one in seven typical patient-reported events do not meet consensus criteria, underscoring the need for more sensitive, patient-centred definitions.",
+  "key_quote": "about one in seven typical patient reported events do not meet consensus criteria, underscoring the need for more sensitive patient-centred definitions",
+  "tags": [
+    "bronchiectasis",
+    "guidelines",
+    "copd",
+    "asthma"
+  ],
+  "people": [
+    "Angela Tramontano",
+    "Mattia Nigro",
+    "Edoardo Simonetta"
+  ],
+  "for_patients": "A study of 367 adults with bronchiectasis in Italy found that flare-ups look different from person to person. Cough and extra or discoloured phlegm were most common, and about one in seven flare-ups reported by patients did not fit the current official definition.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T17:11:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151827/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43151827",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151827/",
+    "title": "Clinical heterogeneity of bronchiectasis exacerbations: a multicentre real-world study.",
+    "author_name": "Angela Tramontano, Mattia Nigro, Edoardo Simonetta et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-07T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00106-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Angela Tramontano"
+    }
+  },
+  "status": "ready"
+}

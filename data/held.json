@@ -4778,5 +4778,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-08-sputum-colour-linked-to-bronchiectasis-severity-patient-reported-chang",
+    "headline": "Sputum colour linked to bronchiectasis severity; patient-reported changes track short-term deterioration",
+    "dek": "A Canadian-UK study of 86 adults found purulent sputum correlated with worse disease, while patient-reported colour changes, not investigator ratings, were linked to earlier exacerbations.",
+    "body": "Sputum colour is a prognostic biomarker in bronchiectasis with defined short- and long-term stability, according to a multicentre study published in ERJ Open Research. The authors, led by Christina S Thornton, Louise Jackson and Chanhee Seo, said the longitudinal behaviour and clinical significance of sputum colour had remained unclear.\n\nThe researchers followed adults with non-cystic fibrosis bronchiectasis from the Calgary Bronchiectasis Biobank in Canada and the Liverpool POSTED cohort in the UK for up to 20 years. Sputum colour was rated by investigators using the Murray 4-point sputum colour chart in both cohorts. Patient-reported colour was captured with the Bronchiectasis Exacerbation and Symptoms Tool (BEST) score in the UK cohort only.\n\nAcross 1193 samples from 86 patients, purulent sputum correlated with lower lung function, higher Bronchiectasis Severity Index scores, more exacerbations and a higher prevalence of chronic *Pseudomonas aeruginosa*. Sputum colour was stable in about 90% of samples, but patients whose colour varied had more severe disease than those with persistently mucoid sputum. Discordance between investigator and patient ratings was common.\n\nObjective colour changes did not predict time to the next exacerbation. In contrast, patient-reported colour change and shifts in BEST score were associated with a shorter time to the next exacerbation and greater antibiotic use. The authors concluded that Murray sputum colour variability helps stratify disease severity, while patient-reported and BEST score changes are more strongly associated with short-term clinical deterioration and antibiotic use, despite frequent disagreement with investigator ratings.",
+    "key_quote": "",
+    "tags": [
+      "bronchiectasis",
+      "diagnostics",
+      "primary-care"
+    ],
+    "people": [
+      "Christina S Thornton",
+      "Louise Jackson",
+      "Chanhee Seo"
+    ],
+    "for_patients": "A study of 86 adults with bronchiectasis found that thicker, pus-coloured sputum went with more severe disease. When patients themselves reported a change in sputum colour, it was linked to a flare-up coming sooner and more antibiotic use.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-08T17:11:53+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: describes the sputum as \"thicker, pus-coloured\". The source only says \"purulent\" and never mentions thickness, so \"thicker\" is an added detail.",
+        "The article says the authors were \"led by\" Thornton, Jackson and Seo. The source lists them only as the first three of several authors (\"et al.\") and says nothing about who led the study."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151568/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43151568",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151568/",
+      "title": "Sputum colour variability and clinical outcomes in bronchiectasis: a multicentre Canadian-UK study.",
+      "author_name": "Christina S Thornton, Louise Jackson, Chanhee Seo et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-11-07T00:00:00+00:00",
+      "extra": {
+        "journal": "ERJ open research",
+        "doi": "10.1183/23120541.00735-2026",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Christina S Thornton"
+      }
+    },
+    "status": "held"
   }
 ]

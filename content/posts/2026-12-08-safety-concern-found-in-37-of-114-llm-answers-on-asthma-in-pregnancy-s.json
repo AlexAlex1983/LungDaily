@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-08-safety-concern-found-in-37-of-114-llm-answers-on-asthma-in-pregnancy-s",
+  "headline": "Safety concern found in 37 of 114 LLM answers on asthma in pregnancy, study finds",
+  "dek": "A cross-sectional study of six large language models found clinician-rated safety concerns in about a third of responses to patient-style questions, including four rated high-risk.",
+  "body": "Six large language models (LLMs) answered 19 patient-facing questions about asthma during pregnancy, and clinicians found at least one safety concern in 37 of the 114 responses (32.5%). Four responses (3.5%) were rated as high-risk unsafe advice, according to a study in Frontiers in Digital Health.\n\nAngela Quental, MD, a pulmonary and critical care attending at UConn Health, highlighted the work on X. She described the exercise as \"one-shot answers to a structured prompt, not real patient use, but telling.\"\n\nThe researchers, from Charité-Universitätsmedizin Berlin and Zhejiang Hospital, used a modified Delphi-informed process to narrow an initial pool of 40 questions to 19. Each model answered every question once under a standardised structured prompt. Three clinical evaluators rated overall clinical response quality, information quality (DISCERN), and understandability and actionability (PEMAT). Four readability indices were also calculated. For safety, two clinicians independently rated all responses; disagreements and prespecified severity triggers went to blinded adjudication by a third senior clinician. Agreement on the presence of any safety concern was 87.7% (Cohen's kappa 0.70).\n\nOverall clinical response quality differed significantly across models. GPT-5.5 and Claude Sonnet 5 had the highest observed median scores, with no significant difference between them after correction. DISCERN, PEMAT and readability scores also differed, but no model led consistently across outcomes, and none achieved a median Flesch-Kincaid grade level at or below grade 8.\n\nThe authors concluded that performance was \"promising but uneven\" and that high overall quality did not ensure better information quality, usability, readability or safety. They said LLM-generated patient information should undergo guideline-based clinical verification, explicit safety review and readability editing before deployment.",
+  "key_quote": "The results do not establish safety for unsupervised patient use.",
+  "tags": [
+    "ai",
+    "asthma"
+  ],
+  "people": [
+    "Angela Quental"
+  ],
+  "for_patients": "A study of six AI chatbots found that about a third of their answers to questions on asthma in pregnancy contained at least one safety concern. The authors said the results do not establish safety for unsupervised patient use.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-08T17:11:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2130347203449561118",
+    "url": "https://x.com/asquental/status/2130347203449561118"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2130347203449561118",
+    "source": "x",
+    "url": "https://x.com/asquental/status/2130347203449561118",
+    "title": "",
+    "author_name": "Angela Quental, MD",
+    "author_handle": "asquental",
+    "author_url": "https://x.com/asquental",
+    "published_at": "2026-12-08T17:02:07+00:00",
+    "extra": {
+      "tweet_id": "2130347203449561118",
+      "query_kind": "keywords",
+      "links": [
+        "https://doi.org/10.3389/fdgth.2026.1958383"
+      ],
+      "author_followers": 32,
+      "author_id": "1184946029268885504",
+      "page_fetched": true,
+      "linked_url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1958383/full"
+    }
+  },
+  "status": "ready"
+}
