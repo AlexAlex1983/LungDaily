@@ -45,5 +45,7 @@
       "first_author": "Jiashu Shen"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-08T06:00:19+00:00",
+  "shared": {}
 }
