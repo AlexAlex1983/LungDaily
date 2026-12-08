@@ -972,5 +972,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-07T17:19:54+00:00"
+  },
+  "2026-12-08-bharat-biotech-and-biofabri-to-start-late-stage-mtbvac-tuberculosis-va": {
+    "kind": "readout",
+    "body": "Bharat Biotech",
+    "subject": "MTBVAC",
+    "condition": "tuberculosis",
+    "country": "India",
+    "outcome": "other",
+    "date": "2026-12-08",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-08T11:17:20+00:00"
   }
 }

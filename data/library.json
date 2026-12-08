@@ -322,7 +322,8 @@
     "2026-12-07-fda-approvals-and-trial-readouts-lead-hcplive-s-most-read-allergy-pipe": "pharma/pharma-13.jpg",
     "2026-12-07-hcplive-ranks-top-five-pulmonology-pipeline-stories-of-2026-led-by-cop": "airways/airways-27.jpg",
     "2026-12-08-multi-omics-study-finds-sex-differences-in-severe-asthma-with-women-mo": "asthma/asthma-15.jpg",
-    "2026-12-08-remote-monitoring-may-cut-copd-hospitalisations-but-evidence-is-low-ce": "research/research-02.jpg"
+    "2026-12-08-remote-monitoring-may-cut-copd-hospitalisations-but-evidence-is-low-ce": "research/research-02.jpg",
+    "2026-12-08-bharat-biotech-and-biofabri-to-start-late-stage-mtbvac-tuberculosis-va": "research/research-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -481,7 +482,7 @@
     "pharma/pharma-08.jpg": 293,
     "airways/airways-28.jpg": 156,
     "airways/airways-30.jpg": 157,
-    "research/research-10.jpg": 158,
+    "research/research-10.jpg": 324,
     "pharma/pharma-10.jpg": 296,
     "globe/globe-19.jpg": 160,
     "asthma/asthma-01.jpg": 161,
@@ -529,5 +530,5 @@
     "data/data-03.jpg": 309,
     "city/city-05.jpg": 312
   },
-  "counter": 323
+  "counter": 324
 }
