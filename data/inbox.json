@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "x:2130678965295608220",
+    "source": "x",
+    "url": "https://x.com/accpchest/status/2130678965295608220",
+    "title": "",
+    "text": "Does expiratory pressure alleviation compromise upper airway patency and CPAP efficacy in patients with severe OSA?\n\nRead the original research in the December issue of the journal CHEST®: https://t.co/Gitonz5mmz\n#MedEd #JournalCHEST #SleepMed #OSA https://t.co/JqKbEd7Nx0",
+    "author_name": "CHEST",
+    "author_handle": "accpchest",
+    "author_url": "https://x.com/accpchest",
+    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
+    "published_at": "2026-12-09T15:00:26+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2130678965295608220",
+      "query_kind": "voices",
+      "links": [
+        "https://hubs.la/Q04FJVwq0",
+        "https://x.com/accpchest/status/2130678965295608220/photo/1"
+      ],
+      "author_followers": 47424,
+      "author_id": "34827666"
+    },
+    "collected_at": "2026-12-09T17:13:54+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "CHEST research on expiratory pressure relief and CPAP in severe OSA",
+      "at": "2026-12-09T17:14:03+00:00"
+    }
+  }
+]

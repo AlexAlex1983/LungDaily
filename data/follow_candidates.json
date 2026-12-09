@@ -10,10 +10,10 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 66,
+    "seen": 67,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47421
+    "followers": 47424
   },
   "erspublications": {
     "id": "424241621",
@@ -50,15 +50,15 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 43,
+    "seen": 44,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42208
+    "followers": 42212
   },
   "eurorespsoc": {
     "id": "121685027",
     "username": "EuroRespSoc",
-    "seen": 55,
+    "seen": 56,
     "name": "ERS",
     "bio": "The European Respiratory Society is dedicated to sharing scientific knowledge, fighting lung disease and promoting lung health.",
     "followers": 31676
@@ -258,10 +258,10 @@
   "atsblueeditor": {
     "id": "2905172883",
     "username": "ATSBlueEditor",
-    "seen": 2,
+    "seen": 3,
     "name": "ATS Blue Journal",
     "bio": "Posting content from the American Journal of Respiratory and Critical Care Medicine; follows do not indicate endorsement.\n#pulmCC #sleepmed #AJRCCM #RespEd #ATS",
-    "followers": 20545
+    "followers": 20561
   },
   "healiopulm": {
     "id": "3043251863",
@@ -1014,5 +1014,13 @@
     "name": "De De Gardner DrPH RRT",
     "bio": "All posts are my own and not any representation of my employer and retweets are not an endorsement.Director Research & Evaluation - Allergy and Asthma Network.",
     "followers": 1085
+  },
+  "juancceledonmd": {
+    "id": "835942432873250826",
+    "username": "JuanCCeledonMD",
+    "seen": 1,
+    "name": "Juan C. Celedón, MD, DrPH",
+    "bio": "Niels K. Jerne Professor of Pediatrics+ Medicine, U. of Pittsburgh. Past President, American Thoracic Society (2020-2021). 🇨🇴🇺🇸",
+    "followers": 2116
   }
 }

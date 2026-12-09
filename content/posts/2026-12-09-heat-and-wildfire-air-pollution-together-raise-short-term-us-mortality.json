@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-09-heat-and-wildfire-air-pollution-together-raise-short-term-us-mortality",
+  "headline": "Heat and wildfire air pollution together raise short-term US mortality risk beyond fire pollution alone",
+  "dek": "A study of 34.6 million deaths across 3103 US counties found that days combining heat and fire-related pollution carried higher mortality risk than fire-polluted days without heat.",
+  "body": "Days that combine high temperatures with fire-attributable air pollution are linked to a higher short-term risk of death than fire-polluted days alone, according to a study published in Annals of Internal Medicine.\n\nLingzhi Chu, Jing Wei, Yamin Guo and colleagues analysed 34,649,028 deaths recorded between 2008 and 2020 in 3103 counties of the contiguous United States, using an aggregated time-series design. Heat days were defined as those with a daily mean temperature at or above the county-specific 80th percentile. Fire-polluted days were defined as those with fire-related fine particulate matter (PM2.5) or ozone (O3) at or above the 90th national percentile. County-specific quasi-Poisson regression was followed by meta-regression to pool the estimates.\n\nThe relative risk of short-term mortality on each fire-polluted day, based on same-day exposure, was 1.04 (95% CI, 1.02 to 1.06) for PM2.5 fire days and 1.03 (CI, 1.01 to 1.04) for O3 fire days. When heat was added, risk was higher than on fire-only days, with an interaction relative risk of 1.11 (CI, 1.08 to 1.14) for PM2.5 and 1.21 (CI, 1.17 to 1.26) for O3.\n\nThe average annual death rate per 100,000 persons was 2.69 for PM2.5 fire days and 2.05 for O3 fire days. Heat-fire interactions added 1.31 and 2.10 deaths per 100,000, respectively. Over 2008 to 2020, the authors estimated 8600 deaths annually from PM2.5 fire days and 6560 from O3-related fire days. The heat-fire interaction added an estimated 4200 deaths a year on PM2.5 heat-fire days and 6700 on O3-related heat-fire days.\n\nAnalyses of circulatory and respiratory deaths showed increased mortality in association with fire days and heat-fire interactions. The authors noted that population-level analyses cannot directly inform individual-level decision making. They concluded that heat and fire air pollution have synergistic effects on short-term mortality risk and that integrated multihazard public health strategies are needed. The study reported no primary funding source.",
+  "key_quote": "Heat and fire air pollution have synergistic effects on short-term mortality risk.",
+  "tags": [
+    "air-pollution",
+    "policy"
+  ],
+  "people": [
+    "Lingzhi Chu",
+    "Jing Wei",
+    "Yamin Guo"
+  ],
+  "for_patients": "A large US study found that days with both high heat and wildfire-related air pollution were linked to more deaths than days with wildfire pollution alone, including deaths from heart and lung causes. It looked at populations, not individuals.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:15:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148163/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43148163",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
+    "title": "Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.",
+    "author_name": "Lingzhi Chu, Jing Wei, Yamin Guo et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "journal": "Annals of internal medicine",
+      "doi": "10.7326/ANNALS-26-02412",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Lingzhi Chu"
+    }
+  },
+  "status": "ready"
+}

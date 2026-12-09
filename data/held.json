@@ -4830,5 +4830,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-09-sglt2-inhibitors-linked-to-lower-lung-cancer-and-mortality-risk-than-s",
+    "headline": "SGLT2 inhibitors linked to lower lung cancer and mortality risk than sulfonylureas in COPD with type 2 diabetes",
+    "dek": "A nationwide cohort study in CHEST associates SGLT2 inhibitor initiation with lower risks of lung cancer, COPD exacerbation and all-cause mortality versus sulfonylureas.",
+    "body": "The American College of Chest Physicians (CHEST) has highlighted original research on sodium-glucose cotransporter-2 (SGLT2) inhibitors in people with both chronic obstructive pulmonary disease (COPD) and type 2 diabetes mellitus. In a post on X, CHEST said the study used a nationwide cohort of such patients.\n\nAccording to the post, initiation of SGLT2 inhibitors was associated with lower risks of lung cancer, COPD exacerbation and all-cause mortality. The comparison group was patients who began treatment with sulfonylureas.\n\nThe research is published in the journal CHEST, and the post links to the full paper. The post describes the results as associations between starting an SGLT2 inhibitor and each of the three outcomes: lung cancer, COPD exacerbation and death from any cause.",
+    "key_quote": "initiation of sodium-glucose cotransporter-2 inhibitors was associated with lower risks of lung cancer, COPD exacerbation, and all-cause mortality",
+    "tags": [
+      "copd",
+      "lung-cancer",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "A study of people with both COPD and type 2 diabetes found that those who started a diabetes medicine called an SGLT2 inhibitor had lower risks of lung cancer, COPD flare-ups and death than those who started sulfonylureas.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-09T17:15:06+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Thin: the source is a one-sentence promotional post, and the article restates it three times (dek, body paragraph 2, body paragraph 3) without adding anything. A reader learns nothing beyond the headline, such as the cohort's country or size, hazard ratios, the data source or the study authors. The padding includes 'The post describes the results as associations between starting an SGLT2 inhibitor and each of the three outcomes', which only repeats the previous paragraph."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2130694062290206878",
+      "url": "https://x.com/accpchest/status/2130694062290206878"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2130694062290206878",
+      "source": "x",
+      "url": "https://x.com/accpchest/status/2130694062290206878",
+      "title": "",
+      "author_name": "CHEST",
+      "author_handle": "accpchest",
+      "author_url": "https://x.com/accpchest",
+      "published_at": "2026-12-09T16:00:25+00:00",
+      "extra": {
+        "tweet_id": "2130694062290206878",
+        "query_kind": "voices",
+        "links": [
+          "https://x.com/accpchest/status/2130694062290206878/photo/1"
+        ],
+        "author_followers": 47424,
+        "author_id": "34827666"
+      }
+    },
+    "status": "held"
   }
 ]

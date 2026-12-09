@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-09-eu-premature-deaths-from-fine-particulate-matter-down-57-since-2005-re",
+  "headline": "EU premature deaths from fine particulate matter down 57% since 2005, reports find",
+  "dek": "The European Commission and the European Environment Agency said the fall exceeds the bloc's 2030 target, though pollution remains too high in several areas.",
+  "body": "Premature deaths linked to fine particulate matter in the EU have fallen by 57% since 2005, exceeding the bloc's 2030 target, according to new reports from the European Commission and the European Environment Agency (EEA) announced on Monday.\n\nThe Commission and the EEA said their third Zero Pollution Monitoring and Outlook report and the Commission's fifth Clean Air Outlook report found that coordinated EU policies had helped cut air pollution, reduce chemical pesticide use and curb plastic litter at sea. Fine particulate matter refers to tiny particles in the air that can be breathed deep into the lungs and enter the bloodstream, and is linked to health problems including heart and lung disease.\n\nThe reports said pollution levels remain too high in several areas, including harmful noise, microplastic releases into the environment, nutrient pollution and waste generation. They also identified \"persistent and emerging risks\" such as PFAS, a group of long-lasting chemicals often called \"forever chemicals\", as well as chemical mixtures, soil contamination and antimicrobial resistance.\n\nThe findings were presented at the first Zero Pollution Forum in Brussels, attended by the Commission's executive vice-president Teresa Ribera and environment commissioner Jessika Roswall. The forum, organised by the Commission and the European Committee of the Regions, brought together stakeholders to discuss issues including PFAS and water and marine pollution.\n\nThe EEA also published a report on the impacts and costs of PFAS contamination and launched a webpage bringing together available environmental data on PFAS pollution in Europe.",
+  "key_quote": "",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Teresa Ribera",
+    "Jessika Roswall"
+  ],
+  "for_patients": "EU reports say deaths linked to fine airborne particles, which can reach deep into the lungs and are tied to heart and lung disease, have fallen by 57% since 2005. The reports also say pollution remains too high in several areas.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:15:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.brusselstimes.com/eu-affairs/2439978/eu-cuts-premature-death-rate-from-air-pollution-by-57-since-2005/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fb9ad048292a82bf",
+    "source": "rss",
+    "url": "https://www.brusselstimes.com/eu-affairs/2439978/eu-cuts-premature-death-rate-from-air-pollution-by-57-since-2005/",
+    "title": "EU cuts premature death rate from air pollution by 57% since 2005",
+    "author_name": "The Brussels Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T04:35:12+00:00",
+    "extra": {
+      "feed": "Google News — air pollution health",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

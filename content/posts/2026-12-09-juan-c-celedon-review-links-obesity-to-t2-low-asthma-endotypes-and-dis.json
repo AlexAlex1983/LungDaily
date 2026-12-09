@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-09-juan-c-celedon-review-links-obesity-to-t2-low-asthma-endotypes-and-dis",
+  "headline": "Juan C. Celedón: Review links obesity to T2-low asthma endotypes and discusses omics approaches",
+  "dek": "Celedón said a JCI Insight review assesses mouse and human evidence tying overweight and obesity to T2-low asthma and discusses future diagnostic and treatment approaches.",
+  "body": "Juan C. Celedón, Niels K. Jerne Professor of Pediatrics and Medicine at the University of Pittsburgh and a past president of the American Thoracic Society, wrote on X that a new review in JCI Insight examines how overweight and obesity relate to T2-low asthma endotypes. He said the paper draws on findings from mouse models and human studies and discusses future approaches, such as omics, to diagnose obesity-related asthma subtypes and to develop and test new treatments.\n\nAccording to the review's abstract, excess weight and obesity are major modifiable risk factors for asthma development and morbidity across the lifespan, but their role as a causal driver of asthma is still insufficiently understood. The authors write that overweight and obesity can worsen pre-existing T2-high asthma, and that evidence from murine models of obese asthma and human epidemiological studies suggests obesity causes or worsens non-T2-high (T2-low) endotypes.\n\nThe review describes T2-low endotypes as including those characterised by NLRP3 inflammasome activation and IL-17-driven inflammation (T17-high), and those related to altered airway development or structure (T2-low/T17-low asthma). It examines preclinical and clinical evidence, evaluates modifying factors and therapeutic strategies, and highlights omics approaches for endotype discovery and personalised interventions.\n\nThe authors also note that the burden of obesity-related asthma falls disproportionately on economically disadvantaged groups and on people of Puerto Rican, African American or multiracial descent. They add that structural and social determinants of health, and interactions with factors such as outdoor air pollution, tobacco use, and anxiety or depression, can compound these disparities. The authors are from UPMC Children's Hospital of Pittsburgh and the University of Colorado Anschutz Medical Campus.",
+  "key_quote": "we assess findings from mouse models+ human studies linking overweight/obesity to T2-low asthma endotypes",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "diagnostics",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [
+    "Juan C. Celedón",
+    "P. Peña-García",
+    "Y. Han",
+    "F. Holguin"
+  ],
+  "for_patients": "A review of mouse and human studies suggests that obesity may cause or worsen certain types of asthma that are not driven by the usual allergic-type inflammation. The authors say new testing approaches could help identify these types and guide future treatments.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:14:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2130709308081897672",
+    "url": "https://x.com/JuanCCeledonMD/status/2130709308081897672"
+  },
+  "mentions": [
+    "JCI_insight",
+    "ChildrensPgh"
+  ],
+  "source": {
+    "id": "x:2130709308081897672",
+    "source": "x",
+    "url": "https://x.com/JuanCCeledonMD/status/2130709308081897672",
+    "title": "",
+    "author_name": "Juan C. Celedón, MD, DrPH",
+    "author_handle": "JuanCCeledonMD",
+    "author_url": "https://x.com/JuanCCeledonMD",
+    "published_at": "2026-12-09T17:01:00+00:00",
+    "extra": {
+      "tweet_id": "2130709308081897672",
+      "query_kind": "keywords",
+      "links": [
+        "https://insight.jci.org/articles/view/210190",
+        "https://x.com/JuanCCeledonMD/status/2130709308081897672/photo/1",
+        "https://x.com/JuanCCeledonMD/status/2130709308081897672/photo/2",
+        "https://x.com/JuanCCeledonMD/status/2130709308081897672/photo/3",
+        "https://x.com/JuanCCeledonMD/status/2130709308081897672/photo/4"
+      ],
+      "author_followers": 2116,
+      "author_id": "835942432873250826",
+      "page_fetched": true,
+      "linked_url": "https://insight.jci.org/articles/view/210190"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-09-euforea-summit-sets-four-level-prevention-framework-for-asthma-copd-al",
+  "headline": "EUFOREA summit sets four-level prevention framework for asthma, COPD, allergic rhinitis and CRS",
+  "dek": "A 2026 London summit of medical and patient organisations agreed shared definitions and priority actions for prevention across four common chronic inflammatory airways diseases.",
+  "body": "A four-level prevention framework for the most common chronic inflammatory airways diseases has been published in EClinicalMedicine, setting out the output of the 2026 EUFOREA Respiratory Summit. The paper is authored by Xander Bertels, Guy G Brusselle, Valerie Lund and colleagues.\n\nAccording to the authors, asthma, chronic obstructive pulmonary disease (COPD), allergic rhinitis and/or chronic rhinosinusitis (CRS) affect at least one third of the world's population. They write that these conditions often remain under-recognised, misdiagnosed and under-treated, and are inadequately framed as preventable.\n\nThe authors argue that prevention in these diseases has too often been equated with primary prevention alone. Secondary, tertiary and quaternary prevention are, they say, equally relevant and implementable, but there has been no shared framework or consensus spanning the diseases.\n\nThe summit was held at the Royal Society of Medicine in London and organised by EUFOREA at the suggestion of the WHO Director-General Special Envoy for Chronic Respiratory Diseases. Leading global medical and patients' organisations agreed definitions and needs at four clinical levels of prevention, working from the scientific evidence through to the actions required for implementation.\n\nThe paper presents the result as a shared, cross-disease prevention agenda, including prioritised actions to embed prevention in the everyday care of asthma, COPD, allergic rhinitis and CRS.",
+  "key_quote": "a shared, cross-disease prevention agenda including prioritised actions needed to embed prevention in the everyday care of asthma, COPD, allergic rhinitis, and CRS",
+  "tags": [
+    "asthma",
+    "copd",
+    "policy",
+    "who",
+    "guidelines"
+  ],
+  "people": [
+    "Xander Bertels",
+    "Guy G Brusselle",
+    "Valerie Lund"
+  ],
+  "for_patients": "Medical and patient organisations have agreed a shared plan for preventing and managing asthma, COPD, allergic rhinitis and chronic rhinosinusitis at four levels, not only before disease starts. It concerns people living with these conditions.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-09T17:15:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140459/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43140459",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140459/",
+    "title": "Redefining the most common chronic inflammatory airways diseases as preventable: a four-level prevention framework from the 2026 EUFOREA Respiratory Summit.",
+    "author_name": "Xander Bertels, Guy G Brusselle, Valerie Lund et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "extra": {
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104367",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Xander Bertels"
+    }
+  },
+  "status": "ready"
+}
