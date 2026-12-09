@@ -124,7 +124,7 @@ pictures:
   library_share: 1.0              # share of articles that get an illustration; the rest keep the plain card
 
 # Source pictures, Techmeme-style: the original story's own preview picture (og:image), shown at card size with
-# the publisher named and linked. Only on our site: social posts keep our own card. Pictures credited to photo
+# the publisher named and linked, also as the LinkedIn/X share card ("Picture: <publisher>" in LinkedIn text). Pictures credited to photo
 # agencies/stock libraries are skipped. Takedown: add the publisher's domain to never_domains, or delete
 # content/source-pics/<slug>.jpg (that article is not tried again).
 source_pictures:

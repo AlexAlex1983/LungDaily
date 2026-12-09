@@ -105,8 +105,15 @@ def build() -> int:
     featured_window = dt.timedelta(days=14)
     for p in posts:
         try:
-            pic = images.custom_image(p["slug"]) or lib_pics.get(p["slug"])
-            if pic:
+            sp = p.get("source_pic")
+            # editor picture first; then the source picture (what the article page shows); then the library
+            pic = images.custom_image(p["slug"]) or (None if sp else lib_pics.get(p["slug"]))
+            if sp and not pic:   # the publisher's picture is also the share card (LinkedIn, X, link previews),
+                # exactly as the article page shows it (Alex, 9 Dec 2026)
+                images.render_custom(p, source_pics.PICS / sp["file"], OUT / "cards" / f"{p['slug']}.png",
+                                     p["category_label"], variant="thumb")
+                images.render(p, OUT / "thumbs" / f"{p['slug']}.png", p["category_label"], variant="thumb")
+            elif pic:
                 images.render_custom(p, pic, OUT / "cards" / f"{p['slug']}.png", p["category_label"])
                 images.render_custom(p, pic, OUT / "thumbs" / f"{p['slug']}.png", p["category_label"], variant="thumb")
             else:

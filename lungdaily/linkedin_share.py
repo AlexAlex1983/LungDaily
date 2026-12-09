@@ -256,6 +256,10 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     others = [m for m in mentions if not m[2]]
     if others:
         parts.append("Featuring: " + " ".join(tag(m) for m in others))
+    from .source_pics import picture
+    sp = picture(rec.get("slug") or "")
+    if sp and sp.get("credit"):   # the post image is the publisher's own picture: say whose
+        parts.append(escape(f"Picture: {sp['credit']}"))
     parts.append(escape("Read more: ") + url)
     from .util import signup_line
     su = signup_line("linkedin")
