@@ -47,5 +47,7 @@
       "first_author": "Shawn D Aaron"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-09T11:21:43+00:00",
+  "shared": {}
 }

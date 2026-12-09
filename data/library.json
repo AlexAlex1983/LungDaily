@@ -336,7 +336,8 @@
     "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat": "pharma/pharma-15.jpg",
     "2026-12-09-rademikibart-showed-rapid-lung-function-gain-in-acute-asthma-phase-2-s": "pharma/pharma-05.jpg",
     "2026-12-09-ers-podcast-examines-access-to-ild-care-in-brazil-and-india": "cells/cells-11.jpg",
-    "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug": "pharma/pharma-14.jpg"
+    "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug": "pharma/pharma-14.jpg",
+    "2026-12-09-gold-report-reviews-evidence-on-managing-copd-with-mild-airflow-obstru": "airways/airways-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -454,7 +455,7 @@
     "tobacco/tobacco-02.jpg": 113,
     "tobacco/tobacco-01.jpg": 114,
     "ctscan/ctscan-07.jpg": 315,
-    "airways/airways-16.jpg": 116,
+    "airways/airways-16.jpg": 338,
     "pollution/pollution-01.jpg": 284,
     "research/research-01.jpg": 256,
     "research/research-04.jpg": 262,
@@ -549,5 +550,5 @@
     "data/data-10.jpg": 333,
     "cells/cells-11.jpg": 336
   },
-  "counter": 337
+  "counter": 338
 }
