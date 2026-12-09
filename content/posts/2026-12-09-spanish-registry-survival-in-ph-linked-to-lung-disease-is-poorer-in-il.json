@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-08-spanish-registry-survival-in-ph-linked-to-lung-disease-is-poorer-in-il",
+  "slug": "2026-12-09-spanish-registry-survival-in-ph-linked-to-lung-disease-is-poorer-in-il",
   "headline": "Spanish registry: survival in PH linked to lung disease is poorer in ILD and CPFE than in COPD",
   "dek": "An analysis of 434 patients in the REHAR registry found that the effect of severe pulmonary hypertension on survival varied by underlying lung disease.",
   "body": "Survival differed by underlying lung disease among patients with pulmonary hypertension (PH) associated with chronic respiratory conditions in Spain, according to a study published in ERJ Open Research. The authors, led by Lucilla Piccari, Manuel López-Meseguer and Álvaro Cantero Acedo, said the characteristics of PH in the Spanish population had not previously been described.\n\nThe team analysed 434 patients enrolled in the Spanish Registry of PH Associated with Respiratory Disease (REHAR) between January 2002 and December 2024. Of these, 216 had COPD, 173 had interstitial lung disease (ILD) and 45 had combined pulmonary fibrosis and emphysema (CPFE). Baseline characteristics, haemodynamics and outcomes were compared across groups and by severity, using both the 6th World Symposium on PH (6WSPH) classification and the 2022 European Society of Cardiology/European Respiratory Society (ESC/ERS) guidelines.\n\nSevere PH was associated with worse hypoxaemia in all three groups. Survival was poorer in ILD and CPFE than in COPD (p=0.017). In COPD and CPFE, survival was worse in severe than in nonsevere PH under both the 6WSPH criteria (p=0.048 and p=0.021) and the ESC/ERS criteria (p=0.005 and p=0.027). In ILD, neither classification predicted survival (p=0.086 and p=0.270), and no pulmonary vascular resistance threshold discriminated outcomes.\n\nComparing the two classifications, 31% of patients changed severity category, and reclassified patients showed distinct clinical profiles. The authors concluded that the findings highlight clinical differences among Spanish patients with COPD, ILD and CPFE. They said the variable impact of haemodynamic compromise on survival underscores the heterogeneity of group 3 PH and the need for disease-specific approaches.",
@@ -46,5 +46,7 @@
       "first_author": "Lucilla Piccari"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-09T06:00:17+00:00",
+  "shared": {}
 }
