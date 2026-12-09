@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug",
+  "headline": "FDA grants breakthrough therapy designation to Zai Lab's zocilurtatug pelitecan for extrapulmonary NEC",
+  "dek": "The DLL3-targeting antibody-drug conjugate showed a 39.0% confirmed response rate in previously treated extrapulmonary neuroendocrine carcinomas, in preliminary phase 1b/2 data.",
+  "body": "The US Food and Drug Administration has granted breakthrough therapy designation to Zai Lab's zocilurtatug pelitecan (zoci; formerly ZL-1310) for adults with advanced or metastatic extrapulmonary neuroendocrine carcinomas (epNECs) whose disease progressed on or after platinum-based chemotherapy, the company announced on 7 December 2026. Zoci is an investigational antibody-drug conjugate targeting delta-like ligand 3 (DLL3).\n\nThe designation is based on preliminary data from an ongoing, registration-enabling, multicentre phase 1b/2 trial (NCT06885281) in patients with epNECs and other selected solid tumours. The open-label study began in May 2025 and is still recruiting, with primary completion estimated for August 2027. The efficacy analysis included 59 patients with epNECs who had progressed on platinum-based chemotherapy. The confirmed objective response rate was 39.0% (23/59). Including two unconfirmed responses, it was 42.4% (25/59). Median duration of response was 5.6 months, and the estimated 6-month duration of response rate was 36.5%.\n\nAmong 133 treated patients, fewer than 1% discontinued because of treatment-related adverse events and no treatment-related deaths occurred. Interstitial lung disease or pneumonitis occurred in 1.5% (2/133), both grade 2.\n\nRafael G. Amado, president and head of global research and development at Zai Lab, said the designation recognises the potential of zoci to address a serious unmet need in epNECs. He said it is the third FDA designation for zoci in NEC. The drug previously received fast track designation for epNECs in May 2026 and for extensive-stage small cell lung cancer (ES-SCLC) in May 2025, plus orphan drug designation for NECs in July 2026.\n\nBreakthrough therapy designation brings more intensive FDA guidance, more frequent interactions with senior FDA staff and eligibility for rolling review, but does not guarantee approval. The efficacy data come from a single-arm, open-label trial and have not been published in a peer-reviewed journal.\n\nZai Lab is also running the phase 3 DLLEVATE study of zoci versus chemotherapy in previously treated ES-SCLC and is initiating a phase 3 combination trial (NCT07796100) in first-line ES-SCLC. Collaborations with Amgen and Boehringer Ingelheim will evaluate zoci alongside the DLL3/CD3 bispecific T-cell engagers tarlatamab-dlle and obrixtamig respectively.",
+  "key_quote": "This is the third FDA designation for zoci in NEC",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [
+    "Rafael G. Amado"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-09T05:25:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biopharminternational.com/view/dll3-adc-zocilurtatug-pelitecan-fda-breakthrough-epnec"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:531a5e4118be5222",
+    "source": "rss",
+    "url": "https://www.biopharminternational.com/view/dll3-adc-zocilurtatug-pelitecan-fda-breakthrough-epnec",
+    "title": "DLL3 ADC Zocilurtatug Pelitecan Gets FDA Breakthrough Status for epNEC",
+    "author_name": "BioPharm International",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-07T16:57:30+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
