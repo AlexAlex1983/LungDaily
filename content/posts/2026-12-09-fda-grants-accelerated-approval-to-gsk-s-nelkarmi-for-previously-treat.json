@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-08-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat",
+  "slug": "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat",
   "headline": "FDA grants accelerated approval to GSK's Nelkarmi for previously treated ALK-positive lung cancer",
   "dek": "GSK said the US regulator approved Nelkarmi for adults with ALK-positive non-small cell lung cancer who have had earlier ALK-targeted treatment, the company's second lung cancer approval this year.",
   "body": "GSK announced in mid-November that the US Food and Drug Administration (FDA) had granted accelerated approval for Nelkarmi. The medicine is approved for adults with locally advanced or metastatic ALK-positive non-small cell lung cancer who have received earlier ALK-targeted treatment, as set out in the approved label.\n\nGSK said Nelkarmi was designed to address resistance mutations, disease that has spread to the brain and tolerability. The approval was based on the ALKOVE-1 trial, which evaluated the medicine in patients previously treated with ALK inhibitors and measured overall response rates, including responses in the brain. A further late-stage study, ALKAZAR, is evaluating Nelkarmi in patients who have not yet received an ALK inhibitor.\n\nAccelerated approval is an FDA pathway that allows earlier access to medicines for serious conditions based on early clinical evidence. Continued approval can depend on confirmatory trials.\n\nNelkarmi joined GSK through its acquisition of Nuvalent, a biotechnology company focused on targeted cancer therapies. GSK described it as its second lung cancer approval this year.",
@@ -38,5 +38,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-09T09:00:15+00:00",
+  "shared": {}
 }

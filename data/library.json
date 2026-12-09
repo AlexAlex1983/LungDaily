@@ -332,7 +332,8 @@
     "2026-12-08-safety-concern-found-in-37-of-114-llm-answers-on-asthma-in-pregnancy-s": "research/research-05.jpg",
     "2026-12-08-bronchiectasis-exacerbations-vary-by-patient-subgroup-and-about-15-fal": "airways/airways-26.jpg",
     "2026-12-09-spanish-registry-survival-in-ph-linked-to-lung-disease-is-poorer-in-il": "cells/cells-03.jpg",
-    "2026-12-09-umbrella-review-finds-high-prevalence-of-sleep-apnoea-and-reflux-in-ip": "data/data-10.jpg"
+    "2026-12-09-umbrella-review-finds-high-prevalence-of-sleep-apnoea-and-reflux-in-ip": "data/data-10.jpg",
+    "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat": "pharma/pharma-15.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -352,7 +353,7 @@
     "pharma/pharma-13.jpg": 320,
     "pollution/pollution-11.jpg": 211,
     "tobacco/tobacco-12.jpg": 246,
-    "pharma/pharma-15.jpg": 197,
+    "pharma/pharma-15.jpg": 334,
     "city/city-12.jpg": 19,
     "research/research-11.jpg": 179,
     "airways/airways-04.jpg": 244,
@@ -544,5 +545,5 @@
     "cells/cells-03.jpg": 332,
     "data/data-10.jpg": 333
   },
-  "counter": 333
+  "counter": 334
 }

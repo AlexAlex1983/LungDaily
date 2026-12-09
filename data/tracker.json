@@ -989,5 +989,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-08T15:00:20+00:00"
+  },
+  "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "Nelkarmi",
+    "condition": "ALK-positive non-small cell lung cancer",
+    "country": "US",
+    "outcome": "approved",
+    "date": "2026-12-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-09T09:00:18+00:00"
   }
 }
