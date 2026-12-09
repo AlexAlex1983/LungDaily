@@ -339,7 +339,8 @@
     "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug": "pharma/pharma-14.jpg",
     "2026-12-09-gold-report-reviews-evidence-on-managing-copd-with-mild-airflow-obstru": "airways/airways-16.jpg",
     "2026-12-09-lung-cancer-research-foundation-announces-2-9m-in-new-2026-research-gr": "ctscan/ctscan-10.jpg",
-    "2026-12-09-imperial-s-environmental-research-group-designated-a-who-collaborating": "nature/nature-10.jpg"
+    "2026-12-09-imperial-s-environmental-research-group-designated-a-who-collaborating": "nature/nature-10.jpg",
+    "2026-12-09-juan-c-celedon-review-links-obesity-to-t2-low-asthma-endotypes-and-dis": "asthma/asthma-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -450,7 +451,7 @@
     "airways/airways-26.jpg": 331,
     "asthma/asthma-15.jpg": 322,
     "research/research-16.jpg": 218,
-    "asthma/asthma-07.jpg": 109,
+    "asthma/asthma-07.jpg": 341,
     "globe/globe-20.jpg": 110,
     "research/research-17.jpg": 240,
     "pharma/pharma-21.jpg": 249,
@@ -553,5 +554,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 340
+  "counter": 341
 }
