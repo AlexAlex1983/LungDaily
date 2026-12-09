@@ -162,10 +162,10 @@
   "asthmalunguk": {
     "id": "20982609",
     "username": "asthmalunguk",
-    "seen": 14,
+    "seen": 15,
     "name": "Asthma + Lung UK",
     "bio": "We fight for everyone’s right to breath. From research, campaigning, advice + support. For queries about your lung condition please call our helpline.",
-    "followers": 52201
+    "followers": 52200
   },
   "tmmrespiratory": {
     "id": "2853906195",
@@ -1006,5 +1006,13 @@
     "name": "Timothy Hinks",
     "bio": "The Hinks Lab investigate the immunopathogenesis of airway diseases and pulmonary infections.",
     "followers": 417
+  },
+  "d3_gardner": {
+    "id": "2379265146",
+    "username": "d3_gardner",
+    "seen": 1,
+    "name": "De De Gardner DrPH RRT",
+    "bio": "All posts are my own and not any representation of my employer and retweets are not an endorsement.Director Research & Evaluation - Allergy and Asthma Network.",
+    "followers": 1085
   }
 }

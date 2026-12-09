@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-09-lung-cancer-research-foundation-announces-2-9m-in-new-2026-research-gr",
+  "headline": "Lung Cancer Research Foundation announces $2.9m in new 2026 research grants",
+  "dek": "The foundation says its 2026 awards now total 18 projects and $6.7 million, with the new round covering prevention, detection and treatment research.",
+  "body": "The Lung Cancer Research Foundation (LCRF) announced its 2026 Scientific Grant Program awards on 8 December, providing an additional $2.9 million for research on lung cancer prevention, detection and treatment.\n\nEarlier in the year, LCRF awarded $3.8 million through several programmes. These were the LCRF Team Science Award on Advancing Therapies Toward Curing EGFR Mutated Lung Cancers, the LCRF | Boehringer Ingelheim Team Science Award on HER2 mutations, the Plus One Research Study with the American Lung Cancer Screening Initiative, and ongoing work through the Lung Cancer Mutation Consortium's LCMC4 LEADER Study. In total, LCRF said it has awarded 18 projects worth $6.7 million this year.\n\nThe 2026 grant cycle covers three focus areas: Leading Edge, Prevention and Early Detection, and Overcoming Resistance. Further grants arising from collaborations with AstraZeneca and OUCH-International will be announced separately. Funding came from research partners, including Johnson & Johnson, and from donors and fundraisers.\n\nLCRF's Scientific Advisory Board and research advocates reviewed several hundred submissions. Kathryn O'Donnell, chair of the board and associate professor of molecular biology at UT Southwestern Medical Center, said the proposals \"reflect both the ingenuity of the scientific community and the important questions that remain unanswered in lung cancer research\".\n\nThe Joan H. Schiller, MD Award for Scientific Merit goes to the investigator whose proposal scored highest in the review. This year's recipient is Peter Rohweder, PhD, of the University of California – San Francisco, for a project titled Expansion of Hapten-Specific Immunotherapies Targeting Oncogenic Driver Mutations in Lung Cancer. It is funded through the LCRF Leading-Edge Research Grant.\n\nJill Morningstar, chair of LCRF's Board of Directors, thanked donors, research partners and investigators for making the work possible.",
+  "key_quote": "reflect both the ingenuity of the scientific community and the important questions that remain unanswered in lung cancer research",
+  "tags": [
+    "lung-cancer",
+    "therapeutics"
+  ],
+  "people": [
+    "Kathryn O'Donnell",
+    "Jill Morningstar",
+    "Peter Rohweder",
+    "Joan H. Schiller"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-09T11:13:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biospace.com/press-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:819e473c4f61d79e",
+    "source": "rss",
+    "url": "https://www.biospace.com/press-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards",
+    "title": "Lung Cancer Research Foundation announces 2026 scientific research grant awards",
+    "author_name": "BioSpace (Lung Cancer Research Foundation press release)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "The Lung Cancer Research Foundation announced an additional $2.9 million in grants, bringing its 2026 awards to 18 projects on lung cancer prevention, detection and treatment. Funded projects include work on AI-informed, risk-based screening eligibility.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

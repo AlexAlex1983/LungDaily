@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-09-gold-report-reviews-evidence-on-managing-copd-with-mild-airflow-obstru",
+  "headline": "GOLD report reviews evidence on managing COPD with mild airflow obstruction",
+  "dek": "A GOLD Science Committee report in The Lancet Respiratory Medicine finds that many people with GOLD-1 COPD have symptoms and exacerbations, while evidence to guide their treatment remains scarce.",
+  "body": "A report from the Global Initiative for Chronic Obstructive Lung Disease (GOLD) Science Committee has reviewed what is known about people with COPD and mild airflow obstruction (FEV1 of 80% or more, classed as GOLD-1). It was published in The Lancet Respiratory Medicine, with Shawn D Aaron, Ophir Freund and Alvar Agusti among the authors.\n\nAccording to the report, people with GOLD-1 COPD make up the largest proportion of the global COPD population, yet many remain undiagnosed. Their contribution to global prevalence is expected to rise because of an ageing population and a growing emphasis on earlier diagnosis through case-finding. The authors note that evidence guiding management of GOLD-1 COPD is scarce.\n\nThe authors reviewed recent studies on the epidemiology, disease activity and prognosis of this group, and carried out a systematic review of the evidence supporting treatment. They report that many individuals with GOLD-1 COPD have symptoms, experience exacerbations, and have structural or functional abnormalities that are disproportionate to their spirometric impairment.\n\nThe systematic review supports the smoking cessation interventions and vaccinations already recommended by current GOLD guidelines for all patients with COPD. For patients with GOLD-1 COPD and a low symptom burden, the authors say current evidence supports initial monotherapy with a long-acting inhaled anti-muscarinic agent. Those with a high symptom burden or exacerbations should be treated in line with current GOLD recommendations.\n\nThe report also states that repeated annual spirometry can give important insights into disease progression or reversal.",
+  "key_quote": "Evidence guiding management of GOLD-1 COPD is scarce.",
+  "tags": [
+    "copd",
+    "guidelines",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Shawn D Aaron",
+    "Ophir Freund",
+    "Alvar Agusti"
+  ],
+  "for_patients": "A review of the evidence on COPD with mildly reduced lung function found that many people in this group have symptoms or flare-ups. The report says treatment evidence for them is limited, but supports stopping smoking and vaccinations for all people with COPD.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-09T11:13:42+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154164/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43154164",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154164/",
+    "title": "Clinical implications and management of chronic obstructive pulmonary disease with mild airflow obstruction: a report from the GOLD Science Committee.",
+    "author_name": "Shawn D Aaron, Ophir Freund, Alvar Agusti et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "journal": "The Lancet. Respiratory medicine",
+      "doi": "10.1016/S2213-2600(26)00319-X",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Shawn D Aaron"
+    }
+  },
+  "status": "ready"
+}
