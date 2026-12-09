@@ -67,7 +67,7 @@
   <div class="row three">
   {% for p in posts %}
     <article class="card cat-{{ p.category }}">
-      <a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+      <a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
       <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
       <h3><a href="{{ root }}news/{{ p.slug }}/">{{ p.headline }}</a></h3>
       <p class="dek">{{ p.dek }}</p>

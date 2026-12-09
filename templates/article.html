@@ -44,8 +44,10 @@
   </header>
 
   <figure class="hero-wrap">
-    <img class="hero" src="{{ root }}thumbs/{{ post.slug }}.png?v={{ build_id }}" alt="" width="1200" height="630">
-    {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}
+    {% if post.source_pic %}<a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank" tabindex="-1"><img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630"></a>
+    <figcaption class="credit">Picture: {{ post.source_pic.credit }}, from the <a href="{{ post.source_pic.url or post.source.url }}" rel="nofollow noopener" target="_blank">original story</a> · <a href="mailto:{{ site.contact_email }}?subject={{ ('Picture removal: ' ~ post.headline)|urlencode }}">ask us to remove it</a></figcaption>
+    {% else %}<img class="hero" src="{{ root }}{{ post.thumb }}" alt="" width="1200" height="630">
+    {% if post.has_picture and post.picture_credit %}<figcaption class="credit">Image: {{ post.picture_credit }}</figcaption>{% endif %}{% endif %}
   </figure>
 
   {% if post.for_patients %}
@@ -110,7 +112,7 @@
 {% macro cardrow(items) %}
   {% for r in items %}
     <article class="card compact cat-{{ r.category }}">
-      <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ r.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+      <a class="thumb" href="{{ root }}news/{{ r.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ r.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
       <a class="kicker" href="{{ root }}{{ r.category }}/">{{ r.category_label }}</a>
       <h3><a href="{{ root }}news/{{ r.slug }}/">{{ r.headline }}</a></h3>
       <p class="meta"><time datetime="{{ r.date|isodate }}" data-rel>{{ r.date|shortdate }}</time></p>

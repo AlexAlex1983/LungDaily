@@ -309,3 +309,6 @@ a.btn:hover{background:var(--brand-dark);color:#fff}
 .plain-list .meta{font-size:.8rem;color:var(--muted)}
 .cta-box{border:2px solid var(--brand);border-radius:6px;padding:18px 20px;max-width:820px;margin:16px 0}
 .cta-box h2{margin-top:0}
+
+/* ---- source pictures (Dec 2026) ---- */
+.hero-wrap .credit a{color:inherit}
