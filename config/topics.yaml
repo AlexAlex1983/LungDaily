@@ -39,7 +39,10 @@ pubmed_query: >-
   OR practice guideline[pt] OR guideline[pt]
   OR "Chronic Obstr Pulm Dis"[ta] OR "Ann Am Thorac Soc"[ta] OR "ERJ Open Res"[ta]
   OR "Lancet"[ta] OR "N Engl J Med"[ta] OR "Eur Respir J"[ta] OR "Am J Respir Crit Care Med"[ta]
-  OR "Lancet Respir Med"[ta] OR "Thorax"[ta] OR "Chest"[ta] OR "JAMA"[ta] OR "BMJ"[ta]))
+  OR "Lancet Respir Med"[ta] OR "Thorax"[ta] OR "Chest"[ta] OR "JAMA"[ta] OR "BMJ"[ta]
+  OR "Nat Med"[ta] OR "JAMA Netw Open"[ta] OR "JAMA Intern Med"[ta] OR "Ann Intern Med"[ta]
+  OR "Lancet Public Health"[ta] OR "EClinicalMedicine"[ta] OR "Lancet Oncol"[ta] OR "J Thorac Oncol"[ta]
+  OR "Eur Respir Rev"[ta] OR "Respirology"[ta] OR "J Allergy Clin Immunol"[ta]))
 
 rss_feeds:
   - name: "WHO news"
@@ -58,6 +61,17 @@ rss_feeds:
   # WHO reports and briefs (incl. regional offices) — WHO's own RSS carries news releases only
   - name: "Google News — WHO air quality and respiratory"
     url: "https://news.google.com/rss/search?q=%22World+Health+Organization%22+(%22air+quality%22+OR+%22air+pollution%22+OR+asthma+OR+COPD+OR+%22lung+cancer%22+OR+tuberculosis)+when:3d&hl=en&gl=US&ceid=US:en"
+  # --- Journals (online-first / latest), added 9 Dec 2026. The general ones were confirmed working by the
+  #     same engine; Lancet Respiratory Medicine is on the same Lancet feed system but not yet checked:
+  #     drop it if the log shows "RSS Lancet Respiratory Medicine failed" or 0 items. ---
+  - {name: "The Lancet", url: "https://www.thelancet.com/rssfeed/lancet_online.xml"}
+  - {name: "Lancet Respiratory Medicine", url: "https://www.thelancet.com/rssfeed/lanres_online.xml"}
+  - {name: "NEJM", url: "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss"}
+  - {name: "JAMA", url: "https://jamanetwork.com/rss/site_3/67.xml"}
+  - {name: "Nature Medicine", url: "https://www.nature.com/nm.rss"}
+  # --- Regulators ---
+  - {name: "FDA press releases", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"}
+  - {name: "EMA news", url: "https://www.ema.europa.eu/en/news.xml"}
   # --- Approvals & Trials ---
   - name: "Google News — respiratory approvals"
     url: "https://news.google.com/rss/search?q=(FDA+OR+EMA+OR+CHMP+OR+MHRA)+(approves+OR+approval+OR+recommends)+(COPD+OR+asthma+OR+%22lung+cancer%22+OR+bronchiectasis+OR+%22pulmonary+fibrosis%22+OR+%22cystic+fibrosis%22+OR+RSV)+when:3d&hl=en&gl=US&ceid=US:en"

@@ -1,4 +1,4 @@
-"""RSS 2.0 / Atom feeds (WHO, Google News queries, journals...)."""
+"""RSS 2.0 / RSS 1.0 (RDF) / Atom feeds (WHO, Google News queries, journals...)."""
 from __future__ import annotations
 
 import hashlib
@@ -20,26 +20,41 @@ def _clean(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def _child(e, *names: str) -> str:
+    """Text of the first child whose local tag name is in names (any namespace: RSS 2.0, RSS 1.0/RDF, Atom, Dublin Core)."""
+    for name in names:
+        for c in e:
+            if _local(c.tag) == name and (c.text or "").strip():
+                return c.text
+    return ""
+
+
 def parse_feed(xml_text: str, feed_name: str, limit: int) -> list[dict]:
     root = ET.fromstring(xml_text)
-    entries = root.findall(".//item") or root.findall(f".//{ATOM}entry")
+    # RSS 2.0 <item>, RSS 1.0/RDF <rss:item> (Lancet, NEJM, Nature, Cell Press) and Atom <entry>
+    entries = [e for e in root.iter() if _local(e.tag) in ("item", "entry")]
     items = []
     for e in entries[:limit]:
-        title = _clean(e.findtext("title") or e.findtext(f"{ATOM}title") or "")
-        link = e.findtext("link") or ""
+        title = _clean(_child(e, "title"))
+        link = _child(e, "link")
         if not link:
-            le = e.find(f"{ATOM}link")
+            le = next((c for c in e if _local(c.tag) == "link" and c.get("href")), None)
             link = le.get("href", "") if le is not None else ""
-        desc = _clean(e.findtext("description") or e.findtext(f"{ATOM}summary") or e.findtext(f"{ATOM}content") or "")
-        date = parse_date(e.findtext("pubDate") or e.findtext(f"{ATOM}updated") or e.findtext(f"{ATOM}published"))
-        source_el = e.find("source")
-        if source_el is None:   # Bing News: <News:Source>
-            source_el = next((c for c in e if c.tag.lower().endswith("}source")), None)
+        if not link:
+            link = e.get("{http://www.w3.org/1999/02/22-rdf-syntax-ns#}about", "")
+        desc = _clean(_child(e, "description", "summary", "content", "encoded"))
+        date = parse_date(_child(e, "pubdate", "updated", "published", "date", "coverdate", "publicationdate"))
+        source_el = next((c for c in e if _local(c.tag) == "source"), None)   # Google News <source>, Bing <News:Source>
         publisher = source_el.text if source_el is not None and source_el.text else feed_name
         if publisher and title.endswith(" - " + publisher):   # Google News appends " - Publisher"
             title = title[: -len(publisher) - 3].strip()
         if not title or not link:
             continue
+        link = link.strip()
         nid = hashlib.sha1(link.encode()).hexdigest()[:16]
         items.append(make_item(
             "rss", nid, url=link, title=title, text=desc or title,
