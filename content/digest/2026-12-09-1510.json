@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Wednesday, 9 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Could the air your grandmother breathed affect your risk of asthma?",
+      "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A nationwide Swedish register study of 85,963 children, published in Environmental Health Perspectives, found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma before age six."
+    },
+    {
+      "title": "Can the air we breathe affect our brain health?",
+      "url": "https://medicalxpress.com/news/2026-12-air-affect-brain-health.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-07",
+      "topic": "air_pollution",
+      "summary": "University of Kentucky researchers reviewed 36 studies of adults aged 50+ and found most linked higher PM2.5 exposure to poorer cognition, faster cognitive decline or greater dementia risk. Preliminary autopsy data also linked long-term PM2.5 to greater brain amyloid; the authors note causation is not established."
+    },
+    {
+      "title": "Lung Cancer Research Foundation Announces 2026 Scientific Research Grant Awards",
+      "url": "https://prnewswire.com/news-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards-302959547.html",
+      "publisher": "Lung Cancer Research Foundation (PR Newswire)",
+      "published_date": "2026-12-08",
+      "topic": "lung_cancer",
+      "summary": "LCRF awarded an additional $2.9 million for research on lung cancer prevention, early detection and treatment, bringing its 2026 total to 18 projects. Grants include work on AI-informed, risk-based screening eligibility and germline genomics to intercept fusion-driven lung cancers."
+    }
+  ]
+}

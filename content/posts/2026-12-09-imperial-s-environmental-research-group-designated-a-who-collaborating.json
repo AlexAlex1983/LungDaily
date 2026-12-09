@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-09-imperial-s-environmental-research-group-designated-a-who-collaborating",
+  "headline": "Imperial's Environmental Research Group designated a WHO Collaborating Centre for Environmental Risks and Health",
+  "dek": "The WHO Regional Office for Europe announced the designation on 6 November 2026, formalising a long-standing partnership with Imperial College London's School of Public Health.",
+  "body": "The Environmental Research Group at Imperial College London's School of Public Health has been designated a World Health Organization (WHO) Collaborating Centre for Environmental Risks and Health. The WHO Regional Office for Europe announced the designation on 6 November 2026.\n\nThe Centre will be led by Professor Frank Kelly and Professor Ben Barratt as Co-Heads. Professor Kelly said: \"We are honoured to be designated. This partnership reflects our commitment to addressing the pressing environmental challenges that impact health worldwide.\"\n\nIts work will focus on three priority areas supporting WHO's efforts to protect populations from the health effects of air pollution. The first is a report on applying artificial intelligence and big data methods to air pollution exposure monitoring, epidemiology, health risk assessment and systematic reviews. The second is an examination of the barriers and facilitators healthcare professionals face when communicating air pollution as a health risk to patients, building on surveys and interviews with general practitioners. The third is a report on measurement error in air pollution epidemiological studies, which the university describes as a methodological challenge that can introduce bias into health effect estimates.\n\nThe Centre will also provide technical support in developing WHO products on air quality and health. The collaboration supports priorities under WHO/Europe's Second European Programme of Work, 2026–2030.\n\nDr Dorota Jarosinska, WHO/Europe's Programme Manager for Living Environments and Climate Mitigation, described the designation as \"a natural next step in formally recognizing our long-standing cooperation and the expert support provided by the scientists of Imperial College London\".",
+  "key_quote": "We are honoured to be designated. This partnership reflects our commitment to addressing the pressing environmental challenges that impact health worldwide.",
+  "tags": [
+    "air-pollution",
+    "who",
+    "ai",
+    "policy",
+    "primary-care"
+  ],
+  "people": [
+    "Frank Kelly",
+    "Ben Barratt",
+    "Sean Beevers",
+    "Mohammed Mead",
+    "Diana Varaden",
+    "Ian Mudway",
+    "Dimitris Evangelopoulos",
+    "Klea Katsouyanni",
+    "Dorota Jarosinska"
+  ],
+  "for_patients": "",
+  "category": "events",
+  "score": 7.0,
+  "created_at": "2026-12-09T14:30:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.imperial.ac.uk/news/articles/medicine/school-public-health/2026/imperials-environmental-research-group-designated-as-who-collaborating-centre-for-environmental-risks-and-health/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:459bc1fbd37e4805",
+    "source": "rss",
+    "url": "https://www.imperial.ac.uk/news/articles/medicine/school-public-health/2026/imperials-environmental-research-group-designated-as-who-collaborating-centre-for-environmental-risks-and-health/",
+    "title": "Imperial's Environmental Research Group designated as WHO Collaborating Centre for Environmental Risks and Health",
+    "author_name": "Imperial College London",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T13:16:14+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
