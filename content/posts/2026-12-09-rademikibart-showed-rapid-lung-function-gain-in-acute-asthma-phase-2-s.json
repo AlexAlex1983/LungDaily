@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-09-rademikibart-showed-rapid-lung-function-gain-in-acute-asthma-phase-2-s",
+  "headline": "Rademikibart showed rapid lung function gain in acute asthma phase 2, says Connect Biopharma CEO",
+  "dek": "Barry Quart said the asthma trial showed a significant difference versus placebo by week 1, while the COPD trial was Connect Biopharma's first in that disease.",
+  "body": "Connect Biopharma has completed two parallel phase 2 trials of rademikibart in patients having an acute exacerbation, one in asthma and one in chronic obstructive pulmonary disease (COPD). Chief executive Barry Quart, PharmD, described the results in a BioPharm International interview.\n\nAll patients received standard of care and were randomised to rademikibart or placebo. They were followed for four weeks for emergency department return visits and lung function. According to Dr Quart, the asthma trial showed rapid improvement in airway function, with a significant difference versus placebo by week 1. The COPD trial was the company's first in that disease.\n\n\"We also saw a 66% decrease in patients coming back for treatment,\" Dr Quart said. He noted that the background rate of return visits was lower than projected, so the trial just missed statistical significance. The company plans to meet the FDA to map out a phase 3 strategy.\n\nConnect Biopharma, a small biotech firm originally formed in China, does not plan to commercialise rademikibart in asthma or COPD, Dr Quart said, citing large pharma competitors with thousands of sales representatives. The company is instead seeking a commercial partner, ideally one global partner for the rest of the world.\n\nThe drug has been licensed to a large Chinese pharmaceutical company, which is pursuing approval first in atopic dermatitis and then asthma. Dr Quart said a large phase 3 asthma study in China should be completed by early next year. Connect Biopharma aims to start its own phase 3 development next year and reach the market within a few years after that, with the aim of influencing standard of care in the United States and worldwide.",
+  "key_quote": "We also saw a 66% decrease in patients coming back for treatment",
+  "tags": [
+    "asthma",
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Barry Quart"
+  ],
+  "for_patients": "Rademikibart was tested in people having a sudden worsening of asthma or COPD. In the asthma trial, the company's CEO said lung function improved faster than with placebo. Further trials are planned.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-09T05:09:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.biopharminternational.com/view/rademikibart-acute-asthma-rapid-lung-function-gain-phase-2"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1b9dce217dd15b84",
+    "source": "rss",
+    "url": "https://www.biopharminternational.com/view/rademikibart-acute-asthma-rapid-lung-function-gain-phase-2",
+    "title": "Rademikibart in Acute Asthma Shows Rapid Lung Function Gain in Phase 2",
+    "author_name": "BioPharm International",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T18:42:58+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

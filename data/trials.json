@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T05:18:27+00:00",
+  "fetched_at": "2026-12-09T05:15:12+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -120,20 +120,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910006",
-          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
-          "phase": "N/A",
-          "sponsor": "Universitas Padjadjaran",
-          "countries": [
-            "Indonesia"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 45,
-          "url": "https://clinicaltrials.gov/study/NCT07910006"
-        },
-        {
           "nct": "NCT07910409",
           "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
           "phase": "—",
@@ -146,6 +132,20 @@
           "status": "RECRUITING",
           "enrollment": 2800,
           "url": "https://clinicaltrials.gov/study/NCT07910409"
+        },
+        {
+          "nct": "NCT07910006",
+          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
+          "phase": "N/A",
+          "sponsor": "Universitas Padjadjaran",
+          "countries": [
+            "Indonesia"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 45,
+          "url": "https://clinicaltrials.gov/study/NCT07910006"
         },
         {
           "nct": "NCT07908381",
@@ -267,8 +267,8 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07904195",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
+          "nct": "NCT07904052",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
           "phase": "Phase 3",
           "sponsor": "Inmunotek S.L.",
           "countries": [
@@ -279,7 +279,7 @@
           "first_posted": "2026-10-29",
           "status": "RECRUITING",
           "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904195"
+          "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
           "nct": "NCT07903805",
@@ -296,8 +296,8 @@
           "url": "https://clinicaltrials.gov/study/NCT07903805"
         },
         {
-          "nct": "NCT07904052",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
+          "nct": "NCT07904195",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
           "phase": "Phase 3",
           "sponsor": "Inmunotek S.L.",
           "countries": [
@@ -308,7 +308,7 @@
           "first_posted": "2026-10-29",
           "status": "RECRUITING",
           "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904052"
+          "url": "https://clinicaltrials.gov/study/NCT07904195"
         },
         {
           "nct": "NCT07899996",
@@ -388,34 +388,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
-          "nct": "NCT07969234",
-          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
-          "phase": "Early Phase 1",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969234"
-        },
-        {
-          "nct": "NCT07968974",
-          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
-          "phase": "N/A",
-          "sponsor": "NYU Langone Health",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07968974"
-        },
-        {
           "nct": "NCT07969689",
           "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
           "phase": "—",
@@ -430,6 +402,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07969689"
         },
         {
+          "nct": "NCT07969234",
+          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
+          "phase": "Early Phase 1",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969234"
+        },
+        {
           "nct": "NCT07969260",
           "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
           "phase": "N/A",
@@ -442,6 +428,20 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07969260"
+        },
+        {
+          "nct": "NCT07968974",
+          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
+          "phase": "N/A",
+          "sponsor": "NYU Langone Health",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07968974"
         },
         {
           "nct": "NCT07966582",
@@ -486,20 +486,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
-          "nct": "NCT07955051",
-          "title": "A Trial of KJ-103 in Solid Cancers",
-          "phase": "Phase 1 / Phase 2",
-          "sponsor": "Cancer Research UK",
-          "countries": [
-            "United Kingdom"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-24",
-          "status": "RECRUITING",
-          "enrollment": 133,
-          "url": "https://clinicaltrials.gov/study/NCT07955051"
-        },
-        {
           "nct": "NCT07957820",
           "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
           "phase": "Phase 1",
@@ -512,6 +498,20 @@
           "status": "RECRUITING",
           "enrollment": 140,
           "url": "https://clinicaltrials.gov/study/NCT07957820"
+        },
+        {
+          "nct": "NCT07955051",
+          "title": "A Trial of KJ-103 in Solid Cancers",
+          "phase": "Phase 1 / Phase 2",
+          "sponsor": "Cancer Research UK",
+          "countries": [
+            "United Kingdom"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-24",
+          "status": "RECRUITING",
+          "enrollment": 133,
+          "url": "https://clinicaltrials.gov/study/NCT07955051"
         },
         {
           "nct": "NCT07956065",
@@ -674,20 +674,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07885410"
         },
         {
-          "nct": "NCT07869147",
-          "title": "Study of ORJ-001 for the Treatment of IPF",
-          "phase": "Phase 2",
-          "sponsor": "Oorja Bio, Inc.",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 95,
-          "url": "https://clinicaltrials.gov/study/NCT07869147"
-        },
-        {
           "nct": "NCT07868419",
           "title": "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets",
           "phase": "Phase 3",
@@ -700,6 +686,20 @@
           "status": "RECRUITING",
           "enrollment": 201,
           "url": "https://clinicaltrials.gov/study/NCT07868419"
+        },
+        {
+          "nct": "NCT07869147",
+          "title": "Study of ORJ-001 for the Treatment of IPF",
+          "phase": "Phase 2",
+          "sponsor": "Oorja Bio, Inc.",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-10-09",
+          "status": "RECRUITING",
+          "enrollment": 95,
+          "url": "https://clinicaltrials.gov/study/NCT07869147"
         }
       ]
     },
@@ -750,20 +750,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915024",
-          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 47,
-          "url": "https://clinicaltrials.gov/study/NCT07915024"
-        },
-        {
           "nct": "NCT07915011",
           "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
           "phase": "Phase 1",
@@ -776,6 +762,20 @@
           "status": "RECRUITING",
           "enrollment": 24,
           "url": "https://clinicaltrials.gov/study/NCT07915011"
+        },
+        {
+          "nct": "NCT07915024",
+          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 47,
+          "url": "https://clinicaltrials.gov/study/NCT07915024"
         },
         {
           "nct": "NCT07913009",
@@ -867,9 +867,14 @@
           "phase": "Phase 2",
           "sponsor": "UCB Biopharma SRL",
           "countries": [
+            "Bulgaria",
+            "Japan",
+            "South Korea",
+            "Turkey (Türkiye)",
+            "United Kingdom",
             "United States"
           ],
-          "n_countries": 1,
+          "n_countries": 6,
           "first_posted": "2026-07-22",
           "status": "RECRUITING",
           "enrollment": 300,

@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:531a5e4118be5222",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQWNic0gxMlU5ZUk4aUpHckYybzJ5LVRDa19QUFB6VUJVdzBHM09jNk1KajFMTzd5S28yT0Y5bWdNbjA4WTFPcktBMEQ4U3JKVDRxRFh2SGdFWG1JYjVyY3VFRzlscEFVSG1LbGVTZ0U1ejVhSjNubHZ4eEZDTXFRX1dleGVFbG84NFBaSmVJa19KZjNkVllJbVBranM3UQ?oc=5",
+    "title": "DLL3 ADC Zocilurtatug Pelitecan Gets FDA Breakthrough Status for epNEC",
+    "text": "DLL3 ADC Zocilurtatug Pelitecan Gets FDA Breakthrough Status for epNEC BioPharm International",
+    "author_name": "BioPharm International",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-07T16:57:30+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — respiratory approvals"
+    },
+    "collected_at": "2026-12-09T05:08:31+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "FDA Breakthrough designation for DLL3 ADC in neuroendocrine carcinoma",
+      "at": "2026-12-09T05:09:07+00:00"
+    }
+  }
+]
