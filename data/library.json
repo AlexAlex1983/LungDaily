@@ -337,7 +337,8 @@
     "2026-12-09-rademikibart-showed-rapid-lung-function-gain-in-acute-asthma-phase-2-s": "pharma/pharma-05.jpg",
     "2026-12-09-ers-podcast-examines-access-to-ild-care-in-brazil-and-india": "cells/cells-11.jpg",
     "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug": "pharma/pharma-14.jpg",
-    "2026-12-09-gold-report-reviews-evidence-on-managing-copd-with-mild-airflow-obstru": "airways/airways-16.jpg"
+    "2026-12-09-gold-report-reviews-evidence-on-managing-copd-with-mild-airflow-obstru": "airways/airways-16.jpg",
+    "2026-12-09-lung-cancer-research-foundation-announces-2-9m-in-new-2026-research-gr": "ctscan/ctscan-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -361,7 +362,7 @@
     "city/city-12.jpg": 19,
     "research/research-11.jpg": 179,
     "airways/airways-04.jpg": 244,
-    "ctscan/ctscan-10.jpg": 252,
+    "ctscan/ctscan-10.jpg": 339,
     "ctscan/ctscan-05.jpg": 254,
     "asthma/asthma-04.jpg": 263,
     "research/research-12.jpg": 184,
@@ -550,5 +551,5 @@
     "data/data-10.jpg": 333,
     "cells/cells-11.jpg": 336
   },
-  "counter": 338
+  "counter": 339
 }
