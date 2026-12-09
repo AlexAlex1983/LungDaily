@@ -20,7 +20,7 @@ from pathlib import Path
 from lungdaily import collect, process, build, amplify
 from lungdaily.sources import linkedin, pubmed, rss
 from lungdaily.sources import make_item
-from lungdaily.util import POSTS, DATA, read_json
+from lungdaily.util import POSTS, DATA, read_json, write_json
 
 fx = Path("tests/fixtures")
 from lungdaily.sources.page import real_url, _gnews_id
@@ -738,6 +738,40 @@ def _vfail(*a, **k): raise _vis.requests.ConnectionError("down")
 _vis.requests.get = _vfail
 assert _vis.update() is None and read_json(DATA / "visits.json", {})["today"] == 25   # failure keeps last numbers
 _vis.requests.get = _real_vget; _o.environ.pop("GOATCOUNTER_API_KEY")
+# source pictures (Techmeme-style): og:image of the source page, cover-cropped, credited, skipped for logos/PubMed/agencies
+import io as _io
+from PIL import Image as _Img
+from lungdaily import source_pics as _sp
+class _Page:
+    ok = True; headers = {"content-type": "text/html"}; url = "https://news.example.org/story"
+    text = '<html><head><meta property="og:image" content="/img/story-photo.jpg"></head></html>'
+def _png(w, h):
+    b = _io.BytesIO(); _Img.new("RGB", (w, h), (200, 100, 50)).save(b, "PNG"); return b.getvalue()
+_rec = {"slug": "pic-test", "source": {"source": "rss", "url": "https://news.example.org/story", "author_name": "Example News"}}
+_got = _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _png(1600, 900))
+assert _got and _got["credit"] == "Example News" and _got["url"] == "https://news.example.org/story", _got
+assert _Img.open(_sp.PICS / _got["file"]).size == _sp.SIZE
+assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _png(500, 500)) is None, "square logo kept"
+assert _sp.grab(dict(_rec, source={"source": "pubmed", "url": "https://pubmed.ncbi.nlm.nih.gov/1/"})) is None
+_AgPage = type("_AgPage", (_Page,), {"text": _Page.text + '<figcaption class="image-credit">Photo: J. Doe/Getty Images</figcaption>'})
+assert _sp.grab(_rec, fetch=lambda u: _AgPage(), download=lambda u: _png(1600, 900)) is None, "agency photo kept"
+assert _sp.agency_credit("", "https://media.gettyimages.com/photos/x.jpg") and not _sp.agency_credit('<span class="caption">A clinic in Texas</span>', "https://s.com/a.jpg")
+_ex = _Img.new("RGB", (1600, 900)); _exif = _ex.getexif(); _exif[0x8298] = "REUTERS/Jane Doe"
+_b = _io.BytesIO(); _ex.save(_b, "JPEG", exif=_exif.tobytes())
+assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _b.getvalue()) is None, "agency credit in EXIF kept"
+assert _sp.find_image('<meta property="og:image" content="https://x.org/static/logo.png">', "https://x.org/") == ""
+assert _sp.blocked("https://www.ncbi.nlm.nih.gov/pmc/x") and not _sp.blocked("https://statnews.com/a")
+# a saved picture shows on the article page, credited and linked, with a removal link
+_first = build.load_posts()[0]
+_sp.PICS.mkdir(parents=True, exist_ok=True)
+_Img.new("RGB", _sp.SIZE).save(_sp.PICS / f"{_first['slug']}.jpg", "JPEG")
+write_json(_sp.STATE, {_first["slug"]: {"file": f"{_first['slug']}.jpg", "credit": "Example News", "url": "https://news.example.org/story", "v": _sp.VERSION}})
+build.build()
+_art = (site / "news" / _first["slug"] / "index.html").read_text()
+assert f'source-pics/{_first["slug"]}.jpg' in _art and "Picture: Example News" in _art and "Picture%20removal" in _art, "source picture not on article"
+assert (site / "source-pics" / f"{_first['slug']}.jpg").exists()
+assert "Picture%20removal" in (site / "editorial-policy" / "index.html").read_text()
+print("OK source pictures")
 print("OK — articles built:", n, "| example:", slug)
 '''
 

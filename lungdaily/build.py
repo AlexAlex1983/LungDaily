@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import awareness, images, portal
+from . import awareness, images, portal, source_pics
 from .util import POSTS, ROOT, iso, load_yaml, log, now, parse_date, read_json, settings, write_json
 
 OUT = ROOT / "site"
@@ -63,12 +63,21 @@ def build() -> int:
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"] + "\n")
 
+    build_id = now().strftime("%Y%m%d%H%M")
+    source_pics.backfill(posts)
+    for p in posts:   # the publisher's own picture (Techmeme-style) when we have one, else our own card
+        sp = None if p["has_picture"] else source_pics.picture(p["slug"])
+        p["source_pic"] = sp
+        p["thumb"] = f"source-pics/{sp['file']}" if sp else f"thumbs/{p['slug']}.png?v={build_id}"
+    if source_pics.PICS.exists():
+        shutil.copytree(source_pics.PICS, OUT / "source-pics")
+
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     env.filters["datefmt"] = lambda d: d.strftime("%d %b %Y, %H:%M UTC") if d else ""
     env.filters["shortdate"] = lambda d: f"{d.day} {d.strftime('%b %Y')}" if d else ""
     env.filters["isodate"] = iso
     ctx = {"site": site, "base": base, "categories": CATEGORY_LABELS, "year": now().year,
-           "build_id": now().strftime("%Y%m%d%H%M"),
+           "build_id": build_id,
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
            "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {}}
 

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% macro thumb(p) -%}
-<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}thumbs/{{ p.slug }}.png?v={{ build_id }}" alt="" loading="lazy" width="1200" height="630"></a>
+<a class="thumb" href="{{ root }}news/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ p.thumb }}" alt="" loading="lazy" width="1200" height="630"></a>
 {%- endmacro %}
 {% macro kicker(p) -%}
 <a class="kicker" href="{{ root }}{{ p.category }}/">{{ p.category_label }}</a>
