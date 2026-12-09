@@ -761,6 +761,15 @@ _b = _io.BytesIO(); _ex.save(_b, "JPEG", exif=_exif.tobytes())
 assert _sp.grab(_rec, fetch=lambda u: _Page(), download=lambda u: _b.getvalue()) is None, "agency credit in EXIF kept"
 assert _sp.find_image('<meta property="og:image" content="https://x.org/static/logo.png">', "https://x.org/") == ""
 assert _sp.blocked("https://www.ncbi.nlm.nih.gov/pmc/x") and not _sp.blocked("https://statnews.com/a")
+# backfill tries articles never tried before (regression: VERSION 1 used to skip them all)
+_calls = []
+_orig_grab, _sp.grab = _sp.grab, (lambda p: _calls.append(p["slug"]))
+import os as _os
+_env = {k: _os.environ.pop(k) for k in ("LUNGDAILY_OFFLINE", "LUNGDAILY_FAKE_LLM") if k in _os.environ}
+_sp.STATE.unlink(missing_ok=True)
+assert _sp.backfill(build.load_posts(), 2) == 2 and len(_calls) == 2, _calls
+assert _sp.backfill(build.load_posts(), 2) == 2 and len(set(_calls)) == 4, "tried the same articles twice"
+_os.environ.update(_env); _sp.grab = _orig_grab
 # a saved picture shows on the article page, credited and linked, with a removal link
 _first = build.load_posts()[0]
 _sp.PICS.mkdir(parents=True, exist_ok=True)

@@ -202,7 +202,7 @@ def backfill(posts: list[dict], limit: int | None = None) -> int:
     for p in posts:
         if done >= limit:
             break
-        if (state.get(p["slug"]) or {}).get("v", 1) >= VERSION:
+        if (state.get(p["slug"]) or {}).get("v", 0) >= VERSION:   # never tried = 0
             continue
         try:
             got = grab(p)
