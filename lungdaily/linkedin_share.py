@@ -191,6 +191,9 @@ def plain_text(rec: dict, url: str, hashtags: list[str]) -> str:
     if author:
         parts.append(f"Source: {author}")
     parts.append(f"Read more: {url}")
+    from .util import signup_line
+    if signup_line("linkedin"):
+        parts.append(signup_line("linkedin"))
     tags = " ".join("#" + re.sub(r"[^0-9A-Za-z]", "", t.lstrip("#")) for t in hashtags if t)
     if tags.strip("# "):
         parts.append(tags)
@@ -254,6 +257,11 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     if others:
         parts.append("Featuring: " + " ".join(tag(m) for m in others))
     parts.append(escape("Read more: ") + url)
+    from .util import signup_line
+    su = signup_line("linkedin")
+    if su:
+        head, link = su.split("https://", 1)
+        parts.append(escape(head) + "https://" + link)
     hs = " ".join(h for h in (hashtag(t) for t in hashtags) if h)
     if hs:
         parts.append(hs)

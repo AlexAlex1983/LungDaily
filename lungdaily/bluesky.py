@@ -32,15 +32,25 @@ def _session() -> dict | None:
 
 
 def post_text(rec: dict, hashtags: list[str]) -> tuple[str, list[dict]]:
-    """Headline and hashtags within 300 characters, with tag facets (byte offsets, UTF-8)."""
+    """Headline, hashtags and the newsletter sign-up line within 300 characters, with tag and link facets
+    (byte offsets, UTF-8). The sign-up line is dropped before the headline is ever cut."""
+    from .util import signup_url
     tags = [h if h.startswith("#") else "#" + h for h in hashtags]
     head = rec["headline"].strip()
+    su_url = signup_url("bluesky")
+    su_text = ""
+    if su_url:
+        shown = su_url.split("://", 1)[1].split("?", 1)[0].rstrip("/")   # lungdaily.org/newsletter
+        su_text = f"Free weekly digest: {shown}"
     while True:
-        text = head + ("\n\n" + " ".join(tags) if tags else "")
+        text = head + ("\n\n" + " ".join(tags) if tags else "") + ("\n\n" + su_text if su_text else "")
         if len(text) <= MAX_GRAPHEMES:
             break
         if tags:
             tags.pop()
+            continue
+        if su_text:
+            su_text = ""
             continue
         head = head[: MAX_GRAPHEMES - 1].rstrip() + "…"
     facets, b = [], text.encode("utf-8")
@@ -53,6 +63,11 @@ def post_text(rec: dict, hashtags: list[str]) -> tuple[str, list[dict]]:
         facets.append({"index": {"byteStart": i, "byteEnd": i + len(tb)},
                        "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": t[1:]}]})
         pos = i + len(tb)
+    if su_text:
+        lb = su_text.split(": ", 1)[1].encode("utf-8")
+        i = b.rfind(lb)
+        facets.append({"index": {"byteStart": i, "byteEnd": i + len(lb)},
+                       "features": [{"$type": "app.bsky.richtext.facet#link", "uri": su_url}]})
     return text, facets
 
 

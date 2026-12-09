@@ -203,6 +203,7 @@ featured_email:
 newsletter:
   enabled: true
   buttondown_username: "lungdaily"       # Buttondown username -> shows the sign-up form on the site; "" = no form
+  social_signup: true             # add "Free weekly digest: <link>" to LinkedIn and Bluesky posts (and X when x_include_link is on)
   mode: "draft"                   # draft = you review and press Send in Buttondown; send = goes out automatically
   top_n: 8                        # stories per issue
   min_score: 8                    # only stories scored 8+ (falls back if fewer than 5 qualify)
