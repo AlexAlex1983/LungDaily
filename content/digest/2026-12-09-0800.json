@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Wednesday, 9 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Cross-generational air pollution exposure linked to childhood asthma in Swedish study",
+      "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A nationwide Swedish study of 85,963 children found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma. Asthma was defined as at least two asthma medication prescriptions before age six."
+    },
+    {
+      "title": "Ambient air pollution and cardiorespiratory morbidity in Europe: systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/s41370-026-01001-2",
+      "publisher": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "A review of 54 European observational studies published 2020–2026, conducted within the BEEP and BIGEPI projects, found ambient air pollution consistently associated with higher cardiovascular and respiratory morbidity. The authors also assess public-health implications of current and future European air-quality targets. Open access."
+    },
+    {
+      "title": "MIT-led study links air pollution from AI data centre electricity demand to 650 US premature deaths in 2023",
+      "url": "https://washingtontimes.com/news/2026/dec/7/mit-study-says-air-pollution-ai-data-centers-killed-650-people-2023",
+      "publisher": "The Washington Times",
+      "published_date": "2026-12-07",
+      "topic": "air_pollution",
+      "summary": "An MIT-led team estimated that pollutants from power generation serving AI data centres caused about 650 premature deaths in the US in 2023, roughly 5.3% of electricity-related mortality. Health impacts extended to downwind states with few data centres."
+    },
+    {
+      "title": "Lung Cancer Research Foundation announces 2026 scientific research grant awards",
+      "url": "https://biospace.com/press-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards",
+      "publisher": "BioSpace (Lung Cancer Research Foundation press release)",
+      "published_date": "2026-12-08",
+      "topic": "lung_cancer",
+      "summary": "The Lung Cancer Research Foundation announced an additional $2.9 million in grants, bringing its 2026 awards to 18 projects on lung cancer prevention, detection and treatment. Funded projects include work on AI-informed, risk-based screening eligibility."
+    }
+  ]
+}
