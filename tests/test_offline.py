@@ -20,7 +20,7 @@ from pathlib import Path
 from lungdaily import collect, process, build, amplify
 from lungdaily.sources import linkedin, pubmed, rss
 from lungdaily.sources import make_item
-from lungdaily.util import POSTS, DATA, read_json, write_json
+from lungdaily.util import POSTS, DATA, read_json, write_json, settings
 
 fx = Path("tests/fixtures")
 from lungdaily.sources.page import real_url, _gnews_id
@@ -781,6 +781,20 @@ assert f'source-pics/{_first["slug"]}.jpg' in _art and "Picture: Example News" i
 assert (site / "source-pics" / f"{_first['slug']}.jpg").exists()
 assert "Picture%20removal" in (site / "editorial-policy" / "index.html").read_text()
 print("OK source pictures")
+# newsletter sign-up line in social posts (utm-tagged; X only when links are on, never cutting the headline)
+from lungdaily import bluesky as _bs
+from lungdaily.linkedin_share import plain_text as _pt
+_r = {"headline": "New inhaler cuts COPD flare-ups", "dek": "", "tags": [], "slug": "s", "source": {}, "embed": {}}
+assert "newsletter/?utm_source=linkedin" in _pt(_r, "https://lungdaily.org/news/s/", [])
+_t, _f = _bs.post_text(_r, [])
+assert _t.endswith("Free weekly digest: lungdaily.org/newsletter") and "utm_source=bluesky" in _f[-1]["features"][0]["uri"]
+assert "digest" not in _bs.post_text(dict(_r, headline="A" * 290), [])[0], "sign-up line kept over headline"
+_xc = dict(settings()["amplify"], x_include_link=False)
+assert "newsletter" not in amplify.x_text(_r, "https://lungdaily.org/news/s/", _xc, {})
+_xc["x_include_link"] = True
+assert "utm_source=x" in amplify.x_text(_r, "https://lungdaily.org/news/s/", _xc, {})
+assert "newsletter" not in amplify.x_text(dict(_r, headline="A" * 250), "https://lungdaily.org/news/s/", _xc, {})
+print("OK newsletter sign-up line")
 print("OK — articles built:", n, "| example:", slug)
 '''
 

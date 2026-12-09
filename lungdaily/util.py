@@ -119,3 +119,20 @@ def is_focus(src: dict, keys: set[str] | None = None, flag: str = "focus") -> bo
     keys = focus_keys(flag) if keys is None else keys
     vals = [src.get("author_handle"), (src.get("author_url") or "").rstrip("/"), src.get("author_name")]
     return any(v and v.lower().lstrip("@") in keys for v in vals)
+
+
+def signup_url(source: str) -> str:
+    """Newsletter sign-up page tagged with utm_source (x / linkedin / bluesky), so sign-ups can be counted by source.
+    "" when the newsletter or settings newsletter.social_signup is off."""
+    cfg = settings()
+    n = cfg.get("newsletter") or {}
+    if not (n.get("enabled") and n.get("social_signup") and n.get("buttondown_username")):
+        return ""
+    base = cfg["site"]["base_url"].rstrip("/")
+    return f"{base}/newsletter/?utm_source={source}&utm_medium=social"
+
+
+def signup_line(source: str) -> str:
+    """"Free weekly digest: <link>" for social posts ("" when off)."""
+    url = signup_url(source)
+    return f"Free weekly digest: {url}" if url else ""

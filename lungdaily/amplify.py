@@ -102,7 +102,15 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             hashtags.append(HASHTAGS[t])
     hashtags = hashtags[: int(cfg.get("x_hashtags", 2))]
 
-    def compose(head, hs):
+    # X charges ~13x more for a post that contains a link, so the link is optional (amplify.x_include_link)
+    with_link = bool(cfg.get("x_include_link", True))
+    cta = (cfg.get("x_cta") or "").strip()
+    link_len = 23 if with_link else 0
+    from .util import signup_line
+    # The sign-up line is a second link, so only when links are on; the article link stays last (it makes the card)
+    signup = signup_line("x") if with_link else ""
+
+    def compose(head, hs, su):
         parts = [head]
         if tags:
             parts.append(tags)
@@ -112,19 +120,22 @@ def x_text(rec: dict, url: str, cfg: dict, site: dict | None = None) -> str:
             if cta:
                 parts.append(cta)
             return "\n\n".join(parts), "\n\n".join(parts)
-        return "\n\n".join(parts) + "\n\n", "\n\n".join(parts) + "\n\n" + url
+        text = "\n\n".join(parts) + "\n\n"
+        if su:   # X counts every link as 23 characters
+            label = su.split("https://", 1)[0]
+            return text + label + "x" * 23 + "\n\n", text + su + "\n\n" + url
+        return text, text + url
 
-    # X charges ~13x more for a post that contains a link, so the link is optional (amplify.x_include_link)
-    with_link = bool(cfg.get("x_include_link", True))
-    cta = (cfg.get("x_cta") or "").strip()
-    link_len = 23 if with_link else 0
     head = rec["headline"]
     while True:
-        prefix, full = compose(head, hashtags)
+        prefix, full = compose(head, hashtags, signup)
         if len(prefix) + link_len <= 280:
             return full
         if hashtags:
             hashtags = hashtags[:-1]
+            continue
+        if signup:      # never cut the headline for the sign-up line: drop the line instead
+            signup = ""
             continue
         head = head[: max(20, len(head) - (len(prefix) + link_len - 280) - 1)].rstrip() + "…"
 
