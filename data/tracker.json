@@ -1001,5 +1001,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-09T09:00:18+00:00"
+  },
+  "2026-12-09-rademikibart-showed-rapid-lung-function-gain-in-acute-asthma-phase-2-s": {
+    "kind": "readout",
+    "body": "Connect Biopharma",
+    "subject": "rademikibart",
+    "condition": "",
+    "country": "",
+    "outcome": "mixed results",
+    "date": "2026-12-09",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-09T09:30:17+00:00"
   }
 }

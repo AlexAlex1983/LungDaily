@@ -333,7 +333,8 @@
     "2026-12-08-bronchiectasis-exacerbations-vary-by-patient-subgroup-and-about-15-fal": "airways/airways-26.jpg",
     "2026-12-09-spanish-registry-survival-in-ph-linked-to-lung-disease-is-poorer-in-il": "cells/cells-03.jpg",
     "2026-12-09-umbrella-review-finds-high-prevalence-of-sleep-apnoea-and-reflux-in-ip": "data/data-10.jpg",
-    "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat": "pharma/pharma-15.jpg"
+    "2026-12-09-fda-grants-accelerated-approval-to-gsk-s-nelkarmi-for-previously-treat": "pharma/pharma-15.jpg",
+    "2026-12-09-rademikibart-showed-rapid-lung-function-gain-in-acute-asthma-phase-2-s": "pharma/pharma-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -373,7 +374,7 @@
     "research/research-06.jpg": 206,
     "pollution/pollution-02.jpg": 234,
     "pollution/pollution-03.jpg": 235,
-    "pharma/pharma-05.jpg": 205,
+    "pharma/pharma-05.jpg": 335,
     "pharma/pharma-14.jpg": 207,
     "airways/airways-06.jpg": 274,
     "ctscan/ctscan-11.jpg": 272,
@@ -545,5 +546,5 @@
     "cells/cells-03.jpg": 332,
     "data/data-10.jpg": 333
   },
-  "counter": 334
+  "counter": 335
 }
