@@ -341,7 +341,8 @@
     "2026-12-09-lung-cancer-research-foundation-announces-2-9m-in-new-2026-research-gr": "ctscan/ctscan-10.jpg",
     "2026-12-09-imperial-s-environmental-research-group-designated-a-who-collaborating": "nature/nature-10.jpg",
     "2026-12-09-juan-c-celedon-review-links-obesity-to-t2-low-asthma-endotypes-and-dis": "asthma/asthma-07.jpg",
-    "2026-12-09-heat-and-wildfire-air-pollution-together-raise-short-term-us-mortality": "pollution/pollution-11.jpg"
+    "2026-12-09-heat-and-wildfire-air-pollution-together-raise-short-term-us-mortality": "pollution/pollution-11.jpg",
+    "2026-12-09-euforea-summit-sets-four-level-prevention-framework-for-asthma-copd-al": "asthma/asthma-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -465,7 +466,7 @@
     "research/research-04.jpg": 262,
     "research/research-20.jpg": 267,
     "pollution/pollution-14.jpg": 285,
-    "asthma/asthma-12.jpg": 122,
+    "asthma/asthma-12.jpg": 343,
     "research/research-19.jpg": 291,
     "research/research-13.jpg": 305,
     "asthma/asthma-17.jpg": 125,
@@ -555,5 +556,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 342
+  "counter": 343
 }
