@@ -1013,5 +1013,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-09T09:30:17+00:00"
+  },
+  "2026-12-09-fda-grants-breakthrough-therapy-designation-to-zai-lab-s-zocilurtatug": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "zocilurtatug pelitecan",
+    "condition": "extrapulmonary neuroendocrine carcinomas",
+    "country": "US",
+    "outcome": "priority review / designation",
+    "date": "2026-12-07",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-09T10:30:19+00:00"
   }
 }
