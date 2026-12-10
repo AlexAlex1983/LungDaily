@@ -1066,5 +1066,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-10T14:41:05+00:00"
+  },
+  "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": {
+    "kind": "readout",
+    "body": "",
+    "subject": "BEAT-SC",
+    "condition": "extensive-stage small cell lung cancer",
+    "country": "Japan and China",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-10",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-10T15:00:21+00:00"
   }
 }

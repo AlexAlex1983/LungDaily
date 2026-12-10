@@ -351,7 +351,8 @@
     "2026-12-10-nebulised-nintedanib-ap02-well-tolerated-in-two-phase-i-studies-with-l": "research/research-11.jpg",
     "2026-12-10-il-1-inflammatory-signalling-linked-to-progression-of-precancerous-lun": "research/research-12.jpg",
     "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2": "pollution/pollution-03.jpg",
-    "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg"
+    "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg",
+    "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -414,7 +415,7 @@
     "ctscan/ctscan-03.jpg": 279,
     "asthma/asthma-11.jpg": 271,
     "globe/globe-02.jpg": 60,
-    "pharma/pharma-12.jpg": 233,
+    "pharma/pharma-12.jpg": 353,
     "events/events-02.jpg": 62,
     "airways/airways-03.jpg": 281,
     "airways/airways-15.jpg": 287,
@@ -565,5 +566,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 352
+  "counter": 353
 }
