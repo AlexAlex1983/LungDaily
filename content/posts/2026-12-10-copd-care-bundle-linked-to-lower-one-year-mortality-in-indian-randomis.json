@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-10-copd-care-bundle-linked-to-lower-one-year-mortality-in-indian-randomis",
+  "headline": "COPD care bundle linked to lower one-year mortality in Indian randomised trial of 110 patients",
+  "dek": "A randomised trial in a teaching hospital found lower mortality and better pulmonary rehabilitation adherence with a care bundle, but no significant difference in exacerbation rates or length of stay.",
+  "body": "A care bundle for people hospitalised with an acute exacerbation of COPD was feasible in an Indian healthcare setting and was associated with lower mortality, according to a randomised controlled trial published in BMJ Open Respiratory Research.\n\nThe authors, led by Vishak Acharya, Manish Gautam and Aditya Ashok, said evidence-based interventions can reduce future adverse outcomes in COPD but are variably implemented. They noted that this variation is more pronounced in countries that lack standardised care pathways and where resources are unequal, such as India. The study compared a care bundle with routinely practised care.\n\nThe trial was parallel-arm, assessor-blind and allocation-concealed, and was conducted over one year among patients hospitalised with acute exacerbations of COPD in a teaching hospital. A total of 110 patients were enrolled. Their mean age was 68.1 years (standard deviation 7.17), and 67.8% were male.\n\nOver the one-year follow-up, mortality was 2.4% in the care bundle group compared with 15.4% in the control group. Adherence to pulmonary rehabilitation improved significantly in the bundle group. However, there was no significant difference between the groups in acute exacerbation rates or length of hospital stay, and the bundle did not significantly reduce readmission rates.\n\nThe authors concluded that larger studies are needed to confirm the findings and to explore the underlying mechanisms. The trial is registered as CTRI/2019/07/020254.",
+  "key_quote": "AECOPD care bundle implementation was feasible in the Indian healthcare setting and was associated with lower mortality and improved adherence to pulmonary rehabilitation.",
+  "tags": [
+    "copd",
+    "trial",
+    "rehab",
+    "global-health",
+    "equity"
+  ],
+  "people": [
+    "Vishak Acharya",
+    "Manish Gautam",
+    "Aditya Ashok"
+  ],
+  "for_patients": "In a small trial in India, people admitted to hospital with a COPD flare-up who received a set package of care were less likely to die within a year and were more likely to attend pulmonary rehabilitation. Larger studies are needed to confirm this.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T05:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160788/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43160788",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160788/",
+    "title": "Randomised controlled trial evaluating feasibility and effectiveness of a COPD care bundle for individuals hospitalised with an acute exacerbation.",
+    "author_name": "Vishak Acharya, Manish Gautam, Aditya Ashok et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "extra": {
+      "journal": "BMJ open respiratory research",
+      "doi": "10.1136/bmjresp-2026-004322",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "Vishak Acharya"
+    }
+  },
+  "status": "ready"
+}
