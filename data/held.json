@@ -4929,5 +4929,55 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-10-biologic-therapy-less-prevalent-among-adults-with-severe-asthma-who-sm",
+    "headline": "Biologic therapy less prevalent among adults with severe asthma who smoke, SHARP research finds",
+    "dek": "ERS-backed SHARP collaboration reports lower biologic therapy prevalence in adults with severe asthma who smoke, and evidence that asthma treatment and smoking cessation support should run in parallel.",
+    "body": "New research from the SHARP collaboration has found a lower prevalence of biologic therapy among adults with severe asthma who smoke, the European Respiratory Society (ERS) said in a LinkedIn post.\n\nSHARP (Severe heterogenous asthma research collaboration, patient-centred) is an ERS Clinical Research Collaboration (CRC). It is led by Jeremy Charriot, Marco Caminati and Bilun Gemicioğlu.\n\nAccording to the ERS, the work also provides evidence suggesting that asthma treatment and support of smoking cessation should occur in parallel. The paper is titled \"Biologic outcomes in severe asthma patients by smoking status: evidence from SHARP\".\n\nThe ERS said its CRC programme supports projects in different areas of respiratory medicine, with the aim of building and maintaining a European multicentre network of researchers.",
+    "key_quote": "provides evidence suggesting that asthma treatment and support of smoking cessation should occur in parallel",
+    "tags": [
+      "asthma",
+      "tobacco",
+      "therapeutics"
+    ],
+    "people": [
+      "Jeremy Charriot",
+      "Marco Caminati",
+      "Bilun Gemicioğlu"
+    ],
+    "for_patients": "New research found that adults with severe asthma who smoke are less often on biologic treatments. The researchers say the findings suggest asthma treatment and support to stop smoking should happen at the same time.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-10T14:29:59+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Thin: the article only restates the headline and dek (lower biologic therapy prevalence among adults with severe asthma who smoke, and treatment plus cessation support in parallel). The rest is the paper title, the leaders' names and generic background on the ERS CRC programme. The source gives no data, study design, population size, magnitude or other findings, so a reader learns almost nothing beyond the headline.",
+        "for_patients: attributes the suggestion to 'the researchers', but the source gives it as the ERS's description of the work. This is minor, but the box also adds nothing beyond the headline."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7536736977946202112",
+      "url": "https://www.linkedin.com/posts/european-respiratory-society_the-ers-clinical-research-collaboration-activity-7536737003351064576-HuxS"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7536737003351064576",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/european-respiratory-society_the-ers-clinical-research-collaboration-activity-7536737003351064576-HuxS",
+      "title": "",
+      "author_name": "European Respiratory Society",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/european-respiratory-society/posts",
+      "published_at": "2026-12-10T10:22:07+00:00",
+      "extra": {
+        "urn": "urn:li:share:7536736977946202112",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]

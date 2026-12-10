@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Thursday, 10 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Will Omalizumab Cut Exacerbations in Allergic COPD? With Nirupama Putcha, MD, MHS",
+      "url": "https://hcplive.com/view/will-omalizumab-cut-exacerbations-allergic-copd-putcha",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-09",
+      "topic": "copd",
+      "summary": "The NIAID-funded COPD-OMA trial, supported by Genentech and announced by the American Lung Association, is testing omalizumab as add-on therapy to reduce exacerbations in COPD patients sensitized and exposed to indoor allergens. It is enrolling through roughly 22 Airways Clinical Research Centers sites."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A meta-analysis of five retrospective studies with more than 73,000 adults and adolescents, presented at ACAAI 2026, linked GLP-1 receptor agonist use to better asthma outcomes in people with obesity. The observational design cannot establish causality or separate weight-loss from anti-inflammatory effects. Medscape may require a free login."
+    },
+    {
+      "title": "Combinations of air pollutants linked to worse lung function in middle-aged and older adults, especially men",
+      "url": "https://medicalxpress.com/news/2026-12-combinations-air-pollutants-linked-worse.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "Using data from the Canadian Longitudinal Study on Aging, researchers found combined exposure to ozone, nitrogen dioxide and PM2.5 was associated with poorer lung function, particularly in men. The study, in PLOS Global Public Health, suggests even relatively low pollution levels matter when pollutants are considered together."
+    },
+    {
+      "title": "Ambient air pollution, cardiovascular and respiratory morbidity in European populations: a systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/s41370-026-01001-2",
+      "publisher": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "An open-access systematic review and meta-analysis of 54 European studies published 2020-2026 found ambient air pollution consistently associated with higher cardiovascular and respiratory morbidity. The authors discuss implications for current and future European air-quality targets."
+    }
+  ]
+}

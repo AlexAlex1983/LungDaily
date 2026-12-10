@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not",
+  "headline": "BEAT-SC: bevacizumab added to atezolizumab regimen improves PFS but not OS in ES-SCLC",
+  "dek": "The phase 3 trial met its primary end point of progression-free survival, but a first interim analysis showed no overall survival improvement, according to results in the Journal for ImmunoTherapy of Cancer.",
+  "body": "Adding bevacizumab to atezolizumab plus platinum-based chemotherapy significantly improved progression-free survival (PFS) as first-line treatment for extensive-stage small cell lung cancer (ES-SCLC) in the phase 3 BEAT-SC trial (jRCT2080224946), according to results published in the Journal for ImmunoTherapy of Cancer. Overall survival (OS) was not improved at a first interim analysis.\n\nThe intention-to-treat population comprised 167 patients assigned to bevacizumab plus atezolizumab, carboplatin or cisplatin, and etoposide (ACE) and 166 assigned to placebo plus ACE. Median investigator-assessed PFS was 5.7 months with bevacizumab vs 4.4 months with placebo (stratified HR, 0.70; 95% CI, 0.54-0.90; P = .0060). Independent review was consistent, at 6.0 vs 4.4 months (HR, 0.67). Investigator-assessed objective response rate was 81.9% vs 73.3%.\n\nThe first interim OS analysis was conducted shortly after the last patient was enrolled and was considered immature. Median OS was 13.0 months with bevacizumab vs 16.6 months with placebo (stratified HR, 1.22; 95% CI, 0.89-1.67; P = .2212). The investigators noted that subsequent anticancer therapy was used more often in the placebo arm (72.3% vs 57.4%), and that a post hoc multivariable analysis indicated the lack of OS improvement could not be attributed to an imbalance in brain metastases between arms.\n\nThe combination was generally well tolerated, with no new safety signals. Grade 3/4 treatment-related adverse events occurred in 85.5% of the bevacizumab arm and 86.0% of the placebo arm. Proteinuria (27.7% vs 6.1%) and hypertension (24.7% vs 12.8%) were more frequent with bevacizumab. No grade 5 events were attributable to pulmonary hemorrhage.\n\nBEAT-SC enrolled 333 patients with previously untreated, measurable ES-SCLC in Japan and China between January 2020 and June 2023.",
+  "key_quote": "OS improvement favoring bevacizumab [plus] ACE was not observed at this first interim analysis of OS.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Baohui Han"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-10T14:29:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.cancernetwork.com/view/bevacizumab-combo-improves-pfs-but-not-os-in-extensive-stage-sclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fbfa4f79461c0e70",
+    "source": "rss",
+    "url": "https://www.cancernetwork.com/view/bevacizumab-combo-improves-pfs-but-not-os-in-extensive-stage-sclc",
+    "title": "Bevacizumab Combo Improves PFS But Not OS in Extensive-Stage SCLC",
+    "author_name": "CancerNetwork",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T15:08:41+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

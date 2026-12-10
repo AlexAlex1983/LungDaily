@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma",
+  "headline": "MHRA approves taletrectinib (Taldroz) for advanced ROS1-positive non-small cell lung cancer",
+  "dek": "The UK regulator has approved the once-daily capsule for adults with advanced ROS1-positive NSCLC, including those previously treated with a targeted therapy.",
+  "body": "The Medicines and Healthcare products Regulatory Agency (MHRA) approved taletrectinib (Taldroz) on 10 December 2026 for adults with advanced non-small cell lung cancer (NSCLC) whose cancer has a change in a gene called ROS1. The approval was granted to Eisai Europe Limited.\n\nAccording to the MHRA, taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body. It works by blocking the activity of an abnormal protein that causes cancer cells to grow uncontrollably, helping to slow or stop cancer growth. It is taken orally as a capsule once a day.\n\nThe MHRA cited two clinical studies involving 270 patients with advanced ROS1-positive NSCLC. Tumours shrank or disappeared in around 90% of patients who had not previously received a ROS1-targeted treatment. Among patients who had previously received this type of treatment, tumours shrank or disappeared in 52% of patients in one study and 62% in the other.\n\nIn a statement, the agency said the approval \"provides a new treatment option for adults with advanced ROS1-positive non-small cell lung cancer, including those who have previously received targeted treatment\". It added that it will continue to monitor the safety and effectiveness of taletrectinib as it is used more widely.\n\nThe Summary of Product Characteristics and Patient Information Leaflet will be published on the MHRA Products website within seven days of approval.",
+  "key_quote": "This approval provides a new treatment option for adults with advanced ROS1-positive non-small cell lung cancer, including those who have previously received targeted treatment.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "A once-daily capsule called taletrectinib (Taldroz) has been approved in the UK for adults with advanced non-small cell lung cancer that has a change in a gene called ROS1. In studies, tumours shrank or disappeared in many patients.",
+  "category": "approvals",
+  "score": 9.0,
+  "created_at": "2026-12-10T14:29:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b0e35ecd60a2ea7f",
+    "source": "rss",
+    "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+    "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+    "author_name": "GOV.UK",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T12:44:26+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
