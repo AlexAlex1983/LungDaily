@@ -346,11 +346,12 @@
     "2026-12-10-eu-premature-deaths-from-fine-particulate-matter-down-57-since-2005-re": "pollution/pollution-12.jpg",
     "2026-12-10-air-pollutant-mixtures-linked-to-lower-lung-function-in-middle-aged-an": "pollution/pollution-02.jpg",
     "2026-12-10-copd-care-bundle-linked-to-lower-one-year-mortality-in-indian-randomis": "research/research-18.jpg",
-    "2026-12-10-covid-19-vaccination-around-immunotherapy-start-linked-to-longer-survi": "pharma/pharma-02.jpg"
+    "2026-12-10-covid-19-vaccination-around-immunotherapy-start-linked-to-longer-survi": "pharma/pharma-02.jpg",
+    "2026-12-10-immutep-reports-17-6-month-median-survival-in-pd-l1-negative-head-and": "research/research-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
-    "research/research-08.jpg": 177,
+    "research/research-08.jpg": 348,
     "globe/globe-06.jpg": 3,
     "cells/cells-08.jpg": 4,
     "globe/globe-13.jpg": 5,
@@ -560,5 +561,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 347
+  "counter": 348
 }
