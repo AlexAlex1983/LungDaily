@@ -350,7 +350,8 @@
     "2026-12-10-immutep-reports-17-6-month-median-survival-in-pd-l1-negative-head-and": "research/research-08.jpg",
     "2026-12-10-nebulised-nintedanib-ap02-well-tolerated-in-two-phase-i-studies-with-l": "research/research-11.jpg",
     "2026-12-10-il-1-inflammatory-signalling-linked-to-progression-of-precancerous-lun": "research/research-12.jpg",
-    "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2": "pollution/pollution-03.jpg"
+    "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2": "pollution/pollution-03.jpg",
+    "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -407,7 +408,7 @@
     "globe/globe-14.jpg": 52,
     "events/events-07.jpg": 53,
     "pharma/pharma-02.jpg": 347,
-    "pharma/pharma-16.jpg": 232,
+    "pharma/pharma-16.jpg": 352,
     "xray/xray-01.jpg": 56,
     "cells/cells-06.jpg": 57,
     "ctscan/ctscan-03.jpg": 279,
@@ -564,5 +565,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 351
+  "counter": 352
 }

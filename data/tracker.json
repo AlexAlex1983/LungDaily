@@ -1054,5 +1054,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-10T10:00:18+00:00"
+  },
+  "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": {
+    "kind": "approval",
+    "body": "Medicines and Healthcare products Regulatory Agency (MHRA)",
+    "subject": "taletrectinib (Taldroz)",
+    "condition": "ROS1-positive non-small cell lung cancer",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-10",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-10T14:41:05+00:00"
   }
 }
