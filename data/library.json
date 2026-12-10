@@ -352,7 +352,8 @@
     "2026-12-10-il-1-inflammatory-signalling-linked-to-progression-of-precancerous-lun": "research/research-12.jpg",
     "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2": "pollution/pollution-03.jpg",
     "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg",
-    "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg"
+    "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg",
+    "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -479,7 +480,7 @@
     "asthma/asthma-12.jpg": 343,
     "research/research-19.jpg": 291,
     "research/research-13.jpg": 305,
-    "asthma/asthma-17.jpg": 125,
+    "asthma/asthma-17.jpg": 354,
     "pharma/pharma-06.jpg": 250,
     "pharma/pharma-23.jpg": 253,
     "pharma/pharma-09.jpg": 257,
@@ -566,5 +567,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 353
+  "counter": 354
 }
