@@ -49,5 +49,7 @@
       "first_author": "Michelle Palacios"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T11:20:04+00:00",
+  "shared": {}
 }
