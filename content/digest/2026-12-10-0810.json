@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Thursday, 10 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "url": "https://www.medscape.com/viewarticle/staph-bacteria-can-signal-worse-copd-flare-outcomes-2026a1001bee",
+      "publisher": "Medscape",
+      "published_date": "2026-12-08",
+      "topic": "copd",
+      "summary": "In more than 14,000 hospitalisations for acute COPD exacerbations, detection of Staphylococcus aureus in respiratory cultures was associated with higher risk of ICU admission or in-hospital death. Pseudomonas aeruginosa was not associated with critical exacerbation. Source study: BMJ Open Respiratory Research."
+    },
+    {
+      "title": "Will Omalizumab Cut Exacerbations in Allergic COPD? With Nirupama Putcha, MD, MHS",
+      "url": "https://hcplive.com/view/will-omalizumab-cut-exacerbations-allergic-copd-putcha",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-09",
+      "topic": "copd",
+      "summary": "The COPD-OMA trial, announced by the American Lung Association and funded by NIAID with Genentech support, is testing omalizumab as add-on therapy to reduce exacerbations in COPD patients sensitised and exposed to indoor allergens. It is enrolling through the Airways Clinical Research Centers network of about 22 sites."
+    },
+    {
+      "title": "Could the air your grandmother breathed affect your risk of asthma?",
+      "url": "https://news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A Swedish nationwide study of 85,963 children found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma."
+    },
+    {
+      "title": "Ambient air pollution, cardiovascular and respiratory morbidity in European populations: a systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/s41370-026-01001-2",
+      "publisher": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "An open-access review of 54 European observational studies published 2020-2026, conducted within the BEEP and BIGEPI projects, found ambient air pollution consistently associated with higher cardiovascular and respiratory morbidity."
+    },
+    {
+      "title": "Air pollution has become a health emergency, say experts",
+      "url": "https://www.tribuneindia.com/news/ludhiana/air-pollution-has-become-a-health-emergency-say-experts",
+      "publisher": "The Tribune",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "Experts in Ludhiana linked a seasonal rise in respiratory illness to deteriorating air quality and described air pollution as a public health emergency. They advised people with asthma and COPD to continue treatment, keep medicines available and monitor AQI levels."
+    },
+    {
+      "title": "COVID-19 Vaccination Improves Lung Cancer Immunotherapy Survival",
+      "url": "https://www.emjreviews.com/oncology/news/covid-19-vaccination-improves-lung-cancer-immunotherapy-survival/",
+      "publisher": "EMJ",
+      "published_date": "2026-12-08",
+      "topic": "lung_cancer",
+      "summary": "A real-world study found COVID-19 mRNA vaccination associated with improved overall and treatment-free survival in lung cancer patients receiving immune checkpoint inhibitors. No similar benefit was seen in melanoma or renal cell carcinoma, and the findings do not establish causality."
+    },
+    {
+      "title": "Zongertinib first-line lung cancer trial reports 16.5-month median without progression",
+      "url": "https://news.europawire.eu/zongertinib-first-line-lung-cancer-trial-reports-16-5-month-median-without-progression/2026/12/08/15/30/04/192637/",
+      "publisher": "EuropaWire",
+      "published_date": "2026-12-08",
+      "topic": "lung_cancer",
+      "summary": "Updated Beamion LUNG-1 data presented at ESMO Asia 2026 showed a median progression-free survival of 16.5 months with first-line zongertinib in 74 treatment-naive patients with advanced HER2-mutant non-small cell lung cancer. Phase III trials are ongoing."
+    }
+  ]
+}

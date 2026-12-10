@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-10-immutep-reports-17-6-month-median-survival-in-pd-l1-negative-head-and",
+  "headline": "Immutep reports 17.6-month median survival in PD-L1-negative head and neck cancer trial",
+  "dek": "Final Phase IIb TACTI-003 data for eftilagimod alfa plus Keytruda come from a study group with no control arm, with full results due at ESMO.",
+  "body": "Immutep (NASDAQ:IMMP) has reported final Phase IIb TACTI-003 results showing a median overall survival of 17.6 months with eftilagimod alfa plus Keytruda in PD-L1-negative recurrent or metastatic head and neck cancer.\n\nThe company compared this with historical results of 7.9 months for Keytruda alone and 11.3 months for Keytruda plus chemotherapy. The PD-L1-negative study group had no control arm.\n\nAmong 31 patients evaluable for tumour response, the confirmed response rate was 32.3%, including 12.9% complete responses. Grade 3 or higher treatment-related adverse events affected 15.2% of the 33-patient safety group.\n\nFull results are scheduled for presentation at ESMO on December 14, 2026. Immutep targets a new trial start in the second half of 2027, subject to final decisions on trial design, regulatory interactions, manufacturing, partnering and resources.\n\nThe company is prioritising eftilagimod alfa development in PD-L1-negative head and neck cancer and soft tissue sarcoma, while continuing development of IMP761 for autoimmune disease. This follows the discontinuation of its Phase III TACTI-004 study in first-line non-small cell lung cancer, which Immutep announced on March 13, 2026.",
+  "key_quote": "but the PD-L1-negative study group had no control arm.",
+  "tags": [
+    "trial",
+    "therapeutics",
+    "lung-cancer"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-10T08:10:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://grafa.com/en/news/united-states/immutep-tacti-003-17-6-month-survival-results"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:9684a533a2258cd1",
+    "source": "rss",
+    "url": "https://grafa.com/en/news/united-states/immutep-tacti-003-17-6-month-survival-results",
+    "title": "Immutep reports 17.6-month survival in TACTI-003",
+    "author_name": "grafa.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T08:04:51+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

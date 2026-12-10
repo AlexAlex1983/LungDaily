@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-10-covid-19-vaccination-around-immunotherapy-start-linked-to-longer-survi",
+  "headline": "COVID-19 vaccination around immunotherapy start linked to longer survival in lung cancer",
+  "dek": "A real-world study in Nature Communications found vaccination was associated with improved overall and treatment-free survival in lung cancer, but not in melanoma or renal cell carcinoma.",
+  "body": "COVID-19 vaccination was associated with improved overall survival (OS) and treatment-free survival (TFS) in patients with lung cancer receiving immune checkpoint inhibitors (ICIs), according to a real-world study published in Nature Communications. Similar improvements were not seen in patients with melanoma or renal cell carcinoma (RCC).\n\nThe researchers emulated a randomised trial comparing two strategies at the start of first-line ICI therapy: receiving any COVID-19 mRNA vaccine, or remaining unvaccinated, within 100 days before or after treatment initiation. Using the TriNetX linked network, they identified 11,870 adults with lung cancer, melanoma or RCC who began first-line ICI therapy between September 2020 and September 2025. Of these, 604 received a COVID-19 vaccine within the 100-day window.\n\nAmong patients with lung cancer, vaccinated patients had a modestly longer 4-year mean OS of 3.18 months (95% confidence interval [CI]: 1.45–4.81; p<0.001). Vaccination was also associated with a reduced hazard of death, with a hazard ratio of 0.82 (95% CI: 0.73–0.92; p<0.001).\n\nVaccination was not associated with improvements in OS or TFS among patients with RCC or melanoma. The report said this suggests the relationship between vaccination and immunotherapy outcomes may differ by cancer type. It stressed that the results show an association and do not establish a causal relationship.\n\nThe study was reported by EMJ and authored by Lyu C et al.",
+  "key_quote": "they do not establish a causal relationship",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Lyu C"
+  ],
+  "for_patients": "A large real-world study found that people with lung cancer who had a COVID-19 vaccine around the start of immunotherapy were associated with longer survival. This is an association only and does not prove the vaccine caused it.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T08:10:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/oncology/news/covid-19-vaccination-improves-lung-cancer-immunotherapy-survival/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8b87f200778ac722",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/oncology/news/covid-19-vaccination-improves-lung-cancer-immunotherapy-survival/",
+    "title": "COVID-19 Vaccination Improves Lung Cancer Immunotherapy Survival",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A real-world study found COVID-19 mRNA vaccination associated with improved overall and treatment-free survival in lung cancer patients receiving immune checkpoint inhibitors. No similar benefit was seen in melanoma or renal cell carcinoma, and the findings do not establish causality.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
