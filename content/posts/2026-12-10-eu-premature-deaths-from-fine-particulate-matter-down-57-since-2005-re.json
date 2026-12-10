@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-09-eu-premature-deaths-from-fine-particulate-matter-down-57-since-2005-re",
+  "slug": "2026-12-10-eu-premature-deaths-from-fine-particulate-matter-down-57-since-2005-re",
   "headline": "EU premature deaths from fine particulate matter down 57% since 2005, reports find",
   "dek": "The European Commission and the European Environment Agency said the fall exceeds the bloc's 2030 target, though pollution remains too high in several areas.",
   "body": "Premature deaths linked to fine particulate matter in the EU have fallen by 57% since 2005, exceeding the bloc's 2030 target, according to new reports from the European Commission and the European Environment Agency (EEA) announced on Monday.\n\nThe Commission and the EEA said their third Zero Pollution Monitoring and Outlook report and the Commission's fifth Clean Air Outlook report found that coordinated EU policies had helped cut air pollution, reduce chemical pesticide use and curb plastic litter at sea. Fine particulate matter refers to tiny particles in the air that can be breathed deep into the lungs and enter the bloodstream, and is linked to health problems including heart and lung disease.\n\nThe reports said pollution levels remain too high in several areas, including harmful noise, microplastic releases into the environment, nutrient pollution and waste generation. They also identified \"persistent and emerging risks\" such as PFAS, a group of long-lasting chemicals often called \"forever chemicals\", as well as chemical mixtures, soil contamination and antimicrobial resistance.\n\nThe findings were presented at the first Zero Pollution Forum in Brussels, attended by the Commission's executive vice-president Teresa Ribera and environment commissioner Jessika Roswall. The forum, organised by the Commission and the European Committee of the Regions, brought together stakeholders to discuss issues including PFAS and water and marine pollution.\n\nThe EEA also published a report on the impacts and costs of PFAS contamination and launched a webpage bringing together available environmental data on PFAS pollution in Europe.",
@@ -40,5 +40,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T06:00:15+00:00",
+  "shared": {}
 }
