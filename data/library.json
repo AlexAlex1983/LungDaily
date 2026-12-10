@@ -353,7 +353,8 @@
     "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2": "pollution/pollution-03.jpg",
     "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg",
     "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg",
-    "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg"
+    "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg",
+    "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -382,7 +383,7 @@
     "asthma/asthma-04.jpg": 263,
     "research/research-12.jpg": 350,
     "airways/airways-02.jpg": 255,
-    "research/research-14.jpg": 189,
+    "research/research-14.jpg": 355,
     "research/research-07.jpg": 196,
     "airways/airways-14.jpg": 258,
     "airways/airways-08.jpg": 266,
@@ -567,5 +568,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 354
+  "counter": 355
 }
