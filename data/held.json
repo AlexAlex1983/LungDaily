@@ -4979,5 +4979,60 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-10-martin-allen-girft-congratulates-its-dr-allen-mbe-on-receiving-british",
+    "headline": "Martin Allen: GIRFT congratulates its Dr Allen MBE on receiving British Thoracic Society medal",
+    "dek": "Getting It Right First Time said Dr Martin Allen MBE has received the British Thoracic Society medal, recognising his contribution to respiratory medicine, clinical leadership and patient care.",
+    "body": "Getting It Right First Time (GIRFT) has congratulated Dr Martin Allen MBE on receiving the British Thoracic Society (BTS) medal.\n\nIn a post on X, the NHS improvement programme described the medal as prestigious and said it recognises Dr Allen's outstanding contribution to respiratory medicine, clinical leadership and improving patient care. It referred to him as \"GIRFT's Dr Martin Allen MBE\".\n\nGIRFT describes itself as a clinically led NHS improvement programme that uses benchmarking data to support best practice, reduce variation and improve patient outcomes. The post included a link to further information.",
+    "key_quote": "recognising his outstanding contribution to respiratory medicine, clinical leadership & improving patient care",
+    "tags": [
+      "guidelines",
+      "policy"
+    ],
+    "people": [
+      "Martin Allen"
+    ],
+    "for_patients": "",
+    "category": "people",
+    "score": 6.0,
+    "created_at": "2026-12-10T17:19:49+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "key_quote is not verbatim from source",
+        "The article is thin. It restates the one-line congratulatory post (GIRFT congratulates Dr Allen on the BTS medal) and adds only generic background about GIRFT. A reader learns nothing beyond the headline: no detail on the award, the date, the reasons for it, or Dr Allen's role.",
+        "The sentence about GIRFT's self-description is padding. It comes from the author bio metadata rather than the post itself, and it is presented as if GIRFT said it in the post context.",
+        "The tags 'guidelines' and 'policy' are not supported by the source, which is only a congratulatory post about an award. This is a minor issue."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2131070249130749972",
+      "url": "https://x.com/NHSGIRFT/status/2131070249130749972"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2131070249130749972",
+      "source": "x",
+      "url": "https://x.com/NHSGIRFT/status/2131070249130749972",
+      "title": "",
+      "author_name": "Getting It Right First Time (GIRFT)",
+      "author_handle": "NHSGIRFT",
+      "author_url": "https://x.com/NHSGIRFT",
+      "published_at": "2026-12-10T16:55:15+00:00",
+      "extra": {
+        "tweet_id": "2131070249130749972",
+        "query_kind": "people",
+        "links": [
+          "https://ow.ly/j8sT510ePZY",
+          "https://x.com/NHSGIRFT/status/2131070249130749972/photo/1"
+        ],
+        "author_followers": 16166,
+        "author_id": "821372136371654656",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

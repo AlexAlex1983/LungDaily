@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler",
+  "headline": "Nebulised glycopyrronium-formoterol-budesonide matches triple inhaler on lung function in COPD trial",
+  "dek": "An Indian randomised trial of 314 adults found the nebulised triple combination non-inferior to a metered-dose inhaler for trough FEV₁ at 12 weeks.",
+  "body": "A nebulised formulation combining glycopyrronium, formoterol and budesonide produced lung-function improvement comparable to the same three medicines given through a metered-dose inhaler, according to a trial published in Respiratory Medicine. The randomised, double-blind, double-dummy study met its primary non-inferiority endpoint at 12 weeks.\n\nRahul Kodgule and colleagues enrolled 314 adults with COPD, with 157 assigned to each treatment. Participants had moderate-to-severe airflow obstruction, a history of frequent exacerbations or an exacerbation requiring hospitalisation, and blood eosinophil levels meeting the study's eligibility criteria. About 89% had tobacco-smoke exposure; the remainder had biomass-smoke exposure. The nebulised group received glycopyrronium 25 micrograms, formoterol fumarate 20 micrograms and budesonide 500 micrograms twice daily via a jet nebuliser with a mouthpiece. The comparator group used two puffs twice daily of the triple-combination inhaler, and all participants also received a matching placebo through the other device.\n\nAt week 12, trough FEV₁ rose by roughly 100 mL in both groups in the primary per-protocol analysis. The estimated between-group difference was essentially zero, with a 95% confidence interval of −40 to +40 mL, within the prespecified non-inferiority boundary of −80 mL. A modified intention-to-treat analysis reached the same conclusion. Breathlessness improved in both groups, with an additional 0.24-point reduction on the modified Medical Research Council dyspnoea scale in the nebulised group. This was statistically significant but small. Rescue-medication use and forced vital capacity did not differ significantly.\n\nTreatment-emergent adverse events occurred in 12.1% of the nebulised group and 19.7% of the inhaler group. No serious adverse events or deaths were reported. The trial was not designed to establish a safety advantage.\n\nThe report noted several limitations. Participants had to show satisfactory use of the study drugs and devices, so frail patients, people with cognitive impairment and those needing caregiver-assisted administration were not directly represented. The trial lasted only 12 weeks and cannot show effects on exacerbations, hospital admissions or pneumonia. Most participants were men, all were recruited in India, and Glenmark Pharmaceuticals sponsored the study and took part in its design, analysis, interpretation and reporting.",
+  "key_quote": "",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Rahul Kodgule"
+  ],
+  "for_patients": "In a 12-week trial of 314 adults with COPD, a nebulised mix of three medicines improved lung function by about the same amount as the same medicines given through an inhaler. The trial was short and did not test effects on flare-ups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T17:19:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicaldialogues.in/pulmonology/news/nebulised-triple-therapy-matches-inhaler-treatment-in-copd-trial-184886"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:194c0b8fd47d2803",
+    "source": "rss",
+    "url": "https://medicaldialogues.in/pulmonology/news/nebulised-triple-therapy-matches-inhaler-treatment-in-copd-trial-184886",
+    "title": "Nebulised Triple Therapy Matches Inhaler Treatment in COPD Trial",
+    "author_name": "Medical Dialogues",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T14:30:48+00:00",
+    "extra": {
+      "feed": "Google News — COPD",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

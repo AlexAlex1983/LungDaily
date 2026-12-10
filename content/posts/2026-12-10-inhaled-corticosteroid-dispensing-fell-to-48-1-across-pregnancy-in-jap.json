@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap",
+  "headline": "Inhaled corticosteroid dispensing fell to 48.1% across pregnancy in Japanese women with asthma",
+  "dek": "Claims data from 2,452 pregnancies showed dispensing of inhaled corticosteroids falling from 100% before pregnancy, Angela Quental, MD, wrote on X.",
+  "body": "A claims-data analysis of pregnancies in women receiving long-term, inhaled corticosteroid (ICS)-based asthma care in Japan found that dispensing of these medicines declined as pregnancy progressed. The findings were shared on X by Angela Quental, MD.\n\nThe analysis covered 2,452 pregnancies. According to Quental, ICS dispensing stood at 100% before pregnancy and fell to 70.9%, 52.7% and 48.1% by trimester.\n\nQuental, a pulmonary and critical care attending at UConn Health whose interests include asthma in pregnancy, noted that the data come from claims. They therefore reflect dispensing rather than actual use of the medicines. She described the findings as worth seeing.",
+  "key_quote": "ICS dispensing fell from 100% before pregnancy to 70.9%, 52.7%, and 48.1% by trimester",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "global-health"
+  ],
+  "people": [
+    "Angela Quental"
+  ],
+  "for_patients": "A Japanese study of 2,452 pregnancies in women on long-term asthma care found that fewer inhaled steroid medicines were dispensed as pregnancy went on. It records what was dispensed, not whether it was used.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T17:19:42+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131072210198765707",
+    "url": "https://x.com/asquental/status/2131072210198765707"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131072210198765707",
+    "source": "x",
+    "url": "https://x.com/asquental/status/2131072210198765707",
+    "title": "",
+    "author_name": "Angela Quental, MD",
+    "author_handle": "asquental",
+    "author_url": "https://x.com/asquental",
+    "published_at": "2026-12-10T17:03:02+00:00",
+    "extra": {
+      "tweet_id": "2131072210198765707",
+      "query_kind": "keywords",
+      "links": [
+        "https://doi.org/10.1007/s40801-026-00597-z"
+      ],
+      "author_followers": 33,
+      "author_id": "1184946029268885504",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
