@@ -1,10 +1,24 @@
 {
-  "fetched_at": "2026-12-09T05:15:12+00:00",
+  "fetched_at": "2026-12-10T04:10:31+00:00",
   "groups": [
     {
       "slug": "copd",
       "label": "COPD",
       "rows": [
+        {
+          "nct": "NCT07983963",
+          "title": "Patient Views on a New Inhaled Powder Treatment Against Lung Biofilm in Chronic Respiratory Infections",
+          "phase": "—",
+          "sponsor": "University of Mons",
+          "countries": [
+            "Belgium"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT07983963"
+        },
         {
           "nct": "NCT07969897",
           "title": "Flow-controlled and Pressure-controlled Ventilation in One-lung Ventilation in Chronic Obstructive Pulmonary Disease",
@@ -161,20 +175,6 @@
           "status": "RECRUITING",
           "enrollment": 860,
           "url": "https://clinicaltrials.gov/study/NCT07908381"
-        },
-        {
-          "nct": "NCT07896252",
-          "title": "Phase 2b Efficacy and Safety Study of AERO-007, an Inhaled LABA+LAMA Combination for Nebulization Delivery in COPD Patients",
-          "phase": "Phase 2",
-          "sponsor": "AeroRx Therapeutics Inc.",
-          "countries": [
-            "United Kingdom"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-26",
-          "status": "RECRUITING",
-          "enrollment": 64,
-          "url": "https://clinicaltrials.gov/study/NCT07896252"
         }
       ]
     },
@@ -267,21 +267,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07904052",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
-          "phase": "Phase 3",
-          "sponsor": "Inmunotek S.L.",
-          "countries": [
-            "Portugal",
-            "Spain"
-          ],
-          "n_countries": 2,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904052"
-        },
-        {
           "nct": "NCT07903805",
           "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
           "phase": "—",
@@ -309,6 +294,21 @@
           "status": "RECRUITING",
           "enrollment": 250,
           "url": "https://clinicaltrials.gov/study/NCT07904195"
+        },
+        {
+          "nct": "NCT07904052",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
+          "phase": "Phase 3",
+          "sponsor": "Inmunotek S.L.",
+          "countries": [
+            "Portugal",
+            "Spain"
+          ],
+          "n_countries": 2,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
           "nct": "NCT07899996",
@@ -339,19 +339,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07883967"
         },
         {
-          "nct": "NCT07869043",
-          "title": "A Study to Learn About the Study Medicine Called Tilrekimig ( PF-07275315) in People With Severe Asthma",
-          "phase": "Phase 3",
-          "sponsor": "Pfizer",
+          "nct": "NCT07880145",
+          "title": "Effects of Respiratory Muscle Strength Training in Children With Asthma",
+          "phase": "N/A",
+          "sponsor": "Hasan Kalyoncu University",
           "countries": [
-            "Puerto Rico",
-            "United States"
+            "Turkey (Türkiye)"
           ],
-          "n_countries": 2,
-          "first_posted": "2026-10-09",
+          "n_countries": 1,
+          "first_posted": "2026-10-19",
           "status": "RECRUITING",
-          "enrollment": 1100,
-          "url": "https://clinicaltrials.gov/study/NCT07869043"
+          "enrollment": 32,
+          "url": "https://clinicaltrials.gov/study/NCT07880145"
         }
       ]
     },
@@ -359,6 +358,20 @@
       "slug": "lung-cancer",
       "label": "Lung cancer",
       "rows": [
+        {
+          "nct": "NCT07984470",
+          "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
+          "phase": "—",
+          "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 4000,
+          "url": "https://clinicaltrials.gov/study/NCT07984470"
+        },
         {
           "nct": "NCT07977437",
           "title": "Lattice Adaptive Radiotherapy Protocol (LARP) for Symptomatic, Bulky Tumors",
@@ -388,34 +401,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
-          "nct": "NCT07969689",
-          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
-          "phase": "—",
-          "sponsor": "Hunan Province Tumor Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 15000,
-          "url": "https://clinicaltrials.gov/study/NCT07969689"
-        },
-        {
-          "nct": "NCT07969234",
-          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
-          "phase": "Early Phase 1",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969234"
-        },
-        {
           "nct": "NCT07969260",
           "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
           "phase": "N/A",
@@ -442,6 +427,34 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07968974"
+        },
+        {
+          "nct": "NCT07969234",
+          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
+          "phase": "Early Phase 1",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969234"
+        },
+        {
+          "nct": "NCT07969689",
+          "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
+          "phase": "—",
+          "sponsor": "Hunan Province Tumor Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 15000,
+          "url": "https://clinicaltrials.gov/study/NCT07969689"
         },
         {
           "nct": "NCT07966582",
@@ -512,20 +525,6 @@
           "status": "RECRUITING",
           "enrollment": 133,
           "url": "https://clinicaltrials.gov/study/NCT07955051"
-        },
-        {
-          "nct": "NCT07956065",
-          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
-          "phase": "—",
-          "sponsor": "University of Foggia",
-          "countries": [
-            "Italy"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-24",
-          "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07956065"
         }
       ]
     },
@@ -533,6 +532,20 @@
       "slug": "ild",
       "label": "ILD & pulmonary fibrosis",
       "rows": [
+        {
+          "nct": "NCT07983963",
+          "title": "Patient Views on a New Inhaled Powder Treatment Against Lung Biofilm in Chronic Respiratory Infections",
+          "phase": "—",
+          "sponsor": "University of Mons",
+          "countries": [
+            "Belgium"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT07983963"
+        },
         {
           "nct": "NCT07972783",
           "title": "Effectiveness of Commercial Bacterial and Viral Filters Used in Spirometry: A Comparative Study",
@@ -686,20 +699,6 @@
           "status": "RECRUITING",
           "enrollment": 201,
           "url": "https://clinicaltrials.gov/study/NCT07868419"
-        },
-        {
-          "nct": "NCT07869147",
-          "title": "Study of ORJ-001 for the Treatment of IPF",
-          "phase": "Phase 2",
-          "sponsor": "Oorja Bio, Inc.",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 95,
-          "url": "https://clinicaltrials.gov/study/NCT07869147"
         }
       ]
     },
@@ -707,6 +706,20 @@
       "slug": "bronchiectasis",
       "label": "Bronchiectasis",
       "rows": [
+        {
+          "nct": "NCT07983963",
+          "title": "Patient Views on a New Inhaled Powder Treatment Against Lung Biofilm in Chronic Respiratory Infections",
+          "phase": "—",
+          "sponsor": "University of Mons",
+          "countries": [
+            "Belgium"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-09",
+          "status": "RECRUITING",
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT07983963"
+        },
         {
           "nct": "NCT07975916",
           "title": "Impact of Structured Respiratory Physical Therapy Follow-Up on Quality of Life and Exacerbations in Patients With Bronchial Dilatation",
@@ -750,20 +763,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915011",
-          "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 24,
-          "url": "https://clinicaltrials.gov/study/NCT07915011"
-        },
-        {
           "nct": "NCT07915024",
           "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
           "phase": "Phase 1",
@@ -776,6 +775,20 @@
           "status": "RECRUITING",
           "enrollment": 47,
           "url": "https://clinicaltrials.gov/study/NCT07915024"
+        },
+        {
+          "nct": "NCT07915011",
+          "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 24,
+          "url": "https://clinicaltrials.gov/study/NCT07915011"
         },
         {
           "nct": "NCT07913009",
@@ -860,25 +873,6 @@
           "status": "RECRUITING",
           "enrollment": 84,
           "url": "https://clinicaltrials.gov/study/NCT07774403"
-        },
-        {
-          "nct": "NCT07720375",
-          "title": "A Study of 24 to 52 Weeks Treatment to Evaluate The Efficacy And Safety of Galvokimig in Adult Study Participants With Non-Cystic Fibrosis Bronchiectasis",
-          "phase": "Phase 2",
-          "sponsor": "UCB Biopharma SRL",
-          "countries": [
-            "Bulgaria",
-            "Japan",
-            "South Korea",
-            "Turkey (Türkiye)",
-            "United Kingdom",
-            "United States"
-          ],
-          "n_countries": 6,
-          "first_posted": "2026-07-22",
-          "status": "RECRUITING",
-          "enrollment": 300,
-          "url": "https://clinicaltrials.gov/study/NCT07720375"
         }
       ]
     },
