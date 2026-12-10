@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-09-air-pollutant-mixtures-linked-to-lower-lung-function-in-middle-aged-an",
+  "slug": "2026-12-10-air-pollutant-mixtures-linked-to-lower-lung-function-in-middle-aged-an",
   "headline": "Air pollutant mixtures linked to lower lung function in middle-aged and older adults, more so in men",
   "dek": "A study of more than 21,000 Canadians aged 45 to 85 found long-term exposure to combined ozone, nitrogen dioxide and PM2.5 was associated with reduced lung function.",
   "body": "Exposure to a combination of air pollutants is associated with lower lung function in adults, with a stronger link in males than in females, according to a study led by Zhiwei Gao and Ugochukwu Odimba at Memorial University of Newfoundland. The work is published in PLOS Global Public Health.\n\nThe researchers noted that most previous research has focused on individual pollutants, although air pollution is often a varying and complex mix of particles and gases. They examined exposure to three components: ozone, nitrogen dioxide and PM2.5, which are particles of dust, soot and other substances measuring 2.5 micrometres or less in diameter.\n\nUsing statistical analyses, they drew on data from more than 21,000 people aged between 45 and 85 in the Canadian Longitudinal Study on Aging, and compared male and female participants. Exposure to the combination of the three pollutants, particularly at higher concentrations, was associated with reduced lung function. The researchers also found evidence that exposure to several pollutants at once may affect lung health differently, and potentially more severely, than exposure to each pollutant individually.\n\nThe authors said the magnitude of the association depended on the concentrations of individual pollutants within the mixtures, and that the adverse association was generally more pronounced in males, \"suggesting potential sex-specific differences in vulnerability\".\n\nOdimba said reduced lung function was seen even at relatively low pollutant levels within the mixtures, often at or below current air quality standards. The researchers recommend that regulatory agencies move from single-pollutant limits to multipollutant standards, and suggest public health agencies could use the findings to identify and target populations whose respiratory health may be at risk.",
@@ -40,5 +40,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-10T08:00:20+00:00",
+  "shared": {}
 }
