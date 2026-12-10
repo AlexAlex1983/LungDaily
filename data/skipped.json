@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-26T08:08:53+00:00",
-    "id": "x:2125862195674116532",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: Baseline renal impairment and subsequent deterioration in renal function are independently associated with poorer transplant-free survival in",
-    "url": "https://x.com/ERSpublications/status/2125862195674116532",
-    "why": "writer: Single-sentence teaser; no study details to support a full article"
-  },
-  {
     "at": "2026-11-27T14:29:28+00:00",
     "id": "linkedin:7532043837544820737",
     "kind": "writer",
@@ -757,5 +746,16 @@
     "title": "From HER2 and KRAS G12C-targeted therapies in NSCLC to the LAGOON trial and DLL3 expression in SCLC, the latest #LungCancerConsidered episode breaks down key re",
     "url": "https://x.com/IASLC/status/2130790923827093772",
     "why": "writer: Podcast promotion listing topics and guests, with no research findings."
+  },
+  {
+    "at": "2026-12-10T11:09:35+00:00",
+    "id": "x:2130972799489511619",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS",
+    "title": "ERS's Clinical Research Collaboration programme supports projects in multiple areas of respiratory medicine. SHARP has found evidence supporting the increased u",
+    "url": "https://x.com/EuroRespSoc/status/2130972799489511619",
+    "why": "writer: Teaser post with one claim, no data, methods or journal details"
   }
 ]

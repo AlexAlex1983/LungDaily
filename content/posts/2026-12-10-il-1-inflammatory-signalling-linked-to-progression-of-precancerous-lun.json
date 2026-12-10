@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-10-il-1-inflammatory-signalling-linked-to-progression-of-precancerous-lun",
+  "headline": "IL-1 inflammatory signalling linked to progression of precancerous lung lesions, study finds",
+  "dek": "Researchers report IL-1 signalling between immune and epithelial cells in precancerous lung lesions, and early interim results from a phase 2 trial of canakinumab in high-risk nodules.",
+  "body": "Researchers at the Icahn School of Medicine at Mount Sinai, The University of Texas MD Anderson Cancer Center and collaborating institutions have identified an inflammatory signalling pathway that may contribute to the progression of precancerous lung nodules to invasive lung cancer. The findings were published in the December 10 online issue of Nature Medicine and presented at the 2026 Annual Meeting of the Society for Immunotherapy of Cancer.\n\nThe team studied a large collection of human precancerous lung lesions and early lung cancers, examining DNA changes, gene activity and individual immune and nonimmune cells in the tissue. They found interleukin-1 (IL-1) signalling between alveolar macrophages, immune cells in the lung's airspaces, and the epithelial cells lining those airspaces. The signalling was active in precancerous lesions before tumours developed. The researchers also observed substantial changes in immune cells in high-risk lesions before some of the major genetic changes associated with invasive lung cancer.\n\nMiriam Merad, MD, PhD, of Mount Sinai, said the development of lung cancer is not driven solely by changes within precancerous cells. Earlier preclinical work in mice, reported in Science by Merad and lead author Matthew D. Park, PhD, also implicated IL-1 and showed that pharmacologically blocking the pathway could delay cancer development in those models.\n\nBuilding on this, researchers at MD Anderson launched Can-Prevent-Lung, a phase 2 trial of canakinumab, a drug that blocks interleukin-1 beta, in people with persistent or growing high-risk lung nodules. In an interim analysis of the first 15 participants, nodules shrank to some degree in 10 after treatment. The source states that this early result does not establish that canakinumab prevents lung cancer.\n\nBefore treatment, some blood markers of inflammation were higher in participants whose nodules later shrank than in those whose nodules did not change. Those markers were also elevated in people with clonal hematopoiesis of indeterminate potential (CHIP), an age-associated blood-cell condition.",
+  "key_quote": "The immune environment around those cells appears to change much earlier, and in ways that may help determine whether a lesion progresses.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Miriam Merad",
+    "Jianjun Jay Zhang",
+    "Matthew D. Park"
+  ],
+  "for_patients": "Researchers found an inflammation pathway that may help precancerous lung nodules turn into cancer. In a small early trial, nodules shrank in 10 of the first 15 people given a drug blocking it, but this does not show the drug prevents cancer.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T11:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.newswise.com/articles/study-identifies-il-1-inflammatory-pathway-linked-to-early-lung-cancer-development"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a8285de5d81af13d",
+    "source": "rss",
+    "url": "https://www.newswise.com/articles/study-identifies-il-1-inflammatory-pathway-linked-to-early-lung-cancer-development",
+    "title": "Study Identifies IL-1 Inflammatory Pathway Linked to Early Lung Cancer Development | Newswise",
+    "author_name": "Newswise",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-09T01:40:00+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

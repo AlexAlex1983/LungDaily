@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-10-nebulised-nintedanib-ap02-well-tolerated-in-two-phase-i-studies-with-l",
+  "headline": "Nebulised nintedanib AP02 well tolerated in two phase I studies, with lower systemic and higher lung exposure",
+  "dek": "Two phase I studies found inhaled nintedanib solution AP02 had no serious adverse events and gave lower systemic but higher predicted lung fluid exposure than oral nintedanib.",
+  "body": "Two randomised phase I studies of AP02, a nintedanib solution for inhalation, reported no serious adverse events, according to a paper in Respiratory Research. The authors note that oral nintedanib has been associated with dose-limiting adverse events that affect tolerability and adherence, and that AP02 is intended to minimise systemic exposure.\n\nThe first study, AP02-001, enrolled 38 participants: 32 healthy volunteers and six patients with idiopathic pulmonary fibrosis. They received single ascending doses of up to 2.0 mg. The second, AP02-002, tested single doses (n = 36) and multiple doses (n = 24) of up to 8.0 mg twice daily for seven days in healthy volunteers. The researchers assessed safety, tolerability and plasma pharmacokinetics, and compared bronchoalveolar lavage pharmacokinetics of AP02 and oral nintedanib.\n\nThe most common drug-related events were headache, nausea and cough in AP02-001, and dizziness in AP02-002. Systemic exposure at the highest dose evaluated, 8.0 mg twice daily, was at least 10-fold lower than the mean steady-state exposure of the approved 150 mg oral nintedanib twice-daily dose. Following a 4.0 mg AP02 dose, nintedanib Cmax and AUC0-12 in epithelial lining fluid were predicted to exceed those of oral nintedanib by about 26-fold.\n\nThe authors concluded that AP02 was well tolerated in single and multiple doses up to 8.0 mg twice daily, and that the findings suggest nebulised delivery of nintedanib may be a promising treatment for idiopathic pulmonary fibrosis. The studies were registered with the Australian New Zealand Clinical Trials Registry (ACTRN12620001141932 and ACTRN12624000825550).",
+  "key_quote": "AP02 resulted in lower systemic and higher lung exposures than oral nintedanib.",
+  "tags": [
+    "ild",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Michelle Palacios",
+    "Rebecca Boone",
+    "Stephen Pham"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T11:09:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161860/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43161860",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161860/",
+    "title": "Nebulized nintedanib (AP02) for idiopathic pulmonary fibrosis demonstrates favorable safety and lung lining fluid exposures: results from two phase I safety, tolerability, and pharmacokinetics studies.",
+    "author_name": "Michelle Palacios, Rebecca Boone, Stephen Pham et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-09-21T00:00:00+00:00",
+    "extra": {
+      "journal": "Respiratory research",
+      "doi": "10.1186/s12931-026-03910-0",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase I",
+        "Multicenter Study"
+      ],
+      "first_author": "Michelle Palacios"
+    }
+  },
+  "status": "ready"
+}

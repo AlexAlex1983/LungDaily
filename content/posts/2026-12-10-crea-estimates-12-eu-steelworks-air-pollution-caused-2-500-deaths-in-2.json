@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-10-crea-estimates-12-eu-steelworks-air-pollution-caused-2-500-deaths-in-2",
+  "headline": "CREA estimates 12 EU steelworks' air pollution caused 2,500 deaths in 2024, costing EUR 15.3 billion",
+  "dek": "A health impact assessment by the Centre for Research on Energy and Clean Air models deaths and economic losses from the EU's 12 largest steelworks emitters, and the effect of stricter standards.",
+  "body": "The Centre for Research on Energy and Clean Air (CREA) has published a health impact assessment of air pollution from the EU's 12 largest steelworks emitters. The report, produced with the European Environmental Bureau, also models the benefit of cutting emissions to levels consistent with China's Ultra Low Emissions Standard (ULES) framework.\n\nAccording to the study, air pollution from the 12 facilities was estimated to cause 2,500 deaths (range 1,800–3,200) in 2024, at an economic cost of EUR 15.3 billion. The modelling indicates that, if the plants continued to operate at current emission levels, this could lead to more than 20,000 deaths and EUR 128 billion in economic impacts from 2026 to 2034.\n\nThe report estimates that stricter standards in line with ULES could prevent more than half of the projected deaths, along with EUR 48 billion to EUR 84 billion in economic losses. It notes that the Taranto facility in Italy closed its hot-end production as of November 2026. If the other 11 facilities adopted ultra-low emission standards, the report projects they could prevent 12,200 premature deaths and avoid about EUR 68 billion in losses.\n\nThe assessment found that the 12 facilities together emitted approximately 50,900 tonnes of SOx and 40,400 tonnes of NOx in 2024. Thyssenkrupp Steel Europe's Werk Schwelgern plant in Germany ranked highest, followed by ArcelorMittal Belgium's Ghent site and ArcelorMittal France's Dunkerque site. The emissions create pollution hotspots near the plants, particularly around the Benelux countries and western Germany, and a transboundary plume of elevated NO2 and PM2.5 across the Netherlands, Belgium and Germany and neighbouring areas.\n\nThe EU's best available techniques reference document (BREF) for iron and steel, which sets emission standards, dates from 2012. CREA says the current review of the document is an opportunity to tighten requirements for blast furnace-basic oxygen furnace production. The authors are Vera Tattari, Gongda Lu, Kaiyu Chen and Jamie Kelly.",
+  "key_quote": "air pollution from the 12 facilities was estimated to cause 2,500 deaths (1,800–3,200) and an economic cost of EUR 15.3 billion",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Vera Tattari",
+    "Gongda Lu",
+    "Kaiyu Chen",
+    "Jamie Kelly"
+  ],
+  "for_patients": "A modelling study estimates that air pollution from 12 large European steelworks caused about 2,500 deaths in 2024, and that stricter emission limits could prevent more than half of projected future deaths. It is an estimate, not a measure of individual risk.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-10T11:09:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://energyandcleanair.org/publication/the-dirty-dozen-the-health-burden-of-europes-major-steel-plants-and-the-pathway-to-cleaner-production/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c136d1b8e9b16a1c",
+    "source": "rss",
+    "url": "https://energyandcleanair.org/publication/the-dirty-dozen-the-health-burden-of-europes-major-steel-plants-and-the-pathway-to-cleaner-production/",
+    "title": "The dirty dozen: The health burden of Europe's major steel plants and the pathway to cleaner production",
+    "author_name": "Centre for Research on Energy and Clean Air",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T06:43:32+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
