@@ -354,7 +354,8 @@
     "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma": "pharma/pharma-16.jpg",
     "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg",
     "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg",
-    "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg"
+    "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg",
+    "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -379,7 +380,7 @@
     "research/research-11.jpg": 349,
     "airways/airways-04.jpg": 244,
     "ctscan/ctscan-10.jpg": 339,
-    "ctscan/ctscan-05.jpg": 254,
+    "ctscan/ctscan-05.jpg": 356,
     "asthma/asthma-04.jpg": 263,
     "research/research-12.jpg": 350,
     "airways/airways-02.jpg": 255,
@@ -568,5 +569,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 355
+  "counter": 356
 }
