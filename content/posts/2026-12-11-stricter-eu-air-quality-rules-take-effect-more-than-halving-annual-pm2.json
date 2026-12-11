@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2",
+  "headline": "Stricter EU air quality rules take effect, more than halving annual PM2.5 limit",
+  "dek": "The revised Ambient Air Quality Directive now applies across the EU, tightening pollutant limits for 2030 and giving citizens new rights to challenge authorities and claim compensation.",
+  "body": "The revised Ambient Air Quality Directive (Directive (EU) 2024/2881) has taken effect across the EU, the European Commission announced on 11 December 2026. The rules align the EU's 2030 standards more closely with World Health Organization recommendations.\n\nAccording to the Commission, the directive more than halves the annual limit value for fine particulate matter (PM2.5) and tightens limits for several other harmful substances. It requires regular reviews of the rules, in line with the EU's 2050 zero-pollution goal. Authorities must take early, preventive action to stop breaches before they occur, supported by improved monitoring, modelling and local air quality plans.\n\nThe Commission listed three core provisions that now apply. Member States whose pollution levels exceed the 2030 standards must adopt air quality roadmaps by the end of 2028. Citizens and NGOs gain the legal right to challenge the action, or inaction, of national authorities on monitoring networks and pollution-reduction measures, including air quality plans, roadmaps and short-term action plans. Every EU country must also provide a public air quality index with real-time data and targeted health advice, particularly for vulnerable groups. The directive further establishes a right to claim compensation for health damage caused by rule violations.\n\nThe Commission cited its Zero Pollution Monitoring and Outlook report 2026, which found that premature deaths from PM2.5 exposure in Europe fell by 57% between 2005 and 2024. It added that more than 200,000 premature deaths were still attributable to PM2.5 in 2023.\n\nThe Commission has also adopted technical rules for implementing the directive, covering modelling uses and spatial representativeness, contributions from natural sources, and winter sanding and salting. Earlier this week it published its Fifth Clean Air Outlook report, which assesses whether Member States are likely to comply with the National Emission Reduction Commitments Directive and the Ambient Air Quality Directive by 2030 and beyond.",
+  "key_quote": "Stronger European air quality rules take effect today, setting stricter limits on major pollutants and expanding citizens' rights to clean air.",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "equity"
+  ],
+  "people": [],
+  "for_patients": "New EU air quality rules now apply, with tighter limits on pollutants such as fine particles. Every EU country must provide a public air quality index with real-time data and health advice, particularly for vulnerable groups.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-11T08:27:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f100fe4895df8514",
+    "source": "rss",
+    "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+    "title": "Stricter EU air quality rules take effect to cut harmful pollution",
+    "author_name": "environment.ec.europa.eu",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T08:20:23+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
