@@ -790,8 +790,8 @@ assert (site / "cards" / f"{_first['slug']}.png").exists()
 _card = _Img.open(site / "cards" / f"{_first['slug']}.png").convert("RGB")
 assert _card.size == (1200, 630) and _card.getpixel((600, 315)) == (0, 0, 0), "share card is not the publisher picture"
 from lungdaily.linkedin_share import little_text as _lt, plain_text as _pt0
-assert "Picture: Example News" in _lt(_first, "https://lungdaily.org/news/x/", [], [])
-assert "Picture: Example News" in _pt0(_first, "https://lungdaily.org/news/x/", [])
+assert "Picture:" not in _lt(_first, "https://lungdaily.org/news/x/", [], [])
+assert "Picture:" not in _pt0(_first, "https://lungdaily.org/news/x/", [])
 assert "Picture:" not in _pt0(dict(_first, slug="no-such-slug"), "https://lungdaily.org/news/x/", [])
 assert "Picture%20removal" in (site / "editorial-policy" / "index.html").read_text()
 print("OK source pictures")

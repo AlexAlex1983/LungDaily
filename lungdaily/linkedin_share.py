@@ -201,9 +201,6 @@ def plain_text(rec: dict, url: str, hashtags: list[str]) -> str:
     author = (rec.get("source") or {}).get("author_name")
     if author:
         parts.append(f"Source: {author}")
-    credit = picture_credit(rec)
-    if credit:
-        parts.append(f"Picture: {credit}")
     parts.append(f"Read more: {url}")
     from .util import signup_line
     if signup_line("linkedin"):
@@ -270,9 +267,6 @@ def little_text(rec: dict, url: str, hashtags: list[str], mentions: list[tuple[s
     others = [m for m in mentions if not m[2]]
     if others:
         parts.append("Featuring: " + " ".join(tag(m) for m in others))
-    credit = picture_credit(rec)
-    if credit:   # the post image is the publisher's own picture: say whose
-        parts.append(escape(f"Picture: {credit}"))
     parts.append(escape("Read more: ") + url)
     from .util import signup_line
     su = signup_line("linkedin")
