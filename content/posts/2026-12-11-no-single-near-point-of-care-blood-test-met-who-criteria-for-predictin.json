@@ -40,6 +40,8 @@
   "status": "published",
   "published_at": "2026-12-11T14:42:41+00:00",
   "shared": {
-    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4fng742qe2o"
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4fng742qe2o",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-11T15:42:00+00:00"
   }
 }
