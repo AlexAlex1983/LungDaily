@@ -46,8 +46,23 @@ def pick(days: int = 7, n: int = 8, min_score: float = 0) -> list[dict]:
         if r not in chosen and sum(1 for c in chosen if ((c.get("source") or {}).get("author_name") or "").lower() == a) < 2:
             chosen.append(r)
     chosen = chosen[:n]
+    for r in pinned(days):               # editor's picks (post "newsletter_include": true) always go in
+        if all(c.get("slug") != r.get("slug") for c in chosen):
+            chosen.append(r)
     chosen.sort(key=lambda r: -float(r.get("score") or 0))
     return chosen
+
+
+def pinned(days: int = 7) -> list[dict]:
+    """Published articles of the last `days` that the editor marked "newsletter_include": true."""
+    since = now() - dt.timedelta(days=days)
+    out = []
+    for p in POSTS.glob("*.json"):
+        r = read_json(p, {})
+        d = parse_date(r.get("published_at"))
+        if r.get("newsletter_include") and r.get("status") == "published" and d and d >= since:
+            out.append(r)
+    return out
 
 
 def compose(recs: list[dict], site: dict, base: str) -> tuple[str, str]:
@@ -109,7 +124,11 @@ def run(force: bool = False) -> bool:
     excl = [("not_contains", f"lang-{l}") for l in langs] + ([("not_contains", ptag)] if ptag else [])
     tag_ids = ensure_tags(key, [f"lang-{l}" for l in langs]) if excl else {}
     english_filter = _filters(excl, tag_ids) if excl else None   # patients-list subscribers get only the monthly email
-    email_id = create_email(key, subject, body, status, english_filter)
+    # forced rerun in the same week while still drafts: update those drafts instead of adding duplicates
+    redo = force and state.get("last_week") == week and state.get("status") == "draft"
+    old_ed = (state.get("editions") or {}) if redo else {}
+    email_id = (redo and state.get("id") and update_email(key, state["id"], subject, body)) \
+        or create_email(key, subject, body, status, english_filter)
     if not email_id:
         return False
     state.update({"last_week": week, "subject": subject, "status": status, "id": email_id,
@@ -121,7 +140,8 @@ def run(force: bool = False) -> bool:
         except Exception as e:
             log.warning("Newsletter %s edition failed: %s", lang, e)
             continue
-        eid = create_email(key, t_subject, t_body, "draft", _filters([("contains", f"lang-{lang}")], tag_ids))
+        eid = (old_ed.get(lang) and update_email(key, old_ed[lang], t_subject, t_body)) \
+            or create_email(key, t_subject, t_body, "draft", _filters([("contains", f"lang-{lang}")], tag_ids))
         if eid:
             editions[lang] = eid
             log.info("Newsletter %s edition created as draft: %s", lang, t_subject)
@@ -190,6 +210,22 @@ def create_email(key: str, subject: str, body: str, status: str, filters: dict |
         log.warning("Newsletter: Buttondown refused (%s): %s", r.status_code, r.text[:400])
         return None
     return r.json().get("id") or "ok"
+
+
+def update_email(key: str, email_id: str, subject: str, body: str) -> str | None:
+    """Replace subject and body of an existing Buttondown draft (audience unchanged). None if refused."""
+    try:
+        r = requests.patch(f"{API}/{email_id}", timeout=30, headers={"Authorization": f"Token {key}"},
+                           json={"subject": subject, "body": body})
+    except requests.RequestException as e:
+        log.warning("Newsletter: could not update draft %s: %s", email_id, e)
+        return None
+    if r.status_code >= 400:
+        log.warning("Newsletter: Buttondown refused update of %s (%s): %s — creating a new draft",
+                    email_id, r.status_code, r.text[:300])
+        return None
+    log.info("Newsletter: updated existing draft %s", email_id)
+    return email_id
 
 
 def ensure_tags(key: str, names: list[str]) -> dict[str, str]:

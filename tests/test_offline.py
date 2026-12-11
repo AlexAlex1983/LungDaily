@@ -451,6 +451,12 @@ assert len(_picked) >= 3
 _s2, _body = _nl.compose(_picked, {"name": "LungDaily", "tagline": "The Pulse of Respiratory Health", "x_handle": "LungDaily"}, "https://lungdaily.org")
 assert _s2.startswith("The Week in Respiratory Health") and _body.count("### [") == len(_picked)
 assert "/newsletter/" in _body                 # forward-to-a-colleague line
+# editor's pick: "newsletter_include": true always goes in, even below min_score
+_pin = dict(_picked[-1], slug="pinned-test", score=1, newsletter_include=True)
+_orig_pinned = _nl.pinned
+_nl.pinned = lambda days=7: [_pin]
+assert any(r["slug"] == "pinned-test" for r in _nl.pick(days=30, min_score=9))
+_nl.pinned = _orig_pinned
 _ts, _tb = _nl.translate(_s2, _body, "es")     # fake LLM: returns the text; real run translates
 assert _ts.startswith("[ES]") and "Traducido del inglés" in _tb
 assert _nl._filters([("contains", "lang-es")])["filters"][0] == {"operator": "contains", "field": "subscriber.tags", "value": "lang-es"}
