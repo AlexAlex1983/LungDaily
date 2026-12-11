@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long",
+  "headline": "PURE study: lower respiratory infections linked to twofold rise in long-term mortality and cardiovascular events",
+  "dek": "A 25-country cohort of 173,813 adults found LRI incidence and fatality varied by country income level, and infections were associated with higher long-term mortality and cardiovascular events.",
+  "body": "Lower respiratory infections (LRI) were associated with a twofold increase in long-term mortality and cardiovascular events among adults in a multinational cohort, according to a study published in The European Respiratory Journal.\n\nThe analysis drew on the Prospective Urban Rural Epidemiology (PURE) study, which followed 173,813 participants across 703 urban and rural communities in 25 high-, middle- and low-income countries. Baseline mean age was 50.7 years (SD 10) and 58.9% of participants were women. Over a mean follow-up of 13.6 years (SD 4.1), 5,475 LRI were reported. Risk factors were collected at baseline and follow-up, and clinical events were recorded every three years. The authors used multivariable Cox frailty models to assess associations.\n\nAge- and sex-standardised LRI incidence varied by country income level, geographical region and community. Higher incidence and lower fatality were reported in high-income countries and urban communities, while lower incidence and higher fatality were reported in middle- and low-income countries and rural communities.\n\nIndependent risk factors for fatal and non-fatal LRI were older age, current smoking, underweight, low handgrip strength, diabetes, COPD and low FEV1. The association between LRI and increased long-term mortality and cardiovascular events was consistent across country income levels, age and LRI severity.\n\nThe authors noted that no microbiological or vaccination data were available. They concluded that addressing these risk factors could reduce disparities in disease burden and improve long-term health outcomes. The primary funding source was listed as internal.",
+  "key_quote": "LRI was associated with a 2-fold increase in long-term mortality and CVE, which was consistent across different country-income levels, age, and LRI severity.",
+  "tags": [
+    "global-health",
+    "copd",
+    "equity",
+    "tobacco"
+  ],
+  "people": [
+    "MyLinh Duong",
+    "Shofiqul Islam",
+    "Sumathy Rangarajan"
+  ],
+  "for_patients": "A large study of adults in 25 countries found that those who had a lung infection such as pneumonia had about twice the risk of dying or having heart problems over the following years. Risk factors included older age, smoking, diabetes and COPD.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T05:11:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166926/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43166926",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166926/",
+    "title": "The risk factors and long-term burden of lower respiratory infections, an observational multinational community-cohort study in 25 high-, middle- and low-income countries: The Prospective Urban Rural Epidemiology (PURE) study.",
+    "author_name": "MyLinh Duong, Shofiqul Islam, Sumathy Rangarajan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.00701-2025",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "MyLinh Duong"
+    }
+  },
+  "status": "ready"
+}

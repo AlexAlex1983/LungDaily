@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc",
+  "headline": "Lower serum bile acids linked to worse cough in asthma; oral TDCA reduced airway nerve changes in mice",
+  "dek": "A study in Thorax found lower serum bile acid levels in asthma patients with functional dyspepsia and associations between lower GDCA and greater cough burden.",
+  "body": "Researchers led by Keima Ito, Yoshihiro Kanemitsu and Takashi Ueda examined whether serum bile acid profiles relate to gastrointestinal comorbidity and cough hypersensitivity in asthma, according to a study published in Thorax. The authors note that asthmatic cough often persists despite anti-inflammatory therapy and is linked to sensory neuronal dysfunction.\n\nSerum bile acids were measured by liquid chromatography-tandem mass spectrometry in 49 adults with asthma, 14 of whom had functional dyspepsia (FD). Patients with FD had lower serum levels of 12α-hydroxylated secondary bile acids, including glycodeoxycholic acid (GDCA) and taurodeoxycholic acid (TDCA).\n\nLower GDCA levels were associated with greater cough burden on a cough severity visual analogue scale (ρ=-0.41, p=0.004) and with heightened capsaicin cough sensitivity (C5; ρ=0.34, p=0.018). The authors reported similar correlation patterns among patients without FD.\n\nIn papain-treated mice, intranasal TDCA did not significantly affect airway inflammation or nerve remodelling. Oral TDCA, by contrast, reduced peribronchial PGP9.5 immunoreactivity by approximately 45% compared with papain alone (Dunnett-adjusted p<0.001). It also reduced airway neutrophilia and lung substance P levels and improved gastrointestinal transit.\n\nThe authors concluded that the findings suggest a bile acid-related gut-lung pathway as a potential therapeutic target for cough hypersensitivity in asthma.",
+  "key_quote": "These findings suggest a bile acid-related gut-lung pathway as a potential therapeutic target for cough hypersensitivity in asthma.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Keima Ito",
+    "Yoshihiro Kanemitsu",
+    "Takashi Ueda"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T05:11:08+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167080/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43167080",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167080/",
+    "title": "Serum bile acid profiles and cough hypersensitivity in asthma: implications for the gut-lung axis.",
+    "author_name": "Keima Ito, Yoshihiro Kanemitsu, Takashi Ueda et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225818",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Keima Ito"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin",
+  "headline": "Stephen V Liu: biomarker testing in resected early-stage NSCLC is rising, with room to improve",
+  "dek": "Stephen V Liu highlighted a Frontiers in Oncology study showing EGFR and NGS testing in resected stage IB-IIIA NSCLC rose between 2019 and 2024.",
+  "body": "Stephen V Liu, chief of hematology and oncology at Georgetown and MedStar Georgetown University Hospital, wrote on X that with more adjuvant targeted therapies, biomarker testing in early-stage lung cancer is critical. He pointed to a report on resected stage IB-IIIA non-small cell lung cancer (NSCLC).\n\nAccording to the study, published in Frontiers in Oncology, EGFR testing rose from 27.4% in 2019 to 59.8% in 2024. Next-generation sequencing (NGS) rose from 11.8% to 45.2%. Liu described the EGFR figure as \"much better but room for improvement\". The study also reported increases for ALK testing (27.2% to 57.2%) and PD-L1 testing (33.7% to 63.7%).\n\nThe retrospective cohort study analysed 19,378 patients who underwent primary resection between 2019 and 2024, using the US-based, deidentified Flatiron Health Research Database. The authors reported that patients with lower-stage disease, squamous histology or lower socioeconomic status were less likely to receive NGS testing within 90 days of diagnosis.",
+  "key_quote": "With more adjuvant targeted therapies, biomarker testing in early stage is critical.",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A US study of people who had surgery for early-stage non-small cell lung cancer found that tumour genetic testing became more common between 2019 and 2024, but many patients still did not receive it. Testing was less likely in some groups.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-11T05:10:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131124155156189514",
+    "url": "https://x.com/StephenVLiu/status/2131124155156189514"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131124155156189514",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2131124155156189514",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-10T20:29:27+00:00",
+    "extra": {
+      "tweet_id": "2131124155156189514",
+      "query_kind": "voices",
+      "links": [
+        "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1947711"
+      ],
+      "author_followers": 30941,
+      "author_id": "377425889",
+      "page_fetched": true,
+      "linked_url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1947711/full"
+    }
+  },
+  "status": "ready"
+}

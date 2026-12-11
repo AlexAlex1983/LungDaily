@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-11-link-between-pm2-5-and-severe-copd-exacerbations-reversed-during-covid",
+  "headline": "Link between PM2.5 and severe COPD exacerbations reversed during COVID-19 pandemic in Korean study",
+  "dek": "A nationwide case-crossover study found higher PM2.5 was linked to more severe exacerbations before the pandemic, but an inverse association emerged during it.",
+  "body": "The short-term association between ambient particulate matter (PM) and severe COPD exacerbations differed between the pre-pandemic and pandemic periods, according to a nationwide study published in Chest. The authors, led by Jihye Heo, Hye Yun Park and Sun Hye Shin, noted that pandemic-related restrictions and changes in behaviour may have altered exposure to PM.\n\nThe researchers used a time-stratified case-crossover design with data from the Korean National Health Insurance Service database covering 2010 to 2022. Severe exacerbations were defined as emergency department visits or hospitalisations accompanied by systemic corticosteroid or antibiotic use. Among 1,429,909 patients, 992,814 severe exacerbations occurred.\n\nBefore the pandemic, higher short-term PM2.5 levels were associated with an increased risk of severe exacerbations (odds ratio 1.015; 95% confidence interval 1.011-1.018). During the pandemic, the study observed an inverse association (OR 0.918; 95% CI 0.909-0.927; relative odds ratio 0.905; 95% CI 0.895-0.914). The PM10 association was attenuated (relative odds ratio 0.990; 95% CI 0.986-0.995). Sensitivity analyses confirmed consistent differences between periods across comparable PM levels.\n\nThe differences in PM-associated risk between periods were more pronounced among older adults, patients with a higher comorbidity burden and those with prior severe exacerbations.\n\nThe authors wrote that pandemic-related restrictions and behavioural changes may modify the association, particularly in patients at higher baseline risk. They suggested the inverse PM2.5 association during the pandemic may partly reflect missed or delayed recording of exacerbations that occurred on higher-pollution days. A shift towards lower PM2.5 concentrations may also have influenced the estimates if the concentration-response relationship was nonlinear, they added.",
+  "key_quote": "The inverse PM2.5 association during the pandemic may partly reflect missed or delayed recordings of exacerbations occurring on higher-pollution days.",
+  "tags": [
+    "copd",
+    "air-pollution",
+    "global-health"
+  ],
+  "people": [
+    "Jihye Heo",
+    "Hye Yun Park",
+    "Sun Hye Shin"
+  ],
+  "for_patients": "A large Korean study found that before the pandemic, higher air pollution (PM2.5) was linked to more severe COPD flare-ups, but during the pandemic the link appeared reversed. The authors say this may partly reflect missed or delayed recording of flare-ups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T05:11:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166792/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43166792",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166792/",
+    "title": "Changes in the Association Between Ambient Particulate Matter and Severe COPD Exacerbations During the COVID-19 Pandemic: A Nationwide Case-Crossover Study.",
+    "author_name": "Jihye Heo, Hye Yun Park, Sun Hye Shin et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.12.008",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jihye Heo"
+    }
+  },
+  "status": "ready"
+}

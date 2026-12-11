@@ -5034,5 +5034,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-11-ers-task-force-issues-first-international-statement-on-post-covid-inte",
+    "headline": "ERS Task Force issues first international statement on post-COVID interstitial lung disease",
+    "dek": "A European Respiratory Society multidisciplinary Task Force has published evidence-informed statements on terminology, diagnosis, follow-up and management of post-COVID interstitial lung disease.",
+    "body": "A European Respiratory Society (ERS) Task Force has published a statement on the diagnosis and management of post-COVID interstitial lung disease (ILD), in The European Respiratory Journal. According to the authors, no international consensus document had previously addressed these issues.\n\nThe authors note that persistent respiratory symptoms and residual interstitial lung abnormalities are increasingly recognised after SARS-CoV-2 infection, but considerable uncertainty remains over definition, terminology, diagnosis, follow-up and management. The Task Force included pulmonologists, radiologists, pathologists, immunologists, one physiotherapist and early-career researchers. It carried out systematic literature reviews and expert discussions.\n\nThe group addressed ten key clinical questions. These covered the criteria used to define post-COVID ILD, the CT terminology that best describes persistent abnormalities, the role of multidisciplinary discussion, and whether invasive procedures are needed. They also covered the evidence for systemic glucocorticoids and immunomodulators, antifibrotic therapy and non-pharmacological interventions, the usual functional and radiological follow-up, and whether different post-COVID phenotypes are linked to distinct pathological pathways.\n\nBased on the literature review and multidisciplinary expert consensus, the Task Force provides evidence-informed statements on terminology, diagnosis, multidisciplinary evaluation, invasive procedures, pharmacological and non-pharmacological management, functional and radiological monitoring, and the biological mechanisms underlying post-COVID interstitial lung involvement. The document also identifies major knowledge gaps and sets out priorities for future research aimed at improving diagnosis, follow-up and treatment.",
+    "key_quote": "no international consensus document has previously addressed these issues",
+    "tags": [
+      "ild",
+      "guidelines",
+      "diagnostics",
+      "therapeutics"
+    ],
+    "people": [
+      "Claudia Ravaglia",
+      "Katerina M Antoniou",
+      "Fabre Aurelie"
+    ],
+    "for_patients": "A European expert group has published a statement on how lung scarring and inflammation that persist after COVID-19 (post-COVID interstitial lung disease) should be described, diagnosed, monitored and managed. It also sets out where more research is needed.",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-11T05:10:44+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: describes post-COVID ILD as \"lung scarring and inflammation\". The source only mentions \"persistent respiratory symptoms and residual interstitial lung abnormalities\" and never mentions scarring or inflammation. This adds a fact the source lacks.",
+        "Thin: the source is an abstract that reports no findings, and the article only restates its list of ten questions and the scope of the statement. A reader learns what the Task Force covered but not what it concluded. The article does not say plainly that the abstract gives no actual recommendations. This is a minor concern next to the for_patients issue."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166925/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43166925",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166925/",
+      "title": "ERS Statement on diagnosis and management of post-COVID interstitial lung disease.",
+      "author_name": "Claudia Ravaglia, Katerina M Antoniou, Fabre Aurelie et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "extra": {
+        "journal": "The European respiratory journal",
+        "doi": "10.1183/13993003.00172-2026",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Claudia Ravaglia"
+      }
+    },
+    "status": "held"
   }
 ]
