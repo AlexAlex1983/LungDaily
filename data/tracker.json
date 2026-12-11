@@ -1126,5 +1126,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-11T13:00:21+00:00"
+  },
+  "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks": {
+    "kind": "policy",
+    "body": "European Council",
+    "subject": "Commission recommendation on cardiovascular health checks in Europe",
+    "condition": "cardiovascular and related diseases",
+    "country": "EU",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-11",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-11T14:00:21+00:00"
   }
 }

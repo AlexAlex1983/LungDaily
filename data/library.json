@@ -363,7 +363,8 @@
     "2026-12-03-survey-only-11-of-clinicians-use-comprehensive-approach-to-monitor-chi": "asthma/asthma-01.jpg",
     "2026-12-11-mrff-invests-3m-in-five-year-healthy-lungs-for-life-prevention-program": "lungs/lungs-13.jpg",
     "2026-12-11-new-york-law-requiring-no-cost-asthma-inhaler-coverage-takes-effect-in": "asthma/asthma-18.jpg",
-    "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance": "pharma/pharma-19.jpg"
+    "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance": "pharma/pharma-19.jpg",
+    "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks": "globe/globe-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -576,7 +577,8 @@
     "data/data-10.jpg": 333,
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340,
-    "lungs/lungs-13.jpg": 362
+    "lungs/lungs-13.jpg": 362,
+    "globe/globe-11.jpg": 365
   },
-  "counter": 364
+  "counter": 365
 }
