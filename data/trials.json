@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T04:10:31+00:00",
+  "fetched_at": "2026-12-11T02:53:55+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -134,18 +134,19 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910409",
-          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
-          "phase": "—",
-          "sponsor": "Beijing Chao Yang Hospital",
+          "nct": "NCT07908381",
+          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Enanta Pharmaceuticals, Inc",
           "countries": [
-            "China"
+            "Puerto Rico",
+            "United States"
           ],
-          "n_countries": 1,
+          "n_countries": 2,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 2800,
-          "url": "https://clinicaltrials.gov/study/NCT07910409"
+          "enrollment": 860,
+          "url": "https://clinicaltrials.gov/study/NCT07908381"
         },
         {
           "nct": "NCT07910006",
@@ -162,19 +163,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07910006"
         },
         {
-          "nct": "NCT07908381",
-          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
-          "phase": "Phase 2 / Phase 3",
-          "sponsor": "Enanta Pharmaceuticals, Inc",
+          "nct": "NCT07910409",
+          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
+          "phase": "—",
+          "sponsor": "Beijing Chao Yang Hospital",
           "countries": [
-            "Puerto Rico",
-            "United States"
+            "China"
           ],
-          "n_countries": 2,
+          "n_countries": 1,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 860,
-          "url": "https://clinicaltrials.gov/study/NCT07908381"
+          "enrollment": 2800,
+          "url": "https://clinicaltrials.gov/study/NCT07910409"
         }
       ]
     },
@@ -225,6 +225,25 @@
           "url": "https://clinicaltrials.gov/study/NCT07934654"
         },
         {
+          "nct": "NCT07934420",
+          "title": "An Efficacy and Safety Study to Assess an Inhaled, Fixed-dose, Budesonide/Formoterol Fumarate in Participants Aged 4 to Less Than 12 Years of Age With Moderate Persistent Asthma",
+          "phase": "Phase 3",
+          "sponsor": "AstraZeneca",
+          "countries": [
+            "Argentina",
+            "Brazil",
+            "China",
+            "Colombia",
+            "Mexico",
+            "Philippines"
+          ],
+          "n_countries": 10,
+          "first_posted": "2026-11-13",
+          "status": "RECRUITING",
+          "enrollment": 216,
+          "url": "https://clinicaltrials.gov/study/NCT07934420"
+        },
+        {
           "nct": "NCT07924462",
           "title": "Chronic Respiratory Disease Participant Engagement Study",
           "phase": "—",
@@ -267,18 +286,19 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07903805",
-          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
-          "phase": "—",
-          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
+          "nct": "NCT07904052",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
+          "phase": "Phase 3",
+          "sponsor": "Inmunotek S.L.",
           "countries": [
-            "Italy"
+            "Portugal",
+            "Spain"
           ],
-          "n_countries": 1,
+          "n_countries": 2,
           "first_posted": "2026-10-29",
           "status": "RECRUITING",
-          "enrollment": 74,
-          "url": "https://clinicaltrials.gov/study/NCT07903805"
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT07904052"
         },
         {
           "nct": "NCT07904195",
@@ -296,19 +316,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07904195"
         },
         {
-          "nct": "NCT07904052",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
-          "phase": "Phase 3",
-          "sponsor": "Inmunotek S.L.",
+          "nct": "NCT07903805",
+          "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
+          "phase": "—",
+          "sponsor": "Istituti Clinici Scientifici Maugeri SpA",
           "countries": [
-            "Portugal",
-            "Spain"
+            "Italy"
           ],
-          "n_countries": 2,
+          "n_countries": 1,
           "first_posted": "2026-10-29",
           "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904052"
+          "enrollment": 74,
+          "url": "https://clinicaltrials.gov/study/NCT07903805"
         },
         {
           "nct": "NCT07899996",
@@ -337,20 +356,6 @@
           "status": "RECRUITING",
           "enrollment": 40,
           "url": "https://clinicaltrials.gov/study/NCT07883967"
-        },
-        {
-          "nct": "NCT07880145",
-          "title": "Effects of Respiratory Muscle Strength Training in Children With Asthma",
-          "phase": "N/A",
-          "sponsor": "Hasan Kalyoncu University",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-19",
-          "status": "RECRUITING",
-          "enrollment": 32,
-          "url": "https://clinicaltrials.gov/study/NCT07880145"
         }
       ]
     },
@@ -631,6 +636,25 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
+          "nct": "NCT07926321",
+          "title": "A Study to Test Whether BI 3810477 Helps People With Idiopathic Pulmonary Fibrosis When Taken With or Without Standard Treatment",
+          "phase": "Phase 2",
+          "sponsor": "Boehringer Ingelheim",
+          "countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Finland",
+            "Germany",
+            "Japan"
+          ],
+          "n_countries": 11,
+          "first_posted": "2026-11-09",
+          "status": "RECRUITING",
+          "enrollment": 70,
+          "url": "https://clinicaltrials.gov/study/NCT07926321"
+        },
+        {
           "nct": "NCT07919015",
           "title": "Real-world Study of Nerandomilast in Patients With Idiopathic Pulmonary Fibrosis and Progressive Pulmonary Fibrosis",
           "phase": "—",
@@ -685,20 +709,6 @@
           "status": "RECRUITING",
           "enrollment": 343,
           "url": "https://clinicaltrials.gov/study/NCT07885410"
-        },
-        {
-          "nct": "NCT07868419",
-          "title": "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets",
-          "phase": "Phase 3",
-          "sponsor": "Trevi Therapeutics",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-09",
-          "status": "RECRUITING",
-          "enrollment": 201,
-          "url": "https://clinicaltrials.gov/study/NCT07868419"
         }
       ]
     },
@@ -1007,20 +1017,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07811518"
         },
         {
-          "nct": "NCT07784894",
-          "title": "A Study to Investigate the Repeat-dose Pharmacokinetics of a Combined Oral Contraceptive When Given Alone and in Combination With Ganfeborole in Female Participants of Non-childbearing Potential",
-          "phase": "Phase 1",
-          "sponsor": "GlaxoSmithKline",
-          "countries": [
-            "Spain"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-08-25",
-          "status": "RECRUITING",
-          "enrollment": 28,
-          "url": "https://clinicaltrials.gov/study/NCT07784894"
-        },
-        {
           "nct": "NCT07762014",
           "title": "rBCG-N-RSV Vaccine in Adults Aged 60 Years and Older",
           "phase": "Phase 2",
@@ -1047,6 +1043,20 @@
           "status": "RECRUITING",
           "enrollment": 1000,
           "url": "https://clinicaltrials.gov/study/NCT07737275"
+        },
+        {
+          "nct": "NCT07731672",
+          "title": "Incidence of Tuberculosis in Patients With Autoimmune Rheumatic Diseases",
+          "phase": "N/A",
+          "sponsor": "University of Sao Paulo General Hospital",
+          "countries": [
+            "Brazil"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-07-28",
+          "status": "RECRUITING",
+          "enrollment": 1660,
+          "url": "https://clinicaltrials.gov/study/NCT07731672"
         }
       ]
     }
