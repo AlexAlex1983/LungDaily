@@ -356,7 +356,8 @@
     "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg",
     "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg",
     "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg",
-    "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg"
+    "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg",
+    "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -450,7 +451,7 @@
     "events/events-05.jpg": 89,
     "asthma/asthma-20.jpg": 300,
     "ctscan/ctscan-01.jpg": 307,
-    "pollution/pollution-04.jpg": 243,
+    "pollution/pollution-04.jpg": 358,
     "cells/cells-15.jpg": 93,
     "pollution/pollution-07.jpg": 259,
     "airways/airways-27.jpg": 321,
@@ -570,5 +571,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 357
+  "counter": 358
 }
