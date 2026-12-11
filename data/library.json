@@ -365,7 +365,8 @@
     "2026-12-11-new-york-law-requiring-no-cost-asthma-inhaler-coverage-takes-effect-in": "asthma/asthma-18.jpg",
     "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance": "pharma/pharma-19.jpg",
     "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks": "globe/globe-11.jpg",
-    "2026-12-11-survey-of-104-trial-participants-in-argentina-finds-81-willing-to-join": "research/research-06.jpg"
+    "2026-12-11-survey-of-104-trial-participants-in-argentina-finds-81-willing-to-join": "research/research-06.jpg",
+    "2026-12-11-european-lung-foundation-highlights-unequal-access-to-lung-transplanta": "tobacco/tobacco-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -433,7 +434,7 @@
     "airways/airways-03.jpg": 281,
     "airways/airways-15.jpg": 287,
     "tobacco/tobacco-13.jpg": 314,
-    "tobacco/tobacco-16.jpg": 66,
+    "tobacco/tobacco-16.jpg": 367,
     "ctscan/ctscan-13.jpg": 290,
     "tobacco/tobacco-10.jpg": 68,
     "globe/globe-16.jpg": 69,
@@ -581,5 +582,5 @@
     "lungs/lungs-13.jpg": 362,
     "globe/globe-11.jpg": 365
   },
-  "counter": 366
+  "counter": 367
 }
