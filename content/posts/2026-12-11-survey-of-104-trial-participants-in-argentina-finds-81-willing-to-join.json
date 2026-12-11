@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-11-survey-of-104-trial-participants-in-argentina-finds-81-willing-to-join",
+  "headline": "Survey of 104 trial participants in Argentina finds 81% willing to join clinical trials",
+  "dek": "A survey of adults with asthma, COPD or nasal polyps who had already taken part in a trial found most were willing to join one, and trust in their doctor mattered.",
+  "body": "A survey of 104 adults in Argentina who had previously taken part in a clinical trial has examined what people living with asthma, COPD and nasal polyps think about joining research studies. The work was led by Anahí Yáñez of Investigaciones en Alergia y Enfermedades Respiratorias (InAER), in collaboration with the Global Allergy & Airways Patient Platform (GAAPP), according to a GAAPP post on LinkedIn.\n\nAbout 8 in 10 respondents (81%) said they would be willing to join a trial. Nearly 9 in 10 (88%) said they would feel confident doing so if their doctor recommended it.\n\nThe post lists feeling better, access to new treatments and contributing to research as the main motivators. Factors that held people back were fear of side effects, worries about placebo, lack of clear information, and the time and logistics involved.\n\nGAAPP said the findings suggest trust in the doctor makes a considerable difference, and that clearer, simpler information about side effects and placebo could ease many concerns.\n\nThe post also noted limitations. It described the work as a small survey of people who already had trial experience, so it may not reflect all patients, and said it shows willingness to take part rather than actual enrolment.\n\nThe article was co-authored by GAAPP's Tonya Winders, Victor Gascon-Moreno, Migdalia Denis and chief scientific officer Ruth Tal-Singer. GAAPP shared English and Spanish versions.",
+  "key_quote": "Trust in the doctor makes a big difference.",
+  "tags": [
+    "asthma",
+    "copd",
+    "trial",
+    "primary-care",
+    "global-health"
+  ],
+  "people": [
+    "Anahí Yáñez",
+    "Tonya Winders",
+    "Victor Gascon-Moreno",
+    "Migdalia Denis",
+    "Ruth Tal-Singer"
+  ],
+  "for_patients": "In a survey of 104 people in Argentina with asthma, COPD or nasal polyps who had already been in a clinical trial, most said they would be willing to join one. Most also said they would feel confident if their doctor recommended it.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-11T14:30:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7537124681510850560",
+    "url": "https://www.linkedin.com/posts/global-allergy-asthma-patient-platform_clinicaltrials-patientvoice-asthma-activity-7537124684253790208-6sJN"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7537124684253790208",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/global-allergy-asthma-patient-platform_clinicaltrials-patientvoice-asthma-activity-7537124684253790208-6sJN",
+    "title": "",
+    "author_name": "Global Allergy & Airways Patient Platform",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/global-allergy-asthma-patient-platform/posts",
+    "published_at": "2026-12-11T12:02:37+00:00",
+    "extra": {
+      "urn": "urn:li:share:7537124681510850560",
+      "embed_url": "",
+      "via": "profiles"
+    }
+  },
+  "status": "ready"
+}

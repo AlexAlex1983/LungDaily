@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Friday, 11 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A systematic review and meta-analysis of five retrospective studies with more than 73,000 adults and adolescents, presented at ACAAI 2026, found GLP-1 receptor agonist use improved asthma outcomes in people with obesity. Adolescents on GLP-1 drugs had fewer asthma-related emergency visits and fewer systemic corticosteroid prescriptions."
+    },
+    {
+      "title": "Air pollution may be linked to nearly half of tuberculosis cases worldwide",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-tuberculosis-cases.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "An international study in the Annals of the American Thoracic Society, involving Rutgers School of Public Health, estimates that PM2.5 exposure was associated with nearly half of global tuberculosis cases in 2023. Household and outdoor air pollution were both linked to higher TB risk; the authors note the associations do not establish causality."
+    },
+    {
+      "title": "Combinations of air pollutants linked to worse lung function in middle-aged and older adults, especially men",
+      "url": "https://medicalxpress.com/news/2026-12-combinations-air-pollutants-linked-worse.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "Using Canadian Longitudinal Study on Aging data, a PLOS Global Public Health study found combined exposure to multiple air pollutants was associated with poorer lung function, particularly in men, even at relatively low levels. The authors call for multipollutant air quality standards."
+    },
+    {
+      "title": "Researchers identify inflammatory pathway driving early lung cancer progression",
+      "url": "https://news-medical.net/news/20261210/Researchers-identify-inflammatory-pathway-driving-early-lung-cancer-progression.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-10",
+      "topic": "lung_cancer",
+      "summary": "Researchers at Mount Sinai and MD Anderson, publishing in Nature Medicine, implicate the IL-1 inflammatory pathway in progression of precancerous lung nodules to invasive cancer. In an interim look at an early canakinumab trial, nodules shrank in 10 of the first 15 participants, which does not yet show the drug prevents lung cancer."
+    },
+    {
+      "title": "One in eight lung cancer patients had never smoked. What else could be contributing?",
+      "url": "https://news-medical.net/news/20261210/One-in-eight-lung-cancer-patients-had-never-smoked-What-else-could-be-contributing.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-10",
+      "topic": "lung_cancer",
+      "summary": "A large US hospital-based study in JAMA Network Open found about 13% of adults newly diagnosed with lung cancer had never smoked. The share was higher among women (17.6%) than men (8.8%)."
+    }
+  ]
+}

@@ -5085,5 +5085,52 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-11-cemiplimab-adjuvant-therapy-cuts-risk-of-death-by-37-at-3-5-years-in-c",
+    "headline": "Cemiplimab adjuvant therapy cuts risk of death by 37% at 3.5 years in C-Post trial, investigator says",
+    "dek": "Paola Queirolo of the European Institute of Oncology said updated C-Post data show a survival benefit for one year of adjuvant cemiplimab versus placebo in high-risk squamous cell lung cancer.",
+    "body": "Updated results from the randomised Phase III C-Post trial show a 37% reduction in the risk of death with adjuvant cemiplimab compared with placebo, according to Paola Queirolo, Clinical Director of Medical Oncology for Melanomas, sarcomas and rare tumours at the European Institute of Oncology (IEO) in Milan. She spoke to Adnkronos Salute on 10 December.\n\nThe trial compared one year of cemiplimab immunotherapy with placebo in patients with locally advanced squamous cell lung cancer who are at high risk of recurrence. A total of 415 patients were randomised. The updated data, at 43 months of follow-up, will be published \"very soon\", Queirolo said. She said the survival benefit has increased over the years, with survival of around 90% in the cemiplimab arm against 82% in the placebo arm.\n\nQueirolo noted that patients in the placebo arm whose disease recurred immediately received cemiplimab. Despite this, she said, a significant difference in survival remained, which she took to show that giving immunotherapy early is more beneficial than waiting until first recurrence or distant metastases.\n\nOn recurrence-free survival, she said the results confirm those published in the *New England Journal of Medicine* last year. Over 75% of patients on cemiplimab were free of recurrence at three and a half years, compared with 60% on placebo.\n\nQueirolo described cemiplimab monotherapy as very well tolerated in the adjuvant setting, with no particular side effects reported. She added that the study tested a schedule in which patients moved from three-weekly dosing to six-weekly dosing, at 700 mg instead of 350 mg, if tolerability was good. She said this reduces day hospital visits while keeping tolerability comparable.",
+    "key_quote": "At three and a half years, we have achieved a 37% reduction in the risk of death",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Paola Queirolo"
+    ],
+    "for_patients": "In a trial of people with locally advanced squamous cell lung cancer at high risk of recurrence, those given cemiplimab for a year after treatment were more likely to be alive at three and a half years than those given placebo, according to a trial investigator.",
+    "category": "approvals",
+    "score": 7.0,
+    "created_at": "2026-12-11T14:30:47+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline calls Queirolo \"investigator\", and for_patients repeats this as \"a trial investigator\". The source only identifies her as Clinical Director of Medical Oncology at IEO, explaining the results. It never says she was a C-Post investigator, so this role is unsupported.",
+        "for_patients: \"given cemiplimab for a year after treatment\" adds a detail the source lacks. The source says only \"one year of immunotherapy\" in the adjuvant setting and never says what treatment came before.",
+        "The article says she spoke to Adnkronos Salute \"on 10 December\". The source only gives a Dec. 10 dateline, not the date of any interview, so this is a minor inference."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://jen.jiji.com/partners/adnkronos/20261211KRONOS-202612121805833897_eng/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:916380ffa6c70f6d",
+      "source": "rss",
+      "url": "https://jen.jiji.com/partners/adnkronos/20261211KRONOS-202612121805833897_eng/",
+      "title": "Lung Cancer, Queirolo (IEO): \"Cemiplimab Reduces the Risk of Death by 37%\"",
+      "author_name": "jiji press",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T13:57:28+00:00",
+      "extra": {
+        "feed": "Google News — respiratory trial results",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
