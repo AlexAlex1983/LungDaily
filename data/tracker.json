@@ -1114,5 +1114,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-11T10:47:31+00:00"
+  },
+  "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance": {
+    "kind": "approval",
+    "body": "National Medical Products Administration (NMPA)",
+    "subject": "Breztri Aerosphere",
+    "condition": "asthma",
+    "country": "China",
+    "outcome": "label expanded",
+    "date": "2026-12-11",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-11T13:00:21+00:00"
   }
 }
