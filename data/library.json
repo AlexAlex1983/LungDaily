@@ -358,7 +358,8 @@
     "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg",
     "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg",
     "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg",
-    "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long": "research/research-07.jpg"
+    "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long": "research/research-07.jpg",
+    "2026-12-11-link-between-pm2-5-and-severe-copd-exacerbations-reversed-during-covid": "airways/airways-19.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -489,7 +490,7 @@
     "pharma/pharma-06.jpg": 250,
     "pharma/pharma-23.jpg": 253,
     "pharma/pharma-09.jpg": 257,
-    "airways/airways-19.jpg": 129,
+    "airways/airways-19.jpg": 360,
     "data/data-13.jpg": 130,
     "airways/airways-18.jpg": 131,
     "pharma/pharma-20.jpg": 264,
@@ -572,5 +573,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 359
+  "counter": 360
 }
