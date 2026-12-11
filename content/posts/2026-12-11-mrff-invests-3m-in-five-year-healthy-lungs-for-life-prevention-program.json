@@ -45,5 +45,11 @@
   },
   "status": "published",
   "published_at": "2026-12-11T10:37:55+00:00",
-  "shared": {}
+  "shared": {
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4f7owke6e2b",
+    "featured_email": {
+      "to": "media@lungfoundation.com.au",
+      "at": "2026-12-11T10:47:08+00:00"
+    }
+  }
 }
