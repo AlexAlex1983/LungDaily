@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-11-chmp-backs-taletrectinib-for-adults-with-ros1-positive-advanced-non-sm",
+  "headline": "CHMP backs taletrectinib for adults with ROS1-positive advanced non-small cell lung cancer",
+  "dek": "Eisai Europe said the EMA's CHMP has adopted a positive opinion recommending authorisation of taletrectinib; the European Commission will now review the opinion.",
+  "body": "Eisai Europe Ltd. announced on 11 December 2026 that the Committee for Medicinal Products for Human Use (CHMP) of the European Medicines Agency has adopted a positive opinion recommending authorisation of taletrectinib. The proposed indication is the treatment of adults with ROS1-positive advanced non-small cell lung cancer (NSCLC).\n\nThe opinion will now be reviewed by the European Commission, which grants marketing authorisations under the EU's centralised procedure. Miguel Marcão, Senior Vice President, Eisai EMEA Commercial Operations, said the company was \"encouraged\" and described the opinion as \"an important step towards marketing authorisation in Europe for ROS1-positive NSCLC\".\n\nAccording to the company, the opinion is supported by data from two pivotal, multicentre, single-arm, open-label phase 2 studies, TRUST-I and TRUST-II. A pooled analysis of the TRUST programme was published in April 2025, with updated longer follow-up data presented in April 2026.\n\nTaletrectinib is an oral ROS1 inhibitor. The US Food and Drug Administration approved it on 11 June 2025 for adults with locally advanced or metastatic ROS1-positive NSCLC. It is also approved for advanced ROS1-positive NSCLC in Japan and China, where other companies market it. On 13 January 2026, Eisai and Nuvation Bio announced an exclusive licensing and collaboration agreement covering Europe and additional countries, with Eisai leading regulatory submissions in those territories.\n\nThe company said ROS1-positive NSCLC is typically diagnosed in people who have never smoked or have a limited smoking history, and that an estimated 2% of NSCLC patients have ROS1-positive disease.",
+  "key_quote": "We are encouraged by the positive CHMP opinion for taletrectinib, which represents an important step towards marketing authorisation in Europe for ROS1-positive NSCLC.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [
+    "Miguel Marcão"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-11T17:11:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/taletrectinib-receives-positive-chmp-opinion-160700739.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b9f6f8416aff2382",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/taletrectinib-receives-positive-chmp-opinion-160700739.html",
+    "title": "Taletrectinib Receives Positive CHMP Opinion for the Treatment of Adults With ROS1-Positive Advanced Non-Small Cell Lung Cancer",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T16:07:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-27T17:09:26+00:00",
-    "id": "rss:bedb68bb4189fa7e",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Common Cold Virus Raised an Immune Protein Tied to Asthma Attacks, and Blocking It Eased Flares in Mice",
-    "url": "https://www.medicaldaily.com/common-cold-g-csf-asthma-attacks-mice-481791",
-    "why": "writer: Only a headline is usable; page text is unrelated scraped headlines."
-  },
-  {
     "at": "2026-11-28T05:08:51+00:00",
     "id": "linkedin:7532234442568896512",
     "kind": "writer",
@@ -823,5 +812,16 @@
     "title": "Anti-Inflammatory Drug Shrank High-Risk Lung Nodules in 10 of 15 Patients in Early MD Anderson Prevention Trial",
     "url": "https://www.medicaldaily.com/canakinumab-lung-nodules-prevention-trial-md-anderson-482298",
     "why": "writer: Only a headline and one-sentence teaser on the study; no methods or findings detail."
+  },
+  {
+    "at": "2026-12-11T17:11:55+00:00",
+    "id": "x:2131432166911308074",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "American Thoracic Society (ATS)",
+    "title": "Lawrence Nogee, MD, Johns Hopkins University School of Medicine, discusses the new ATS Clinical Practice Guideline for treating children with interstitial lung ",
+    "url": "https://x.com/atscommunity/status/2131432166911308074",
+    "why": "writer: Podcast teaser only; no findings or guideline content stated."
   }
 ]
