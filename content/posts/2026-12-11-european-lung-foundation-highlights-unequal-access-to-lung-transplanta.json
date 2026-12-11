@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-11-european-lung-foundation-highlights-unequal-access-to-lung-transplanta",
+  "headline": "European Lung Foundation highlights unequal access to lung transplantation across Europe",
+  "dek": "On Universal Health Coverage Day, the European Lung Foundation published a page on why lung transplant access varies between European countries and what needs to change.",
+  "body": "The European Lung Foundation (ELF) marked Universal Health Coverage Day with a post on X saying that access to life-saving lung transplantation should not depend on where a person lives. It linked to an information page on access and equity in lung transplantation in Europe.\n\nAccording to the page, lung transplantation can be a life-saving option for people with severe lung disease when other treatments are no longer effective, but access varies across the continent. As part of the Chair's Campaign, ELF ran two surveys: one gathering views from people with lived experience of lung disease and their carers, and one collecting data from transplant centres on capacity, services and practices. The page also points to an interactive map from the European Society for Organ Transplantation showing transplant centres and activities by country.\n\nThe page lists factors behind the unequal access. Several European countries have no established lung transplant services. Referral pathways differ, and some countries face significant delays in reaching specialist care. People in rural regions face heavy travel burdens, and national donation rates vary, including between opt-in and opt-out systems. Healthcare cost differences create barriers to cross-border care, and limited numbers of transplant surgeons, pulmonologists and intensive care capacity can delay programme expansion. Policy, administrative and language issues can also complicate the search for options abroad, despite EU policies designed to help cross-border healthcare.\n\nAmong the actions ELF says are needed is setting up or expanding transplant services with good staffing and long-term sustainability. It cites the Medical University of Vienna's lung transplant academy, which offers twice-yearly training programmes, as a model that programmes could build on.\n\nA video on the page features ELF Chair Dimitris Kontopidis, Lena Polychroni, who has lived experience of transplantation, and Professor Michael Perch, a healthcare professional working in the field.",
+  "key_quote": "Access to life-saving lung transplantation should not depend on where you live.",
+  "tags": [
+    "equity",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Dimitris Kontopidis",
+    "Lena Polychroni",
+    "Michael Perch"
+  ],
+  "for_patients": "The European Lung Foundation says access to lung transplantation varies across Europe depending on where people live. It has published a page explaining the reasons, such as differences in services, referral routes and organ donation rates.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-11T08:11:16+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131293412598902786",
+    "url": "https://x.com/EuropeanLung/status/2131293412598902786"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131293412598902786",
+    "source": "x",
+    "url": "https://x.com/EuropeanLung/status/2131293412598902786",
+    "title": "",
+    "author_name": "European Lung Foundation",
+    "author_handle": "EuropeanLung",
+    "author_url": "https://x.com/EuropeanLung",
+    "published_at": "2026-12-11T07:42:01+00:00",
+    "extra": {
+      "tweet_id": "2131293412598902786",
+      "query_kind": "voices",
+      "links": [
+        "https://europeanlung.org/en/information-hub/living-with-a-lung-condition/lung-transplant/lung-transplantation-in-europe-access-and-equity/",
+        "https://x.com/EuropeanLung/status/2131293412598902786/photo/1"
+      ],
+      "author_followers": 13822,
+      "author_id": "121759520",
+      "page_fetched": true,
+      "linked_url": "https://europeanlung.org/en/information-hub/living-with-a-lung-condition/lung-transplant/lung-transplantation-in-europe-access-and-equity/"
+    }
+  },
+  "status": "ready"
+}

@@ -5087,5 +5087,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-11-aerorx-doses-first-patient-in-phase-2b-trial-of-nebulised-laba-lama-ae",
+    "headline": "AeroRx doses first patient in Phase 2b trial of nebulised LABA+LAMA AERO-007 for COPD",
+    "dek": "AeroRx Therapeutics said the multicentre study of its once-daily nebulised indacaterol and glycopyrrolate combination will enrol 64 patients, with topline results expected in the second half of 2027.",
+    "body": "AeroRx Therapeutics, a clinical-stage company based in La Jolla, California, announced that the first patient has been dosed in a Phase 2b study of inhaled AERO-007 in people with chronic obstructive pulmonary disease (COPD). AERO-007 is a fixed-dose combination of indacaterol, a long-acting beta-agonist (LABA), and glycopyrrolate, a long-acting muscarinic antagonist (LAMA). It is being evaluated for once-daily dosing via nebulisation.\n\nThe multicentre, double-blind, placebo-controlled study is expected to enrol 64 patients and includes eight treatment arms. Each patient will undergo two 14-day treatment periods separated by a washout period. According to the company, the study is designed to determine the optimal dose and dosing schedule of the individual components, confirm the efficacy profile of the combination, and assess potential pharmacokinetic interactions between the components. Topline results are expected in the second half of 2027.\n\nThe company said the study builds on positive Phase 2a results showing clinically meaningful bronchodilation sustained through 24 hours. Modelling-based population pharmacokinetic and efficacy analyses presented at the European Respiratory Society Congress 2026 provided further support for once-daily dosing and for selecting AERO-007 120/60 µg as the highest dose in the Phase 2b study. The formulation is delivered through a 510(k)-cleared standard jet nebuliser.\n\nAhmet Tutuncu, co-founder and chief executive officer of AeroRx, said dosing the first patient was \"an important step\" for patients who require or prefer nebulised treatment. Nick Hanania, professor of medicine at Baylor College of Medicine, said clinicians currently have no nebulised fixed-dose LABA+LAMA option and that, if successful, AERO-007 could expand treatment options for patients poorly served by handheld inhalers.\n\nThe company cited figures that up to 75 percent of patients do not receive the full dose from handheld inhalers, and that as many as 50 percent of people with COPD remain symptomatic on LABA+LAMA maintenance therapy delivered that way.",
+    "key_quote": "Clinicians currently have no nebulized fixed-dose LABA+LAMA option",
+    "tags": [
+      "copd",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Ahmet Tutuncu",
+      "Nick Hanania"
+    ],
+    "for_patients": "A Phase 2b trial has begun testing AERO-007, a once-daily nebulised treatment combining two long-acting bronchodilators, in people with COPD. It is still an early-stage trial, with results expected in the second half of 2027.",
+    "category": "approvals",
+    "score": 6.0,
+    "created_at": "2026-12-11T08:10:52+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: calls AERO-007 \"a once-daily nebulised treatment\" as if once-daily dosing were established. The source says it is only \"being evaluated for once-daily dosing,\" and the Phase 2b study exists to determine the dose and dosing schedule.",
+        "for_patients: calls the trial \"early-stage,\" which the source does not say. Phase 2b is a mid-stage study that follows positive Phase 2a results, so the label is a loose characterisation that could mislead.",
+        "Minor: the article says the company is \"based in La Jolla, California,\" but the source only gives La Jolla in the press-release dateline, not as a stated headquarters."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.biospace.com/press-releases/aerorx-therapeutics-doses-first-patient-in-phase-2b-study-of-inhaled-aero-007-the-first-potential-nebulized-laba-lama-fixed-dose-combination-in-clinical-development-for-copd"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:18ddf5b765dd8cd9",
+      "source": "rss",
+      "url": "https://www.biospace.com/press-releases/aerorx-therapeutics-doses-first-patient-in-phase-2b-study-of-inhaled-aero-007-the-first-potential-nebulized-laba-lama-fixed-dose-combination-in-clinical-development-for-copd",
+      "title": "AeroRx Therapeutics Doses First Patient in Phase 2b Study of Inhaled AERO-007, the First Potential Nebulized LABA+LAMA Fixed-Dose Combination in Clinical Development for COPD",
+      "author_name": "BioSpace",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:10:34+00:00",
+      "extra": {
+        "feed": "Google News — COPD",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

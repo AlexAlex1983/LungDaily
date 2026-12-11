@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-11-new-york-law-requiring-no-cost-asthma-inhaler-coverage-takes-effect-in",
+  "headline": "New York law requiring no-cost asthma inhaler coverage takes effect in January",
+  "dek": "A law signed in 2025 will require state-regulated health plans to cover at least one rescue and one maintenance inhaler with no out-of-pocket cost, Spectrum News reported.",
+  "body": "A law signed in 2025 will take effect in January, requiring state-regulated health insurance plans in New York to cover at least one rescue inhaler and one maintenance inhaler at no out-of-pocket cost, according to Spectrum News.\n\nState Sen. Gustavo Rivera, chair of the state Senate Health Committee and sponsor of the bill, said patients \"will no longer have to pay deductibles, copayments, coinsurance, or other cost-sharing expenses for their prescribed asthma inhalers.\"\n\nDr. Sharon Yee, president of the New York Allergy & Asthma Society, said she treats patients \"every day\" who struggle to afford the medicine they need. Some, she said, try to stretch out their inhaler use and take it only when they think it is very necessary. \"That's not the right way of treating asthma,\" she said.\n\nAssemblymember and state Sen.-elect Jessica González-Rojas sponsored the bill in the Assembly. She said it eliminates out-of-pocket costs for covered rescue and maintenance inhalers, and added that health equity also means addressing pollution. She said low-income communities and communities of colour continue to bear a disproportionate burden of environmental pollution.\n\nThe article notes that the South Bronx area known as \"Asthma Alley\" has, according to Columbia University research, \"one of the highest death and disease rates from asthma in the country\", along with northern Manhattan. Rochester, Syracuse, Albany and Poughkeepsie rank in the top 30 of the Asthma and Allergy Foundation of America's 2026 \"Asthma Capitals\".",
+  "key_quote": "Access to an inhaler should never depend on how much money you have in your pocket.",
+  "tags": [
+    "asthma",
+    "policy",
+    "equity",
+    "therapeutics"
+  ],
+  "people": [
+    "Sharon Yee",
+    "Gustavo Rivera",
+    "Jessica González-Rojas"
+  ],
+  "for_patients": "From January, state-regulated health plans in New York must cover at least one rescue inhaler and one maintenance inhaler with no out-of-pocket cost, under a law signed in 2025. This means no deductibles, copayments or coinsurance for those inhalers.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-11T08:11:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/10/new-york-asthma-inhalers"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7319963c6b079be3",
+    "source": "rss",
+    "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/10/new-york-asthma-inhalers",
+    "title": "New law aims to improve New Yorkers access to asthma inhalers",
+    "author_name": "Spectrum News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:10:00+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Friday, 11 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Will Omalizumab Cut Exacerbations in Allergic COPD? With Nirupama Putcha, MD, MHS",
+      "url": "https://www.hcplive.com/view/will-omalizumab-cut-exacerbations-allergic-copd-putcha",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-09",
+      "topic": "copd",
+      "summary": "The NIAID-funded COPD-OMA trial, announced by the American Lung Association, is testing whether omalizumab reduces exacerbations in COPD patients with allergic features. It is enrolling through the Airways Clinical Research Centers network (about 22 sites) with Genentech support."
+    },
+    {
+      "title": "Could the air your grandmother breathed affect your risk of asthma?",
+      "url": "https://www.news-medical.net/news/20261207/Could-the-air-your-grandmother-breathed-affect-your-risk-of-asthma.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A nationwide Swedish study of 85,963 children found that exposure to locally emitted air pollutants during both maternal and grandmaternal pregnancies was associated with higher odds of childhood asthma."
+    },
+    {
+      "title": "Air pollution may be linked to nearly half of tuberculosis cases worldwide",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-tuberculosis-cases.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "An international study in Annals of the American Thoracic Society, involving Rutgers researchers, estimates that PM2.5 exposure from household and outdoor air pollution was associated with nearly half of global tuberculosis cases in 2023. The authors note the associations do not establish causality."
+    },
+    {
+      "title": "Combinations of air pollutants linked to worse lung function in middle-aged and older adults, especially men",
+      "url": "https://medicalxpress.com/news/2026-12-combinations-air-pollutants-linked-worse.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "Using Canadian Longitudinal Study on Aging data published in PLOS Global Public Health, researchers linked combined exposure to multiple pollutants with poorer lung function, particularly in men. They argue for multipollutant air quality standards."
+    },
+    {
+      "title": "Targeting inflammatory pathway shows early promise in preventing lung cancer development",
+      "url": "https://www.mdanderson.org/newsroom/targeting-inflammatory-pathway-shows-early-promise-in-preventing.h00-159860868.html",
+      "publisher": "MD Anderson Cancer Center",
+      "published_date": "2026-12-10",
+      "topic": "lung_cancer",
+      "summary": "A Nature Medicine study identified interleukin-1 signalling as a potential driver of progression from precancerous lung lesions to invasive cancer. In an early phase 2 trial of the IL-1 beta inhibitor canakinumab in patients with high-risk lung nodules, most lesions shrank and most patients remained cancer-free at six months, though the sample is small and follow-up short."
+    }
+  ]
+}
