@@ -357,7 +357,8 @@
     "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg",
     "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg",
     "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg",
-    "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg"
+    "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg",
+    "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long": "research/research-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -387,7 +388,7 @@
     "research/research-12.jpg": 350,
     "airways/airways-02.jpg": 255,
     "research/research-14.jpg": 355,
-    "research/research-07.jpg": 196,
+    "research/research-07.jpg": 359,
     "airways/airways-14.jpg": 258,
     "airways/airways-08.jpg": 266,
     "pollution/pollution-12.jpg": 344,
@@ -571,5 +572,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 358
+  "counter": 359
 }
