@@ -355,7 +355,8 @@
     "2026-12-10-beat-sc-bevacizumab-added-to-atezolizumab-regimen-improves-pfs-but-not": "pharma/pharma-12.jpg",
     "2026-12-10-inhaled-corticosteroid-dispensing-fell-to-48-1-across-pregnancy-in-jap": "asthma/asthma-17.jpg",
     "2026-12-10-nebulised-glycopyrronium-formoterol-budesonide-matches-triple-inhaler": "research/research-14.jpg",
-    "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg"
+    "2026-12-11-stephen-v-liu-biomarker-testing-in-resected-early-stage-nsclc-is-risin": "ctscan/ctscan-05.jpg",
+    "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -498,7 +499,7 @@
     "lungs/lungs-18.jpg": 138,
     "globe/globe-07.jpg": 140,
     "airways/airways-23.jpg": 141,
-    "asthma/asthma-19.jpg": 142,
+    "asthma/asthma-19.jpg": 357,
     "airways/airways-21.jpg": 143,
     "airways/airways-25.jpg": 144,
     "city/city-11.jpg": 145,
@@ -569,5 +570,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 356
+  "counter": 357
 }
