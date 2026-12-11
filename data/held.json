@@ -3899,56 +3899,6 @@
     "status": "held"
   },
   {
-    "slug": "2026-12-03-survey-only-11-of-clinicians-use-comprehensive-approach-to-monitor-chi",
-    "headline": "Survey: only 11% of clinicians use comprehensive approach to monitor children's asthma",
-    "dek": "A study of 951 healthcare professionals in 78 countries found wide differences in how paediatric asthma is monitored, with only 11% following a comprehensive approach that included home monitoring.",
-    "body": "A new international study has highlighted differences in how children's asthma is monitored, according to a LinkedIn post by the Global Allergy & Airways Patient Platform (GAAPP). GAAPP said members of its team co-authored the study. The study, published in Pediatric Allergy and Immunology ([Anastasiou et al., 2026](https://doi.org/10.1111/pai.70526)), lists Tonya A. Winders among its co-authors.\n\nThe researchers drew on responses from 951 healthcare professionals across 78 countries. According to the post, nearly half relied mainly on clinical assessments, with some lung function testing but limited use of airway inflammation tests or monitoring between appointments. Only 11% followed a comprehensive approach that also incorporated home monitoring.\n\nLung function and airway inflammation testing were more commonly used in specialist services and in Western and Northern Europe, GAAPP said.\n\nThe post said the findings point to opportunities to improve access to appropriate testing, particularly in primary care, and to explore practical ways of supporting monitoring at home. It added that, because the study surveyed clinicians rather than measuring children's outcomes, further research is needed to establish which approaches improve care.\n\nGAAPP said the study is open access.",
-    "key_quote": "Only 11% followed a comprehensive approach that also incorporated home monitoring.",
-    "tags": [
-      "asthma",
-      "paediatrics",
-      "primary-care",
-      "diagnostics"
-    ],
-    "people": [
-      "Tonya Winders"
-    ],
-    "for_patients": "A survey of healthcare professionals in 78 countries found that few use a full approach to monitoring children's asthma, including checks at home. The study did not measure children's health outcomes.",
-    "category": "research",
-    "score": 7.0,
-    "created_at": "2026-12-03T05:09:28+00:00",
-    "checker": {
-      "pass": false,
-      "issues": [
-        "The dek says home monitoring was 'rarely part of routine practice'. The source only says that 11% followed a comprehensive approach that included home monitoring, and that nearly half made limited use of monitoring between appointments. It does not say how often home monitoring was used overall, so 'rarely' overstates it.",
-        "The 'people' field lists Ruth Tal-Singer and Tonya Winders. The source only tags them in the post and never says they co-authored the study or were involved in it. Listing them implies a role the source does not support."
-      ],
-      "resolved": "2026-12-11: dek no longer says 'rarely'; Ruth Tal-Singer removed (not an author); Tonya A. Winders confirmed in the published paper's byline (PMC13746309) and the paper is now cited."
-    },
-    "embed": {
-      "type": "linkedin",
-      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7533954599959851010",
-      "url": "https://www.linkedin.com/posts/global-allergy-asthma-patient-platform_gaappresearch-asthma-pediatricasthma-activity-7533954601033740288-F58_"
-    },
-    "mentions": [],
-    "source": {
-      "id": "linkedin:7533954601033740288",
-      "source": "linkedin",
-      "url": "https://www.linkedin.com/posts/global-allergy-asthma-patient-platform_gaappresearch-asthma-pediatricasthma-activity-7533954601033740288-F58_",
-      "title": "",
-      "author_name": "Global Allergy & Airways Patient Platform",
-      "author_handle": "",
-      "author_url": "https://www.linkedin.com/company/global-allergy-asthma-patient-platform/posts",
-      "published_at": "2026-12-02T18:05:50+00:00",
-      "extra": {
-        "urn": "urn:li:share:7533954599959851010",
-        "embed_url": "",
-        "via": "profiles"
-      }
-    },
-    "status": "held"
-  },
-  {
     "slug": "2026-12-04-divarasib-improves-progression-free-survival-over-sotorasib-or-adagras",
     "headline": "Divarasib improves progression-free survival over sotorasib or adagrasib in phase III Krascendo 1 trial",
     "dek": "Results presented at ESMO 2026 show divarasib met its primary endpoint in previously treated KRAS G12C-mutant advanced or metastatic NSCLC, according to IASLC's ILCN.",

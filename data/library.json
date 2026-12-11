@@ -359,7 +359,8 @@
     "2026-12-11-lower-serum-bile-acids-linked-to-worse-cough-in-asthma-oral-tdca-reduc": "asthma/asthma-19.jpg",
     "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg",
     "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long": "research/research-07.jpg",
-    "2026-12-11-link-between-pm2-5-and-severe-copd-exacerbations-reversed-during-covid": "airways/airways-19.jpg"
+    "2026-12-11-link-between-pm2-5-and-severe-copd-exacerbations-reversed-during-covid": "airways/airways-19.jpg",
+    "2026-12-03-survey-only-11-of-clinicians-use-comprehensive-approach-to-monitor-chi": "asthma/asthma-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -521,7 +522,7 @@
     "research/research-10.jpg": 324,
     "pharma/pharma-10.jpg": 296,
     "globe/globe-19.jpg": 160,
-    "asthma/asthma-01.jpg": 161,
+    "asthma/asthma-01.jpg": 361,
     "asthma/asthma-18.jpg": 162,
     "pollution/pollution-09.jpg": 310,
     "research/research-05.jpg": 330,
@@ -573,5 +574,5 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340
   },
-  "counter": 360
+  "counter": 361
 }
