@@ -21,8 +21,10 @@ on:
 permissions:
   contents: write
 
+# Own group: GitHub keeps only ONE pending run per concurrency group, so sharing "pipeline"
+# let a newer queued Pipeline run cancel the weekly newsletter while it waited (run #29).
 concurrency:
-  group: pipeline
+  group: newsletter
   cancel-in-progress: false
 
 jobs:

@@ -799,7 +799,17 @@ print("OK — articles built:", n, "| example:", slug)
 '''
 
 
+def check_workflows() -> None:
+    """Low-frequency workflows must not share the busy "pipeline" concurrency group:
+    GitHub keeps one pending run per group, so a queued Pipeline run cancels them."""
+    import yaml
+    wf = yaml.safe_load((PROJECT / ".github/workflows/newsletter.yml").read_text())
+    assert wf["concurrency"]["group"] != "pipeline", "newsletter must not queue behind Pipeline"
+    print("ok: newsletter workflow has its own concurrency group")
+
+
 def main() -> int:
+    check_workflows()
     tmp = Path(tempfile.mkdtemp(prefix="lungdaily-test-"))
     dst = tmp / "proj"
     shutil.copytree(PROJECT, dst, ignore=shutil.ignore_patterns("site", "__pycache__", ".git"))
