@@ -360,7 +360,8 @@
     "2026-12-11-stricter-eu-air-quality-rules-take-effect-more-than-halving-annual-pm2": "pollution/pollution-04.jpg",
     "2026-12-11-pure-study-lower-respiratory-infections-linked-to-twofold-rise-in-long": "research/research-07.jpg",
     "2026-12-11-link-between-pm2-5-and-severe-copd-exacerbations-reversed-during-covid": "airways/airways-19.jpg",
-    "2026-12-03-survey-only-11-of-clinicians-use-comprehensive-approach-to-monitor-chi": "asthma/asthma-01.jpg"
+    "2026-12-03-survey-only-11-of-clinicians-use-comprehensive-approach-to-monitor-chi": "asthma/asthma-01.jpg",
+    "2026-12-11-mrff-invests-3m-in-five-year-healthy-lungs-for-life-prevention-program": "lungs/lungs-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -572,7 +573,8 @@
     "cells/cells-03.jpg": 332,
     "data/data-10.jpg": 333,
     "cells/cells-11.jpg": 336,
-    "nature/nature-10.jpg": 340
+    "nature/nature-10.jpg": 340,
+    "lungs/lungs-13.jpg": 362
   },
-  "counter": 361
+  "counter": 362
 }
