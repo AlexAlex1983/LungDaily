@@ -785,6 +785,14 @@ build.build()
 _art = (site / "news" / _first["slug"] / "index.html").read_text()
 assert f'source-pics/{_first["slug"]}.jpg' in _art and "Picture: Example News" in _art and "Picture%20removal" in _art, "source picture not on article"
 assert (site / "source-pics" / f"{_first['slug']}.jpg").exists()
+# the share card (LinkedIn/Bluesky/og:image) is the same publisher picture, and LinkedIn credits it
+assert (site / "cards" / f"{_first['slug']}.png").exists()
+_card = _Img.open(site / "cards" / f"{_first['slug']}.png").convert("RGB")
+assert _card.size == (1200, 630) and _card.getpixel((600, 315)) == (0, 0, 0), "share card is not the publisher picture"
+from lungdaily.linkedin_share import little_text as _lt, plain_text as _pt0
+assert "Picture: Example News" in _lt(_first, "https://lungdaily.org/news/x/", [], [])
+assert "Picture: Example News" in _pt0(_first, "https://lungdaily.org/news/x/", [])
+assert "Picture:" not in _pt0(dict(_first, slug="no-such-slug"), "https://lungdaily.org/news/x/", [])
 assert "Picture%20removal" in (site / "editorial-policy" / "index.html").read_text()
 print("OK source pictures")
 # newsletter sign-up line in social posts (utm-tagged; X only when links are on, never cutting the headline)

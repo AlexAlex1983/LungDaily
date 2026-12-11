@@ -124,13 +124,14 @@ pictures:
   library_share: 1.0              # share of articles that get an illustration; the rest keep the plain card
 
 # Source pictures, Techmeme-style: the original story's own preview picture (og:image), shown at card size with
-# the publisher named and linked. Only on our site: social posts keep our own card. Pictures credited to photo
+# the publisher named and linked; also the share card for LinkedIn/Bluesky (same picture as the article page;
+# LinkedIn text says "Picture: <publisher>"; Alex, 11 Dec 2026). Pictures credited to photo
 # agencies/stock libraries are skipped. Takedown: add the publisher's domain to never_domains, or delete
 # content/source-pics/<slug>.jpg (that article is not tried again).
 source_pictures:
   enabled: true
   per_build: 8                    # articles tried per site build (each article is tried once)
-  never_domains: []               # publishers who asked us not to show their pictures, e.g. ["example.com"]
+  never_domains: ["2minutemedicine.com"]   # publishers who asked us not to show their pictures (2 Minute Medicine: copyright request to Metabolics Daily, 10 Dec 2026)
   agencies: []                    # extra photo-agency names to skip (Getty, Reuters, AP, AFP, Shutterstock, Alamy... built in)
 
 amplify:

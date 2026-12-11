@@ -94,7 +94,7 @@ def build() -> int:
     # assign library pictures oldest-first so the rotation is stable across rebuilds
     lib_pics = {}
     for p in sorted(posts, key=lambda r: r["date"]):
-        if not p["has_picture"]:
+        if not p["has_picture"] and not p.get("source_pic"):   # the publisher's picture is used instead
             try:
                 lib_pics[p["slug"]] = images.library_picture(p, lib_state, lib_index, float(pics_cfg.get("library_share", 1.0)))
             except Exception as e:
@@ -106,7 +106,13 @@ def build() -> int:
     for p in posts:
         try:
             pic = images.custom_image(p["slug"]) or lib_pics.get(p["slug"])
-            if pic:
+            sp = p.get("source_pic")
+            if sp:   # the publisher's picture is also the share card (LinkedIn, X, Bluesky, link previews)
+                # Alex, 11 Dec 2026: same as Metabolics Daily — the picture the article page shows, no overlay
+                images.render_custom(p, source_pics.PICS / sp["file"], OUT / "cards" / f"{p['slug']}.png",
+                                     p["category_label"], variant="thumb")
+                images.render(p, OUT / "thumbs" / f"{p['slug']}.png", p["category_label"], variant="thumb")
+            elif pic:
                 images.render_custom(p, pic, OUT / "cards" / f"{p['slug']}.png", p["category_label"])
                 images.render_custom(p, pic, OUT / "thumbs" / f"{p['slug']}.png", p["category_label"], variant="thumb")
             else:
