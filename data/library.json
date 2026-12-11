@@ -366,7 +366,8 @@
     "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance": "pharma/pharma-19.jpg",
     "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks": "globe/globe-11.jpg",
     "2026-12-11-survey-of-104-trial-participants-in-argentina-finds-81-willing-to-join": "research/research-06.jpg",
-    "2026-12-11-european-lung-foundation-highlights-unequal-access-to-lung-transplanta": "tobacco/tobacco-16.jpg"
+    "2026-12-11-european-lung-foundation-highlights-unequal-access-to-lung-transplanta": "tobacco/tobacco-16.jpg",
+    "2026-12-11-kelvin-lau-ai-can-aid-surgical-risk-prediction-but-autonomous-surgery": "data/data-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -580,7 +581,8 @@
     "cells/cells-11.jpg": 336,
     "nature/nature-10.jpg": 340,
     "lungs/lungs-13.jpg": 362,
-    "globe/globe-11.jpg": 365
+    "globe/globe-11.jpg": 365,
+    "data/data-05.jpg": 368
   },
-  "counter": 367
+  "counter": 368
 }
