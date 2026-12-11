@@ -48,6 +48,10 @@
   },
   "status": "published",
   "published_at": "2026-12-11T10:17:37+00:00",
-  "shared": {},
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-11T10:37:00+00:00",
+    "bluesky": "posted (uri lost: run #1182 state push failed)"
+  },
   "newsletter_include": true
 }
