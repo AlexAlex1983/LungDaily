@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-11-china-approves-astrazeneca-s-breztri-aerosphere-for-asthma-maintenance",
+  "headline": "China approves AstraZeneca's Breztri Aerosphere for asthma maintenance in patients aged 12 and over",
+  "dek": "China's NMPA has approved the single-inhaler triple therapy for asthma in adults and adolescents, according to an industry observer on X.",
+  "body": "China's National Medical Products Administration (NMPA) has approved AstraZeneca's Breztri Aerosphere for asthma maintenance treatment, according to a post on X by Minhua Chu, who covers the Chinese biopharma industry.\n\nThe approval covers adults and adolescents aged 12 years and over. The formulation is budesonide/glycopyrronium/formoterol at 160/14.4/4.8 μg.\n\nChu described the product as a single-inhaler, fixed-dose triple therapy combining an inhaled corticosteroid (ICS), a long-acting beta-agonist (LABA) and a long-acting muscarinic antagonist (LAMA).\n\nBreztri Aerosphere had previously been approved in China for COPD maintenance treatment, Chu wrote. The new decision adds asthma to the indications for which it is approved in the country.",
+  "key_quote": "Single-inhaler fixed-dose triple therapy (ICS/LABA/LAMA).",
+  "tags": [
+    "asthma",
+    "copd",
+    "therapeutics"
+  ],
+  "people": [
+    "Minhua Chu"
+  ],
+  "for_patients": "A single inhaler combining three medicines has been approved in China for long-term asthma treatment in people aged 12 and over. It was already approved there for COPD.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-11T11:08:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131333671651258850",
+    "url": "https://x.com/chuminhua432/status/2131333671651258850"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131333671651258850",
+    "source": "x",
+    "url": "https://x.com/chuminhua432/status/2131333671651258850",
+    "title": "",
+    "author_name": "Minhua Chu",
+    "author_handle": "chuminhua432",
+    "author_url": "https://x.com/chuminhua432",
+    "published_at": "2026-12-11T10:22:00+00:00",
+    "extra": {
+      "tweet_id": "2131333671651258850",
+      "query_kind": "keywords",
+      "links": [],
+      "author_followers": 6115,
+      "author_id": "3643934180"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks",
+  "headline": "European Council adopts recommendation on cardiovascular health checks, including respiratory function assessment",
+  "dek": "EU countries will be advised on developing health checks for cardiovascular and related diseases that include respiratory function assessment, the European Respiratory Society said.",
+  "body": "The European Council has adopted a European Commission recommendation on cardiovascular health checks in Europe, the European Respiratory Society (ERS) said in a post on X. The recommendation includes respiratory function assessment.\n\nAccording to ERS, the Commission proposed the Council recommendations earlier this year. Their adoption means EU countries will be given advice on how to develop and implement effective, accessible health checks aimed at improving early detection of cardiovascular and related diseases.\n\nERS said it worked to ensure respiratory function was considered in the guidelines. It said respiratory and cardiovascular diseases share risk factors, and that respiratory disease can lead to worse cardiovascular outcomes. According to ERS, including respiratory considerations can improve the effectiveness of health checks, optimise treatment pathways and give a more holistic view of a person's health. The society described the outcome as the culmination of advocacy by ERS and the European Lung Foundation (ELF).\n\nERS said that integrating targeted respiratory function assessment into cardiovascular health checks for people at higher risk will support earlier detection of respiratory disease, improve cardiovascular risk stratification and contribute to more integrated prevention pathways.\n\nProf. Raquel Duarte, ERS Director of Scientific Affairs to the European Union, said ERS had advocated for the recommendation for a long time. She said the Council's adoption \"can act as a game-changer for early detection in Europe\" and would be key to changing the outlook for prevention of non-communicable diseases, including chronic respiratory diseases such as COPD and asthma.\n\nDuarte said cross-disease health checks have the potential to be more efficient, and could help identify disease at an early stage, allowing earlier diagnosis and reducing the disease burden, including economic costs, posed by chronic respiratory diseases and other non-communicable diseases.",
+  "key_quote": "Respiratory and cardiovascular health are intrinsically linked; the risk factors and drivers of one often overlap with the other.",
+  "tags": [
+    "policy",
+    "screening",
+    "copd",
+    "asthma",
+    "ncds"
+  ],
+  "people": [
+    "Raquel Duarte"
+  ],
+  "for_patients": "The European Council has adopted a recommendation that EU countries be advised to include a lung function check in health checks for heart and related diseases. The aim is to spot lung conditions such as COPD and asthma earlier.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-11T11:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131307002152264005",
+    "url": "https://x.com/EuroRespSoc/status/2131307002152264005"
+  },
+  "mentions": [
+    "EUCouncil",
+    "EU_Commission"
+  ],
+  "source": {
+    "id": "x:2131307002152264005",
+    "source": "x",
+    "url": "https://x.com/EuroRespSoc/status/2131307002152264005",
+    "title": "",
+    "author_name": "ERS",
+    "author_handle": "EuroRespSoc",
+    "author_url": "https://x.com/EuroRespSoc",
+    "published_at": "2026-12-11T08:36:01+00:00",
+    "extra": {
+      "tweet_id": "2131307002152264005",
+      "query_kind": "voices",
+      "links": [
+        "https://www.ersnet.org/news-and-features/news/countries-to-be-advised-to-make-respiratory-health-tests-routine-after-landmark-european-council-recommendation/",
+        "https://x.com/EuroRespSoc/status/2131307002152264005/photo/1"
+      ],
+      "author_followers": 31678,
+      "author_id": "121685027",
+      "page_fetched": true,
+      "linked_url": "https://www.ersnet.org/news-and-features/news/countries-to-be-advised-to-make-respiratory-health-tests-routine-after-landmark-european-council-recommendation/"
+    }
+  },
+  "status": "ready"
+}

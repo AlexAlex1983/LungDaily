@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-11-no-single-near-point-of-care-blood-test-met-who-criteria-for-predictin",
+  "headline": "No single near-point-of-care blood test met WHO criteria for predicting TB in exposed contacts",
+  "dek": "A multi-country cohort study of more than 3,000 contacts of TB index cases found that none of the three tests assessed individually met WHO sensitivity and specificity criteria.",
+  "body": "A multi-country observational cohort study has found that no single near-point-of-care blood test met WHO sensitivity and specificity criteria for a tuberculosis (TB) prediction test, according to a paper published in Nature Medicine on 11 December 2026.\n\nThe study examined Xpert MTB Host Response, haemoglobin and C-reactive protein as near-point-of-care tests. It included more than 3,000 contacts of TB index cases in high-burden settings. Over the course of the study, 66 incident TB cases were identified.\n\nThe paper is titled \"Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings\". Despite the assessment of all three tests, the authors report that none of them, individually, reached the WHO thresholds for sensitivity and specificity set for a TB prediction test.",
+  "key_quote": "",
+  "tags": [
+    "tb",
+    "diagnostics",
+    "who",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A study of more than 3,000 people exposed to TB found that three blood tests, each used on its own, were not accurate enough to meet WHO standards for predicting who would go on to develop TB.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-11T11:09:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41591-026-04766-z"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cc338cafe3cec4a5",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41591-026-04766-z",
+    "title": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings",
+    "author_name": "Nature Medicine, Published online: 2026-12-11; | doi:10.1038/s41591-026-04766-z",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "feed": "Nature Medicine"
+    }
+  },
+  "status": "ready"
+}
