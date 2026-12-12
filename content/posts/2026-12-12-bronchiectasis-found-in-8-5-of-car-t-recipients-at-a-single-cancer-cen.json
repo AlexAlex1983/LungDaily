@@ -45,5 +45,7 @@
       "first_author": "David J Epstein"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-12T09:00:15+00:00",
+  "shared": {}
 }
