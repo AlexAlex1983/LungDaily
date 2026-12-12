@@ -1150,5 +1150,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-11T17:21:13+00:00"
+  },
+  "2026-12-12-india-s-cdsco-clears-cosara-diagnostics-pcr-mtb-test-for-tuberculosis": {
+    "kind": "approval",
+    "body": "Central Drugs Standard Control Organization (CDSCO)",
+    "subject": "PCR MTB Test",
+    "condition": "tuberculosis",
+    "country": "India",
+    "outcome": "approved",
+    "date": "2026-12-12",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-12T09:30:14+00:00"
   }
 }
