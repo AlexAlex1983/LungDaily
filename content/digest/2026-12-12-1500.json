@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Saturday, 12 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Will Omalizumab Cut Exacerbations in Allergic COPD? With Nirupama Putcha, MD, MHS",
+      "url": "https://www.hcplive.com/view/will-omalizumab-cut-exacerbations-allergic-copd-putcha",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-09",
+      "topic": "copd",
+      "summary": "The NIAID-funded COPD-OMA trial, supported by Genentech and announced by the American Lung Association on 30 November 2026, is testing whether omalizumab reduces exacerbations in COPD patients with allergic features. It is enrolling through the Airways Clinical Research Centers Network, about 22 sites."
+    },
+    {
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "url": "https://www.medscape.com/viewarticle/staph-bacteria-can-signal-worse-copd-flare-outcomes-2026a1001bee",
+      "publisher": "Medscape",
+      "published_date": "2026-12-08",
+      "topic": "copd",
+      "summary": "In 14,070 hospitalisations for COPD exacerbations, detection of Staphylococcus aureus in respiratory cultures was associated with higher risk of ICU admission or in-hospital death. Pseudomonas aeruginosa was not associated with critical exacerbation. Source study: BMJ Open Respiratory Research."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A systematic review and meta-analysis of five retrospective studies with more than 73,000 adults and adolescents, presented at ACAAI 2026, found GLP-1 receptor agonist use was associated with better asthma outcomes in people with obesity. The observational design means causality and the separate effect of weight loss cannot be established."
+    },
+    {
+      "title": "New Research Underscores Growing Evidence That Greenhouse Gas Emissions Threaten Human Health",
+      "url": "https://publichealth.gwu.edu/new-research-underscores-growing-evidence-greenhouse-gas-emissions-threaten-human-health",
+      "publisher": "George Washington University Milken Institute SPH",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "A review in GeoHealth drawing on more than 400 studies finds the evidence linking greenhouse gas emissions to health harm has grown substantially over 17 years. It highlights increased exposure to ozone, dust, pollen and wildfire smoke and their health effects."
+    },
+    {
+      "title": "EU air pollution continues to fall, but further action needed",
+      "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en",
+      "publisher": "European Commission",
+      "published_date": "2026-12-07",
+      "topic": "air_pollution",
+      "summary": "The Commission's Fifth Clean Air Outlook says the EU is on track to cut the health impacts of air pollution, measured as premature deaths, by more than 55% by 2030 if existing legislation is fully implemented. It says additional action would bring further health and economic benefits."
+    },
+    {
+      "title": "Taletrectinib Receives UK Approval for Advanced ROS1-Positive NSCLC",
+      "url": "https://www.cancernetwork.com/view/taletrectinib-receives-uk-approval-for-advanced-ros1-positive-nsclc",
+      "publisher": "CancerNetwork",
+      "published_date": "2026-12-11",
+      "topic": "lung_cancer",
+      "summary": "The UK MHRA approved taletrectinib (Taldroz) for adults with advanced ROS1-positive non-small cell lung cancer; the marketing authorisation was granted to Eisai Europe on 10 December 2026. It is a once-daily oral capsule that blocks the abnormal ROS1 protein."
+    }
+  ]
+}

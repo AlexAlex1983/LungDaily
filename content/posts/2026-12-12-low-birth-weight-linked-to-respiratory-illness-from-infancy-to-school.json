@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-12-low-birth-weight-linked-to-respiratory-illness-from-infancy-to-school",
+  "headline": "Low birth weight linked to respiratory illness from infancy to school age in Japanese cohort",
+  "dek": "A nationwide Japanese birth cohort study found extremely low birth weight was associated with more hospital care for lower respiratory infection and asthma through to age 11.",
+  "body": "Low birth weight is associated with respiratory illness from infancy through school age, according to a nationwide birth cohort study from Japan. The authors noted that the link with early childhood respiratory problems is established, but that outcomes through school age had remained unclear.\n\nThe researchers analysed data from the Longitudinal Survey of Newborns in the 21st Century. They assessed hospital visits and admissions for lower respiratory tract infection (LRTI) and bronchial asthma up to 11 years of age, using multivariable analyses.\n\nExtremely low birth weight was associated with increased hospitalisation for LRTI during infancy and early childhood. Asthma-related hospital visits declined after early childhood, but the risk stayed elevated among children with extremely low birth weight during school age. Compared with children whose birth weight was 2,500 g or more, the adjusted odds ratios for asthma-related hospital visits were 2.71 (95% CI 1.28–5.77) at age 7, 3.62 (1.69–7.78) at age 9 and 3.43 (1.44–8.18) at age 11. During school age, asthma-related hospital visits were associated with both hospital visits and admissions for LRTI.\n\nThe authors concluded that the findings underscore the importance of long-term respiratory follow-up and ongoing monitoring of children born with low birth weight. They said respiratory health should be considered beyond early childhood in children born with extremely low birth weight.",
+  "key_quote": "Low BW, particularly extremely low BW, was associated with respiratory morbidity from infancy through school age.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A large Japanese study found that children born at extremely low birth weight were more likely to be admitted to hospital with chest infections in early childhood, and to have asthma-related hospital visits up to age 11.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T14:29:08+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41390-026-05729-3"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a5dc19d144b35fa2",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41390-026-05729-3",
+    "title": "Low birth weight and childhood respiratory diseases: a nationwide birth cohort study",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T12:36:12+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
