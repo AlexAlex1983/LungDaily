@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-12-india-s-cdsco-clears-cosara-diagnostics-pcr-mtb-test-for-tuberculosis",
+  "headline": "India's CDSCO clears CoSara Diagnostics' PCR MTB Test for tuberculosis",
+  "dek": "CoSara Diagnostics, the Indian joint venture of Co-Diagnostics, has received approval to manufacture and distribute a point-of-care PCR test that detects TB DNA in raw sputum.",
+  "body": "CoSara Diagnostics, the Indian joint venture of Co-Diagnostics, has secured clearance from India's Central Drugs Standard Control Organization (CDSCO) to manufacture and distribute its PCR MTB Test for tuberculosis in the country. The approval allows commercial production and distribution from the joint venture's facility in Ranoli, Gujarat.\n\nThe test is a Class C qualitative in vitro diagnostic cartridge that uses real-time polymerase chain reaction to detect Mycobacterium tuberculosis complex DNA directly from raw sputum. The single-use assay uses Co-Diagnostics' Co-Primers technology and runs on the portable CoSara PCR Pro instrument, returning results through a mobile application in around 30 minutes. It is authorised for use by healthcare professionals or minimally trained personnel in laboratory, near-patient and point-of-care settings. It is not intended for self-testing or for identifying drug resistance.\n\nThe test is cleared as an aid in diagnosing pulmonary TB. In clinical evaluations in India reported in October 2026, it showed an average sensitivity of 97.3% and an average specificity of 96.0% against MGIT culture across 233 paired samples. The clearance aligns with March 2026 World Health Organization guidance recommending near-point-of-care molecular assays to bring rapid testing closer to patients.\n\nCo-Diagnostics CEO Dwight Egan said the clearance was \"one of the most significant milestones in the history of Co-Diagnostics\". He noted that India bears approximately one-quarter of the world's TB burden.\n\nCo-Diagnostics confirmed that CoSara will begin a phased commercial rollout in India, starting with early-adopter client locations. Production tooling has been ordered to expand manufacturing capacity for the Co-Dx Sample Prep component. The approval follows earlier 2026 CDSCO clearance for the CoSara PCR Pro instrument and a cloud and mobile network deployed in September 2026 with support from the Gates Foundation. The company indicated the clearance could also support regulatory applications across 24 markets in South Asia and the Middle East and North Africa.",
+  "key_quote": "expanding access to high-quality molecular diagnostics for historically underserved populations.",
+  "tags": [
+    "tb",
+    "diagnostics",
+    "global-health",
+    "policy"
+  ],
+  "people": [
+    "Dwight Egan"
+  ],
+  "for_patients": "A rapid TB test that detects the bacteria's DNA in sputum and gives results in about 30 minutes has been cleared for use in India. It is designed to help diagnose lung TB in clinics and near-patient settings, but it does not detect drug resistance.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-12T08:11:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/news/co-sara-diagnostics-tuberculosis-test-101913885.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:f6f11c2c7f6bedc6",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/news/co-sara-diagnostics-tuberculosis-test-101913885.html",
+    "title": "Co-Sara Diagnostics’ tuberculosis test receives clearance in India",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-10T10:19:13+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

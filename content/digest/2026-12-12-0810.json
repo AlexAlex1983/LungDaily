@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Saturday, 12 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Will Omalizumab Cut Exacerbations in Allergic COPD? With Nirupama Putcha, MD, MHS",
+      "url": "https://www.hcplive.com/view/will-omalizumab-cut-exacerbations-allergic-copd-putcha",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-09",
+      "topic": "copd",
+      "summary": "The NIAID-funded COPD-OMA trial, announced by the American Lung Association and supported by Genentech, is testing whether omalizumab reduces exacerbations in allergic COPD. It is enrolling through the Airways Clinical Research Centers Network at about 22 sites."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A systematic review and meta-analysis of five retrospective studies with more than 73,000 adults and adolescents, presented at ACAAI 2026, associated GLP-1 receptor agonist use with improved asthma outcomes in people with obesity. The observational design does not allow causal conclusions."
+    },
+    {
+      "title": "Air pollutant combo may worsen lung health in adults, especially men",
+      "url": "https://www.scimex.org/newsfeed/air-pollutant-combo-may-worsen-lung-health-in-adults-especially-men",
+      "publisher": "Scimex (PLOS Global Public Health news release)",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "A PLOS Global Public Health study found that combined exposure to multiple air pollutants, even at relatively low levels, was associated with poorer respiratory health in adults, particularly men and older adults. The authors recommend multipollutant air quality standards."
+    },
+    {
+      "title": "Air Pollution's Deadly Toll in Lower Westchester",
+      "url": "https://nysfocus.com/2026/12/08/westchester-diesel-air-pollution",
+      "publisher": "New York Focus",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "A new study estimates that air pollution causes about 230 deaths a year, one in eight of all deaths, in disadvantaged parts of Yonkers, Mount Vernon and New Rochelle. It also attributes about one in three new childhood asthma cases (around 280 a year) to pollution, largely from vehicles."
+    },
+    {
+      "title": "Few Patients With Lung Cancer Would Have Met 2021 USPSTF Lung Cancer Screening Criteria",
+      "url": "https://healthday.com/healthpro-news/cancer/few-patients-with-lung-cancer-would-have-met-2021-uspstf-lung-cancer-screening-criteria",
+      "publisher": "HealthDay",
+      "published_date": "2026-12-10",
+      "topic": "lung_cancer",
+      "summary": "A study in the Journal of the American College of Radiology found that only 13.2% of patients with lung cancer would have met the 2021 USPSTF screening criteria. Women and patients of Asian race or Hispanic ethnicity were less likely to be eligible."
+    }
+  ]
+}
