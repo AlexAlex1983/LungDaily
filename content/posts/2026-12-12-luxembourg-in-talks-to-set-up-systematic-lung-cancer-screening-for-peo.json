@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-12-luxembourg-in-talks-to-set-up-systematic-lung-cancer-screening-for-peo",
+  "headline": "Luxembourg in talks to set up systematic lung cancer screening for people at highest risk",
+  "dek": "Thoracic surgeon Gilbert Massard confirmed to RTL that discussions are under way on a screening initiative, as experts met at a two-day conference in Luxembourg City.",
+  "body": "Discussions are under way in Luxembourg to establish a systematic lung cancer screening initiative aimed at people considered most at risk, RTL Today reported. Thoracic surgeon Gilbert Massard confirmed to RTL in recent days that the talks are ongoing.\n\nA two-day conference organised by Hôpitaux Robert Schuman and held at Luxembourg City's Cercle Cité brought together approximately 170 national and international experts and medical professionals. Participants discussed the expected impact of such a screening programme on treatment options, as well as the role of new technologies in early detection and care.\n\nDr Massard, who is also one of two medical directors at Hôpitaux Robert Schuman, highlighted the importance of a multidisciplinary approach. The conference was attended by pulmonologists and thoracic surgeons, as well as specialists in radiology, pathological anatomy and nuclear medicine. According to the report, this stimulated discussions among experts from various backgrounds.",
+  "key_quote": "Discussions are currently underway in Luxembourg to establish a systematic lung cancer screening initiative aimed at people considered most at risk.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "policy",
+    "diagnostics"
+  ],
+  "people": [
+    "Gilbert Massard"
+  ],
+  "for_patients": "Luxembourg is discussing a lung cancer screening programme for people considered most at risk of the disease. The talks are ongoing.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-12T11:09:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://today.rtl.lu/news/luxembourg/luxembourg-prepares-to-launch-systematic-lung-cancer-screening-476664691"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:76421500d26db803",
+    "source": "rss",
+    "url": "https://today.rtl.lu/news/luxembourg/luxembourg-prepares-to-launch-systematic-lung-cancer-screening-476664691",
+    "title": "Early detection: Luxembourg prepares to launch systematic lung cancer screening",
+    "author_name": "RTL Today",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T10:26:45+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

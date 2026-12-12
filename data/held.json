@@ -5233,5 +5233,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-12-mv130-vaccine-cut-moderate-and-severe-copd-exacerbations-in-phase-3-tr",
+    "headline": "MV130 vaccine cut moderate and severe COPD exacerbations in phase 3 trial, ERJ reports",
+    "dek": "ERS publications said the mucosal trained immunity-based vaccine also improved quality of life and reduced healthcare use, with no safety concerns.",
+    "body": "MV130, a mucosal vaccine based on trained immunity, significantly reduced moderate and severe exacerbations of chronic obstructive pulmonary disease (COPD) in a phase 3 trial, according to a post by ERS publications on X. The post refers to research published in the European Respiratory Journal (ERJ).\n\nAccording to the post, the trial showed sustained clinical benefits with MV130. Quality of life improved, and healthcare use was reduced. The post also stated that there were no safety concerns.\n\nERS publications is the account for the European Respiratory Society's journals, including the European Respiratory Journal, European Respiratory Review, ERJ Open Research and Breathe. The findings were summarised in a short post that links to the full paper.",
+    "key_quote": "MV130, a mucosal trained immunity-based vaccine, significantly reduced moderate and severe COPD exacerbations in a phase 3 trial",
+    "tags": [
+      "copd",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "In a phase 3 trial, a vaccine called MV130 reduced moderate and severe COPD flare-ups, according to the report. It also improved quality of life, and no safety concerns were reported.",
+    "category": "approvals",
+    "score": 8.0,
+    "created_at": "2026-12-12T11:08:54+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. The source is a one-sentence post, and the article restates it three times (headline, dek and body) while adding only generic background about the ERS publications account. A reader learns nothing beyond the headline: no trial size, population, effect size, duration or authors.",
+        "The body says the post 'links to the full paper', but the source only contains shortened t.co links. It does not say what they point to, so this is an unsupported assumption.",
+        "The article names the 'European Respiratory Society', which the source metadata never mentions. It is only inferred from the journal names."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2131690606363619487",
+      "url": "https://x.com/ERSpublications/status/2131690606363619487"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2131690606363619487",
+      "source": "x",
+      "url": "https://x.com/ERSpublications/status/2131690606363619487",
+      "title": "",
+      "author_name": "ERS publications",
+      "author_handle": "ERSpublications",
+      "author_url": "https://x.com/ERSpublications",
+      "published_at": "2026-12-12T10:00:20+00:00",
+      "extra": {
+        "tweet_id": "2131690606363619487",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/4f4fUVB",
+          "https://x.com/ERSpublications/status/2131690606363619487/photo/1"
+        ],
+        "author_followers": 33557,
+        "author_id": "424241621",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
