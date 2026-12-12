@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-12-dr-mukesh-air-purifiers-help-with-allergies-only-if-the-trigger-stays",
+  "headline": "Dr Mukesh: Air purifiers help with allergies only if the trigger stays airborne",
+  "dek": "The clinical immunologist summarised 20 peer-reviewed papers on HEPA filtration, saying particle size determines which allergens purifiers can remove.",
+  "body": "Dr Mukesh, a clinical immunology, rheumatology and allergy specialist who lists an assistant professor role at KGMU in his profile, set out on X what he said trials show about air purifiers and allergy. He wrote that \"particle physics decides what HEPA catches\".\n\nHe said allergens that stay airborne, such as cat Fel d 1 (25% at or below 2.5 µm), are where filters help. He also cited a 49% reduction in bedroom PM2.5 across 83 field studies, and up to 51.8% in randomised controlled trials (RCTs). Allergens that settle quickly, he wrote, are largely missed by filters alone: dust mite Der p 1 (80.6% above 10 µm, with under 4% airborne after 15 to 35 minutes) and cockroach Bla g 1, which is mostly above 10 µm.\n\nOn clinical outcomes, he described the evidence in rhinitis as encouraging. He listed lower medication scores in a house dust mite RCT, better symptoms in a pollen RCT (n=90) and fewer early asthma responses in a cat-chamber study (0% versus 53.3%). For asthma he called the evidence modest and mixed. Ten RCTs (n=216) cut symptoms by 0.47 out of 10 with no change in peak flow or medication, and a 2021 JAMA classroom HEPA study (n=236) did not reduce symptom-days (IRR 1.47).\n\nHe advised skipping ionisers and ozone generators, citing no clinical gain in children and a rise in airway eosinophils at 0.16 ppm ozone. His bottom line: use true HEPA with zero ozone, match CADR to room size, run the unit in the bedroom and pair it with source control first. The post was a four-slide thread drawing on 20 peer-reviewed papers.",
+  "key_quote": "Only if the trigger stays in the air.",
+  "tags": [
+    "asthma",
+    "air-pollution",
+    "trial",
+    "primary-care"
+  ],
+  "people": [
+    "Dr Mukesh"
+  ],
+  "for_patients": "A specialist's summary of trials says HEPA air purifiers may help with allergens that stay in the air, such as cat allergen, but are less likely to catch dust mite or cockroach allergen. Evidence in asthma was described as modest and mixed.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-12T05:09:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131616718137286879",
+    "url": "https://x.com/dr_immuno29/status/2131616718137286879"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131616718137286879",
+    "source": "x",
+    "url": "https://x.com/dr_immuno29/status/2131616718137286879",
+    "title": "",
+    "author_name": "Dr.Mukesh , MD , DM",
+    "author_handle": "dr_immuno29",
+    "author_url": "https://x.com/dr_immuno29",
+    "published_at": "2026-12-12T05:06:43+00:00",
+    "extra": {
+      "tweet_id": "2131616718137286879",
+      "query_kind": "keywords",
+      "links": [
+        "https://x.com/dr_immuno29/status/2131616718137286879/photo/1",
+        "https://x.com/dr_immuno29/status/2131616718137286879/photo/2",
+        "https://x.com/dr_immuno29/status/2131616718137286879/photo/3",
+        "https://x.com/dr_immuno29/status/2131616718137286879/photo/4"
+      ],
+      "author_followers": 3038,
+      "author_id": "2988818736"
+    }
+  },
+  "status": "ready"
+}

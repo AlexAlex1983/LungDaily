@@ -5132,5 +5132,106 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-12-danish-cohort-study-links-type-2-inflammation-to-persistent-childhood",
+    "headline": "Danish cohort study links type 2 inflammation to persistent childhood asthma treatment into adulthood",
+    "dek": "An analysis of 796,307 Danish children found seven patterns of inhaled treatment, with type 2 inflammation most strongly associated with persisting treatment.",
+    "body": "A nationwide study of children born in Denmark has identified seven distinct patterns of inhaled pharmacotherapy from birth to 18 years of age, and found that type 2 inflammation was most strongly associated with treatment that persisted. The findings were published in The Journal of Allergy and Clinical Immunology.\n\nThe researchers, led by Andreas V Vollmond, Deepa Rastogi and Erik Sören Halvard Hansen, included all Danish children born between 1995 and 2005, a total of 796,307. Data came from nationwide pharmacoepidemiologic and clinical databases. Using sequence analysis and unsupervised sequence clustering, they grouped children according to their use of inhaled corticosteroids and reliever medication over time.\n\nOverall, 22.5% of children redeemed inhaled pharmacotherapy during their first 18 years of life. A cluster suggesting sporadic, transient treatment accounted for 12.5% of children. Clusters suggestive of asthma were assigned to 10% of children. Compared with the sporadic, transient cluster, these children had higher blood eosinophil and total immunoglobulin E counts and were more likely to have been premature and/or underweight at birth.\n\nWithin the asthma-suggestive clusters, 56% had treatment patterns suggesting remission, while 44% belonged to a persisting cluster. According to the authors, type 2 inflammation showed the strongest association with persisting treatment patterns.\n\nThe authors concluded that the clusters captured transient, remitting and persisting patterns of treatment during childhood. They noted that factors linked to asthma remission and persistence have been sparsely investigated in unselected cohorts.",
+    "key_quote": "Type 2 inflammation showed the strongest association with persisting treatment patterns.",
+    "tags": [
+      "asthma",
+      "paediatrics",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Andreas V Vollmond",
+      "Deepa Rastogi",
+      "Erik Sören Halvard Hansen"
+    ],
+    "for_patients": "A large Danish study of children found that those whose asthma treatment continued into adulthood were most strongly linked to a type of airway inflammation called type 2 inflammation. Among children with asthma-like treatment patterns, 56% appeared to go into remission.",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-12T05:09:53+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: describes type 2 inflammation as \"a type of airway inflammation\". The source never says this. It links type 2 inflammation to blood eosinophil and total IgE levels, which are systemic markers, so this adds a fact the source lacks.",
+        "The body says the researchers were \"led by\" Vollmond, Rastogi and Hansen. The source lists these authors \"et al.\" and says nothing about who led the work, so this role attribution is unsupported.",
+        "The tag \"trial\" is inaccurate. The source describes a nationwide registry-based cohort study, not a trial."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172366/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43172366",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172366/",
+      "title": "Asthma remission and persistence in a nationwide cohort of 800,000 Danish children.",
+      "author_name": "Andreas V Vollmond, Deepa Rastogi, Erik Sören Halvard Hansen et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "extra": {
+        "journal": "The Journal of allergy and clinical immunology",
+        "doi": "10.1016/j.jaci.2026.12.1063",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Andreas V Vollmond"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-12-claudia-i-henschke-radiologist-who-championed-ct-lung-cancer-screening",
+    "headline": "Claudia I. Henschke: radiologist who championed CT lung cancer screening dies aged 85",
+    "dek": "The Mount Sinai radiologist, who died of endometrial cancer on 5 December, led research on low-dose CT screening and opposed the design of NCI's National Lung Screening Trial.",
+    "body": "Claudia I. Henschke, a radiologist at Mount Sinai who championed low-dose spiral CT screening for lung cancer, died of endometrial cancer on 5 December at the age of 85, The Cancer Letter reported. She was a clinical professor of diagnostic, molecular, and interventional radiology at the Icahn School of Medicine at Mount Sinai.\n\nAccording to The Cancer Letter, her non-randomised Early Lung Cancer Action Project, later renamed the International Early Lung Cancer Action Project (I-ELCAP), produced data suggesting that low-dose CT screening of current and former smokers found clinically significant disease early. Because the studies were not randomised, the report said, she could not compare outcomes with a control group.\n\nThe Cancer Letter's reporter wrote that Henschke and allies in the lung cancer patient community tried to derail the National Lung Screening Trial (NLST), a $200 million randomised NCI trial. They argued that I-ELCAP data justified a national screening programme and that the trial was unnecessary and unethical. The effort failed. After NLST showed a mortality benefit from screening, the reporter wrote, Henschke and her allies embraced its conclusions.\n\nMount Sinai officials described her as \"a visionary radiologist and courageous advocate for early cancer detection\" in an announcement of her death.",
+    "key_quote": "Despite years of scientific controversy and opposition, she remained steadfast in her conviction that lung cancer could be detected early enough to be cured",
+    "tags": [
+      "lung-cancer",
+      "screening",
+      "trial"
+    ],
+    "people": [
+      "Claudia I. Henschke"
+    ],
+    "for_patients": "",
+    "category": "people",
+    "score": 6.0,
+    "created_at": "2026-12-12T05:10:27+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article names the study the \"Early Lung Cancer Action Project\" and \"International Early Lung Cancer Action Project\". The source calls them the \"Early Lung Screening Project\" and \"International Early Lung Screening Project\". The article's names are not supported by the source.",
+        "The dek says Henschke \"opposed the design of NCI's National Lung Screening Trial\". The source says she led an effort to derail or terminate the trial, arguing it was unnecessary and unethical. The dek understates and mischaracterizes that opposition.",
+        "The key_quote is not attributed in the body. It comes from the Mount Sinai announcement and is cut off mid-sentence, so a reader cannot tell who said it."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://cancerletter.com/obituary/20261211_2/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:6db523f3801faa64",
+      "source": "rss",
+      "url": "https://cancerletter.com/obituary/20261211_2/",
+      "title": "Henschke led an effort to derail NCI’s NLST, the trial that, ironically, ended up proving her hypothesis",
+      "author_name": "The Cancer Letter",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T21:49:17+00:00",
+      "extra": {
+        "feed": "Google News — lung cancer screening",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

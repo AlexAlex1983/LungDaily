@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-12-bronchiectasis-found-in-8-5-of-car-t-recipients-at-a-single-cancer-cen",
+  "headline": "Bronchiectasis found in 8.5% of CAR-T recipients at a single cancer centre, linked to low IgG",
+  "dek": "A retrospective study of 887 CAR-T patients found bronchiectasis was frequent, and lower IgG levels after treatment were associated with higher risk.",
+  "body": "Bronchiectasis occurs frequently after chimeric antigen receptor T-cell (CAR-T) therapy, according to a retrospective cohort study published in Chest. The researchers, led by David J Epstein, noted that bronchiectasis has not been well described in this setting, although immune impairment and infections are recognised complications of CAR-T therapy, which is increasingly used for lymphoid malignancies.\n\nThe study covered patients treated between 2016 and 2025 at a single high-volume cancer centre. Bronchiectasis was defined by consensus radiographic and clinical criteria. Of 887 patients who received CAR-T therapy, 75 (8.5%) had bronchiectasis, and 48 of these (64.0%) met the criteria after CAR-T therapy. Among previously unaffected patients, the estimated incidence at four years after treatment was 9.1% (95% CI 6.2-12.0%). The estimated annual prevalence in 2024 was 10.4% (95% CI 7.9-13.2%).\n\nSixty-eight patients with bronchiectasis (90.7%) had radiographically severe disease. Inhaled antibiotics, long-term azithromycin or airway clearance therapies were prescribed to 21 (28.0%). Pseudomonas aeruginosa and Haemophilus influenzae were the bacteria most commonly identified in respiratory cultures.\n\nIn an extended Cox proportional hazards analysis that accounted for confounders, a nadir immunoglobulin G (IgG) below 700 mg/dL was associated with increased risk of bronchiectasis (hazard ratio 1.32, 95% CI 1.11-1.58, P = .002). IgG below 200 mg/dL was particularly associated with incident bronchiectasis. The authors concluded that hypogammaglobulinemia may be a modifiable risk factor.",
+  "key_quote": "Bronchiectasis occurs frequently after CAR-T therapy, and hypogammaglobulinemia may be a modifiable risk factor.",
+  "tags": [
+    "bronchiectasis",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "David J Epstein",
+    "Yu Kuang Lai",
+    "Meghan Marmor"
+  ],
+  "for_patients": "A study at one cancer centre found that about 1 in 12 people who had CAR-T cell therapy for blood cancers had bronchiectasis, a long-term lung condition. Low levels of antibodies (IgG) after treatment were linked to a higher risk.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T05:10:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172355/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43172355",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172355/",
+    "title": "High Frequency of Bronchiectasis after Chimeric Antigen Receptor T-Cell Therapy Potentially Associated with Hypogammaglobulinemia.",
+    "author_name": "David J Epstein, Yu Kuang Lai, Meghan Marmor et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.11.040",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "David J Epstein"
+    }
+  },
+  "status": "ready"
+}

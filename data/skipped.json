@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-11-28T05:08:51+00:00",
-    "id": "linkedin:7532234442568896512",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "linkedin",
-    "author": "International Association for the Study of Lung Cancer",
-    "title": "In this multicenter real-world study, Xiong et al. evaluated the effects of delayed targeted therapy treatment on recurrence rates after EGFR-mutant NSCLC resec",
-    "url": "https://www.linkedin.com/posts/iaslc_lungcancer-lungcancerresearch-activity-7532234442568896512-4dmy",
-    "why": "writer: Teaser post lacking data, journal or methods; too thin for article"
-  },
-  {
     "at": "2026-11-28T17:09:07+00:00",
     "id": "x:2126376818361930212",
     "kind": "writer",
@@ -823,5 +812,16 @@
     "title": "Lawrence Nogee, MD, Johns Hopkins University School of Medicine, discusses the new ATS Clinical Practice Guideline for treating children with interstitial lung ",
     "url": "https://x.com/atscommunity/status/2131432166911308074",
     "why": "writer: Podcast teaser only; no findings or guideline content stated."
+  },
+  {
+    "at": "2026-12-12T05:10:00+00:00",
+    "id": "linkedin:7537198112646520833",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "linkedin",
+    "author": "American Thoracic Society",
+    "title": "Lawrence Nogee, MD, Johns Hopkins University School of Medicine, discusses the new ATS Clinical Practice Guideline for treating children with interstitial lung ",
+    "url": "https://www.linkedin.com/posts/american-thoracic-society_2_lawrence-nogee-md-johns-hopkins-university-activity-7537198112646520833-hJrk",
+    "why": "writer: Podcast promotion only; no substantive facts about the guideline itself"
   }
 ]
