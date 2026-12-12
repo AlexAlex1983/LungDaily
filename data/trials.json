@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T02:53:55+00:00",
+  "fetched_at": "2026-12-12T01:31:55+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -134,19 +134,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07908381",
-          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
-          "phase": "Phase 2 / Phase 3",
-          "sponsor": "Enanta Pharmaceuticals, Inc",
+          "nct": "NCT07910409",
+          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
+          "phase": "—",
+          "sponsor": "Beijing Chao Yang Hospital",
           "countries": [
-            "Puerto Rico",
-            "United States"
+            "China"
           ],
-          "n_countries": 2,
+          "n_countries": 1,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 860,
-          "url": "https://clinicaltrials.gov/study/NCT07908381"
+          "enrollment": 2800,
+          "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
           "nct": "NCT07910006",
@@ -163,18 +162,19 @@
           "url": "https://clinicaltrials.gov/study/NCT07910006"
         },
         {
-          "nct": "NCT07910409",
-          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
-          "phase": "—",
-          "sponsor": "Beijing Chao Yang Hospital",
+          "nct": "NCT07908381",
+          "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
+          "phase": "Phase 2 / Phase 3",
+          "sponsor": "Enanta Pharmaceuticals, Inc",
           "countries": [
-            "China"
+            "Puerto Rico",
+            "United States"
           ],
-          "n_countries": 1,
+          "n_countries": 2,
           "first_posted": "2026-11-02",
           "status": "RECRUITING",
-          "enrollment": 2800,
-          "url": "https://clinicaltrials.gov/study/NCT07910409"
+          "enrollment": 860,
+          "url": "https://clinicaltrials.gov/study/NCT07908381"
         }
       ]
     },
@@ -364,6 +364,20 @@
       "label": "Lung cancer",
       "rows": [
         {
+          "nct": "NCT07989917",
+          "title": "Perioperative Continuous Glucose Monitoring During Major Thoracic Surgery",
+          "phase": "—",
+          "sponsor": "University Medical Centre Ljubljana",
+          "countries": [
+            "Slovenia"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-11",
+          "status": "RECRUITING",
+          "enrollment": 200,
+          "url": "https://clinicaltrials.gov/study/NCT07989917"
+        },
+        {
           "nct": "NCT07984470",
           "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
           "phase": "—",
@@ -406,34 +420,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
-          "nct": "NCT07969260",
-          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
-          "phase": "N/A",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969260"
-        },
-        {
-          "nct": "NCT07968974",
-          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
-          "phase": "N/A",
-          "sponsor": "NYU Langone Health",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07968974"
-        },
-        {
           "nct": "NCT07969234",
           "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
           "phase": "Early Phase 1",
@@ -448,6 +434,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07969234"
         },
         {
+          "nct": "NCT07969260",
+          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
+          "phase": "N/A",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969260"
+        },
+        {
           "nct": "NCT07969689",
           "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
           "phase": "—",
@@ -460,6 +460,20 @@
           "status": "RECRUITING",
           "enrollment": 15000,
           "url": "https://clinicaltrials.gov/study/NCT07969689"
+        },
+        {
+          "nct": "NCT07968974",
+          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
+          "phase": "N/A",
+          "sponsor": "NYU Langone Health",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07968974"
         },
         {
           "nct": "NCT07966582",
@@ -504,32 +518,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
-          "nct": "NCT07957820",
-          "title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
-          "phase": "Phase 1",
-          "sponsor": "Zymeworks BC Inc.",
+          "nct": "NCT07956065",
+          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
+          "phase": "—",
+          "sponsor": "University of Foggia",
           "countries": [
-            "United States"
+            "Italy"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 140,
-          "url": "https://clinicaltrials.gov/study/NCT07957820"
-        },
-        {
-          "nct": "NCT07955051",
-          "title": "A Trial of KJ-103 in Solid Cancers",
-          "phase": "Phase 1 / Phase 2",
-          "sponsor": "Cancer Research UK",
-          "countries": [
-            "United Kingdom"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-24",
-          "status": "RECRUITING",
-          "enrollment": 133,
-          "url": "https://clinicaltrials.gov/study/NCT07955051"
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07956065"
         }
       ]
     },
