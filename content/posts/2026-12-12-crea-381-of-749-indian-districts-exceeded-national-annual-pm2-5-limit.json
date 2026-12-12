@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-12-crea-381-of-749-indian-districts-exceeded-national-annual-pm2-5-limit",
+  "headline": "CREA: 381 of 749 Indian districts exceeded national annual PM2.5 limit",
+  "dek": "A satellite-based assessment by the Centre for Research on Energy and Clean Air found no district met the WHO annual PM2.5 guideline between October 2025 and September 2026.",
+  "body": "A new assessment by the Centre for Research on Energy and Clean Air (CREA) found that more than half of the Indian districts it assessed exceeded the national annual limit for fine particulate matter (PM2.5), according to a report in Mid-Day.\n\nThe assessment used satellite-based data and covered October 2025 to September 2026. It found that 381 of 749 districts (51 per cent) exceeded India's annual permissible limit of 40 µg/m³. None of the districts met the World Health Organization's annual guideline of 5 µg/m³.\n\nMaharashtra recorded five districts above the national standard, according to the assessment. Haryana accounted for 18 of the 50 most polluted districts.\n\nMid-Day said the findings highlight the extent of India's air pollution crisis.",
+  "key_quote": "Not a single district met the World Health Organization’s (WHO) annual guideline of 5 µg/m³.",
+  "tags": [
+    "air-pollution",
+    "who",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "An assessment found that in more than half of the Indian districts studied, average fine-particle air pollution over a year was above India's national limit. None of the districts met the WHO's stricter guideline.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T17:09:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.mid-day.com/mumbai/mumbai-news/article/maharashtra-fares-relatively-better-as-five-districts-breach-annual-pm2-5-limit-23663533"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3d697d852412b842",
+    "source": "rss",
+    "url": "https://www.mid-day.com/mumbai/mumbai-news/article/maharashtra-fares-relatively-better-as-five-districts-breach-annual-pm2-5-limit-23663533",
+    "title": "India’s air pollution crisis: 381 districts breach annual PM2.5 safety limit, finds CREA",
+    "author_name": "Mid-Day",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-11T03:08:00+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

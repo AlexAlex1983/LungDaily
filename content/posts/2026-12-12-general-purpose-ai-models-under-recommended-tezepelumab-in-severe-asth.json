@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-12-general-purpose-ai-models-under-recommended-tezepelumab-in-severe-asth",
+  "headline": "General-purpose AI models under-recommended tezepelumab in severe asthma, study reports",
+  "dek": "A study shared by allergist Ves Dimov found that five general large language models agreed with a multidisciplinary team on biologic choice in only 18-30% of triple T2-high patients.",
+  "body": "Ves Dimov, an allergist at Cleveland Clinic Florida, wrote on X about a study comparing decisions made by a multidisciplinary team (MDT) in severe asthma with recommendations from general-purpose large language models (LLMs). The models named were ChatGPT, Gemini, Copilot, Perplexity and DeepSeek.\n\nAccording to Dimov's post, all five models under-recommended tezepelumab. In patients with triple T2-high disease, agreement between the models and the MDT was only 18-30%.\n\nDimov concluded that general LLMs are not yet ready to choose biologics for patients with severe asthma. His post linked to the study itself.",
+  "key_quote": "General LLMs aren't ready to choose biologics",
+  "tags": [
+    "asthma",
+    "ai",
+    "therapeutics"
+  ],
+  "people": [
+    "Ves Dimov"
+  ],
+  "for_patients": "A study found that popular AI chatbots often suggested different biologic treatments for severe asthma than a team of specialists did. It concerns people with severe asthma, including a group with a pattern called triple T2-high.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-12T17:09:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131786032832245765",
+    "url": "https://x.com/DrVes/status/2131786032832245765"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131786032832245765",
+    "source": "x",
+    "url": "https://x.com/DrVes/status/2131786032832245765",
+    "title": "",
+    "author_name": "Ves Dimov, M.D.",
+    "author_handle": "DrVes",
+    "author_url": "https://x.com/DrVes",
+    "published_at": "2026-12-12T16:19:31+00:00",
+    "extra": {
+      "tweet_id": "2131786032832245765",
+      "query_kind": "keywords",
+      "links": [
+        "https://www.jaci-inpractice.org/article/S2213-2198(26)00723-3/fulltext",
+        "https://x.com/DrVes/status/2131786032832245765/photo/1"
+      ],
+      "author_followers": 13710,
+      "author_id": "14441143",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
