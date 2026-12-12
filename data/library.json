@@ -367,7 +367,8 @@
     "2026-12-11-european-council-adopts-recommendation-on-cardiovascular-health-checks": "globe/globe-11.jpg",
     "2026-12-11-survey-of-104-trial-participants-in-argentina-finds-81-willing-to-join": "research/research-06.jpg",
     "2026-12-11-european-lung-foundation-highlights-unequal-access-to-lung-transplanta": "tobacco/tobacco-16.jpg",
-    "2026-12-11-kelvin-lau-ai-can-aid-surgical-risk-prediction-but-autonomous-surgery": "data/data-05.jpg"
+    "2026-12-11-kelvin-lau-ai-can-aid-surgical-risk-prediction-but-autonomous-surgery": "data/data-05.jpg",
+    "2026-12-12-dr-mukesh-air-purifiers-help-with-allergies-only-if-the-trigger-stays": "asthma/asthma-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -541,7 +542,7 @@
     "airways/airways-32.jpg": 171,
     "pharma/pharma-07.jpg": 313,
     "airways/airways-17.jpg": 173,
-    "asthma/asthma-09.jpg": 176,
+    "asthma/asthma-09.jpg": 369,
     "globe/globe-18.jpg": 178,
     "asthma/asthma-06.jpg": 180,
     "data/data-04.jpg": 181,
@@ -584,5 +585,5 @@
     "globe/globe-11.jpg": 365,
     "data/data-05.jpg": 368
   },
-  "counter": 368
+  "counter": 369
 }
