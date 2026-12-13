@@ -372,7 +372,8 @@
     "2026-12-12-bronchiectasis-found-in-8-5-of-car-t-recipients-at-a-single-cancer-cen": "airways/airways-18.jpg",
     "2026-12-12-general-purpose-ai-models-under-recommended-tezepelumab-in-severe-asth": "data/data-14.jpg",
     "2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o": "research/research-09.jpg",
-    "2026-12-13-upfront-epoprostenol-based-triple-therapy-in-severe-pah-61-5-reach-hae": "pharma/pharma-11.jpg"
+    "2026-12-13-upfront-epoprostenol-based-triple-therapy-in-severe-pah-61-5-reach-hae": "pharma/pharma-11.jpg",
+    "2026-12-13-dr-alexey-kulikov-scoping-review-maps-links-between-vaping-and-bone-he": "tobacco/tobacco-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -442,7 +443,7 @@
     "tobacco/tobacco-13.jpg": 314,
     "tobacco/tobacco-16.jpg": 367,
     "ctscan/ctscan-13.jpg": 290,
-    "tobacco/tobacco-10.jpg": 68,
+    "tobacco/tobacco-10.jpg": 374,
     "globe/globe-16.jpg": 69,
     "events/events-03.jpg": 70,
     "asthma/asthma-16.jpg": 280,
@@ -590,5 +591,5 @@
     "data/data-05.jpg": 368,
     "data/data-14.jpg": 371
   },
-  "counter": 373
+  "counter": 374
 }
