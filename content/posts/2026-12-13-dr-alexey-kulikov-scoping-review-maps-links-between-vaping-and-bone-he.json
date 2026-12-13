@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-13-dr-alexey-kulikov-scoping-review-maps-links-between-vaping-and-bone-he",
+  "headline": "Dr Alexey Kulikov: scoping review maps links between vaping and bone health",
+  "dek": "The WHO technical officer highlighted a Frontiers in Musculoskeletal Disorders review that links e-cigarette use with fragility fractures and possible effects on bone and spine outcomes.",
+  "body": "Dr Alexey Kulikov, who describes himself on X as a Technical Officer in the WHO Department of NCDs and mental health, drew attention on 12 December 2026 to a new scoping review on vaping and the musculoskeletal system. He wrote that the review, published in Frontiers in Musculoskeletal Disorders, \"maps emerging links\" between e-cigarette use, weaker bone, fractures and slower healing.\n\nAccording to the paper, published on 11 December 2026, research on the musculoskeletal effects of vaping remains limited and fragmented, even though effects on the respiratory and cardiovascular systems are increasingly documented. The authors searched PubMed and Google, supplemented by the Research Rabbit platform, for publications from January 2015 to October 2026. They followed the PRISMA-ScR framework, which is adapted for scoping reviews.\n\nThe review identified an association between e-cigarette use and fragility fractures. It also reports evidence suggesting possible adverse effects on bone mineral density, intervertebral disc health and spinal fusion outcomes. The proposed mechanisms include nicotine-related osteotoxicity, oxidative stress, inflammation and chemical exposures. Evidence linking vaping to myalgia, or muscle pain, remains inconclusive, according to the authors.\n\nThe authors say caution is needed on causation. They call for long-term human studies and dose-response data to clarify the relationship and its long-term clinical consequences.",
+  "key_quote": "Caution is warranted when drawing conclusions about a direct causal relationship",
+  "tags": [
+    "vaping",
+    "tobacco",
+    "ncds",
+    "who"
+  ],
+  "people": [
+    "Alexey Kulikov"
+  ],
+  "for_patients": "A review of existing studies found that vaping was linked to a higher risk of fragility fractures, meaning breaks from weakened bones. The authors say longer-term research is needed before concluding that vaping directly causes this.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-13T20:16:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2131807404371136693",
+    "url": "https://x.com/KulikovUNIATF/status/2131807404371136693"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2131807404371136693",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2131807404371136693",
+    "title": "",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "published_at": "2026-12-12T17:44:26+00:00",
+    "extra": {
+      "tweet_id": "2131807404371136693",
+      "query_kind": "voices",
+      "links": [
+        "https://www.frontiersin.org/journals/musculoskeletal-disorders/articles/10.3389/fmscd.2026.1936702/full",
+        "https://x.com/KulikovUNIATF/status/2131807404371136693/photo/1"
+      ],
+      "author_followers": 63356,
+      "author_id": "737362108397060096",
+      "page_fetched": true,
+      "linked_url": "https://www.frontiersin.org/journals/musculoskeletal-disorders/articles/10.3389/fmscd.2026.1936702/full"
+    }
+  },
+  "status": "ready"
+}
