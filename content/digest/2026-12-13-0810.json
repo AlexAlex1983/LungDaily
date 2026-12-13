@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Sunday, 13 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Peripheral airway function in COPD improves after exercise program",
+      "url": "https://www.healio.com/news/pulmonology/20261210/peripheral-airway-function-in-copd-improves-after-exercise-program",
+      "publisher": "Healio",
+      "published_date": "2026-12-10",
+      "topic": "copd",
+      "summary": "In the Swedish T-REX study, 62 patients with stable COPD completed a 12-week exercise programme. Impulse oscillometry measures of peripheral airway function improved significantly, while FEV1 and FEV1/FVC did not change. Findings were published in Respiratory Research."
+    },
+    {
+      "title": "Top Pulmonology News of 2026: 10 Most-Read Stories on PAH, Asthma, and COPD",
+      "url": "https://www.hcplive.com/view/top-pulmonology-news-2026",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-11",
+      "topic": "copd",
+      "summary": "HCPLive's year-end roundup highlights phase 3 OBERON and TITANIA data showing the anti-IL-33 antibody tozorakimab reduced moderate-to-severe COPD exacerbations in 2306 adults. It also notes the 2027 GOLD report recommends a LAMA as initial therapy for GOLD group A COPD, and CHEST's 7 recommendations on biologics in severe asthma."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A systematic review and meta-analysis of five retrospective studies with more than 73,000 adults and adolescents, presented at ACAAI 2026, found GLP-1 receptor agonist use was associated with improved asthma outcomes in people with obesity. The observational design prevents conclusions on causality or on whether effects stem from weight loss or anti-inflammatory action."
+    },
+    {
+      "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: executive summary and key changes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852692",
+      "publisher": "European Respiratory Journal (via PMC)",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "The ERJ executive summary of GINA 2026 describes the addition of as-needed-only ICS-SABA at Step 1 after a trial showed fewer severe exacerbations than SABA reliever. It also notes a new ICS-LABA-LAMA option for patients aged 12 and over."
+    },
+    {
+      "title": "Air pollutant combo may worsen lung health in adults, especially men",
+      "url": "https://www.scimex.org/newsfeed/air-pollutant-combo-may-worsen-lung-health-in-adults-especially-men",
+      "publisher": "Scimex (PLOS Global Public Health)",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "A study in PLOS Global Public Health found that combined exposure to multiple air pollutants was associated with worse lung function in adults, particularly men and older adults, even at relatively low levels. The authors call for multipollutant air quality standards and targeted respiratory health strategies."
+    },
+    {
+      "title": "Health Ministry orders nationwide response to PM2.5 pollution, urges public to limit outdoor activities",
+      "url": "https://khaosodenglish.com/news/2026/12/12/health-ministry-orders-nationwide-response-to-pm2-5-pollution-urges-public-to-limit-outdoor-activities",
+      "publisher": "Khaosod English",
+      "published_date": "2026-12-12",
+      "topic": "air_pollution",
+      "summary": "Thailand's Public Health Minister instructed health agencies nationwide to prepare for PM2.5 pollution by strengthening health surveillance, medical services and protective equipment for vulnerable groups. The public was urged to reduce outdoor activities when pollution levels are high."
+    }
+  ]
+}
