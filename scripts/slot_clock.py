@@ -8,6 +8,13 @@ starts a fresh copy of itself and exits, so the clock keeps going without relyin
 
 Safe to start twice: publish-slot only publishes when a slot is due and not yet used
 (catch-up rule in process.publish_slot), and a duplicate write just tops the ready queue up.
+
+GitHub keeps only ONE pending run per concurrency group ("pipeline"): starting a run while
+another is already waiting cancels the waiting one. On 13 Dec 2026 the 18:07 write was lost
+that way (the handover clock started a write + publish-slot seconds after the old clock's
+write, while a publish-slot run was still going). So before each start the clock waits until
+no Pipeline run is waiting; a publish-slot that would still have to replace a waiting run is
+skipped (the next run catches the slot up), a write is started anyway.
 """
 from __future__ import annotations
 
@@ -24,6 +31,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 RUN_SECONDS = int(os.environ.get("CLOCK_RUN_SECONDS", 5 * 3600 + 40 * 60))
 WRITE_GRACE_MIN = 50   # on start, run a write if one was due within this many minutes (gap between clocks)
+PENDING_WAIT_SEC = int(os.environ.get("CLOCK_PENDING_WAIT_SEC", 25 * 60))   # max wait for a waiting Pipeline run to start
+WAITING_STATES = {"queued", "pending", "waiting", "requested"}
 
 
 def load():
@@ -62,7 +71,38 @@ def recent_write_due(tz, writes, now) -> bool:
     return False
 
 
+def waiting_runs(workflow: str = "pipeline.yml") -> int:
+    """Number of runs of `workflow` that have not started yet (-1 if the list could not be read)."""
+    r = subprocess.run(["gh", "run", "list", "--workflow", workflow, "--limit", "20",
+                        "--json", "status", "--jq", ".[].status"], capture_output=True, text=True)
+    if r.returncode != 0:
+        print(f"run list failed: {r.stderr.strip()}", flush=True)
+        return -1
+    return sum(1 for st in r.stdout.split() if st.strip() in WAITING_STATES)
+
+
+def wait_for_free_slot(action: str | None, max_wait: int = PENDING_WAIT_SEC, poll: int = 30,
+                       count=waiting_runs, sleep=time.sleep) -> bool:
+    """Wait until no Pipeline run is waiting, so a new start does not cancel it.
+    True = go ahead and start; False = skip this publish-slot (a waiting run would be replaced)."""
+    waited = 0
+    while True:
+        n = count()
+        if n <= 0:          # none waiting, or the list could not be read (start as before)
+            return True
+        if waited >= max_wait:
+            if action == "write":
+                print(f"{n} Pipeline run(s) still waiting after {waited}s; starting write anyway", flush=True)
+                return True
+            print(f"{n} Pipeline run(s) still waiting after {waited}s; skipping {action} (next run catches up)", flush=True)
+            return False
+        sleep(poll)
+        waited += poll
+
+
 def dispatch(workflow: str, action: str | None = None):
+    if workflow == "pipeline.yml" and not wait_for_free_slot(action):
+        return
     cmd = ["gh", "workflow", "run", workflow, "--ref", "main"]
     if action:
         cmd += ["-f", f"action={action}"]
@@ -70,6 +110,7 @@ def dispatch(workflow: str, action: str | None = None):
         r = subprocess.run(cmd, capture_output=True, text=True)
         if r.returncode == 0:
             print(f"{dt.datetime.now(dt.timezone.utc):%H:%M:%SZ} started {workflow} {action or ''}", flush=True)
+            time.sleep(15)   # let the new run show up in `gh run list` before the next start
             return
         print(f"dispatch failed ({attempt + 1}): {r.stderr.strip()}", flush=True)
         time.sleep(20)

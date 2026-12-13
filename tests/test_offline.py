@@ -820,6 +820,15 @@ def check_workflows() -> None:
     wf = yaml.safe_load((PROJECT / ".github/workflows/newsletter.yml").read_text())
     assert wf["concurrency"]["group"] != "pipeline", "newsletter must not queue behind Pipeline"
     print("ok: newsletter workflow has its own concurrency group")
+    # slot clock must not start a Pipeline run while another one is waiting (it would cancel it)
+    sys.path.insert(0, str(PROJECT / "scripts"))
+    import slot_clock as sc
+    seq = iter([1, 1, 0])
+    assert sc.wait_for_free_slot("write", count=lambda: next(seq), sleep=lambda s: None) is True
+    assert sc.wait_for_free_slot("publish-slot", max_wait=60, poll=30, count=lambda: 1, sleep=lambda s: None) is False
+    assert sc.wait_for_free_slot("write", max_wait=60, poll=30, count=lambda: 1, sleep=lambda s: None) is True
+    assert sc.wait_for_free_slot("publish-slot", count=lambda: -1, sleep=lambda s: None) is True
+    print("ok: slot clock waits instead of replacing a waiting Pipeline run")
 
 
 def main() -> int:
