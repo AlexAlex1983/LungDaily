@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Sunday, 13 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "url": "https://www.medscape.com/viewarticle/staph-bacteria-can-signal-worse-copd-flare-outcomes-2026a1001bee",
+      "publisher": "Medscape",
+      "published_date": "2026-12-08",
+      "topic": "copd",
+      "summary": "Among patients hospitalised for COPD exacerbations, detection of Staphylococcus aureus in respiratory cultures was associated with higher risk of ICU admission or in-hospital death. Pseudomonas aeruginosa was not associated with critical exacerbation. Source study in BMJ Open Respiratory Research."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A systematic review and meta-analysis of five retrospective studies with more than 73,000 participants, presented at ACAAI 2026, found GLP-1 receptor agonists were associated with improved asthma outcomes in people with obesity. The observational design means causality and the role of weight loss versus anti-inflammatory effects remain unclear."
+    },
+    {
+      "title": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
+      "url": "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal",
+      "publisher": "The Kathmandu Post",
+      "published_date": "2026-12-13",
+      "topic": "air_pollution",
+      "summary": "Doctors in Nepal report a rise in respiratory infections and breathing problems, particularly among children and older people, as falling temperatures coincide with very unhealthy PM2.5 levels in the Kathmandu Valley."
+    },
+    {
+      "title": "Ambient air pollution, cardiovascular and respiratory morbidity in European populations: a systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/s41370-026-01001-2",
+      "publisher": "Journal of Exposure Science & Environmental Epidemiology (Nature)",
+      "published_date": "2026-12-08",
+      "topic": "air_pollution",
+      "summary": "An open-access systematic review and meta-analysis of 54 European studies published 2020-2026 found ambient air pollution consistently associated with increased cardiovascular and respiratory morbidity."
+    },
+    {
+      "title": "Air pollution may be linked to nearly half of tuberculosis cases worldwide",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-tuberculosis-cases.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "An analysis of 140 studies published in the Annals of the American Thoracic Society found household solid fuel use was associated with an 82% higher tuberculosis risk, and outdoor air pollution was also associated with increased risk."
+    },
+    {
+      "title": "Study Identifies IL-1 Inflammatory Pathway Linked to Early Lung Cancer Development",
+      "url": "https://www.mountsinai.org/about/newsroom/2026/study-identifies-il-1-inflammatory-pathway-linked-to-early-lung-cancer-development",
+      "publisher": "Mount Sinai Health System",
+      "published_date": "2026-12-10",
+      "topic": "lung_cancer",
+      "summary": "Researchers at Mount Sinai, MD Anderson and collaborators identified an IL-1 inflammatory signalling pathway that may contribute to progression of precancerous lung nodules to invasive cancer. Early clinical trial findings suggest a possible strategy for treating high-risk nodules; the results need further validation."
+    }
+  ]
+}

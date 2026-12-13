@@ -5380,5 +5380,116 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-13-cold-weather-and-air-pollution-raise-respiratory-illness-cases-across",
+    "headline": "Cold weather and air pollution raise respiratory illness cases across Nepal, doctors say",
+    "dek": "Hospitals in Kathmandu report more children and adults with respiratory problems as temperatures fall and PM2.5 levels reach very unhealthy levels in several cities.",
+    "body": "Nearly half of the 300 children brought to the outpatient department of Kanti Children's Hospital on Friday had colds, fever or respiratory problems, doctors told The Kathmandu Post. Doctors said falling temperatures and worsening air pollution have driven a rise in respiratory infections, viral fever and other breathing problems among children.\n\nDr Ram Hari Chapagain, director of the hospital, said this was only the start of the cold spell. He said rain and snow were expected in the coming days, potentially bringing a further drop in temperatures and more cases of colds and respiratory infections.\n\nOlder people, adults with chronic illnesses and those with existing respiratory conditions are also at risk. Doctors at Tribhuvan University Teaching Hospital said cold weather and pollution have made symptoms particularly difficult for people with asthma and pneumonia. Senior pulmonologist Dr Niraj Bam said the respiratory outpatient department runs three days a week, with more than 200 patients at each session. Patan Hospital has also seen more patients with respiratory illnesses, colds and fever, according to its director, Dr Shantabir Maharjan.\n\nDoctors said the rise has put pressure on intensive and critical care units at government hospitals, where beds are increasingly hard to secure, while private treatment can be prohibitively expensive.\n\nAir quality across the Kathmandu Valley has deteriorated to very unhealthy levels. Kathmandu ranked fifth among the world's most polluted cities on Friday morning, and air quality remained unhealthy on Saturday morning. According to IQAir, PM2.5 concentrations on Friday reached 240 micrograms per cubic metre in Kaushaltar and 231 in Jadibuti. Bhairahawa, Butwal and Dang also reached very unhealthy levels, at 241, 203 and 223 micrograms per cubic metre respectively.",
+    "key_quote": "The problem is not just the cold weather. Pollution levels have also risen and could climb further in the coming days",
+    "tags": [
+      "air-pollution",
+      "asthma",
+      "paediatrics",
+      "global-health"
+    ],
+    "people": [
+      "Ram Hari Chapagain",
+      "Niraj Bam",
+      "Shantabir Maharjan"
+    ],
+    "for_patients": "Doctors in Nepal report more children and adults with respiratory illness as cold weather and heavy air pollution coincide. They say people with asthma and pneumonia are finding symptoms particularly difficult.",
+    "category": "events",
+    "score": 6.0,
+    "created_at": "2026-12-13T14:29:14+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says Patan Hospital's rise in patients is 'according to its director, Dr Shantabir Maharjan'. In the source the rise is the reporter's own statement. Maharjan's quote only covers pollution levels and his own cold, so the attribution is not supported.",
+        "The article says 'doctors told The Kathmandu Post'. The source only says 'doctors said' and does not say the doctors spoke directly to the Post. This is a minor unsupported framing."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:ca87db734ad59e3c",
+      "source": "rss",
+      "url": "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal",
+      "title": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
+      "author_name": "The Kathmandu Post",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "extra": {
+        "feed": "Editor digest",
+        "web_search": true,
+        "topic": "air_pollution",
+        "scout_summary": "Doctors in Nepal report a rise in respiratory infections and breathing problems, particularly among children and older people, as falling temperatures coincide with very unhealthy PM2.5 levels in the Kathmandu Valley.",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-13-stephen-v-liu-iaslc-podcast-covers-naclc26-highlights-on-sclc-her2-and",
+    "headline": "Stephen V Liu: IASLC podcast covers #NACLC26 highlights on SCLC, HER2 and KRAS",
+    "dek": "Liu said a new Lung Cancer Considered episode with Narjust Florez covers DLL3 and tarlatamab, the LAGOON trial, and HER2 and KRAS updates.",
+    "body": "Stephen V Liu, MD, wrote on X that a new episode of the IASLC podcast, Lung Cancer Considered, covers highlights from #NACLC26. Liu's profile describes him as chief of haematology and oncology at Georgetown and MedStar Georgetown University Hospital.\n\nAccording to Liu, he and Narjust Florez discussed DLL3 expression and tarlatamab for small-cell lung cancer (SCLC). They also covered the phase III LAGOON trial with lurbinectedin, as well as HER2 and KRAS updates.\n\nLiu thanked Drs Benjamin Besse, Christina Baik and Bo Wang, and tagged one further account, @BZhangMD. He added that the episode was available to listen to \"today\".",
+    "key_quote": "discussed DLL3 expression and tarlatamab for SCLC, the phase III LAGOON trial with lurbinectedin, and HER2 and KRAS updates",
+    "tags": [
+      "lung-cancer",
+      "therapeutics",
+      "trial"
+    ],
+    "people": [
+      "Stephen V Liu",
+      "Narjust Florez",
+      "Benjamin Besse",
+      "Christina Baik",
+      "Bo Wang"
+    ],
+    "for_patients": "",
+    "category": "voices",
+    "score": 6.0,
+    "created_at": "2026-12-13T14:29:30+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. The body repeats the headline and dek (podcast covers DLL3/tarlatamab, LAGOON, HER2 and KRAS) and adds only the profile title and a list of thanked names. A reader learns nothing about what was actually said on any topic, such as findings, data or conclusions.",
+        "Minor: the article calls the episode \"new\", but the source only says \"this episode\" and does not say it is new."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2132093458319896799",
+      "url": "https://x.com/StephenVLiu/status/2132093458319896799"
+    },
+    "mentions": [
+      "IASLC",
+      "NarjustFlorezMD",
+      "BZhangMD",
+      "BenjaminBesseMD"
+    ],
+    "source": {
+      "id": "x:2132093458319896799",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2132093458319896799",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-13T12:41:07+00:00",
+      "extra": {
+        "tweet_id": "2132093458319896799",
+        "query_kind": "voices",
+        "links": [],
+        "author_followers": 30954,
+        "author_id": "377425889"
+      }
+    },
+    "status": "held"
   }
 ]
