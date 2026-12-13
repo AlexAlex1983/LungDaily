@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o",
+  "headline": "GLP-1 therapy linked to fewer asthma exacerbations in overweight and obese patients, review finds",
+  "dek": "A systematic review of five retrospective cohort studies reported associations between GLP-1 drugs and lower exacerbation risk, though the authors said randomised trials are needed.",
+  "body": "GLP-1 receptor agonist therapy was associated with a 27% lower risk of asthma exacerbations in overweight or obese patients, according to a systematic review and meta-analysis presented at ACAAI 2026. The abstract, by Bitar A and colleagues, was published in Annals of Allergy, Asthma & Immunology.\n\nThe review included five retrospective cohort studies involving more than 73,000 participants. The 27% figure came from pooled results of three obesity-specific cohorts. Favourable associations were also reported in adults without diabetes.\n\nAmong overweight or obese adolescents, treatment was associated with a 58% lower risk of asthma-related emergency department visits and 34% fewer systemic corticosteroid prescriptions. A large obesity cohort also showed better asthma control, although the odds of exacerbation did not differ significantly.\n\nThe researchers searched medical databases, ClinicalTrials.gov and major conference proceedings through June 2026 for comparative studies in overweight or obese patients with asthma. Asthma exacerbations were the main outcome pooled in the meta-analysis, and other outcomes were analysed separately.\n\nResults varied substantially across the pooled studies, and risk of bias ranged from moderate to serious. Adverse-event reporting was insufficient to pool safety outcomes. The source article noted that obesity is associated with more frequent asthma exacerbations and poorer disease control, and that GLP-1 drugs could potentially improve control through weight reduction and anti-inflammatory effects.\n\n\"Prospective randomized trials are needed to confirm these findings and further characterize safety,\" the authors concluded.",
+  "key_quote": "Prospective randomized trials are needed to confirm these findings and further characterize safety",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Bitar A"
+  ],
+  "for_patients": "A review of earlier studies found that people with asthma who were overweight or obese and took GLP-1 drugs had fewer asthma flare-ups. The studies looked back at existing records, so trials are still needed to confirm the findings.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-13T11:51:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.epocrates.com/online/article/acaai-2026-could-glp-1-drugs-help-curb-asthma-flares"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-8f04b393342f8142",
+    "source": "rss",
+    "url": "https://www.epocrates.com/online/article/acaai-2026-could-glp-1-drugs-help-curb-asthma-flares",
+    "title": "ACAAI 2026: Could GLP-1 drugs help curb asthma flares? | epocrates",
+    "author_name": "epocrates.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T11:51:14.791189+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
