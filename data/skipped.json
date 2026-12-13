@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-11-28T17:09:07+00:00",
-    "id": "x:2126376818361930212",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Journal: Inhaled itraconazole (PUR1900) 40 mg once daily improved lung function, asthma control, and reduced serum IgE in adults with ABPA,",
-    "url": "https://x.com/ERSpublications/status/2126376818361930212",
-    "why": "writer: Single-sentence teaser; lacks design, numbers or detail for a full article"
-  },
-  {
-    "at": "2026-11-28T20:08:52+00:00",
-    "id": "rss:bc9c883392ff0f98",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "EurekAlert!",
-    "title": "Landmark publication makes PROLIFIC risk score publicly available to pulmonary fibrosis researchers",
-    "url": "https://www.eurekalert.org/news-releases/1153481",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-11-28T20:08:56+00:00",
-    "id": "x:2126617168812920879",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "This is the first report of 24-h FEV1 response to a biologic (rademikibart) in a large cohort of adults with moderate-to-severe uncontrolled asthma, based on se",
-    "url": "https://x.com/ERSpublications/status/2126617168812920879",
-    "why": "writer: Single teaser post; one finding, no design, comparator or journal details"
-  },
-  {
-    "at": "2026-11-29T05:08:53+00:00",
-    "id": "linkedin:7532518814807150592",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "linkedin",
-    "author": "International Association for the Study of Lung Cancer",
-    "title": "Devarakonda et al. set out to characterize genomic and transcriptomic alterations in relapsed SCLC with the goal of identifying potential pathways for functiona",
-    "url": "https://www.linkedin.com/posts/iaslc_lungcancerresearch-jto-activity-7532518814807150592-HL29",
-    "why": "writer: Teaser-level post: no sample size, journal or data, only a brief summary."
-  },
-  {
     "at": "2026-11-29T05:08:56+00:00",
     "id": "x:2126888940963611052",
     "kind": "writer",
@@ -856,5 +812,27 @@
     "title": "Omalizumab add-on therapy reduces exacerbations among responders: A pooled NNT analysis from 5 phase 3 studies",
     "url": "https://publications.ersnet.org/highwire_display/entity_view/node/517835/full",
     "why": "source too thin (21 words of text)"
+  },
+  {
+    "at": "2026-12-13T05:08:52+00:00",
+    "id": "rss:28a3f778c7650a0e",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "FirstWord Pharma",
+    "title": "BMS scores pivotal trial win for lower dose of admilparant in IPF",
+    "url": "https://firstwordpharma.com/story/8204502",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-13T05:08:55+00:00",
+    "id": "x:2131962370339570154",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: Respiratory symptoms were associated with altered levels of proteins linked to inflammation, infection and metabolism, in people with and wit",
+    "url": "https://x.com/ERSpublications/status/2131962370339570154",
+    "why": "writer: Single-sentence teaser with no study details; too thin for an article"
   }
 ]

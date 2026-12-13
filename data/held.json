@@ -5286,5 +5286,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-13-thailand-s-health-ministry-orders-nationwide-preparations-for-pm2-5-ai",
+    "headline": "Thailand's Health Ministry orders nationwide preparations for PM2.5 air pollution",
+    "dek": "Public Health Minister Pattana Promphat has told health agencies to step up surveillance, medical services and protective equipment for vulnerable groups, and urged the public to limit outdoor activity when PM2.5 is high.",
+    "body": "Public Health Minister Pattana Promphat has instructed health agencies across Thailand to prepare for PM2.5 air pollution, according to Khaosod English. The report is dated 12 December 2026 in Bangkok.\n\nPattana said the health risks of PM2.5 exposure vary with age, underlying health conditions, physical condition, occupation, daily activities, duration of exposure and pollution levels. He urged people to assess their own risks, particularly those with underlying conditions, young children, elderly people and pregnant women.\n\nAll agencies under the ministry have been told to strengthen health surveillance and risk assessments, issue public health warnings, prepare medical services and provide protective equipment to vulnerable groups in high-risk areas. Health authorities will also work with local agencies, village health volunteers and community networks to give advice and assistance and to accommodate patients who may develop severe symptoms.\n\nDr Somruk Chungsaman, permanent secretary for public health, advised people to check PM2.5 levels through the Air4Thai or Life Dee applications or websites. When levels are high, he said, people should limit outdoor activities and strenuous work and stay in clean-air or dust-free rooms. Those who must go outdoors should wear well-fitting particulate-filtering masks.\n\nDr Somruk said people with asthma, chronic obstructive pulmonary disease (COPD), allergies and cardiovascular diseases should avoid prolonged exposure, follow their doctors' treatment plans and keep prescribed medication readily available. He said anyone with worsening cough, wheezing, chest tightness or unusual fatigue should seek medical attention promptly.\n\nThe public can call 1669 in emergencies, the Department of Health hotline on 1478 or the Department of Disease Control hotline on 1422.",
+    "key_quote": "stepping up health surveillance, medical services and the provision of protective equipment for vulnerable groups",
+    "tags": [
+      "air-pollution",
+      "policy",
+      "copd",
+      "asthma",
+      "global-health"
+    ],
+    "people": [
+      "Pattana Promphat",
+      "Somruk Chungsaman"
+    ],
+    "for_patients": "Thailand's Health Ministry has told health agencies to step up services and protective equipment for people most at risk from PM2.5 air pollution, including young children, older people, pregnant women and people with asthma or COPD.",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-12-13T05:09:12+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: it says the ministry ordered protective equipment and services for \"people most at risk\", including people with asthma or COPD. The source ties the equipment to \"vulnerable groups in high-risk areas\" and never says people with asthma or COPD will receive it. Dropping \"in high-risk areas\" overstates how widely the equipment is available.",
+        "Unsupported detail: the article refers to Dr Somruk as \"he\" (\"he said\"), but the source does not give Somruk's gender."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.khaosodenglish.com/news/2026/12/12/health-ministry-orders-nationwide-response-to-pm2-5-pollution-urges-public-to-limit-outdoor-activities/amp/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:1eb85231dae75a69",
+      "source": "rss",
+      "url": "https://www.khaosodenglish.com/news/2026/12/12/health-ministry-orders-nationwide-response-to-pm2-5-pollution-urges-public-to-limit-outdoor-activities/amp/",
+      "title": "Health Ministry orders nationwide response to PM2.5 pollution, urges public to limit outdoor activities",
+      "author_name": "Khaosod English",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-12T10:12:22+00:00",
+      "extra": {
+        "feed": "Google News — COPD",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
