@@ -1172,5 +1172,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-12T18:27:20+00:00"
+  },
+  "2026-12-13-thai-health-minister-orders-nationwide-preparations-for-pm2-5-air-poll": {
+    "kind": "air",
+    "body": "Public Health Ministry",
+    "subject": "nationwide preparations for PM2.5 air pollution",
+    "condition": "air pollution",
+    "country": "",
+    "outcome": "announced",
+    "date": "2026-12-13",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-13T13:00:16+00:00"
   }
 }
