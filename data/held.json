@@ -5335,5 +5335,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-13-hcplive-s-most-read-pulmonology-stories-of-2026-led-by-copd-trial-data",
+    "headline": "HCPLive's most-read pulmonology stories of 2026 led by COPD trial data, GOLD update and asthma biologics guidance",
+    "dek": "HCPLive's ranking of its ten most-read pulmonology stories of 2026 points to late-stage COPD data, a revised GOLD report and severe asthma biologic recommendations.",
+    "body": "HCPLive has published a list of its 10 most-read pulmonology stories of 2026, covering articles, video interviews and podcast episodes. According to the publication, the rankings reflect views from 1 January to 30 November 2026.\n\nHCPLive said the pulmonology news followed by clinicians this year was shaped by late-stage chronic obstructive pulmonary disease (COPD) data, a revised GOLD report and new guidance on biologic selection in severe asthma.\n\nAmong the topics highlighted, tozorakimab, an investigational interleukin 33 (IL-33) antibody, reduced moderate-to-severe COPD exacerbations in the phase 3 OBERON and TITANIA trials, which involved 2,306 adults. The 2027 GOLD report recommends a long-acting muscarinic antagonist as initial therapy for GOLD group A COPD.\n\nThe American College of Chest Physicians issued seven recommendations on biologics in severe asthma, favouring dupilumab (Dupixent) in oral corticosteroid-dependent disease.",
+    "key_quote": "Tozorakimab, an investigational interleukin 33 (IL-33) antibody, reduced moderate-to-severe COPD exacerbations in the phase 3 OBERON and TITANIA trials of 2306 adults",
+    "tags": [
+      "copd",
+      "asthma",
+      "guidelines",
+      "trial"
+    ],
+    "people": [],
+    "for_patients": "An experimental antibody reduced flare-ups in adults with COPD in two phase 3 trials. Updated guidance was also issued on COPD initial treatment and on biologic medicines for severe asthma.",
+    "category": "voices",
+    "score": 9.5,
+    "created_at": "2026-12-13T11:38:32+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline overstates the source: 'led by COPD trial data, GOLD update and asthma biologics guidance' implies these were the top-ranked stories. The source only says the year's news was 'shaped by' these topics and gives no rank order for the 10 stories. It also does not say that these three items are among the ten most-read stories."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.hcplive.com/view/top-pulmonology-news-2026"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:submitted-142ff0154ec3f5ab",
+      "source": "rss",
+      "url": "https://www.hcplive.com/view/top-pulmonology-news-2026",
+      "title": "Top Pulmonology News of 2026: 10 Most-Read Stories on PAH, Asthma, and COPD | HCPLive",
+      "author_name": "hcplive.com",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-11T16:00:00.000Z",
+      "extra": {
+        "feed": "Submitted",
+        "submitted": true,
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
