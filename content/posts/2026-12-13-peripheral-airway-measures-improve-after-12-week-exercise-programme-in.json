@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-13-peripheral-airway-measures-improve-after-12-week-exercise-programme-in",
+  "headline": "Peripheral airway measures improve after 12-week exercise programme in COPD",
+  "dek": "A single-arm study of 62 patients found improvements in four impulse oscillometry measures after supervised exercise, while FEV1 and FEV1/FVC z scores did not change significantly.",
+  "body": "Patients with COPD showed significant improvements in peripheral airway function after a 12-week exercise programme, according to findings published in *Respiratory Research*.\n\nThe multicentre, single-arm, prospective, nonrandomised study included 62 patients with stable COPD (median age 71.5 years; 35 women; median BMI 26.6 kg/m²). Participants completed an aerobic and muscle-strengthening programme of three supervised, individually tailored, moderate-intensity sessions per week. Researchers assessed lung function with impulse oscillometry and spirometry.\n\nFour impulse oscillometry measures improved significantly compared with before the intervention: resistance at 5 Hz (median paired difference −0.75 z score; P = .001), resistance at 5 Hz to 20 Hz (−0.18 z score; P = .007), resonant frequency (−0.33 Hz; P = .022) and area of reactance (−0.05 kPa/second⁻¹; P = .042).\n\nOn spirometry, FEV1 and FEV1/FVC z scores did not differ significantly before and after the programme. FVC was the only spirometry measure to change significantly (median paired difference 0.12 z score; P = .027).\n\nLinda Elowsson, PhD, and Gunilla Westergren-Thorsson, PhD, of Lund University, told Healio that the programme was designed to increase ventilatory demand and engage the peripheral lung. They said the work, called the T-REX study, aimed to test whether sensitive measures of peripheral airway function could detect effects of exercise, and whether these might be reflected in blood samples.\n\nThey said impulse oscillometry could be of interest for monitoring change over time and for evaluating responses to interventions such as pulmonary rehabilitation.",
+  "key_quote": "impulse oscillometry may provide more information when clinicians want to assess changes in the small airways that may not be captured by spirometry",
+  "tags": [
+    "copd",
+    "rehab",
+    "diagnostics",
+    "trial"
+  ],
+  "people": [
+    "Linda Elowsson",
+    "Gunilla Westergren-Thorsson"
+  ],
+  "for_patients": "In a study of 62 people with stable COPD, a 12-week supervised exercise programme was followed by improvements in tests of the small airways. Results of the standard breathing tests FEV1 and FEV1/FVC did not change significantly.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-13T10:54:38+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.healio.com/news/pulmonology/20261210/peripheral-airway-function-in-copd-improves-after-exercise-program"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-16f5e778289299ee",
+    "source": "rss",
+    "url": "https://www.healio.com/news/pulmonology/20261210/peripheral-airway-function-in-copd-improves-after-exercise-program",
+    "title": "Peripheral airway function in COPD improves after exercise program",
+    "author_name": "healio.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T10:54:22.671681+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
