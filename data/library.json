@@ -371,7 +371,8 @@
     "2026-12-12-dr-mukesh-air-purifiers-help-with-allergies-only-if-the-trigger-stays": "asthma/asthma-09.jpg",
     "2026-12-12-bronchiectasis-found-in-8-5-of-car-t-recipients-at-a-single-cancer-cen": "airways/airways-18.jpg",
     "2026-12-12-general-purpose-ai-models-under-recommended-tezepelumab-in-severe-asth": "data/data-14.jpg",
-    "2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o": "research/research-09.jpg"
+    "2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o": "research/research-09.jpg",
+    "2026-12-13-upfront-epoprostenol-based-triple-therapy-in-severe-pah-61-5-reach-hae": "pharma/pharma-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -458,7 +459,7 @@
     "research/research-03.jpg": 210,
     "asthma/asthma-05.jpg": 294,
     "asthma/asthma-13.jpg": 295,
-    "pharma/pharma-11.jpg": 247,
+    "pharma/pharma-11.jpg": 373,
     "ctscan/ctscan-14.jpg": 306,
     "pharma/pharma-24.jpg": 248,
     "cells/cells-02.jpg": 88,
@@ -589,5 +590,5 @@
     "data/data-05.jpg": 368,
     "data/data-14.jpg": 371
   },
-  "counter": 372
+  "counter": 373
 }
