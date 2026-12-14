@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Monday, 14 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Lung Center warns of possible surge in respiratory cases during the holiday season",
+      "url": "https://bworldonline.com/the-nation/2026/12/14/800849/lung-center-warns-of-possible-surge-in-respiratory-cases-during-the-holiday-season",
+      "publisher": "BusinessWorld",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The Lung Center of the Philippines expects respiratory cases to remain elevated until end-January 2027, citing holiday gatherings and worse air quality. People with COPD and asthma are expected to be most affected. The centre's respiratory emergency cases rose from 36 in September to 69 in October."
+    },
+    {
+      "title": "Type 2 Inflammation is Associated with Severe COPD Exacerbations of Infectious Origin",
+      "url": "https://www.dovepress.com/international-journal-of-chronic-obstructive-pulmonary-disease-journal",
+      "publisher": "International Journal of COPD (Dove Medical Press)",
+      "published_date": "2026-12-12",
+      "topic": "copd",
+      "summary": "A study by Nielsen, Lapperre, Hansen, Porsbjerg and Sverrild reports an association between type 2 inflammation and severe COPD exacerbations of infectious origin. Link is to the journal page listing the article."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "A meta-analysis of five retrospective studies (over 73,000 participants) presented at ACAAI 2026 found GLP-1 receptor agonist use in people with obesity was associated with fewer asthma exacerbations (pooled RR 0.73). Adolescents had fewer asthma-related ED visits and systemic steroid prescriptions. Medscape may require free login."
+    },
+    {
+      "title": "Environmental Protection Agency Stalls Release of Toxic Pollution Analysis",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/14/895696.htm",
+      "publisher": "Insurance Journal (Bloomberg)",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "The US EPA is pulling back from its long-running modelling of health risks for communities near major industrial polluters. It has not published companies' 2025 toxic release data, and the TRI Explorer tool is offline."
+    }
+  ]
+}

@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-11-29T05:08:56+00:00",
-    "id": "x:2126888940963611052",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: Air pollution is associated with virus-induced acute exacerbations of COPD. Influenza virus and respiratory syncytial virus were positively c",
-    "url": "https://x.com/ERSpublications/status/2126888940963611052",
-    "why": "writer: Single teaser post; too few facts for a full article"
-  },
-  {
-    "at": "2026-11-29T08:08:33+00:00",
-    "id": "x:2126556758596337813",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "Telemedicine feedback systems that combine home NIV data and bidirectional patient feedback via app with phone support may be an important component of care to ",
-    "url": "https://x.com/ERSpublications/status/2126556758596337813",
-    "why": "writer: Single-sentence teaser with no study details, figures or journal named."
-  },
-  {
-    "at": "2026-11-29T11:08:31+00:00",
-    "id": "rss:0e70575cbf56f8ab",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Kalkine Media",
-    "title": "How Did GSK (LSE:GSK) Win Early FDA Approval for Nelkarmi, and Why Does It Matter This Week?",
-    "url": "https://kalkinemedia.com/uk/stocks/healthcare/how-did-gsk-lsegsk-win-early-fda-approval-for-nelkarmi-and-why-does-it-matter-this-week",
-    "why": "source too thin (20 words of text)"
-  },
-  {
-    "at": "2026-11-29T17:10:06+00:00",
-    "id": "x:2127070210968396088",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Journal: Despite previously reported airflow limitation in PAH, terminal bronchiole density and diameter are preserved, with no evidence of",
-    "url": "https://x.com/ERSpublications/status/2127070210968396088",
-    "why": "writer: Single-sentence teaser; too little detail for a full article"
-  },
-  {
     "at": "2026-11-30T14:30:27+00:00",
     "id": "rss:f827e6db39d26f5f",
     "kind": "writer",
@@ -834,5 +790,27 @@
     "title": "ERJ Open Research: Respiratory symptoms were associated with altered levels of proteins linked to inflammation, infection and metabolism, in people with and wit",
     "url": "https://x.com/ERSpublications/status/2131962370339570154",
     "why": "writer: Single-sentence teaser with no study details; too thin for an article"
+  },
+  {
+    "at": "2026-12-14T14:29:33+00:00",
+    "id": "rss:f0387c1b24d16b66",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "International Journal of COPD (Dove Medical Press)",
+    "title": "Type 2 Inflammation is Associated with Severe COPD Exacerbations of Infectious Origin",
+    "url": "https://www.dovepress.com/international-journal-of-chronic-obstructive-pulmonary-disease-journal",
+    "why": "writer: Only a journal page and title; no study findings are stated."
+  },
+  {
+    "at": "2026-12-14T14:30:02+00:00",
+    "id": "rss:8d487ebe83aeed36",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Simply Wall St",
+    "title": "How Investors May Respond To Summit Therapeutics (SMMT) Phase III Lung Cancer Win",
+    "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-smmt/summit-therapeutics/news/how-investors-may-respond-to-summit-therapeutics-smmt-phase",
+    "why": "writer: Investor commentary with no trial results or regulatory decision stated."
   }
 ]

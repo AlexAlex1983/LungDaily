@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "x:2132480865305284993",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2132480865305284993",
+    "title": "",
+    "text": "New figures are sobering.\n\nCardiovascular diseases caused about 20 million deaths, cancers nearly 10 million, chronic respiratory diseases 4.5 million and #diabetes 2.4 million. High blood pressure is the leading metabolic risk factor and contributes to a quarter of all NCD deaths. #Airpollution caused 6.7 million deaths, and 83% of them were from NCDs.",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
+    "published_at": "2026-12-14T14:20:32+00:00",
+    "metrics": {
+      "likes": 1,
+      "reposts": 1,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2132480865305284993",
+      "query_kind": "voices",
+      "links": [],
+      "author_followers": 63353,
+      "author_id": "737362108397060096"
+    },
+    "collected_at": "2026-12-14T14:28:38+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "voices",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "WHO official shares NCD and air pollution death data, including respiratory",
+      "at": "2026-12-14T14:28:49+00:00"
+    }
+  }
+]

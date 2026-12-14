@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-14-airleaf-experts-weigh-verducatib-phase-2-dose-response-and-safety-in-b",
+  "headline": "AIRLEAF: experts weigh verducatib phase 2 dose response and safety in bronchiectasis",
+  "dek": "Dr Sala and Dr Swenson discussed the efficacy signal, an unexpected dose response and the safety profile from the phase 2 AIRLEAF trial of verducatib.",
+  "body": "A phase 2 dose-finding design and an unexpected dose response complicate the interpretation of the AIRLEAF trial of verducatib, according to a discussion between Dr Sala and Dr Swenson published by Managed Healthcare Executive.\n\nDr Sala said the study was intended to identify which dose to carry into phase 3. The 1 mg dose did not perform well, while the 2.5 mg and 5 mg doses appeared more effective. He said the study met its primary endpoint through an analysis in which higher doses did better than lower doses against placebo, but no individual dose was powered for statistical significance. He acknowledged that such designs are deliberate and efficient, but said it is hard to state in plain language how efficacy was defined. Asked whether 2.5 mg specifically prevented exacerbations, he said the answer is \"not quite\", although the doses as a group met the endpoint.\n\nDr Sala nonetheless saw a clear signal and a clear dose to advance. He was puzzled that 2.5 mg appeared more effective than 5 mg, and 5 mg more effective than 1 mg, describing an upside-down U-shaped dose response. He said he could not name another medication that behaves this way, and wondered whether the pattern reflects statistical diffusion from being underpowered. Dr Swenson agreed, noting that the adverse event profile was similar across doses.\n\nDr Sala was encouraged that the signal appeared across exploratory endpoints. He called verducatib a potent medication and said he saw no new safety hazards. Dr Swenson described the adverse events of special interest, hyperkeratosis and periodontal disease, as especially reassuring. He contrasted the dose pattern with ASPEN data for brensocatib, where the 25 mg dose showed FEV1 and symptom questionnaire improvement relative to the 10 mg dose.",
+  "key_quote": "A phase 2 dose-finding design and an unexpected dose response complicate the interpretation of AIRLEAF.",
+  "tags": [
+    "bronchiectasis",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Dr Sala",
+    "Dr Swenson"
+  ],
+  "for_patients": "In a mid-stage trial of verducatib, a medicine being studied for bronchiectasis, the 2.5 mg and 5 mg doses appeared more effective than 1 mg. The experts discussing the results said they saw no new safety concerns.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-14T14:29:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.managedhealthcareexecutive.com/view/interpreting-efficacy-and-safety-of-verducatib-from-the-airleaf-trial"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:037d37c431327abc",
+    "source": "rss",
+    "url": "https://www.managedhealthcareexecutive.com/view/interpreting-efficacy-and-safety-of-verducatib-from-the-airleaf-trial",
+    "title": "Interpreting efficacy and safety of verducatib from the AIRLEAF trial",
+    "author_name": "Managed Healthcare Executive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T13:14:33+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

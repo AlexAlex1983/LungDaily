@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-14-fda-accepts-astrazeneca-s-savolitinib-plus-osimertinib-application-for",
+  "headline": "FDA accepts AstraZeneca's savolitinib plus osimertinib application for EGFR-mutated NSCLC with Priority Review",
+  "dek": "AstraZeneca said its US application for Orpathys plus Tagrisso in EGFR-mutated NSCLC with MET-driven resistance has been accepted, based on the phase 3 SAFFRON trial.",
+  "body": "AstraZeneca's New Drug Application (NDA) for Orpathys (savolitinib) plus Tagrisso (osimertinib) has been accepted and granted Priority Review in the US, according to PMLiVE. The combination is intended for adults with locally advanced or metastatic EGFR-mutated non-small cell lung cancer (NSCLC) whose tumours have MET overexpression or amplification and whose disease progressed on or after prior treatment with Tagrisso.\n\nThe article states that one in three patients' tumours will develop MET overexpression or amplification, one of the most common mechanisms of resistance to third-generation EGFR-tyrosine kinase inhibitors such as Tagrisso. MET-driven resistance is associated with poor prognosis.\n\nThe NDA is based on the SAFFRON phase 3 trial, presented in a Presidential Symposium at the ESMO Congress 2026 and published simultaneously in The New England Journal of Medicine. Orpathys plus Tagrisso reduced the risk of disease progression or death by 45% compared with chemotherapy. An estimated 36% of patients on the combination were progression-free at one year, against 10% in the comparator arm. The benefit was consistent across all pre-specified subgroups, including MET overexpression and MET amplification.\n\nFor the key secondary endpoint of overall survival, the combination reduced the risk of death by 32% versus chemotherapy. Median overall survival was 17.8 months versus 12.9 months, an extension of 4.9 months. An estimated 70% of patients on the combination were alive at one year, compared with 53% in the comparator arm.\n\nSusan Galbraith, Executive Vice President, Oncology Haematology R&D at AstraZeneca, said that if approved, the combination \"would establish a new standard of care as the first biomarker-directed, all-oral regimen in this setting\".",
+  "key_quote": "If approved, this novel combination would establish a new standard of care as the first biomarker-directed, all-oral regimen in this setting",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [
+    "Susan Galbraith"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-14T14:29:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pmlive.com/pharma_news/astrazenecas-us-new-drug-application-for-lung-cancer-accepted-and-granted-priority-review/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0d9add034f0b73a9",
+    "source": "rss",
+    "url": "https://pmlive.com/pharma_news/astrazenecas-us-new-drug-application-for-lung-cancer-accepted-and-granted-priority-review/",
+    "title": "AstraZeneca’s US New Drug Application for lung cancer accepted and granted Priority Review",
+    "author_name": "PMLiVE",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T12:51:38+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

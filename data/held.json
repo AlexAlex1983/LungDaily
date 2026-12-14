@@ -5594,5 +5594,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-14-epa-stalls-release-of-toxic-pollution-risk-analysis-bloomberg-reports",
+    "headline": "EPA stalls release of toxic pollution risk analysis, Bloomberg reports",
+    "dek": "The US Environmental Protection Agency has not published its harm analysis of industrial polluters since 2024, according to people familiar with the matter cited by Bloomberg.",
+    "body": "The U.S. Environmental Protection Agency is pulling back from a decades-long effort to assess the health risks to communities near the country's largest industrial polluters, according to people familiar with the matter cited by Bloomberg via Insurance Journal.\n\nThe agency has not published its Risk-Screening Environmental Indicators (RSEI) model, which assigns harm scores to companies, since 2024. That release covered polluting activity in 2022, reflecting a typical two-year lag. According to the people, who asked not to be identified, a contractor has prepared scores for 2023 and 2024, but agency leadership has no immediate plans to publish them. EPA spokesperson Jacob Murphy said the agency \"does not have any further updates to provide at this time regarding adding more data\" to the model.\n\nThe EPA has also not yet released 2025 data in the Toxics Release Inventory, which it normally updates each summer. Murphy said the agency is working on releasing it \"in the coming weeks\" and called it \"a core statutory responsibility that this leadership takes seriously.\" The TRI Explorer search and mapping tool is offline, with the website citing \"significant, extended maintenance\" and saying it will return in 2027. The people said the EPA is considering not repairing it to cut costs, though no final decision has been made.\n\nThe report describes the move as part of a wider reduction in environmental transparency. It says officials have not published corporate greenhouse gas emissions data for the past two years, proposed effectively ending that reporting programme, removed environmental justice mapping tools and information on ethylene oxide, and plan to phase out an online archive of environmental resources by the end of the year.\n\nAccording to the report, RSEI data has helped reveal concentrations of cancer-causing pollution in predominantly minority and low-income communities. A 2008 investigation using it led the EPA to monitor air quality outside 65 schools, and a 2021 investigation identified more than 1,000 toxic air pollution hot spots nationwide. The EPA has lost more than 4,000 employees since January 2025, and Congress approved a 3.5% budget reduction for fiscal year 2026.",
+    "key_quote": "It is a core statutory responsibility that this leadership takes seriously.",
+    "tags": [
+      "policy",
+      "air-pollution",
+      "equity"
+    ],
+    "people": [
+      "Jacob Murphy",
+      "Donald Trump"
+    ],
+    "for_patients": "The US Environmental Protection Agency has not published its latest analysis of health risks from industrial pollution near communities, according to Bloomberg. The analysis has been used to identify areas with cancer-causing air pollution.",
+    "category": "policy",
+    "score": 6.0,
+    "created_at": "2026-12-14T14:29:44+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "key_quote is not verbatim from source"
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/14/895696.htm"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:61f627d0e39c17a9",
+      "source": "rss",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/14/895696.htm",
+      "title": "Environmental Protection Agency Stalls Release of Toxic Pollution Analysis",
+      "author_name": "Insurance Journal (Bloomberg)",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "extra": {
+        "feed": "Editor digest",
+        "web_search": true,
+        "topic": "air_pollution",
+        "scout_summary": "The US EPA is pulling back from its long-running modelling of health risks for communities near major industrial polluters. It has not published companies' 2025 toxic release data, and the TRI Explorer tool is offline.",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
