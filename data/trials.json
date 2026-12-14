@@ -1,10 +1,24 @@
 {
-  "fetched_at": "2026-12-13T20:22:50+00:00",
+  "fetched_at": "2026-12-14T16:38:50+00:00",
   "groups": [
     {
       "slug": "copd",
       "label": "COPD",
       "rows": [
+        {
+          "nct": "NCT07993193",
+          "title": "Bridging the Healthcare Gap: Improving Access for Temporary Labour Migrants in Norway",
+          "phase": "N/A",
+          "sponsor": "University of Oslo",
+          "countries": [
+            "Norway"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 150,
+          "url": "https://clinicaltrials.gov/study/NCT07993193"
+        },
         {
           "nct": "NCT07983963",
           "title": "Patient Views on a New Inhaled Powder Treatment Against Lung Biofilm in Chronic Respiratory Infections",
@@ -134,34 +148,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07914010"
         },
         {
-          "nct": "NCT07910409",
-          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
-          "phase": "—",
-          "sponsor": "Beijing Chao Yang Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 2800,
-          "url": "https://clinicaltrials.gov/study/NCT07910409"
-        },
-        {
-          "nct": "NCT07910006",
-          "title": "Multimodal Assessment of Neuromuscular Electrical Stimulation (NMES) Effects on Respiratory and Peripheral Muscles in Chronic Obstructive Pulmonary Disease (COPD)",
-          "phase": "N/A",
-          "sponsor": "Universitas Padjadjaran",
-          "countries": [
-            "Indonesia"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-02",
-          "status": "RECRUITING",
-          "enrollment": 45,
-          "url": "https://clinicaltrials.gov/study/NCT07910006"
-        },
-        {
           "nct": "NCT07908381",
           "title": "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease",
           "phase": "Phase 2 / Phase 3",
@@ -175,6 +161,20 @@
           "status": "RECRUITING",
           "enrollment": 860,
           "url": "https://clinicaltrials.gov/study/NCT07908381"
+        },
+        {
+          "nct": "NCT07910409",
+          "title": "Construction and Validation of an Impulse Oscillometry (IOS)-Based Platform for Screening, Diagnosis, and Management of Chronic Airway Diseases",
+          "phase": "—",
+          "sponsor": "Beijing Chao Yang Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-02",
+          "status": "RECRUITING",
+          "enrollment": 2800,
+          "url": "https://clinicaltrials.gov/study/NCT07910409"
         }
       ]
     },
@@ -182,6 +182,20 @@
       "slug": "asthma",
       "label": "Asthma",
       "rows": [
+        {
+          "nct": "NCT07990580",
+          "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
+          "phase": "—",
+          "sponsor": "Children's Hospital Medical Center, Cincinnati",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 850,
+          "url": "https://clinicaltrials.gov/study/NCT07990580"
+        },
         {
           "nct": "NCT07970183",
           "title": "Diaphragmatic Stretch With and Without Postero-anterior (PA) Mobilization of Thoracic Spine in Asthmatic Patients",
@@ -211,20 +225,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07955168"
         },
         {
-          "nct": "NCT07934654",
-          "title": "The LITTLE OWLS Study (in German: \"Kleine Eulen OWL\"): Exploring the Early-life Microbiome Development and Physical and Mental Health Outcomes During Childhood.",
-          "phase": "—",
-          "sponsor": "Bielefeld University",
-          "countries": [
-            "Germany"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-13",
-          "status": "RECRUITING",
-          "enrollment": 1200,
-          "url": "https://clinicaltrials.gov/study/NCT07934654"
-        },
-        {
           "nct": "NCT07934420",
           "title": "An Efficacy and Safety Study to Assess an Inhaled, Fixed-dose, Budesonide/Formoterol Fumarate in Participants Aged 4 to Less Than 12 Years of Age With Moderate Persistent Asthma",
           "phase": "Phase 3",
@@ -242,6 +242,20 @@
           "status": "RECRUITING",
           "enrollment": 216,
           "url": "https://clinicaltrials.gov/study/NCT07934420"
+        },
+        {
+          "nct": "NCT07934654",
+          "title": "The LITTLE OWLS Study (in German: \"Kleine Eulen OWL\"): Exploring the Early-life Microbiome Development and Physical and Mental Health Outcomes During Childhood.",
+          "phase": "—",
+          "sponsor": "Bielefeld University",
+          "countries": [
+            "Germany"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-13",
+          "status": "RECRUITING",
+          "enrollment": 1200,
+          "url": "https://clinicaltrials.gov/study/NCT07934654"
         },
         {
           "nct": "NCT07924462",
@@ -342,20 +356,6 @@
           "status": "RECRUITING",
           "enrollment": 160,
           "url": "https://clinicaltrials.gov/study/NCT07899996"
-        },
-        {
-          "nct": "NCT07883967",
-          "title": "Effects of Tele-rehabilitation-Guided Qigong on Children and Adolescents With Asthma",
-          "phase": "N/A",
-          "sponsor": "Antalya Health Sciences University",
-          "countries": [
-            "Turkey (Türkiye)"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-20",
-          "status": "RECRUITING",
-          "enrollment": 40,
-          "url": "https://clinicaltrials.gov/study/NCT07883967"
         }
       ]
     },
@@ -420,34 +420,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
-          "nct": "NCT07969234",
-          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
-          "phase": "Early Phase 1",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969234"
-        },
-        {
-          "nct": "NCT07969260",
-          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
-          "phase": "N/A",
-          "sponsor": "Huashan Hospital",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07969260"
-        },
-        {
           "nct": "NCT07969689",
           "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
           "phase": "—",
@@ -474,6 +446,34 @@
           "status": "RECRUITING",
           "enrollment": 30,
           "url": "https://clinicaltrials.gov/study/NCT07968974"
+        },
+        {
+          "nct": "NCT07969260",
+          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
+          "phase": "N/A",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969260"
+        },
+        {
+          "nct": "NCT07969234",
+          "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
+          "phase": "Early Phase 1",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969234"
         },
         {
           "nct": "NCT07966582",
@@ -518,18 +518,18 @@
           "url": "https://clinicaltrials.gov/study/NCT07963540"
         },
         {
-          "nct": "NCT07956065",
-          "title": "Structured and Adapted Exercise Prehabilitation Before Pulmonary Resection in Patients With Multiple Comorbidities",
-          "phase": "—",
-          "sponsor": "University of Foggia",
+          "nct": "NCT07955051",
+          "title": "A Trial of KJ-103 in Solid Cancers",
+          "phase": "Phase 1 / Phase 2",
+          "sponsor": "Cancer Research UK",
           "countries": [
-            "Italy"
+            "United Kingdom"
           ],
           "n_countries": 1,
           "first_posted": "2026-11-24",
           "status": "RECRUITING",
-          "enrollment": 150,
-          "url": "https://clinicaltrials.gov/study/NCT07956065"
+          "enrollment": 133,
+          "url": "https://clinicaltrials.gov/study/NCT07955051"
         }
       ]
     },
@@ -891,6 +891,20 @@
       "label": "Tuberculosis",
       "rows": [
         {
+          "nct": "NCT07993141",
+          "title": "Shortened Treatment With Integrated Chinese and Western Medicine for Drug-Susceptible Tuberculosis",
+          "phase": "Phase 2",
+          "sponsor": "Shanghai University of Traditional Chinese Medicine",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-14",
+          "status": "RECRUITING",
+          "enrollment": 936,
+          "url": "https://clinicaltrials.gov/study/NCT07993141"
+        },
+        {
           "nct": "NCT07947056",
           "title": "A Clinical Trial to Improve Treatment Outcomes Among Persons With Drug Sensitive Pulmonary TB Treated With 4 or 6 Months of High Dose Rifampicin Containing Regimens With or Without Levofloxacin",
           "phase": "Phase 3",
@@ -1043,20 +1057,6 @@
           "status": "RECRUITING",
           "enrollment": 1000,
           "url": "https://clinicaltrials.gov/study/NCT07737275"
-        },
-        {
-          "nct": "NCT07731672",
-          "title": "Incidence of Tuberculosis in Patients With Autoimmune Rheumatic Diseases",
-          "phase": "N/A",
-          "sponsor": "University of Sao Paulo General Hospital",
-          "countries": [
-            "Brazil"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-07-28",
-          "status": "RECRUITING",
-          "enrollment": 1660,
-          "url": "https://clinicaltrials.gov/study/NCT07731672"
         }
       ]
     }
