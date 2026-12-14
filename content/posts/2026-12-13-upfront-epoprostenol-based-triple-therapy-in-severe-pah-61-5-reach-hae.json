@@ -49,6 +49,10 @@
   "shared": {
     "linkedin": "make",
     "linkedin_at": "2026-12-13T20:14:35+00:00",
-    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4ladkn35z22"
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4ladkn35z22",
+    "featured_email": {
+      "to": "press@ersnet.org",
+      "at": "2026-12-14T15:10:09+00:00"
+    }
   }
 }
