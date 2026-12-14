@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-14-kuwait-reports-58-3-fall-in-tb-infection-rate-since-2015-citing-who-re",
+  "headline": "Kuwait reports 58.3% fall in TB infection rate since 2015, citing WHO report",
+  "dek": "Kuwait's TB rate fell from 23 to 9.6 cases per 100,000 people between 2015 and 2025, according to the WHO's Global Tuberculosis Report 2026.",
+  "body": "Kuwait has reduced its tuberculosis (TB) infection rate by 58.3 percent compared with 2015, according to the World Health Organization's Global Tuberculosis Report 2026.\n\nHealth Ministry Spokesman Dr Abdullah Al-Sanad said Kuwait had achieved the WHO's second milestone in its strategy to eliminate TB. He said this places the country among the six countries worldwide with the lowest infection rates, at fewer than 10 cases per 100,000 people.\n\nDr Awatif Al-Shammari, head of the Health Ministry's TB Control Unit, said the rate fell from 23 cases per 100,000 people in 2015 to 9.6 cases in 2025. She said this exceeded the WHO's target of a 50 percent reduction by 2025.\n\nAl-Shammari attributed the result to sustained efforts to strengthen disease surveillance, improve early detection and screening of contacts, provide diagnostic and treatment services, and ensure continuous follow-up of patients.\n\nShe added that the progress supports the WHO's goal of ending TB by 2030 and reflects Kuwait's commitment to the UN Sustainable Development Goals, particularly those related to health and combating communicable diseases, according to the Kuwait News Agency (KUNA).",
+  "key_quote": "exceeding the WHO’s target of a 50 percent reduction by 2025",
+  "tags": [
+    "tb",
+    "who",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Abdullah Al-Sanad",
+    "Awatif Al-Shammari"
+  ],
+  "for_patients": "",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-14T05:09:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://kuwaittimes.com/article/55498/kuwait/other-news/kuwait-cuts-tb-infection-rate-by-583-in-10-yrs/amp/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:91242fc067122ef4",
+    "source": "rss",
+    "url": "https://kuwaittimes.com/article/55498/kuwait/other-news/kuwait-cuts-tb-infection-rate-by-583-in-10-yrs/amp/",
+    "title": "Kuwait cuts TB infection rate by 58.3% in 10 yrs",
+    "author_name": "Kuwait Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-13T19:34:00+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
