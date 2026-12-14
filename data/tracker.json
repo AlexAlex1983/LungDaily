@@ -1189,5 +1189,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-14T06:00:25+00:00"
+  },
+  "2026-12-14-ukraine-s-health-ministry-approves-updated-tb-care-standard-with-ai-ch": {
+    "kind": "policy",
+    "body": "Ministry of Health of Ukraine",
+    "subject": "updated TB care standard",
+    "condition": "tuberculosis",
+    "country": "Ukraine",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-14",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-14T08:45:21+00:00"
   }
 }
