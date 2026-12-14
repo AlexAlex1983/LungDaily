@@ -53,5 +53,13 @@
   },
   "status": "published",
   "published_at": "2026-12-14T13:00:19+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-14T13:09:15+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4myzwigec2v",
+    "featured_email": {
+      "to": "union@theunion.org",
+      "at": "2026-12-14T13:09:19+00:00"
+    }
+  }
 }
