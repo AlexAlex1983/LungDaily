@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Monday, 14 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "url": "https://www.medscape.com/viewarticle/staph-bacteria-can-signal-worse-copd-flare-outcomes-2026a1001bee",
+      "publisher": "Medscape",
+      "published_date": "2026-12-08",
+      "topic": "copd",
+      "summary": "Among more than 14,000 hospitalisations for COPD exacerbations, detection of Staphylococcus aureus in respiratory cultures was associated with higher risk of ICU admission or in-hospital death. Pseudomonas aeruginosa was not associated with critical exacerbation. Source study: BMJ Open Respiratory Research."
+    },
+    {
+      "title": "New insights into why common cold viruses can trigger asthma attacks",
+      "url": "https://imperial.ac.uk/news/articles/medicine/nhli/2026/new-insights-into-why-common-cold-viruses-can-trigger-asthma-attacks-",
+      "publisher": "Imperial College London",
+      "published_date": "2026-12-07",
+      "topic": "asthma",
+      "summary": "A human rhinovirus challenge study from Imperial's National Heart and Lung Institute found infection raised airway G-CSF levels in people with asthma. G-CSF promoted both neutrophilic and type 2 inflammation during exacerbations. Published in Science Translational Medicine."
+    },
+    {
+      "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
+      "url": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua",
+      "publisher": "Medscape",
+      "published_date": "2026-12-10",
+      "topic": "asthma",
+      "summary": "Data presented at the ACAAI 2026 Annual Meeting linked GLP-1 receptor agonist use to improved asthma outcomes in adults without diabetes and adolescents with overweight or obesity. An independent expert said randomised trials are needed before prescribing them as asthma therapy."
+    },
+    {
+      "title": "Association of obesity/overweight with the improvement of spirometric parameters in children with asthma following anti-asthma treatment",
+      "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1999186/full",
+      "publisher": "Frontiers in Pediatrics",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "A one-year retrospective cohort of 200 Chinese children with asthma found obesity or overweight was associated with smaller spirometry improvements after standard anti-asthma treatment. The authors suggest management addressing both airway inflammation and metabolic dysfunction."
+    },
+    {
+      "title": "Air pollution may be linked to nearly half of tuberculosis cases worldwide",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-tuberculosis-cases.html",
+      "publisher": "MedicalXpress",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "An international study involving Rutgers School of Public Health estimates PM2.5 exposure was associated with nearly half of global tuberculosis cases in 2023, from household and outdoor sources. The associations do not establish causality. Published in Annals of the American Thoracic Society."
+    },
+    {
+      "title": "Combinations of air pollutants linked to worse lung function in middle-aged and older adults, especially men",
+      "url": "https://medicalxpress.com/news/2026-12-combinations-air-pollutants-linked-worse.html",
+      "publisher": "MedicalXpress",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "Analysis of the Canadian Longitudinal Study on Aging found combined exposure to multiple air pollutants, even at relatively low levels, was associated with worse lung function, particularly in men. Authors support multipollutant air quality standards. Published in PLOS Global Public Health."
+    },
+    {
+      "title": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+      "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+      "publisher": "MedicalXpress",
+      "published_date": "2026-12-04",
+      "topic": "lung_cancer",
+      "summary": "In the Hong Kong LC-SHIELD study, AI-assisted low-dose CT detected lung cancer in 34 of 1,788 never-smokers with a first-degree family history (1.9%), and 31 of the 34 cancers were stage I. Baseline results were presented at ESMO Asia Congress 2026."
+    }
+  ]
+}

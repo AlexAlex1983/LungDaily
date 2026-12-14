@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-14-ukraine-s-health-ministry-approves-updated-tb-care-standard-with-ai-ch",
+  "headline": "Ukraine's Health Ministry approves updated TB care standard with AI chest X-ray analysis and telemedicine",
+  "dek": "The Ministry of Health of Ukraine has endorsed revised tuberculosis care standards aligned with the latest WHO recommendations, according to a news report citing the ministry.",
+  "body": "The Ministry of Health of Ukraine has officially endorsed updated tuberculosis (TB) care standards that align with the World Health Organization's latest recommendations, according to a report by Inkorr citing the ministry.\n\nThe revised guidelines incorporate prevention, diagnostic and treatment strategies. They introduce targeted screening programmes, aim to improve diagnostic accuracy, shorten treatment durations for specific patient groups, and emphasise the role of family doctors. They also provide for the use of artificial intelligence (AI) to analyse chest X-rays and for the expansion of telemedicine services.\n\nOn prevention, the standard introduces a skin test based on Mycobacterium tuberculosis antigens (Mtb Antigen Skin Test). The screening process for people exposed to TB patients has been refined, and preventive treatment options have been broadened. The standard identifies 16 high-priority population groups for targeted TB screening. Because tuberculosis often progresses without noticeable symptoms, screening is recommended regardless of whether people report any complaints.\n\nThe protocol also emphasises outpatient management, with family doctors playing a central role in patient follow-up and adherence to therapy. According to the report, the use of AI to assist radiological evaluation and the promotion of telemedicine platforms reflect an effort to modernise healthcare delivery and improve access to TB care, particularly in remote or underserved areas.",
+  "key_quote": "The updated standard identifies 16 high-priority population groups for targeted TB screening.",
+  "tags": [
+    "tb",
+    "policy",
+    "ai",
+    "screening",
+    "primary-care"
+  ],
+  "people": [],
+  "for_patients": "Ukraine has approved updated TB care standards that include screening for 16 priority groups, a new skin test, and a stronger role for family doctors. TB can progress without symptoms, so screening applies whether or not people report complaints.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-14T08:11:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://inkorr.com/en/moz-zatverdilo-onovlenij-standart-dopomogi-z-tuberkulozu-novi-metodi-si-ta-telemedicina-358675"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6d35e01bf90dc3d0",
+    "source": "rss",
+    "url": "https://inkorr.com/en/moz-zatverdilo-onovlenij-standart-dopomogi-z-tuberkulozu-novi-metodi-si-ta-telemedicina-358675",
+    "title": "Ukraine's Health Ministry Introduces Advanced Tuberculosis Care Guidelines Featuring AI and Telemedicine",
+    "author_name": "Inkorr",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T08:24:42+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-14-overweight-children-with-asthma-show-smaller-spirometry-gains-after-on",
+  "headline": "Overweight children with asthma show smaller spirometry gains after one year of treatment, study finds",
+  "dek": "A retrospective cohort of 200 Chinese children found lung function improved significantly in normal-weight children but not in those with obesity or overweight.",
+  "body": "Children with asthma who were overweight or had obesity showed smaller improvements in spirometric measures after a year of standard anti-asthma therapy than normal-weight children, according to a study in Frontiers in Pediatrics.\n\nThe retrospective cohort study, based on data collected prospectively during routine clinical care, followed 200 Chinese children with asthma for one year. The authors, from the Department of Pediatric Respiratory Medicine at Chengdu Women's and Children's Central Hospital, analysed 91 children in the obesity/overweight group (BMI at or above the 85th percentile for age and sex) and 89 in the normal weight group (BMI between the 3rd and 85th percentile). All received inhaled corticosteroids combined with a long-acting β2-agonist (children aged 6 years and over) or with as-needed short-acting β2-agonists (under 6 years).\n\nAt baseline, the obesity/overweight group had higher FVC (P = 0.001), FEV1 (P = 0.040) and FEF75 (P = 0.032), but a lower FEV1/FVC ratio (P = 0.015). After one year, the normal weight group showed significant improvements in FVC, FEV1, PEF, FEF75, FEF50, FEF25 and FEF25-75 (all P < 0.001). The obesity/overweight group showed no statistically significant change in any parameter.\n\nNearly all parameters improved more in the normal weight group. After adjustment for baseline spirometry, age, sex and height, the differences remained significant except for FEF25 (P = 0.061). When stratified by sex, there was no significant difference between boys and girls in improvement, with non-significant weight status by sex interactions (all P > 0.05).\n\nThe authors concluded that obesity/overweight was associated with a smaller improvement in spirometric parameters following standard anti-asthma therapy in children, without significant differences between male and female patients.",
+  "key_quote": "Obesity/overweight was associated with a smaller improvement in spirometric parameters following standard anti-asthma therapy in children, without significant differences between male and female patients.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "In a study of 200 Chinese children with asthma, lung function test results improved over a year of treatment in children of normal weight but not significantly in those with overweight or obesity. The study shows an association, not a cause.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-14T08:11:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1999186/full"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c5f88caa168ce2e1",
+    "source": "rss",
+    "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1999186/full",
+    "title": "Association of obesity/overweight with the improvement of spirometric parameters in children with asthma following anti-asthma treatment",
+    "author_name": "Frontiers in Pediatrics",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "A one-year retrospective cohort of 200 Chinese children with asthma found obesity or overweight was associated with smaller spirometry improvements after standard anti-asthma treatment. The authors suggest management addressing both airway inflammation and metabolic dysfunction.",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-14-overweight-children-with-asthma-show-smaller-spirometry-gains-after-on.jpg",
+    "caption": "Plots of individual trajectories [ n = 91 in the obesity/overweight group and n = 89 in the normal weight group. Values are percent predicted. Δ = mean within-group change; note that in Table 4 Δ is reported as median (IQR) for the parameters compared with the Mann–Whitney U test and as mea n ± SD for the parameter compared with the t test, but as the mean in this figure. Paired t test: FVC, FEV1,",
+    "credit": "Frontiers in Pediatrics",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1999186/full"
+  },
+  "status": "ready"
+}
