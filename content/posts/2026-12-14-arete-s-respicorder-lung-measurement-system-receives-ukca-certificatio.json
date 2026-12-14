@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-14-arete-s-respicorder-lung-measurement-system-receives-ukca-certificatio",
+  "headline": "Arete's Respicorder lung measurement system receives UKCA certification and MHRA registration",
+  "dek": "Cambridge-based Arete Medical Technologies says its portable device combining FeNO, spirometry and impulse oscillometry is now available to buy across Great Britain.",
+  "body": "Arete Medical Technologies Ltd, a Cambridge-based respiratory start-up, has announced that its Respicorder lung measurement system has received UKCA certification and is registered with the Medicines and Healthcare products Regulatory Agency (MHRA).\n\nThe device is now available to buy for diagnostic hubs, community clinics and primary care across Great Britain. According to the report, it also has a role in pharmaceutical studies and clinical research organisations, where it can help collect data more efficiently in asthma, chronic obstructive pulmonary disease and other inflammation-driven or fibrotic respiratory conditions.\n\nThe Respicorder combines three established breathing tests in one portable system: fractional exhaled nitric oxide (FeNO), which shows whether there is type-2 airway inflammation; spirometry, which shows whether the airway is narrowed; and impulse oscillometry (IOS), which measures airway resistance and stiffness during relaxed, normal breathing and so suits patients who struggle with forced breathing tests. All three can be run in about ten minutes from a single set-up, with on-screen guidance for staff, and results are combined in one exportable report. The system fits in its carry case, and clinics can start with spirometry and add FeNO and IOS later.\n\nThe launch comes as UK guidance (NICE NG245) asks for an objective test to confirm an asthma diagnosis, and it specifically mentions FeNO and spirometry. Arete's development has been supported by around £2 million in competitive grant funding, including from Innovate UK, the National Institute for Health and Care Research (NIHR) and Eureka Eurostars, alongside angel investors. The company has worked with clinical collaborators at Amsterdam UMC and Central London Community Healthcare NHS Trust.\n\nArete says it is seeking research partners to co-develop evidence for new uses of objective measures of lung function, airway inflammation and airway stiffness. Support includes evaluation units, study design and training, and grant co-applications.",
+  "key_quote": "",
+  "tags": [
+    "asthma",
+    "copd",
+    "diagnostics",
+    "primary-care",
+    "guidelines"
+  ],
+  "people": [
+    "Graeham Douglas"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-14T11:09:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://med-techinsights.com/respiratory-start-up-arete-launches-respicorder-device/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5b5c8e70470e1f52",
+    "source": "rss",
+    "url": "https://med-techinsights.com/respiratory-start-up-arete-launches-respicorder-device/",
+    "title": "Respiratory start-up Arete launches Respicorder device",
+    "author_name": "Med-Tech Insights",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T09:53:40+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

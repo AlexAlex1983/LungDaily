@@ -5550,5 +5550,49 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-14-prenatal-air-pollution-linked-to-lower-cord-blood-stat6-methylation-bu",
+    "headline": "Prenatal air pollution linked to lower cord blood STAT6 methylation, but not to childhood asthma or wheezing",
+    "dek": "A nested case-control study in Guangzhou found that prenatal exposure to air pollutants was associated with STAT6 hypomethylation in cord blood, with no significant link to asthma or wheezing.",
+    "body": "Prenatal exposure to air pollutants was associated with lower methylation of the STAT6 gene in cord blood, according to a nested case-control study within a birth cohort in Guangzhou, China. The study was listed on nature.com.\n\nThe researchers estimated prenatal pollutant exposure using spatiotemporal land-use regression. They then used generalized linear models, weighted quantile sum regression and generalized additive models to identify critical susceptibility windows. They also assessed the effects of single and mixed pollutant exposure on STAT6 and FOXP3 methylation. Logistic regression was used to examine links between methylation and asthma or wheezing.\n\nHigher exposure to the pollutant mixture was associated with STAT6 hypomethylation (β = −1.11, 95% CI: −1.68, −0.53), with ozone (O3) and PM2.5 the main contributors. The canalicular stage of gestation (16–24 weeks) was the most critical window for mixed exposure. Windows differed by pollutant: PM1 and PM2.5 during the canalicular stage, PM10 and NO2 during the saccular stage (24–36 weeks), and O3 during the embryonic stage (0–6 weeks). An interquartile range increase in PM1, PM2.5, PM10, O3 and NO2 each corresponded to significantly lower STAT6 methylation.\n\nIn exploratory analyses, cord blood STAT6 and FOXP3 methylation showed no significant associations with childhood asthma or wheezing. The authors concluded that prenatal air pollutant exposure is linked to cord blood STAT6 hypomethylation but may not directly drive childhood asthma or wheezing risk. They said this highlights the dynamic nature of epigenetic alterations during child development.",
+    "key_quote": "In exploratory analyses, cord blood STAT6 and FOXP3 methylation showed no significant associations with childhood asthma/wheezing.",
+    "tags": [
+      "asthma",
+      "air-pollution",
+      "paediatrics"
+    ],
+    "people": [],
+    "for_patients": "A study in Guangzhou, China, found that air pollution during pregnancy was linked to chemical changes in a gene in newborns' cord blood. These changes were not significantly linked to childhood asthma or wheezing in the analyses.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-14T11:09:19+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The headline overstates the source. It says prenatal air pollution is linked to lower STAT6 methylation \"but not to childhood asthma or wheezing\". The source only found that cord blood STAT6 and FOXP3 methylation had no significant association with asthma or wheezing, in exploratory analyses. It did not report that pollution exposure was unrelated to asthma. The source's own background says prenatal pollutant exposure is linked to childhood asthma or wheezing. The authors say only that exposure \"may not directly drive\" asthma or wheezing risk.",
+        "The dek repeats the problem. \"With no significant link to asthma or wheezing\" is ambiguous and can be read as pollution having no link to asthma, when the null finding concerned methylation."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s41390-026-05691-0"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:b9be87975a712407",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s41390-026-05691-0",
+      "title": "Associations of prenatal air pollution exposure with cord blood STAT6/FOXP3 methylation and childhood asthma/wheezing",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-13T15:56:25+00:00",
+      "extra": {
+        "feed": "Google News — asthma",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
