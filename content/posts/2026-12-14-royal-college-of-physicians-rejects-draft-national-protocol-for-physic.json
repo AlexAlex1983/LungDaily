@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-14-royal-college-of-physicians-rejects-draft-national-protocol-for-physic",
+  "headline": "Royal College of Physicians rejects draft national protocol for physician assistants over patient safety",
+  "dek": "The RCP says the draft protocol lacks sufficient safeguards for patient safety, medical supervision and postgraduate training, and wants a revised version reflecting the Leng review.",
+  "body": "The Royal College of Physicians (RCP) has rejected the draft national clinical protocol for physician assistants (PAs), according to a statement on its website. Professor Nick Hopkinson, a respiratory medicine professor, shared the RCP's position on X.\n\nThe RCP submitted its response to the consultation on the draft protocol after it was approved by RCP Council. It said it cannot support the proposals in their current form. The college is concerned that the draft does not adequately reflect key recommendations from the independent Leng review, particularly on the scope of PA practice, the assessment of undifferentiated patients and clinical supervision.\n\nThe RCP said it supports a nationally defined scope of practice for PAs, but believes substantial changes are needed so that patients are protected and the roles and responsibilities of PAs and doctors are clearly distinguished. Its response reiterates that PAs should work within clearly defined roles as part of multidisciplinary teams, supporting rather than replacing doctors.\n\nDr Ben Chadwick, RCP deputy registrar, who co-chaired the short-term working group that drafted the response, said: \"Patient safety must be at the heart of any national approach to physician assistants.\" He added that the draft \"does not provide the safeguards needed to protect patients, ensure appropriate medical supervision and preserve training opportunities for doctors\".\n\nThe response builds on resolutions passed at the RCP's extraordinary general meeting in March 2024, its interim guidance on PA scope of practice and supervision, and its evidence to the Leng review. It was also informed by 99 responses to an online consultation of fellows and members, 18 responses by email and a separate letter signed by 71 people, 64 of them current fellows and members, which called for the draft protocol to be rejected in its entirety.",
+  "key_quote": "We cannot support the protocol in its current form.",
+  "tags": [
+    "policy",
+    "guidelines"
+  ],
+  "people": [
+    "Nick Hopkinson",
+    "Ben Chadwick"
+  ],
+  "for_patients": "The Royal College of Physicians says draft national rules on how physician assistants work do not yet give enough safeguards for patient safety and medical supervision, and it wants them revised.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-14T20:12:37+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2132524136182223007",
+    "url": "https://x.com/COPDdoc/status/2132524136182223007"
+  },
+  "mentions": [
+    "RCPhysicians"
+  ],
+  "source": {
+    "id": "x:2132524136182223007",
+    "source": "x",
+    "url": "https://x.com/COPDdoc/status/2132524136182223007",
+    "title": "",
+    "author_name": "Nick Hopkinson",
+    "author_handle": "COPDdoc",
+    "author_url": "https://x.com/COPDdoc",
+    "published_at": "2026-12-14T17:12:29+00:00",
+    "extra": {
+      "tweet_id": "2132524136182223007",
+      "query_kind": "voices",
+      "links": [
+        "https://www.rcp.ac.uk/news-and-media/news-and-opinion/rcp-rejects-draft-physician-assistant-protocol-over-patient-safety-concerns/"
+      ],
+      "author_followers": 8672,
+      "author_id": "356203202",
+      "page_fetched": true,
+      "linked_url": "https://www.rcp.ac.uk/news-and-media/news-and-opinion/rcp-rejects-draft-physician-assistant-protocol-over-patient-safety-concerns/"
+    }
+  },
+  "status": "ready"
+}

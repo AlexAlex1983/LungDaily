@@ -30,8 +30,8 @@
       "category": "policy",
       "author_type": "person",
       "duplicate": false,
-      "reason": "EU agrees tobacco tax rise and first vape and heated tobacco taxes",
-      "at": "2026-12-14T17:09:42+00:00"
+      "reason": "EU agrees higher tobacco tax and first vape and heated tobacco taxes",
+      "at": "2026-12-14T20:12:10+00:00"
     }
   },
   {
@@ -60,11 +60,11 @@
     "collected_at": "2026-12-14T14:28:38+00:00",
     "triage": {
       "score": 7.0,
-      "category": "voices",
+      "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares substantive NCD and air pollution mortality figures",
-      "at": "2026-12-14T17:09:42+00:00"
+      "reason": "Substantive new global NCD and air pollution death figures from WHO official",
+      "at": "2026-12-14T20:12:10+00:00"
     }
   }
 ]

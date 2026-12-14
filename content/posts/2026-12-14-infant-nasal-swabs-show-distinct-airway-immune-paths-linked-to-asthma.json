@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-14-infant-nasal-swabs-show-distinct-airway-immune-paths-linked-to-asthma",
+  "headline": "Infant nasal swabs show distinct airway immune paths linked to asthma-like patterns, JAMA Pediatrics study finds",
+  "dek": "RNA sequencing of nasal swabs from more than 400 infants identified two airway immune trajectories, one resembling a pattern seen in older children with asthma.",
+  "body": "Researchers have mapped how the respiratory tract's immune system develops during infancy, according to a study published in JAMA Pediatrics and reported by Medical Xpress. The study suggests infants follow distinct paths of airway immune development.\n\nThe authors collected nasal swabs from more than 400 infants throughout their first year of life and analysed them using RNA sequencing. This identified two developmental routes: one heading towards an immune-competent state, and another characterised by delayed maturation and reduced antimicrobial gene expression. The molecular profile of the second state is similar to a pattern previously identified in older children with asthma characterised by wheezing, immune overreactions and low lung function.\n\nThe researchers also examined whether conditions during pregnancy and birth were associated with either trajectory. Delayed immune maturation was more prominent among infants born preterm or early-term, delivered by caesarean section, or born to mothers with a history of allergies. These early molecular patterns were also associated with allergic and respiratory conditions in the first year of life, including itchy red skin patches, runny noses and wheezing.\n\nDr Matt Altman, associate professor of medicine at the University of Washington School of Medicine and an affiliate investigator at the Benaroya Research Institute, said the findings show that the biological foundations of asthma and allergic disease are already taking shape in the first year of life. He added that the changes are detectable with a simple nasal swab test, raising the possibility of developing biomarkers to identify high-risk infants before disease is established.",
+  "key_quote": "these early molecular changes are detectable with a simple nasal swab test",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "diagnostics"
+  ],
+  "people": [
+    "Matt Altman"
+  ],
+  "for_patients": "A study of more than 400 babies found that nasal swabs can show differences in how the airway's immune system develops in the first year. One pattern resembled that seen in older children with asthma. The work is at the research stage.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-14T20:12:46+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-nasal-swabs-reveal-airway-patterns.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:863d7390de35cbe4",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-nasal-swabs-reveal-airway-patterns.html",
+    "title": "Nasal swabs reveal airway patterns tied to asthma and allergy risk in infancy",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T20:00:11+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
