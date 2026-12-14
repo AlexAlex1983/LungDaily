@@ -1213,5 +1213,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-14T11:17:33+00:00"
+  },
+  "2026-12-14-fda-accepts-astrazeneca-s-savolitinib-plus-osimertinib-application-for": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "Orpathys (savolitinib) plus Tagrisso (osimertinib)",
+    "condition": "EGFR-mutated non-small cell lung cancer",
+    "country": "US",
+    "outcome": "priority review / designation",
+    "date": "2026-12-14",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-14T14:39:57+00:00"
   }
 }
