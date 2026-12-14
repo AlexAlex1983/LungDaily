@@ -1225,5 +1225,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-14T14:39:57+00:00"
+  },
+  "2026-12-14-airleaf-experts-weigh-verducatib-phase-2-dose-response-and-safety-in-b": {
+    "kind": "readout",
+    "body": "",
+    "subject": "AIRLEAF",
+    "condition": "bronchiectasis",
+    "country": "",
+    "outcome": "met primary endpoint",
+    "date": "2026-12-14",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-14T15:00:21+00:00"
   }
 }
