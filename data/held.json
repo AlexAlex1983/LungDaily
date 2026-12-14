@@ -5643,5 +5643,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-14-study-proposes-first-chq-score-thresholds-for-chronic-cough-in-730-pat",
+    "headline": "Study proposes first CHQ score thresholds for chronic cough in 730 patients",
+    "dek": "ERS publications reports that ERJ Open Research has published interpretive CHQ bands, with residual scores seen even in well-controlled patients.",
+    "body": "A study in ERJ Open Research has proposed the first interpretive thresholds for the CHQ in chronic cough, according to a post by ERS publications on X.\n\nThe work involved 730 patients. The thresholds divide CHQ scores into three bands:\n\n- 3 or below: minimal\n- 4 to 7: intermediate\n- 8 or above: clinically significant hypersensitivity\n\nAccording to the post, even well-controlled patients showed residual scores. ERS publications wrote that hypersensitivity may persist beyond symptom resolution.",
+    "key_quote": "Hypersensitivity may persist beyond symptom resolution.",
+    "tags": [
+      "research",
+      "diagnostics"
+    ],
+    "people": [],
+    "for_patients": "Researchers have proposed score bands for a questionnaire that measures cough hypersensitivity in people with chronic cough. Even people whose cough was well controlled still had some residual scores.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-14T17:10:22+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 75 words outside limits",
+        "for_patients: calls the CHQ a \"questionnaire that measures cough hypersensitivity\". The source never expands CHQ or says it is a questionnaire, so this adds a fact the source lacks."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2132506030269464825",
+      "url": "https://x.com/ERSpublications/status/2132506030269464825"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2132506030269464825",
+      "source": "x",
+      "url": "https://x.com/ERSpublications/status/2132506030269464825",
+      "title": "",
+      "author_name": "ERS publications",
+      "author_handle": "ERSpublications",
+      "author_url": "https://x.com/ERSpublications",
+      "published_at": "2026-12-14T16:00:32+00:00",
+      "extra": {
+        "tweet_id": "2132506030269464825",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/3RE2nfK",
+          "https://x.com/ERSpublications/status/2132506030269464825/photo/1"
+        ],
+        "author_followers": 33564,
+        "author_id": "424241621",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

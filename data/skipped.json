@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-11-30T14:30:27+00:00",
-    "id": "rss:f827e6db39d26f5f",
-    "kind": "writer",
-    "score": 5.0,
-    "source": "rss",
-    "author": "The Imaging Wire",
-    "title": "RSNA 2026 Day 1 Highlights",
-    "url": "https://theimagingwire.com/2026/11/29/highlights-on-the-first-day-of-rsna-2026/",
-    "why": "writer: Only teasers; no actual lung screening findings or session details given."
-  },
-  {
-    "at": "2026-11-30T17:09:30+00:00",
-    "id": "x:2127432652806299864",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Journal: An ancestral intronic founder variant in the DNAI1 gene causes aberrant mRNA splicing by activating cryptic splice sites, resultin",
-    "url": "https://x.com/ERSpublications/status/2127432652806299864",
-    "why": "writer: Single-sentence post with a link; too little detail for an article"
-  },
-  {
     "at": "2026-11-30T20:09:34+00:00",
     "id": "rss:b015b7a79cfe4c51",
     "kind": "thin",
@@ -812,5 +790,27 @@
     "title": "How Investors May Respond To Summit Therapeutics (SMMT) Phase III Lung Cancer Win",
     "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-smmt/summit-therapeutics/news/how-investors-may-respond-to-summit-therapeutics-smmt-phase",
     "why": "writer: Investor commentary with no trial results or regulatory decision stated."
+  },
+  {
+    "at": "2026-12-14T17:10:05+00:00",
+    "id": "rss:8ff75a76ec758dc5",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "GenomeWeb",
+    "title": "CStone Pharma to Begin Frontline Phase III Trials of Trispecific Immunotherapy in Lung Cancer",
+    "url": "https://www.genomeweb.com/cancer/lung/non-small-cell/gnw-cstone-fda-meeting-phase-iii-trial-20261214/",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-14T17:10:24+00:00",
+    "id": "x:2132505903970570598",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "A CHEST How I Do It reviews emerging evidence supporting prostacyclin de-escalation in carefully selected patients treated with sotatercept, discusses safety co",
+    "url": "https://x.com/accpchest/status/2132505903970570598",
+    "why": "writer: Teaser post describing an article's scope, with no findings or data."
   }
 ]

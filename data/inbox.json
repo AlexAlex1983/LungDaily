@@ -1,5 +1,40 @@
 [
   {
+    "id": "x:2132495986345791752",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2132495986345791752",
+    "title": "",
+    "text": "EU countries have agreed to raise the minimum #tax on tobacco 🚭 and, for the first time, to tax #vapes and heated tobacco across the bloc.\n\nThe minimum rate on cigarettes will rise from €90 to €200 per 1,000, phased in from 2028 to 2032. E-cigarette liquids will be taxed at least €0.36 per millilitre, whatever their nicotine content. Heated #tobacco will be taxed at least 55% of retail price. Nicotine pouches are now covered too, although each country will set its own rate for them.\n\nPublic health groups welcome including new #nicotine products. But they note that automatic inflation adjustment was dropped, which could weaken the effect over time.\n\nWell-designed health #taxes save lives and raise revenue. They are one of the most powerful tools to reach the EU's goal of a tobacco-free generation by 2040 and to prevent #NCDs noncommunicable diseases.\n\nhttps://t.co/fTtvBrRoLO",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
+    "published_at": "2026-12-14T15:20:37+00:00",
+    "metrics": {
+      "likes": 5,
+      "reposts": 2,
+      "comments": 3
+    },
+    "extra": {
+      "tweet_id": "2132495986345791752",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/KulikovUNIATF/status/2132495986345791752/photo/1"
+      ],
+      "author_followers": 63350,
+      "author_id": "737362108397060096"
+    },
+    "collected_at": "2026-12-14T17:09:33+00:00",
+    "triage": {
+      "score": 8.0,
+      "category": "policy",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "EU agrees tobacco tax rise and first vape and heated tobacco taxes",
+      "at": "2026-12-14T17:09:42+00:00"
+    }
+  },
+  {
     "id": "x:2132480865305284993",
     "source": "x",
     "url": "https://x.com/KulikovUNIATF/status/2132480865305284993",
@@ -28,8 +63,8 @@
       "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares NCD and air pollution death data, including respiratory",
-      "at": "2026-12-14T14:28:49+00:00"
+      "reason": "WHO official shares substantive NCD and air pollution mortality figures",
+      "at": "2026-12-14T17:09:42+00:00"
     }
   }
 ]
