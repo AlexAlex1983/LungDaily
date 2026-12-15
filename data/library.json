@@ -385,7 +385,8 @@
     "2026-12-15-thailand-s-parliament-approves-clean-air-management-bill-with-tougher": "globe/globe-13.jpg",
     "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower": "ctscan/ctscan-11.jpg",
     "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": "pharma/pharma-24.jpg",
-    "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": "ctscan/ctscan-02.jpg"
+    "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": "ctscan/ctscan-02.jpg",
+    "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with": "globe/globe-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -393,7 +394,7 @@
     "globe/globe-06.jpg": 381,
     "cells/cells-08.jpg": 4,
     "globe/globe-13.jpg": 383,
-    "globe/globe-08.jpg": 6,
+    "globe/globe-08.jpg": 387,
     "cells/cells-07.jpg": 7,
     "airways/airways-05.jpg": 221,
     "airways/airways-12.jpg": 226,
@@ -606,5 +607,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 386
+  "counter": 387
 }
