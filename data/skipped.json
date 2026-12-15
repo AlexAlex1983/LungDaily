@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-01T11:09:08+00:00",
-    "id": "x:2127704411455603141",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJOR: An innovative conceptual framework (DyVe-X) marks the emergence of novel tenets for interpreting CPET in dyspnoeic patients, providing clinicians with an",
-    "url": "https://x.com/ERSpublications/status/2127704411455603141",
-    "why": "writer: Single teaser sentence about a framework; too thin for an article."
-  },
-  {
     "at": "2026-12-01T17:09:43+00:00",
     "id": "rss:a31bfc9bbb0310da",
     "kind": "thin",
@@ -856,5 +845,27 @@
     "title": "Eur Respir J: GLP-1-based therapies show promise as multi-system therapies in chronic lung disease, with anti-inflammatory, metabolic and vascular effects. Earl",
     "url": "https://x.com/ERSpublications/status/2132777764243554508",
     "why": "writer: Single-sentence teaser with no study details; too thin for an article"
+  },
+  {
+    "at": "2026-12-15T14:30:08+00:00",
+    "id": "x:2132807995025129657",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: IOS offers a simple, quick, low-effort assessment of small airway disease in muco-obstructive lung diseases, correlating well with N2MBW, ple",
+    "url": "https://x.com/ERSpublications/status/2132807995025129657",
+    "why": "writer: Single-sentence post with no study details, numbers or methods to build an article."
+  },
+  {
+    "at": "2026-12-15T14:30:11+00:00",
+    "id": "rss:d8be5934525a15eb",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Clean Air Fund",
+    "title": "The Value of Cleaner Air: The health and economic benefits of progress and further action in the UK",
+    "url": "https://www.cleanairfund.org/resource/benefits-of-clean-air-uk/",
+    "why": "writer: Describes study scope only; no findings or figures reported."
   }
 ]

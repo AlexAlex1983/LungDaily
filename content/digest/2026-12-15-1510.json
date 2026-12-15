@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Tuesday, 15 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.scimex.org/newsfeed/fighting-for-breath-australias-first-major-long-term-copd-study-launches-in-south-australia",
+      "publisher": "Adelaide University (Scimex)",
+      "published_date": "2026-12-15",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study will follow 4,500 people over three years, using AI and genetic sequencing to study why COPD progresses differently between patients. It is led by Adelaide University with SA Health's three metropolitan Local Health Networks and GSK. Recruitment is expected to begin in April 2027."
+    },
+    {
+      "title": "Class 2 Medicines Recall: Uniphyllin 200mg prolonged release tablets",
+      "url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+      "publisher": "MHRA (https://www.google.com/url?q=http://GOV.UK&source=gmail&ust=1797430338218000&sa=E)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "Ennogen IP Ltd is recalling batches 10029464 and 10029465 of Uniphyllin (theophylline) 200 mg tablets in the UK after testing found faster than expected drug release. This could raise the risk of side effects including, in severe cases, arrhythmias or seizures; no patient harm has been reported. Patients are advised not to stop treatment or change their dose without medical advice."
+    },
+    {
+      "title": "Study finds asthma, allergy-related immune patterns may begin in first weeks of life",
+      "url": "https://www.eurekalert.org/news-releases/1155979",
+      "publisher": "Henry Ford Health (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Nasal samples from 402 US infants in the CANOE study showed distinct patterns of airway and immune development, including one with slower immune maturation and persistent type 2 inflammation. Patterns linked to inflammation and delayed development were associated with eczema, allergy symptoms and wheezing in infancy. The findings are not a clinical screening test. Published in JAMA Pediatrics."
+    },
+    {
+      "title": "Post-Conception PM10 Exposure Raises 4-Fold Risk of Congenital Heart Disease, Suggests Study",
+      "url": "https://medicaldialogues.in/pediatrics-neonatology/news/post-conception-pm10-exposure-raises-4-fold-risk-of-congenital-heart-disease-suggests-study-184729",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "An exploratory case-control study in the Delhi region (1,115 cases, 441 controls) associated high PM10 exposure after conception with higher odds of congenital heart disease overall (adjusted OR 3.36) and of simple defects (adjusted OR 3.95). The study appeared in the Indian Journal of Pediatrics in October 2026, and larger prospective studies are needed to confirm the association."
+    },
+    {
+      "title": "Lung Cancer Drug Candidate May Shrink Tumors",
+      "url": "https://respiratory-therapy.com/products-treatment/pharmaceuticals/us-pharmaceuticals/lung-cancer-drug-candidate-may-shrink-tumors/",
+      "publisher": "RT Magazine",
+      "published_date": "2026-12-14",
+      "topic": "lung_cancer",
+      "summary": "In a phase 1/2 trial, the oral KRAS G12D inhibitor VS-7375 (600 mg once daily) produced a confirmed response in 12 of 26 patients (46%) with previously treated advanced non-small cell lung cancer, according to Verastem Oncology. Median follow-up was 4.9 months. Grade 3 treatment-related adverse events occurred in 27% of patients, with none at grade 4 or 5."
+    },
+    {
+      "title": "AstraZeneca's US New Drug Application for lung cancer accepted and granted Priority Review",
+      "url": "https://pmlive.com/pharma_news/astrazenecas-us-new-drug-application-for-lung-cancer-accepted-and-granted-priority-review/",
+      "publisher": "PMLiVE",
+      "published_date": "2026-12-14",
+      "topic": "lung_cancer",
+      "summary": "US regulators granted Priority Review to savolitinib (Orpathys) plus osimertinib (Tagrisso) for EGFR-mutated advanced non-small cell lung cancer with MET overexpression or amplification that progressed after osimertinib. In the phase 3 SAFFRON trial, the combination extended median overall survival to 17.8 months versus 12.9 months with chemotherapy."
+    }
+  ]
+}

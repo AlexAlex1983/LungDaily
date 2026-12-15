@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower",
+  "headline": "Meta-analysis: smoking, rural residence and deprivation linked to lower lung cancer screening uptake",
+  "dek": "A systematic review of 61 studies found pooled LDCT screening uptake of 39.5% among high-risk individuals, with marked differences between countries and population groups.",
+  "body": "A systematic review and meta-analysis published in ERJ Open Research has examined which factors are associated with uptake of low-dose computed tomography (LDCT) lung cancer screening among high-risk individuals. The authors note that LDCT screening reduces lung cancer mortality through early detection, but that uptake among high-risk groups remains low and varies by setting.\n\nThe researchers searched Medline (Ovid), Embase (Ovid) and Scopus for observational studies and randomised controlled trials published up to 31 May 2026. Of 9117 publications identified, 61 met the inclusion criteria. Random-effects models were used to estimate pooled odds ratios, alongside subgroup, sensitivity, publication bias and risk-of-bias assessments.\n\nPooled overall LDCT uptake was 39.5% (95% CI 33.2-46.1). Uptake was higher in the UK (91.3%) than in China (39.8%) and the USA (33.2%).\n\nScreening uptake was lower among current smokers (OR 0.88, 95% CI 0.79-0.97), people living in rural areas (OR 0.89, 95% CI 0.82-0.96) and the least affluent (OR 0.85, 95% CI 0.74-0.98). It was higher among those with health insurance (OR 2.96, 95% CI 2.35-3.74), those with COPD (OR 1.85, 95% CI 1.42-2.41) and those with a family history of lung cancer (OR 1.67, 95% CI 1.48-1.88).\n\nSensitivity analyses indicated robustness, with an overall low-to-moderate risk of bias. The authors caution that high study heterogeneity warrants careful interpretation. They conclude that screening campaigns should target smokers, rural residents and less affluent individuals to reduce disparities, and that future research should include low- and middle-income countries.",
+  "key_quote": "Lung cancer screening campaigns should target smokers, rural residents and less affluent individuals to reduce disparities.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "equity",
+    "tobacco",
+    "copd"
+  ],
+  "people": [
+    "Wiriya Mahikul",
+    "Yifei Huang",
+    "Jiawei Yuan"
+  ],
+  "for_patients": "A review of 61 studies found that people at high risk of lung cancer who smoke, live in rural areas or are less well off were less likely to take up CT lung screening. Those with health insurance, COPD or a family history of lung cancer were more likely to.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T14:29:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189782/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43189782",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189782/",
+    "title": "Factors associated with uptake of lung cancer screening among high-risk individuals: a systematic review and meta-analysis.",
+    "author_name": "Wiriya Mahikul, Yifei Huang, Jiawei Yuan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-14T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00087-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Wiriya Mahikul"
+    }
+  },
+  "status": "ready"
+}

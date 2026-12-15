@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-15-ennogen-recalls-two-batches-of-uniphyllin-200mg-tablets-over-faster-th",
+  "headline": "Ennogen recalls two batches of Uniphyllin 200mg tablets over faster-than-expected drug release",
+  "dek": "The MHRA has published a Class 2 recall of two batches of theophylline prolonged-release tablets after stability testing found the drug was released faster than intended.",
+  "body": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg prolonged-release tablets, numbered 10029464 and 10029465, according to a Class 2 medicines recall notice published by the MHRA on 14 December 2026. The active ingredient is theophylline monohydrate.\n\nThe recall is a precaution following stability testing, which identified faster than expected drug release. The notice says this could increase the rate of theophylline absorption and the risk of adverse effects, including nausea, vomiting, tremors and palpitations. In severe cases, cardiac arrhythmias or seizures could occur. There have been no reports of patient harm to date, and the root cause is under investigation.\n\nEnnogen IP Ltd confirmed that approximately 17,236 packs have been sold from wholesalers to pharmacies, and that the remaining stock will not be distributed. The company also confirmed that other batches, which are not affected, are available.\n\nThe notice tells healthcare professionals to stop supplying the impacted batches immediately, quarantine remaining stock and return it through their supplier's approved process. Pharmacists are asked to contact all patients who were dispensed the batches. Where batch traceability information is unavailable, they should contact all patients dispensed the product from 3 November 2026. Any patient found with an affected product should be discussed with their GP or prescriber to decide whether a treatment review or monitoring is needed.\n\nPrescribers and other clinicians are asked to contact patients or carers directly so that treatment is reviewed and a replacement supply from an unaffected batch is arranged. The notice states that patients should not stop their medication without consulting the healthcare professional responsible for their care.",
+  "key_quote": "These batches are being recalled as a precaution; the MHRA are not aware of any reports of patient harm.",
+  "tags": [
+    "therapeutics",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "Two batches of Uniphyllin 200 mg tablets, a theophylline medicine, are being recalled because they may release the drug faster than intended. The MHRA says it is not aware of any reports of patient harm.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-15T14:29:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:cce2cd389038f39b",
+    "source": "rss",
+    "url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+    "title": "Class 2 Medicines Recall: Uniphyllin 200mg prolonged release tablets",
+    "author_name": "MHRA (https://www.google.com/url?q=http://GOV.UK&source=gmail&ust=1797430338218000&sa=E)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "copd",
+      "scout_summary": "Ennogen IP Ltd is recalling batches 10029464 and 10029465 of Uniphyllin (theophylline) 200 mg tablets in the UK after testing found faster than expected drug release. This could raise the risk of side effects including, in severe cases, arrhythmias or seizures; no patient harm has been reported. Patients are advised not to stop treatment or change their dose without medical advice.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

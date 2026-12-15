@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car",
+  "headline": "MUCACT trial: nebulised 7% saline cuts COPD exacerbation risk versus carbocisteine, but CAT scores do not differ",
+  "dek": "In a UK randomised trial stopped early, 206 people with COPD and difficulty expectorating showed no difference in CAT score between treatments, but fewer exacerbations with nebulised saline.",
+  "body": "Nebulised 7% saline was associated with fewer exacerbations than oral carbocisteine in people with COPD who reported difficulty expectorating, according to results of the MUCACT trial published in ERJ Open Research. Adam T Hill, Sharon Tuck, Aziz Sheikh and colleagues conducted the study.\n\nMUCACT was an open, pragmatic, multicentre, parallel-group randomised controlled trial in the UK. Participants received either nebulised 7% saline plus the active cycle breathing technique (ACBT) twice daily, or carbocisteine plus ACBT twice daily, for 12 months. The primary objective was to test whether 7% saline was superior to carbocisteine in changing COPD Assessment Test (CAT) score over 12 months.\n\nRecruitment was difficult after COVID-19, and funding was stopped after 206 of the planned 860 participants had completed the study. There were 102 participants in the 7% saline arm and 104 in the carbocisteine arm.\n\nComparing the arms, there was no improvement in CAT scores at 12 months (mean difference 1.41, 95% CI -1.83 to 4.65; p=0.373). Exacerbations were fewer in the 7% saline arm (p=0.017), with a 37% reduction in risk (hazard ratio 0.628, 95% CI 0.399-0.988, p=0.044).\n\nThere was no significant difference in quality-of-life questionnaires apart from worsening cough in the 7% saline arm. Lung function tests and serious adverse events did not differ significantly at 12 months.\n\nThe authors concluded that the study was underpowered for the CAT endpoint. They wrote that 7% saline may be a useful adjunct to standard chest clearance in patients with COPD who report difficulty in self-expectoration, in reducing exacerbations, but that further studies are needed.",
+  "key_quote": "7% saline may be a useful adjunct to standard chest clearance in patients with COPD that report difficulty in self-expectoration, in reducing exacerbations, but further studies are needed.",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics",
+    "rehab"
+  ],
+  "people": [
+    "Adam T Hill",
+    "Sharon Tuck",
+    "Aziz Sheikh"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T14:29:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189819/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43189819",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189819/",
+    "title": "Effectiveness of nebulised 7% saline versus oral carbocisteine in patients with COPD and self-reported difficulty in expectoration: a randomised controlled trial (MUCACT).",
+    "author_name": "Adam T Hill, Sharon Tuck, Aziz Sheikh et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-14T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00753-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Adam T Hill"
+    }
+  },
+  "status": "ready"
+}

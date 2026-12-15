@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for",
+  "headline": "FDA approves RNA-based ALK fusion companion diagnostic indication for Caris MI Cancer Seek in NSCLC",
+  "dek": "Caris Life Sciences said the FDA has approved an additional companion diagnostic indication for MI Cancer Seek to detect defined ALK fusion transcripts in non-small cell lung cancer.",
+  "body": "Caris Life Sciences announced on 15 December 2026 that the US Food and Drug Administration (FDA) has approved an additional companion diagnostic (CDx) indication for its MI Cancer Seek assay. The indication covers the detection of defined ALK fusion transcripts in non-small cell lung cancer (NSCLC).\n\nAccording to the company, test results identify patients whose tumours harbour a defined ALK fusion and who are eligible for treatment with FDA-approved ALK-targeted therapies: alectinib (Alecensa), lorlatinib (Lorbrena), crizotinib (Xalkori) and ceritinib (Zykadia).\n\nCaris described MI Cancer Seek as the first and only platform to combine simultaneous Whole Exome Sequencing and Whole Transcriptome Sequencing (WTS) in a single assay with FDA-approved CDx indications for solid tumour molecular profiling. The platform analyses DNA and RNA from a single total nucleic acid extraction. The newly approved indication uses WTS to detect the ALK fusion transcripts. The company said ALK rearrangements are found in approximately 3-5% of NSCLC cases.\n\n\"Precision oncology depends on identifying clinically relevant biomarkers and translating those insights into better-informed therapy decisions,\" said David Spetzler, President of Caris Life Sciences. He said the approval \"brings the power of WTS to the detection of ALK fusion transcripts\" and expands the assay's ability to support treatment planning for patients with NSCLC.\n\nCaris said the approval expands the portfolio of CDx indications for MI Cancer Seek. The company noted that identifying an ALK fusion can help inform whether an ALK-targeted therapy is an option under that therapy's FDA-approved labelling.",
+  "key_quote": "Precision oncology depends on identifying clinically relevant biomarkers and translating those insights into better-informed therapy decisions",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "David Spetzler"
+  ],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-15T14:30:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.prnewswire.com/news-releases/caris-life-sciences-receives-fda-approval-for-rna-based-alk-fusion-companion-diagnostic-indication-in-non-small-cell-lung-cancer-302967402.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8820c99dfdfde2de",
+    "source": "rss",
+    "url": "https://www.prnewswire.com/news-releases/caris-life-sciences-receives-fda-approval-for-rna-based-alk-fusion-companion-diagnostic-indication-in-non-small-cell-lung-cancer-302967402.html",
+    "title": "Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer",
+    "author_name": "PR Newswire",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T13:30:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
