@@ -1254,5 +1254,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-15T09:30:21+00:00"
+  },
+  "2026-12-15-paho-launches-20262031-regional-roadmap-on-air-quality-and-health-for": {
+    "kind": "policy",
+    "body": "Pan American Health Organization (PAHO)",
+    "subject": "Roadmap on Air Quality and Health for Latin America and the Caribbean (2026–2031)",
+    "condition": "air pollution",
+    "country": "Latin America and the Caribbean",
+    "outcome": "strategy / report published",
+    "date": "2026-12-14",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-15T10:00:20+00:00"
   }
 }
