@@ -1319,5 +1319,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-15T15:45:25+00:00"
+  },
+  "2026-12-15-fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectin": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "FoundationOne CDx",
+    "condition": "ROS1-positive non-small cell lung cancer",
+    "country": "United States",
+    "outcome": "approved",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T17:21:45+00:00"
   }
 }
