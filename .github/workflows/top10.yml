@@ -1,0 +1,80 @@
+name: Top 10
+
+# Monthly "Top 10 in Respiratory Medicine" PDF (lead magnet), see lungdaily/top10.py.
+# 1st of each month: picks last month's ten best studies and decisions, writes the summaries and
+# saves content/top10/YYYY-MM.json as "review". The PDF preview is under Artifacts on the run page.
+# Read it; fix any line by editing that JSON file on GitHub; then run this workflow with "approve".
+# Approval publishes the PDF (/top10/latest.pdf), rebuilds the site and makes a Buttondown draft.
+on:
+  schedule:
+    - cron: "37 6 1 * *"          # 1st of the month, ~07:37 CET
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "create = make last month's edition (for review) · approve = publish the edition waiting for review · preview = PDF of the edition waiting for review"
+        type: choice
+        options: [create, approve, preview]
+        default: create
+      month:
+        description: "Optional month, e.g. 2026-11 (blank = last month / the one waiting)"
+        required: false
+      reviewer:
+        description: "approve: name printed on the PDF, e.g. Dr Jane Doe, pulmonologist (blank = settings top10.reviewer)"
+        required: false
+      force:
+        description: "create: make it again even if it exists (goes back to review)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: top10
+  cancel-in-progress: false
+
+jobs:
+  top10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Top 10
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          TOP10_REVIEWER: ${{ github.event.inputs.reviewer }}
+        run: |
+          A="${{ github.event.inputs.action }}"; [ -z "$A" ] && A=create
+          F=""; [ "${{ github.event.inputs.force }}" = "true" ] && F=force
+          python -m lungdaily.run top10 "$A" ${{ github.event.inputs.month }} $F
+          echo "TOP10_ACTION=$A" >> "$GITHUB_ENV"
+      - name: PDF preview for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: top10-for-review
+          path: top10-preview/*.pdf
+          if-no-files-found: ignore
+      - name: Save
+        run: |
+          git config user.name "lungdaily-bot"
+          git config user.email "lungdaily-bot@users.noreply.github.com"
+          git add -A content data
+          git diff --cached --quiet || git commit -m "top10: $TOP10_ACTION $(date -u +%Y-%m-%d)"
+          git pull --rebase -q origin main && git push
+      - name: Rebuild the site
+        if: env.TOP10_ACTION == 'approve'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pipeline.yml --ref main -f action=build || echo "Site updates at the next publish slot."

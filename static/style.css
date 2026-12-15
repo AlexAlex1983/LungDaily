@@ -312,3 +312,30 @@ a.btn:hover{background:var(--brand-dark);color:#fff}
 
 /* ---- source pictures (Dec 2026) ---- */
 .hero-wrap .credit a{color:inherit}
+
+/* Monthly Top 10 lead magnet (banner + /top10/ page) */
+.t10-banner{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border:1px solid var(--line-2);border-left:4px solid var(--accent);background:#fff;padding:16px 18px;margin:28px 0;border-radius:4px}
+.t10-badge{flex:0 0 auto;width:62px;height:62px;border-radius:50%;background:var(--brand);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.t10-badge span{font:600 .62rem var(--sans);letter-spacing:.12em}
+.t10-badge b{font:800 1.6rem var(--sans);color:#fff}
+.t10-text{flex:1 1 280px}
+.t10-text p{margin:0}
+.t10-kicker{font:600 .75rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+.t10-title{font:700 1.2rem/1.25 var(--serif)}
+.t10-sub{color:var(--muted);font-size:.92rem;margin-top:3px!important}
+.t10-cta{flex:0 0 auto;font:600 .95rem var(--sans);padding:10px 18px;border-radius:4px;background:var(--accent);color:#fff!important;text-decoration:none}
+.t10-cta:hover{filter:brightness(.92)}
+.t10-head{--c:var(--accent)}
+.t10-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media (max-width:760px){.t10-grid{grid-template-columns:1fr}}
+.t10-signup{background:var(--tint);border-top:3px solid var(--brand);padding:22px 24px}
+.t10-signup h2,.t10-preview h2{font:700 1.3rem/1.2 var(--serif);margin:0 0 8px}
+.t10-signup p{color:var(--ink-2);margin:0 0 14px}
+.t10-form button{background:var(--accent)}
+.t10-points{color:var(--muted);font-size:.9rem;margin:16px 0 0;padding-left:18px}
+.t10-preview ol{margin:0;padding-left:22px}
+.t10-preview li{margin:0 0 9px;line-height:1.35}
+.t10-preview li::marker{font-weight:700;color:var(--accent)}
+.t10-preview small{display:block;color:var(--muted)}
+.t10-preview li.t10-more span{filter:blur(3.5px);user-select:none}
+.t10-note{color:var(--muted);font-size:.85rem;margin-top:22px}

@@ -34,14 +34,14 @@ def _session() -> dict | None:
 def post_text(rec: dict, hashtags: list[str]) -> tuple[str, list[dict]]:
     """Headline, hashtags and the newsletter sign-up line within 300 characters, with tag and link facets
     (byte offsets, UTF-8). The sign-up line is dropped before the headline is ever cut."""
-    from .util import signup_url
+    from .util import signup_label, signup_url
     tags = [h if h.startswith("#") else "#" + h for h in hashtags]
     head = rec["headline"].strip()
     su_url = signup_url("bluesky")
     su_text = ""
     if su_url:
         shown = su_url.split("://", 1)[1].split("?", 1)[0].rstrip("/")   # lungdaily.org/newsletter
-        su_text = f"Free weekly digest: {shown}"
+        su_text = f"{signup_label()}: {shown}"
     while True:
         text = head + ("\n\n" + " ".join(tags) if tags else "") + ("\n\n" + su_text if su_text else "")
         if len(text) <= MAX_GRAPHEMES:

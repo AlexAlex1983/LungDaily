@@ -101,6 +101,7 @@
         {% if site.linkedin_url %}<li><a href="{{ site.linkedin_url }}">LinkedIn</a></li>{% endif %}
         {% if site.bluesky_handle %}<li><a href="https://bsky.app/profile/{{ site.bluesky_handle }}">Bluesky</a></li>{% endif %}
         {% if newsletter.buttondown_username %}<li><a href="{{ root }}newsletter/">Weekly newsletter</a></li>{% endif %}
+        {% if top10 %}<li><a href="{{ root }}top10/">Free monthly Top 10 (PDF)</a></li>{% endif %}
         {% if site.telegram_channel %}<li><a href="https://t.me/{{ site.telegram_channel|replace('@','') }}">Telegram</a></li>{% endif %}
         <li><a href="{{ root }}rss.xml">RSS feed</a></li>
       </ul>
