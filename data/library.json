@@ -379,12 +379,13 @@
     "2026-12-14-fda-accepts-astrazeneca-s-savolitinib-plus-osimertinib-application-for": "ctscan/ctscan-06.jpg",
     "2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive": "globe/globe-03.jpg",
     "2026-12-15-asthma-risk-prediction-improves-from-infancy-to-early-school-age-in-me": "research/research-03.jpg",
-    "2026-12-15-french-paediatric-society-issues-updated-guidance-on-asthma-management": "asthma/asthma-06.jpg"
+    "2026-12-15-french-paediatric-society-issues-updated-guidance-on-asthma-management": "asthma/asthma-06.jpg",
+    "2026-12-15-royal-college-of-physicians-rejects-draft-national-protocol-for-physic": "globe/globe-06.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
     "research/research-08.jpg": 348,
-    "globe/globe-06.jpg": 3,
+    "globe/globe-06.jpg": 381,
     "cells/cells-08.jpg": 4,
     "globe/globe-13.jpg": 5,
     "globe/globe-08.jpg": 6,
@@ -600,5 +601,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 380
+  "counter": 381
 }
