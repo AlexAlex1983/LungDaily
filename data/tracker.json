@@ -1271,5 +1271,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-15T10:30:20+00:00"
+  },
+  "2026-12-15-fda-end-of-phase-2-meeting-completed-for-cs2009-in-first-line-non-smal": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration",
+    "subject": "CS2009",
+    "condition": "non-small cell lung cancer",
+    "country": "US",
+    "outcome": "other",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T10:45:18+00:00"
   }
 }
