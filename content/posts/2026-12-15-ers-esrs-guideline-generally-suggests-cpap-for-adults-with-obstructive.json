@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive",
+  "headline": "ERS/ESRS guideline generally suggests CPAP for adults with obstructive sleep apnoea",
+  "dek": "A joint European Respiratory Society and European Sleep Research Society guideline recommends CPAP for patients with excessive daytime sleepiness and makes conditional recommendations for other subgroups.",
+  "body": "The European Respiratory Society (ERS) announced on LinkedIn that a new joint ERS/European Sleep Research Society (ESRS) clinical practice guideline on continuous positive airway pressure (CPAP) for adult obstructive sleep apnoea (OSA) is now available. The guideline and associated content are hosted on the ERS Respiratory Channel.\n\nAccording to the guideline summary, CPAP is the primary treatment for OSA, although its effectiveness may vary across OSA subtypes. The guideline evaluates CPAP's effect on patient-centred and prognostically relevant outcomes, comparing it with no treatment or sham treatment in different subgroups.\n\nThe Task Force comprised experts in pulmonology, cardiology and respiratory sleep medicine, as well as patient representatives and methodologists. Questions were framed using the PICO format, and a systematic review assessed CPAP's effects on critical outcomes. Certainty of evidence was graded using the GRADE approach, and recommendations were agreed through discussion and voting, informed by Evidence-to-Decision frameworks.\n\nThe Task Force generally suggests CPAP for OSA because of its beneficial effects on sleepiness, other patient-reported outcomes and blood pressure (conditional recommendations). CPAP is recommended for patients with excessive daytime sleepiness (strong recommendation). Further conditional recommendations cover patients with moderate-to-severe OSA, older people, and those with arterial and treatment-resistant hypertension.\n\nFor patients without excessive daytime sleepiness, for those with atrial fibrillation (with the aim of reducing recurrence) and for those with impaired glucose metabolism (to improve glycaemic control), the Task Force suggests either CPAP or no treatment. The guideline concludes that CPAP is an effective treatment for adults with OSA, but that recommendations vary across subgroups.",
+  "key_quote": "CPAP is an effective treatment for adults with OSA. However, recommendations for its use vary across different patient subgroups.",
+  "tags": [
+    "guidelines",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Dries Testelmans",
+    "Esther Irene Schwarz",
+    "Winfried Randerath"
+  ],
+  "for_patients": "A new European guideline says CPAP, a breathing device used during sleep, is generally suggested for adults with obstructive sleep apnoea. It is strongly recommended for people with excessive daytime sleepiness, and advice varies for other groups.",
+  "category": "research",
+  "score": 9.0,
+  "created_at": "2026-12-15T05:11:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7538294265907449856",
+    "url": "https://www.linkedin.com/posts/european-respiratory-society_out-now-new-ersesrs-clinical-practice-activity-7538294293338320898-09ma"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7538294293338320898",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/european-respiratory-society_out-now-new-ersesrs-clinical-practice-activity-7538294293338320898-09ma",
+    "title": "",
+    "author_name": "European Respiratory Society",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/european-respiratory-society/posts",
+    "published_at": "2026-12-14T17:30:14+00:00",
+    "extra": {
+      "urn": "urn:li:share:7538294265907449856",
+      "embed_url": "",
+      "via": "profiles",
+      "page_fetched": true,
+      "linked_url": "https://channel.ersnet.org/media-122481-ersesrs-clinical-practice-guideline-for-continuous-positive-airway-pressure-for-the-treatment-of-adult-obstructive-sleep-apnoea"
+    }
+  },
+  "status": "ready"
+}

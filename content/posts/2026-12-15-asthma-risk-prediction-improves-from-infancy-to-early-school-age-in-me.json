@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-15-asthma-risk-prediction-improves-from-infancy-to-early-school-age-in-me",
+  "headline": "Asthma risk prediction improves from infancy to early school age in meta-analysis of 134,563 children",
+  "dek": "Models built on early-life factors predicted later asthma more accurately at older ages, according to a study in The European Respiratory Journal using data from nine cohorts.",
+  "body": "Researchers led by Tarik Karramass, Demetris Avraam and David van Klaveren developed and validated models to predict later asthma risk in infants, preschool children and early school-age children, according to a study in The European Respiratory Journal.\n\nThe team used harmonised individual participant data from 134,563 European and Australian children in nine pregnancy and child cohorts within the EU CHILD Cohort Network. The models drew on sociodemographic, growth, lifestyle and dietary factors, clinical conditions, allergy and lung function testing, from prepregnancy onwards. Analyses used multivariable logistic regression with backward selection in the DataSHIELD platform, with leave-one-cohort-out cross-validation and external validation in a large external cohort.\n\nThe models predicted asthma at age 5-16 years. Performance improved with the age at which prediction was made. The area under the receiver operating curve (95% prediction interval) was 0.64 (0.36-0.92) for infants under 1 year, 0.73 (0.49-0.97) for preschool children aged 1-5 years, and 0.82 (0.65-1.00) for early school-age children aged 5-8 years. Performance was consistent across children from diverse geographical regions.\n\nKey predictors in infancy were eczema, wheezing and maternal asthma history. At preschool age, wheezing, lower respiratory infections and eczema featured, and at early school age, wheezing, eczema and allergies. The authors reported that obstructive lung function showed no added predictive value.\n\nThe authors concluded that the models may support future risk-based stratification, pending evaluation in implementation studies. They said the infant model may be best suited to population-level risk stratification, while the preschool and early school-age models offer progressively greater value for individual risk assessment.",
+  "key_quote": "obstructive lung function showed no added predictive value",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "diagnostics",
+    "global-health"
+  ],
+  "people": [
+    "Tarik Karramass",
+    "Demetris Avraam",
+    "David van Klaveren"
+  ],
+  "for_patients": "A study of more than 134,000 children found that the chance of a child developing asthma later can be predicted more accurately at older ages, using factors such as eczema, wheezing and allergies. The tools still need testing in real-world use.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-15T05:11:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187224/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43187224",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187224/",
+    "title": "Early-life risk prediction of childhood asthma an individual participant data meta-analysis of 135000 children.",
+    "author_name": "Tarik Karramass, Demetris Avraam, David van Klaveren et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.00434-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Tarik Karramass"
+    }
+  },
+  "status": "ready"
+}

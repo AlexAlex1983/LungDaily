@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-15-tarlatamab-plus-durvalumab-extends-survival-in-extensive-stage-small-c",
+  "headline": "Tarlatamab plus durvalumab extends survival in extensive-stage small-cell lung cancer in phase 3 trial",
+  "dek": "Interim DeLLphi-305 results show median overall survival of 21.1 months with tarlatamab plus durvalumab versus 12.7 months with durvalumab alone as first-line maintenance.",
+  "body": "Adding tarlatamab-dlle (Imdelltra; Amgen) to durvalumab (Imfinzi; AstraZeneca) as first-line maintenance therapy extended median overall survival by more than eight months in extensive-stage small-cell lung cancer (ES-SCLC), according to interim results of the phase 3 DeLLphi-305 trial (NCT06211036). The findings were presented on 24 October 2026 at the ESMO Congress 2026 in Madrid and published simultaneously in the New England Journal of Medicine.\n\nBetween June 2024 and September 2025, investigators at 175 sites in 29 countries randomly assigned 563 patients 1:1 to the combination (282 patients) or durvalumab alone (281). Participants had not progressed after four cycles of platinum-etoposide, at least three of them given with durvalumab. Overall survival was the primary end point, with progression-free survival the key secondary end point.\n\nAt a median follow-up of about 16 months, median overall survival was 21.1 months with the combination versus 12.7 months with durvalumab alone (hazard ratio 0.42; 95% CI, 0.32-0.54; P < .001). The authors noted this crossed the interim efficacy boundary. Overall survival at 12 months was 79.4% versus 53.3%. Median progression-free survival was 7.4 months versus 1.9 months (HR 0.34; 95% CI, 0.28-0.42).\n\nBlack patients made up 1.4% of each arm (four patients per arm), which the report noted is below their share among people with ES-SCLC in the US. The authors said the trial enrolled only patients without progression after initial chemoimmunotherapy, underscoring the need to evaluate tarlatamab earlier in treatment. That question is being addressed in the ongoing phase 3 DeLLphi-312 trial (NCT07005128).",
+  "key_quote": "Many patients are unable to proceed to second-line therapy; therefore, improving first-line therapy represents an opportunity to improve outcomes.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [],
+  "for_patients": "In a large trial of people with extensive-stage small-cell lung cancer, adding tarlatamab to durvalumab after initial chemotherapy plus immunotherapy was linked to longer survival than durvalumab alone. These are interim results.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-15T05:11:37+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8df33d656ab8fcff",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc",
+    "title": "Tarlatamab Plus Durvalumab Cuts Risk of Death by 58% as First-Line Maintenance in ES-SCLC",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-12T14:27:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

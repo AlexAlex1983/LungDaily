@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-15-french-paediatric-society-issues-updated-guidance-on-asthma-management",
+  "headline": "French paediatric society issues updated guidance on asthma management in children aged 6 to 12",
+  "dek": "The SP2A, working with nine scientific societies, has published recommendations on diagnosing and managing asthma, excluding attacks, in school-aged children in France.",
+  "body": "The French paediatric society of pneumology and allergology (SP2A) has published updated recommendations for the diagnosis and management of asthma, excluding exacerbations, in children aged 6 to 12 years. The guidance, published in Archives de pediatrie, was developed with nine scientific societies. The authors note that asthma affects more than 10% of school-aged children in France and remains a leading cause of morbidity.\n\nThe recommendations were drawn up using the methodology of the French National Health Authority (HAS) for grading evidence and expert consensus. They were adapted to paediatric practice and to the pharmaceutical formulations available in France.\n\nFor diagnosis, the guidance says clinical assessment should be combined with chest X-ray, pulmonary function tests including bronchodilator reversibility, and systematic allergological investigation. Comorbidities such as obesity, allergic rhinitis, food allergy, gastro-oesophageal reflux and psychological disorders should be routinely screened for. Initial severity before treatment guides the choice of the first therapeutic step.\n\nTreatment follows a stepwise approach, adjusted according to asthma control. Short-acting β2-agonists are recommended for intermittent asthma, with inhaled corticosteroids (ICS) as the cornerstone of controller therapy and escalation to ICS-LABA combinations when control is insufficient. The minimal effective dose should always be sought. Sublingual allergen immunotherapy may be considered from age 5.\n\nSevere asthma, which affects about 0.5% of children with asthma, requires management in an expert centre, including phenotyping and, when appropriate, biologic therapy (omalizumab, dupilumab, mepolizumab). All children should receive a personalised action plan, and therapeutic education is recommended for those with poor control or adherence.\n\nThe authors conclude that the guidelines provide an evidence-based framework to harmonise practice, improve asthma control and enhance the quality of life of children with asthma and their families.",
+  "key_quote": "All children should receive a personalized action plan, and therapeutic education is recommended for those with poor control or adherence.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "guidelines",
+    "therapeutics"
+  ],
+  "people": [
+    "Stéphanie Lejeune",
+    "Stéphanie Wanin",
+    "Flore Amat"
+  ],
+  "for_patients": "New French guidance for children aged 6 to 12 with asthma recommends that every child has a personalised action plan, and that education about treatment is offered where asthma is poorly controlled or medicines are not taken as prescribed.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-15T05:11:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186360/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43186360",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186360/",
+    "title": "Recommendations of the SP2A (French paediatric society of pneumology and allergology) for the management of asthma (excluding asthma attacks) in children aged 6 to 12 years-short text.",
+    "author_name": "Stéphanie Lejeune, Stéphanie Wanin, Flore Amat et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+      "doi": "10.1016/j.arcped.2026.105617",
+      "pub_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "first_author": "Stéphanie Lejeune"
+    }
+  },
+  "status": "ready"
+}

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-01T05:09:11+00:00",
-    "id": "rss:7084b4041dc445e5",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "TradingView",
-    "title": "UPB: Quarterly verekitug Phase III trials are planned for asthma and CRSwNP in Q1 2027",
-    "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4955907:0-upb-quarterly-verekitug-phase-iii-trials-are-planned-for-asthma-and-crswnp-in-q1-2027/",
-    "why": "source too thin (16 words of text)"
-  },
-  {
     "at": "2026-12-01T11:09:08+00:00",
     "id": "x:2127704411455603141",
     "kind": "writer",
@@ -812,5 +801,16 @@
     "title": "FoundationOne CDx Gets FDA OK for Use With Nuvation’s Ibtrozi in Non-Small Cell Lung Cancer",
     "url": "https://www.genomeweb.com/business-news/regulatory/fda/approval/gnw-foundationone-fda-approval-ibtrozi-20261214/",
     "why": "source too thin (18 words of text)"
+  },
+  {
+    "at": "2026-12-15T05:11:41+00:00",
+    "id": "x:2132687093738639381",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "Bio99",
+    "title": "An AI-designed pill for lung fibrosis, tested in 71 patients for 12 weeks. Top dose: FVC +98.4 mL vs -20.3 mL on placebo. The main goal was safety. What the pap",
+    "url": "https://x.com/BIO99_BIO99/status/2132687093738639381",
+    "why": "writer: Teaser post; drug unnamed, no approval, too thin for a body"
   }
 ]
