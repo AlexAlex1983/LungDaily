@@ -381,14 +381,15 @@
     "2026-12-15-asthma-risk-prediction-improves-from-infancy-to-early-school-age-in-me": "research/research-03.jpg",
     "2026-12-15-french-paediatric-society-issues-updated-guidance-on-asthma-management": "asthma/asthma-06.jpg",
     "2026-12-15-royal-college-of-physicians-rejects-draft-national-protocol-for-physic": "globe/globe-06.jpg",
-    "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car": "research/research-15.jpg"
+    "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car": "research/research-15.jpg",
+    "2026-12-15-thailand-s-parliament-approves-clean-air-management-bill-with-tougher": "globe/globe-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
     "research/research-08.jpg": 348,
     "globe/globe-06.jpg": 381,
     "cells/cells-08.jpg": 4,
-    "globe/globe-13.jpg": 5,
+    "globe/globe-13.jpg": 383,
     "globe/globe-08.jpg": 6,
     "cells/cells-07.jpg": 7,
     "airways/airways-05.jpg": 221,
@@ -602,5 +603,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 382
+  "counter": 383
 }

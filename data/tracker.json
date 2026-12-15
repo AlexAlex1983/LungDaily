@@ -1283,5 +1283,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-15T10:45:18+00:00"
+  },
+  "2026-12-15-thailand-s-parliament-approves-clean-air-management-bill-with-tougher": {
+    "kind": "air",
+    "body": "Thailand's parliament",
+    "subject": "Clean Air Management Bill",
+    "condition": "air pollution",
+    "country": "Thailand",
+    "outcome": "adopted / enacted",
+    "date": "2026-11-30",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-15T14:56:19+00:00"
   }
 }
