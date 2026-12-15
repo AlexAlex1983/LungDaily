@@ -115,7 +115,8 @@
 <script>
 (function(){
   var d=new Date(), t=document.querySelector('[data-today]');
-  if(t){t.textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+  if(t){var small=window.matchMedia&&window.matchMedia('(max-width:640px)').matches;   // phones: "15 Dec" so the green bar stays on one line
+    t.textContent=d.toLocaleDateString('en-GB',small?{day:'numeric',month:'short'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
   document.querySelectorAll('time[data-rel]').forEach(function(el){
     var then=new Date(el.getAttribute('datetime')); if(isNaN(then)) return;
     var m=Math.round((d-then)/60000);
