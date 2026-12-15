@@ -1307,5 +1307,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-15T15:30:17+00:00"
+  },
+  "2026-12-15-ennogen-recalls-two-batches-of-uniphyllin-200mg-tablets-over-faster-th": {
+    "kind": "approval",
+    "body": "MHRA",
+    "subject": "",
+    "condition": "",
+    "country": "",
+    "outcome": "other",
+    "date": "2026-12-14",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-15T15:45:25+00:00"
   }
 }
