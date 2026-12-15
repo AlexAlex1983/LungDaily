@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-15-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o",
+  "headline": "38% of adults with severe asthma had an exacerbation within 12 months of stopping a biologic",
+  "dek": "A summary of 18 studies in 6,153 adults, shared on X by Angela Quental, found that most of the 46 who restarted treatment regained control.",
+  "body": "Across 18 studies including 6,153 adults with severe asthma, 38% had an exacerbation within 12 months of stopping a biologic, according to a summary of the evidence posted on X by Angela Quental, MD.\n\nQuental, an attending physician in pulmonary and critical care medicine at UConn Health, described the certainty of the evidence as \"very low\", noting that the data were mostly on omalizumab. She nonetheless called the findings \"practical\".\n\nOf the 46 people who restarted treatment, 42 regained control of their asthma, she wrote, meaning most of those who resumed therapy recovered control. Quental's work focuses on asthma in pregnancy, severe asthma and maternal critical illness, according to her profile.",
+  "key_quote": "Very low certainty, mostly omalizumab data, but practical",
+  "tags": [
+    "asthma",
+    "therapeutics"
+  ],
+  "people": [
+    "Angela Quental"
+  ],
+  "for_patients": "In a summary of 18 studies, about 4 in 10 adults with severe asthma had a flare-up within a year of stopping a biologic medicine. Most of the 46 who restarted regained control, but the evidence is very uncertain.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-15T17:11:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2132884145349197993",
+    "url": "https://x.com/asquental/status/2132884145349197993"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2132884145349197993",
+    "source": "x",
+    "url": "https://x.com/asquental/status/2132884145349197993",
+    "title": "",
+    "author_name": "Angela Quental, MD",
+    "author_handle": "asquental",
+    "author_url": "https://x.com/asquental",
+    "published_at": "2026-12-15T17:03:01+00:00",
+    "extra": {
+      "tweet_id": "2132884145349197993",
+      "query_kind": "keywords",
+      "links": [
+        "https://doi.org/10.1080/02770903.2026.2776534"
+      ],
+      "author_followers": 33,
+      "author_id": "1184946029268885504",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-15-grail-wins-fda-approval-for-galleri-multi-cancer-blood-test-priced-at",
+  "headline": "GRAIL wins FDA approval for Galleri multi-cancer blood test, priced at US$799",
+  "dek": "The blood test is designed to screen adults aged 50 and older for multiple cancer types from one sample, though studies showed it missed about two in three cancers.",
+  "body": "GRAIL has received U.S. Food and Drug Administration (FDA) approval for Galleri, a blood test designed to screen adults aged 50 and older for multiple cancer types using a single blood sample, according to grafa.com.\n\nIn the PATHFINDER 2 study, 49% of Galleri-detected cancers were diagnosed at stages I or II. Adding the test to recommended breast, cervical, colorectal and lung cancer screenings identified nearly seven times as many cancers within 12 months, the report said.\n\nThe report also noted limits on the test's performance. Clinical studies showed that Galleri missed approximately two out of three cancers across all cancer types. A negative result does not rule out cancer or eliminate the need for recommended individual cancer screenings.\n\nGRAIL has reduced Galleri's self-pay price from US$949 to US$799. For 2026, the company expects test volume growth of at least 28.5%, screening revenue growth of at least 15% and cash burn of no more than US$300 million.\n\nThe company uses next-generation sequencing and machine learning to identify cancer-related DNA signals. Galleri is designed to detect signals associated with approximately 100 cancer types and subtypes through a single blood draw.\n\nGRAIL shares (NASDAQ:GRAL) rose sharply after FDA staff reviewers reported no major concerns about the safety and analytical performance of the test, according to the same report.",
+  "key_quote": "a negative result does not rule out cancer or eliminate the need for recommended individual cancer screenings",
+  "tags": [
+    "screening",
+    "diagnostics",
+    "lung-cancer",
+    "ai"
+  ],
+  "people": [],
+  "for_patients": "A blood test called Galleri, which looks for signals of many cancers from one sample, has been reported as FDA-approved for adults aged 50 and over. In studies it missed about two in three cancers, and a negative result does not rule out cancer.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-15T17:11:58+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://grafa.com/en/news/united-states/grail-fda-approves-galleri-multi-cancer-blood-test"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:06fc437361bb00ae",
+    "source": "rss",
+    "url": "https://grafa.com/en/news/united-states/grail-fda-approves-galleri-multi-cancer-blood-test",
+    "title": "GRAIL wins FDA approval for $799 Galleri test",
+    "author_name": "grafa.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T17:05:24+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

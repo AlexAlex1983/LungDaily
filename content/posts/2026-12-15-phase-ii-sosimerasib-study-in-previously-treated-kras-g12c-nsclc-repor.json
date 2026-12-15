@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor",
+  "headline": "Phase II sosimerasib study in previously treated KRAS G12C NSCLC reports 57% response rate",
+  "dek": "Stephen V Liu summarised Phase II results for sosimerasib in 252 patients, including response, survival and safety figures.",
+  "body": "Stephen V Liu, chief of hematology and oncology at Georgetown and a thoracic oncologist, summarised results from a Phase II study of sosimerasib in previously treated KRAS G12C non-small cell lung cancer (NSCLC). He wrote about the study on X and tagged the JTO account.\n\nAccording to Liu's post, the study included 252 patients. He reported a response rate of 57% and a duration of response of 9.8 months. Progression-free survival was 8.3 months and overall survival was 16.7 months.\n\nOn safety, Liu wrote that discontinuation because of treatment-related adverse events was \"only 1.4%\". He said the most common grade 3 or higher treatment-related adverse events were elevated liver function test results.",
+  "key_quote": "discontinuation from TRAE at only 1.4%",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A Phase II trial of sosimerasib in 252 people with previously treated KRAS G12C lung cancer reported that 57% responded to the treatment. Only 1.4% stopped it because of side effects related to treatment.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-15T17:10:47+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2132870901053981145",
+    "url": "https://x.com/StephenVLiu/status/2132870901053981145"
+  },
+  "mentions": [
+    "JTOonline"
+  ],
+  "source": {
+    "id": "x:2132870901053981145",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2132870901053981145",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-15T16:10:24+00:00",
+    "extra": {
+      "tweet_id": "2132870901053981145",
+      "query_kind": "voices",
+      "links": [
+        "https://www.jto.org/article/S1556-0864(26)02774-7/abstract"
+      ],
+      "author_followers": 30960,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

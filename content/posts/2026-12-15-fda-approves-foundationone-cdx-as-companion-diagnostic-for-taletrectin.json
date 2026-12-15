@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-15-fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectin",
+  "headline": "FDA approves FoundationOne CDx as companion diagnostic for taletrectinib in ROS1-positive NSCLC",
+  "dek": "The tissue-based sequencing test is the first FDA-approved companion diagnostic for taletrectinib (Ibtrozi) in the United States, according to OncLive.",
+  "body": "The US Food and Drug Administration (FDA) has approved FoundationOne CDx as a companion diagnostic to identify adult patients with locally advanced or metastatic ROS1-positive non-small cell lung cancer (NSCLC) who may be eligible for taletrectinib (Ibtrozi). The tissue-based next-generation sequencing test analyses 324 genes. It is the first FDA-approved companion diagnostic for taletrectinib in the United States.\n\nFoundationOne CDx was previously approved in June 2022 as a companion diagnostic to identify patients with ROS1 fusion-positive NSCLC who may be eligible for entrectinib (Rozlytrek).\n\nThe FDA approved taletrectinib in June 2025 for adults with locally advanced or metastatic ROS1-positive NSCLC, based on the phase 2 TRUST-I and TRUST-II trials. In September 2026, the agency updated the label with longer-term duration of response data from patients who had not received a prior tyrosine kinase inhibitor (TKI). In TKI-naive patients, the objective response rate per blinded independent central review was 90% in TRUST-I (n = 103) and 87% in TRUST-II (n = 54). The median duration of response in TRUST-I was 49.7 months. Among patients previously treated with one ROS1 TKI, objective response rates were 52% in TRUST-I (n = 66) and 62% in TRUST-II (n = 47).\n\nVera Grossmann, interim chief executive officer and chief operating officer at Foundation Medicine, said in a news release that the DNA-based test was designed with a strong focus on detecting fusions. She said the approval \"can help pave the way for identifying more patients with [ROS1-positive NSCLC] who could benefit from [taletrectinib]\". Both TRUST trials were single-arm studies.",
+  "key_quote": "By optimizing our high-quality DNA assay, we can identify fusions, such as ROS1, that other sequencing approaches may miss.",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Vera Grossmann"
+  ],
+  "for_patients": "A genetic test run on tumour tissue has been approved in the US to help identify adults with advanced ROS1-positive lung cancer who may be eligible for the targeted medicine taletrectinib.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-15T17:11:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.onclive.com/view/fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectinib-in-ros1-nsclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a499ba5d967ed1b9",
+    "source": "rss",
+    "url": "https://www.onclive.com/view/fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectinib-in-ros1-nsclc",
+    "title": "FDA Approves FoundationOne CDx as Companion Diagnostic for Taletrectinib in ROS1+ NSCLC",
+    "author_name": "OncLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T16:53:41+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

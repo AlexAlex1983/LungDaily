@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-01T17:09:43+00:00",
-    "id": "rss:a31bfc9bbb0310da",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "PR Newswire Canada",
-    "title": "Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma",
-    "url": "https://www.newswire.ca/news-releases/exdensur-depemokimab-injection-receives-a-positive-reimbursement-recommendation-from-cda-amc-for-adults-and-adolescents-with-severe-eosinophilic-asthma-871241401.html",
-    "why": "source too thin (22 words of text)"
-  },
-  {
-    "at": "2026-12-01T17:09:54+00:00",
-    "id": "rss:f9dcfba01334db0d",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Zidesamtinib Shrank Tumors in 94% of Lung Cancer Patients New to ROS1 Drugs as FDA Weighs First-Line Use",
-    "url": "https://www.medicaldaily.com/fda-review-zidesamtinib-first-line-ros1-lung-cancer-481914",
-    "why": "writer: Only a headline; the page text is unrelated teasers, with no article content."
-  },
-  {
-    "at": "2026-12-01T17:09:55+00:00",
-    "id": "x:2127795002583535858",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): What is the comparative incidence of lymphoma among adult patients with asthma treated with dupilumab v",
-    "url": "https://x.com/accpchest/status/2127795002583535858",
-    "why": "writer: Teaser poses a research question only; no findings or data stated."
-  },
-  {
     "at": "2026-12-02T05:09:20+00:00",
     "id": "rss:af8b6d8ccf36319b",
     "kind": "thin",
@@ -867,5 +834,16 @@
     "title": "The Value of Cleaner Air: The health and economic benefits of progress and further action in the UK",
     "url": "https://www.cleanairfund.org/resource/benefits-of-clean-air-uk/",
     "why": "writer: Describes study scope only; no findings or figures reported."
+  },
+  {
+    "at": "2026-12-15T17:10:30+00:00",
+    "id": "rss:ceee21b4f6ef1ce7",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "scanx.trade",
+    "title": "IDEAYA reaches FDA deal on IDE849 Phase 3 lung cancer trial plan",
+    "url": "https://scanx.trade/stock-market-news/companies/ideaya-reaches-fda-deal-ide849-phase-3-lung-cancer-trial-plan/49717026",
+    "why": "source too thin (14 words of text)"
   }
 ]
