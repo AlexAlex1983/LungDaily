@@ -383,7 +383,8 @@
     "2026-12-15-royal-college-of-physicians-rejects-draft-national-protocol-for-physic": "globe/globe-06.jpg",
     "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car": "research/research-15.jpg",
     "2026-12-15-thailand-s-parliament-approves-clean-air-management-bill-with-tougher": "globe/globe-13.jpg",
-    "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower": "ctscan/ctscan-11.jpg"
+    "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower": "ctscan/ctscan-11.jpg",
+    "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": "pharma/pharma-24.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -472,7 +473,7 @@
     "asthma/asthma-13.jpg": 295,
     "pharma/pharma-11.jpg": 373,
     "ctscan/ctscan-14.jpg": 306,
-    "pharma/pharma-24.jpg": 248,
+    "pharma/pharma-24.jpg": 385,
     "cells/cells-02.jpg": 88,
     "events/events-05.jpg": 89,
     "asthma/asthma-20.jpg": 300,
@@ -604,5 +605,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 384
+  "counter": 385
 }

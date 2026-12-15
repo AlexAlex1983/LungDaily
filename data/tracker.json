@@ -1295,5 +1295,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-15T14:56:19+00:00"
+  },
+  "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": {
+    "kind": "approval",
+    "body": "US Food and Drug Administration (FDA)",
+    "subject": "MI Cancer Seek",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "label expanded",
+    "date": "2026-12-15",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-15T15:30:17+00:00"
   }
 }
