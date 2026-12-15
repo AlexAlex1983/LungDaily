@@ -1331,5 +1331,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-15T17:21:45+00:00"
+  },
+  "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": {
+    "kind": "readout",
+    "body": "",
+    "subject": "sosimerasib",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-15",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-15T20:00:19+00:00"
   }
 }

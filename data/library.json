@@ -384,7 +384,8 @@
     "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car": "research/research-15.jpg",
     "2026-12-15-thailand-s-parliament-approves-clean-air-management-bill-with-tougher": "globe/globe-13.jpg",
     "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower": "ctscan/ctscan-11.jpg",
-    "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": "pharma/pharma-24.jpg"
+    "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": "pharma/pharma-24.jpg",
+    "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": "ctscan/ctscan-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -429,7 +430,7 @@
     "airways/airways-06.jpg": 274,
     "ctscan/ctscan-11.jpg": 384,
     "airways/airways-09.jpg": 275,
-    "ctscan/ctscan-02.jpg": 277,
+    "ctscan/ctscan-02.jpg": 386,
     "asthma/asthma-10.jpg": 269,
     "lungs/lungs-04.jpg": 45,
     "cells/cells-05.jpg": 46,
@@ -605,5 +606,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 385
+  "counter": 386
 }
