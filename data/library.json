@@ -376,7 +376,8 @@
     "2026-12-13-dr-alexey-kulikov-scoping-review-maps-links-between-vaping-and-bone-he": "tobacco/tobacco-10.jpg",
     "2026-12-14-ukraine-s-health-ministry-approves-updated-tb-care-standard-with-ai-ch": "globe/globe-17.jpg",
     "2026-12-14-scoping-review-finds-workforce-shortages-main-barrier-to-tb-household": "xray/xray-04.jpg",
-    "2026-12-14-fda-accepts-astrazeneca-s-savolitinib-plus-osimertinib-application-for": "ctscan/ctscan-06.jpg"
+    "2026-12-14-fda-accepts-astrazeneca-s-savolitinib-plus-osimertinib-application-for": "ctscan/ctscan-06.jpg",
+    "2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive": "globe/globe-03.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -594,7 +595,8 @@
     "data/data-05.jpg": 368,
     "data/data-14.jpg": 371,
     "globe/globe-17.jpg": 375,
-    "xray/xray-04.jpg": 376
+    "xray/xray-04.jpg": 376,
+    "globe/globe-03.jpg": 378
   },
-  "counter": 377
+  "counter": 378
 }
