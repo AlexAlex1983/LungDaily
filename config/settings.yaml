@@ -226,6 +226,7 @@ top10:
   max_per_source: 2               # same journal / publisher at most twice
   max_per_tag: 3                  # same main topic (copd, asthma, lung-cancer...) at most three times
   min_body_words: 170             # skip thin articles (e.g. a post that gave no study details)
+  exclude_authors: ["KulikovUNIATF", "Dr Alexey Kulikov"]   # never in the Top 10 (Alex, 15 Dec 2026: no self-promotion)
   require_review: true            # new edition waits as "review" until approved (workflow: Top 10 -> approve)
   reviewer: ""                    # e.g. "Dr Jane Doe, pulmonologist" — printed on the PDF once approved
   email_draft: true               # on approval: Buttondown DRAFT "Your Top 10..." to all subscribers (you press Send)

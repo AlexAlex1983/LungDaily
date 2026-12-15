@@ -2,7 +2,7 @@
   "month": "2026-11",
   "label": "November 2026",
   "title": "Top 10 in Respiratory Medicine",
-  "status": "review",
+  "status": "published",
   "created_at": "2026-12-01T07:00:00+00:00",
   "reviewed_by": "",
   "issues": [],
@@ -81,18 +81,6 @@
     },
     {
       "n": 7,
-      "slug": "2026-11-12-meeting-who-air-quality-guidelines-could-avert-9-4-million-deaths-a-ye",
-      "headline": "Meeting WHO air quality guidelines could avert 9.4 million deaths a year in LMICs, study suggests",
-      "summary": "A modelling study of 136 low- and middle-income countries estimates that meeting WHO air quality guidelines could prevent or postpone around 9.4 million deaths a year, including 2.8 million fewer COPD cases.",
-      "why": "Adds a health and economic case for clean-air policy, including interim targets, in the countries with the highest exposure.",
-      "source": "Dr Alexey Kulikov",
-      "source_url": "https://x.com/KulikovUNIATF/status/2120892729328591258",
-      "category": "research",
-      "date": "2026-11-12",
-      "url": "https://lungdaily.org/news/2026-11-12-meeting-who-air-quality-guidelines-could-avert-9-4-million-deaths-a-ye/"
-    },
-    {
-      "n": 8,
       "slug": "2026-11-19-charcot-leyden-crystals-in-mucus-plugs-drive-localised-inflammation-in",
       "headline": "Charcot-Leyden crystals in mucus plugs drive localised inflammation in acute ABPA, study finds",
       "summary": "In 19 patients with acute ABPA and 61 controls, Charcot-Leyden crystals in mucus plugs marked the disease and sat within a localised type 2 inflammatory niche. In mice, an antibody dissolving the crystals reduced obstruction.",
@@ -104,7 +92,7 @@
       "url": "https://lungdaily.org/news/2026-11-19-charcot-leyden-crystals-in-mucus-plugs-drive-localised-inflammation-in/"
     },
     {
-      "n": 9,
+      "n": 8,
       "slug": "2026-11-21-fda-grants-accelerated-approval-to-neladalkib-for-advanced-alk-positiv",
       "headline": "FDA grants accelerated approval to neladalkib for advanced ALK-positive non-small cell lung cancer",
       "summary": "The FDA granted accelerated approval to neladalkib, a once-daily ALK inhibitor, for advanced ALK-positive NSCLC, based on the ALKOVE-1 trial of more than 220 patients. Confirmatory studies are required.",
@@ -116,7 +104,7 @@
       "url": "https://lungdaily.org/news/2026-11-21-fda-grants-accelerated-approval-to-neladalkib-for-advanced-alk-positiv/"
     },
     {
-      "n": 10,
+      "n": 9,
       "slug": "2026-11-25-metal-particles-in-air-pollution-activate-airway-receptor-linked-to-as",
       "headline": "Metal particles in air pollution activate airway receptor linked to asthma inflammation, study finds",
       "summary": "A King's College London and Cardiff University study found that metal particles in air pollution activate the airway calcium-sensing receptor, triggering inflammation. Existing drugs blocking the receptor prevented these effects in laboratory studies.",
@@ -126,6 +114,19 @@
       "category": "research",
       "date": "2026-11-25",
       "url": "https://lungdaily.org/news/2026-11-25-metal-particles-in-air-pollution-activate-airway-receptor-linked-to-as/"
+    },
+    {
+      "n": 10,
+      "slug": "2026-11-26-european-commission-approves-six-weekly-libtayo-dosing-including-in-fi",
+      "headline": "European Commission approves six-weekly Libtayo dosing, including in first-line NSCLC",
+      "summary": "The European Commission approved a six-weekly schedule for cemiplimab (Libtayo), including in first-line NSCLC: 350 mg every three weeks for 12 weeks, then 700 mg every six weeks.",
+      "why": "Fewer infusions may ease the treatment burden for patients and clinics; an FDA decision on the same schedule is expected in March 2027.",
+      "source": "Managed Healthcare Executive",
+      "source_url": "https://www.managedhealthcareexecutive.com/view/libtayo-s-every-6-week-dosing-wins-eu-approval-in-lung-cancer-with-an-fda-decision-due-in-march",
+      "category": "approvals",
+      "date": "2026-11-26",
+      "url": "https://lungdaily.org/news/2026-11-26-european-commission-approves-six-weekly-libtayo-dosing-including-in-fi/"
     }
-  ]
+  ],
+  "approved_at": "2026-12-01T07:00:00+00:00"
 }

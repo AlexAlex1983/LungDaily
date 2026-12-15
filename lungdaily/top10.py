@@ -67,6 +67,7 @@ def pick(key: str, n: int | None = None) -> list[dict]:
     cats = set(c.get("categories") or ["research", "approvals"])
     max_src, max_tag = int(c.get("max_per_source", 2)), int(c.get("max_per_tag", 3))
     min_words = int(c.get("min_body_words", 170))   # thin items ("the post gave no details") make a weak PDF
+    never = {x.lower().lstrip("@") for x in c.get("exclude_authors") or []}   # e.g. the editor's own posts
     recs, pins = [], []
     for p in POSTS.glob("*.json"):
         r = read_json(p, {})
@@ -76,6 +77,8 @@ def pick(key: str, n: int | None = None) -> list[dict]:
         if r.get("top10_include"):
             pins.append(r)
         elif r.get("category") in cats and not r.get("top10_exclude") \
+                and not ({(r.get("source") or {}).get("author_handle", "").lower(),
+                          (r.get("source") or {}).get("author_name", "").lower()} & never) \
                 and len((r.get("body") or "").split()) >= min_words:
             recs.append(r)
     recs.sort(key=lambda r: (-float(r.get("score") or 0), r.get("published_at", "")))
