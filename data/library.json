@@ -380,7 +380,8 @@
     "2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive": "globe/globe-03.jpg",
     "2026-12-15-asthma-risk-prediction-improves-from-infancy-to-early-school-age-in-me": "research/research-03.jpg",
     "2026-12-15-french-paediatric-society-issues-updated-guidance-on-asthma-management": "asthma/asthma-06.jpg",
-    "2026-12-15-royal-college-of-physicians-rejects-draft-national-protocol-for-physic": "globe/globe-06.jpg"
+    "2026-12-15-royal-college-of-physicians-rejects-draft-national-protocol-for-physic": "globe/globe-06.jpg",
+    "2026-12-15-mucact-trial-nebulised-7-saline-cuts-copd-exacerbation-risk-versus-car": "research/research-15.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -486,7 +487,7 @@
     "ctscan/ctscan-04.jpg": 308,
     "globe/globe-09.jpg": 102,
     "globe/globe-15.jpg": 103,
-    "research/research-15.jpg": 216,
+    "research/research-15.jpg": 382,
     "tobacco/tobacco-06.jpg": 105,
     "airways/airways-26.jpg": 331,
     "asthma/asthma-15.jpg": 322,
@@ -601,5 +602,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 381
+  "counter": 382
 }
