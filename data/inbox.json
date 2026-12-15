@@ -31,8 +31,8 @@
       "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "ATS podcast with expert on flavoured e-cigarettes and youth uptake",
-      "at": "2026-12-15T20:10:24+00:00"
+      "reason": "ATS podcast with expert on flavoured e-cigarettes and youth tobacco uptake",
+      "at": "2026-12-15T20:19:18+00:00"
     }
   },
   {
@@ -61,8 +61,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Nature study developing a small airways dysfunction detection tool in COPD",
-      "at": "2026-12-15T20:10:24+00:00"
+      "reason": "New Nature study developing COPD small airways dysfunction screening tool",
+      "at": "2026-12-15T20:19:18+00:00"
     }
   },
   {
@@ -91,75 +91,11 @@
     "collected_at": "2026-12-14T14:28:38+00:00",
     "triage": {
       "score": 7.0,
-      "category": "research",
+      "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares NCD and air pollution death figures including respiratory",
-      "at": "2026-12-15T20:10:24+00:00"
-    }
-  },
-  {
-    "id": "x:2132854171388743734",
-    "source": "x",
-    "url": "https://x.com/KulikovUNIATF/status/2132854171388743734",
-    "title": "",
-    "text": "Bermuda 🇧🇲is taking industrial #transfat off the menu.\n \nFrom 8 February 2027, #food containing partially hydrogenated oils can no longer be sold there, whether imported or made locally, in supermarkets or in restaurants. Inspections, import controls and stronger laboratory testing are planned to back up the ban.\n \nThe stakes for #heart health are high. World Health Organization links diets high in trans fats to an estimated 109,000 deaths from ischaemic heart disease in the Americas in 2019. By the end of 2025, 85% of the region's population lived in countries with best-practice policies.\n \nA single regulation can make #food safer for everyone, without asking anyone to read a label. That is #prevention at its most practical.\n\nhttps://t.co/GrMVPowT20",
-    "author_name": "Dr Alexey Kulikov",
-    "author_handle": "KulikovUNIATF",
-    "author_url": "https://x.com/KulikovUNIATF",
-    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
-    "published_at": "2026-12-15T15:03:55+00:00",
-    "metrics": {
-      "likes": 6,
-      "reposts": 1,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2132854171388743734",
-      "query_kind": "voices",
-      "links": [
-        "https://x.com/KulikovUNIATF/status/2132854171388743734/photo/1"
-      ],
-      "author_followers": 63353,
-      "author_id": "737362108397060096"
-    },
-    "collected_at": "2026-12-15T17:09:43+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Bermuda trans-fat ban; WHO official, but not respiratory-focused",
-      "at": "2026-12-15T20:10:24+00:00"
-    }
-  },
-  {
-    "id": "rss:13f108c95d5390f6",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dkNrTlU2R1ZrZEQ4ODJ0VlpJVEhPWF9pbUt1cUlwRXJILXVEd0I3TzhocndzYm82OEpIVVZ5RC1uYUJHZ19oOFVCNTQ4U2RfVFZ2M1dHT0hsTEU3Z1JF?oc=5",
-    "title": "Clinically-grounded agentic AI for lung cancer care",
-    "text": "Clinically-grounded agentic AI for lung cancer care Nature",
-    "author_name": "Nature",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T14:49:13+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — lung cancer screening"
-    },
-    "collected_at": "2026-12-15T20:10:14+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Nature study on clinically grounded agentic AI for lung cancer care",
-      "at": "2026-12-15T20:10:24+00:00"
+      "reason": "WHO official shares new NCD and air pollution mortality figures",
+      "at": "2026-12-15T20:19:18+00:00"
     }
   }
 ]
