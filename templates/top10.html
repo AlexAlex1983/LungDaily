@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block description %}{{ top10.title }}: a free two-page PDF every month with the ten most important studies and decisions in lung health, from {{ site.name }}.{% endblock %}
+{% block content %}
+{% set ed = top10.latest %}
+<header class="section-head t10-head">
+  <p class="t10-kicker">Free every month · PDF</p>
+  <h1 class="section-title">{{ top10.title }}</h1>
+  <p class="section-intro">The ten studies and decisions of the month you should not miss, chosen by our editors from hundreds of papers, trials and approvals. Each comes with a three-line summary, why it matters for practice, and links to the full article and original source. Two pages; read it in five minutes.</p>
+</header>
+
+<div class="t10-grid">
+  <section class="t10-signup" aria-labelledby="t10-h">
+    <h2 id="t10-h">Get it in your inbox</h2>
+    <p>Sign up with your email. You get {% if ed %}the {{ ed.label }} edition straight away and {% endif %}each new edition early in the month, plus our free weekly round-up, The Week in Respiratory Health. Unsubscribe any time.</p>
+    {% if newsletter.buttondown_username %}
+    <form action="https://buttondown.com/api/emails/embed-subscribe/{{ newsletter.buttondown_username }}" method="post" target="_blank" class="nl-form t10-form">
+      <label class="visually-hidden" for="t10-email">Email address</label>
+      <input type="email" name="email" id="t10-email" placeholder="you@example.org" required>
+      <input type="hidden" name="tag" value="top10">
+      <input type="hidden" value="1" name="embed">
+      <input type="hidden" name="referrer_url" value="{{ base }}/top10/">
+      <button type="submit">Send me the Top 10</button>
+    </form>
+    {% else %}
+    {% set nl_id = "nl-t10" %}{% include "_newsletter.html" %}
+    {% endif %}
+    <ul class="t10-points">
+      <li>For pulmonologists, respiratory nurses and physiotherapists, researchers, and health policy teams.</li>
+      <li>Every summary is checked against our fact-checked article; every item links to its original source.</li>
+      <li>Free. We never share your email.</li>
+    </ul>
+  </section>
+
+  <section class="t10-preview" aria-labelledby="t10-in">
+    {% if ed %}
+    <h2 id="t10-in">In the {{ ed.label }} edition</h2>
+    <ol>
+      {% for it in ed["items"] %}<li{% if loop.index > 3 %} class="t10-more"{% endif %}><span>{{ it.headline }}</span>{% if it.source %} <small>{{ it.source }}</small>{% endif %}</li>{% endfor %}
+    </ol>
+    {% if ed.reviewed_by %}<p class="t10-note">Reviewed by {{ ed.reviewed_by }}.</p>{% endif %}
+    {% else %}
+    <h2 id="t10-in">First edition coming soon</h2>
+    <p>The first edition goes out early next month. Sign up now and it lands in your inbox on the day.</p>
+    {% endif %}
+  </section>
+</div>
+<p class="t10-note">For information only, not medical advice. Studies are selected by {{ site.name }} editors; summaries are drafted with AI tools and checked against our articles, under our <a href="{{ root }}editorial-policy/">editorial standards</a>.</p>
+{% endblock %}

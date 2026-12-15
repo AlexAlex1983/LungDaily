@@ -69,6 +69,8 @@
   </figure>
   {% endif %}
 
+  {% set t10_from = "article" %}{% include "_top10_banner.html" %}
+
   {% set nl_id = "nl-a" %}{% set nl_compact = true %}{% set nl_source = base ~ "/news/" ~ post.slug ~ "/" %}
   {% include "_newsletter.html" %}
 

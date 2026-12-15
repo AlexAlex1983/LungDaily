@@ -1,0 +1,12 @@
+{# "Free PDF" box for the monthly Top 10 (settings.yaml -> top10.banner). Shown once an edition is out. #}
+{% if top10 and top10.banner and top10.latest %}
+<aside class="t10-banner" aria-label="Free monthly PDF">
+  <div class="t10-badge" aria-hidden="true"><span>TOP</span><b>10</b></div>
+  <div class="t10-text">
+    <p class="t10-kicker">Free PDF · {{ top10.latest.label }}</p>
+    <p class="t10-title">{{ top10.title }}</p>
+    <p class="t10-sub">The month's ten most important studies and decisions, each with a short summary and why it matters. Two pages, every month.</p>
+  </div>
+  <a class="t10-cta" href="{{ root }}top10/?utm_source=site&amp;utm_medium={{ t10_from|default('banner') }}">Get it free</a>
+</aside>
+{% endif %}

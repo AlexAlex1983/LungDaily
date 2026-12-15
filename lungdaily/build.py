@@ -80,6 +80,12 @@ def build() -> int:
            "build_id": build_id,
            "today": f"{now().strftime('%A')}, {now().day} {now().strftime('%B %Y')}",
            "awareness_banner": awareness.active(), "newsletter": cfg.get("newsletter") or {}}
+    t10cfg = cfg.get("top10") or {}
+    if t10cfg.get("enabled"):   # monthly Top 10 PDF (lead magnet): banner + /top10/ sign-up page
+        from . import top10 as _t10
+        ctx["top10"] = dict(t10cfg, latest=_t10.latest())
+    else:
+        ctx["top10"] = {}
 
     _write(OUT / "index.html", env.get_template("index.html").render(
         **ctx, root="./", posts=posts[:40], front=front_page(posts),
@@ -182,6 +188,15 @@ def build() -> int:
         **ctx, root="../", days=day_list, title=f"Awareness days & congresses — {site['name']}", active="days"))
 
     portal_slugs = build_portal(env, ctx, posts, site, base, {d["slug"]: d for d in day_list})
+    if ctx["top10"]:
+        try:
+            eds = _t10.build_files(OUT / "top10")
+            _write(OUT / "top10" / "index.html", env.get_template("top10.html").render(
+                **ctx, root="../", editions=eds, active="top10",
+                title=f"{t10cfg.get('title', 'Top 10')}: free monthly PDF — {site['name']}"))
+            portal_slugs.append("top10/")
+        except Exception as e:   # the lead magnet must never stop the site build
+            log.warning("Top 10 page failed: %s", e)
 
     from .reports import build_reports
     reps = build_reports(posts)

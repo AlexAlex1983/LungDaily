@@ -809,6 +809,45 @@ _xc["x_include_link"] = True
 assert "utm_source=x" in amplify.x_text(_r, "https://lungdaily.org/news/s/", _xc, {})
 assert "newsletter" not in amplify.x_text(dict(_r, headline="A" * 250), "https://lungdaily.org/news/s/", _xc, {})
 print("OK newsletter sign-up line")
+# monthly Top 10 PDF (lead magnet): pick, numbers check, review -> approve, PDF, page, social line
+import json as _j
+from lungdaily import top10 as _t10
+from lungdaily.util import POSTS as _P
+_base = _j.loads(sorted(_P.glob("*.json"))[0].read_text())
+_filler = " ".join(["The trial enrolled adults with moderate disease across several centres."] * 20)
+for _i in range(12):
+    _P.joinpath(f"t10-{_i}.json").write_text(_j.dumps({**_base,
+        "slug": f"t10-{_i}", "status": "published", "category": "research" if _i % 3 else "approvals",
+        "published_at": f"2026-10-{_i + 3:02d}T09:00:00+00:00", "score": 9 - _i * 0.1,
+        "headline": ("Same story: inhaler cuts flare-ups by 31%" if _i in (0, 1) else ["Biologic", "Inhaler", "Rehab", "Vaccine", "Screening", "Oxygen", "Antifibrotic", "Smoking", "Pollution", "Sleep", "Cough", "Asthma"][_i] + f" finding {_i}"),
+        "dek": f"Dek {_i}: 120 patients, 31% fewer flare-ups.", "body": f"In 120 patients flare-ups fell 31%. {_filler}",
+        "tags": ["copd" if _i < 6 else f"t{_i}"], "source": {"source": "pubmed", "url": f"https://pubmed.example/{_i}",
+        "author_name": f"Team {_i}", "extra": {"journal": "European respiratory journal"}}}))
+_P.joinpath("t10-thin.json").write_text(_j.dumps({**_base, "slug": "t10-thin", "status": "published", "category": "research",
+    "published_at": "2026-10-20T09:00:00+00:00", "score": 10, "headline": "Thin post", "dek": "d", "body": "Too short.",
+    "tags": [], "source": {"source": "rss", "url": "https://example.org/thin", "author_name": "X"}}))
+_picks = _t10.pick("2026-10")
+assert len(_picks) == 10 and "t10-thin" not in [r["slug"] for r in _picks], "thin article picked"
+assert sum(1 for r in _picks if r["headline"].startswith("Same story")) == 1, "same story picked twice"
+assert _t10.source_label(_picks[0]) == "European Respiratory Journal"
+assert _t10._numbers_ok("fell 31% in 120 patients", "In 120 patients flare-ups fell 31%.")
+assert not _t10._numbers_ok("fell 45%", "In 120 patients flare-ups fell 31%.")
+_ed = _t10.create("2026-10")
+assert _ed["status"] == "review" and len(_ed["items"]) == 10 and _t10.latest() is None
+from lungdaily.util import signup_line as _sl
+assert _sl("linkedin").startswith("Free weekly digest"), "Top 10 social line before approval"
+_pv = _t10.preview("2026-10", Path("top10-preview"))
+assert _pv and _pv[0].stat().st_size > 5000
+_ed = _t10.approve(None, "Dr Test Reviewer")
+assert _ed["status"] == "published" and _ed["reviewed_by"] == "Dr Test Reviewer" and _t10.latest()["month"] == "2026-10"
+assert "Free monthly Top 10" in _sl("linkedin") and "/top10/?utm_source=linkedin" in _sl("linkedin")
+build.build()
+assert (site / "top10" / "latest.pdf").read_bytes()[:4] == b"%PDF" and (site / "top10" / "2026-10.pdf").exists()
+_pg = (site / "top10" / "index.html").read_text()
+assert "Send me the Top 10" in _pg and "In the October 2026 edition" in _pg and 'name="tag" value="top10"' in _pg
+assert "t10-banner" in (site / "index.html").read_text() and "t10-banner" in (site / "news" / "t10-3" / "index.html").read_text()
+assert "/top10/" in (site / "sitemap.xml").read_text()
+print("OK monthly Top 10")
 print("OK — articles built:", n, "| example:", slug)
 '''
 
@@ -817,6 +856,8 @@ def check_workflows() -> None:
     """Low-frequency workflows must not share the busy "pipeline" concurrency group:
     GitHub keeps one pending run per group, so a queued Pipeline run cancels them."""
     import yaml
+    t10 = yaml.safe_load((PROJECT / ".github/workflows/top10.yml").read_text())
+    assert t10["concurrency"]["group"] != "pipeline", "top10 must not queue behind Pipeline"
     wf = yaml.safe_load((PROJECT / ".github/workflows/newsletter.yml").read_text())
     assert wf["concurrency"]["group"] != "pipeline", "newsletter must not queue behind Pipeline"
     print("ok: newsletter workflow has its own concurrency group")
@@ -836,7 +877,7 @@ def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="lungdaily-test-"))
     dst = tmp / "proj"
     shutil.copytree(PROJECT, dst, ignore=shutil.ignore_patterns("site", "__pycache__", ".git"))
-    for d in ("data", "content/posts"):
+    for d in ("data", "content/posts", "content/top10"):
         shutil.rmtree(dst / d, ignore_errors=True)
         (dst / d).mkdir(parents=True)
     opt = dst / "config" / "optout.yaml"
