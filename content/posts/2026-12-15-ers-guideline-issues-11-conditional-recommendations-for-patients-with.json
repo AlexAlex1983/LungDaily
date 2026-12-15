@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with",
+  "headline": "ERS guideline issues 11 conditional recommendations for patients with IPF and lung cancer",
+  "dek": "The European Respiratory Society has published a clinical practice guideline on managing lung cancer in people with idiopathic pulmonary fibrosis, weighing oncological benefit against treatment toxicity.",
+  "body": "The European Respiratory Society (ERS) has published a clinical practice guideline on the management of patients with idiopathic pulmonary fibrosis (IPF) and lung cancer. It announced the release on X, with access to the guideline and associated content on the ERS Respiratory Channel.\n\nAccording to the abstract, managing the two conditions together is a major clinical challenge because of increased incidence and a negative impact on quality of life and mortality, and evidence-based recommendations have been lacking. An ERS multidisciplinary Task Force of experts and patient representatives produced 11 conditional recommendations across seven PICO questions and two narrative questions. For one PICO question, no recommendation was issued. The group carried out systematic reviews for each question, assessed evidence certainty using the GRADE approach, and formulated recommendations with the Evidence-to-Decision framework.\n\nFor early-stage lung cancer, the Task Force suggests surgical resection in medically fit patients, with systematic preoperative evaluation, discussion of perioperative antifibrotic therapy and protective perioperative strategies. For stereotactic radiotherapy, it issued a conditional recommendation for either the intervention or the comparison, balancing potential oncological benefit against radiation pneumonitis. In locally advanced disease, it suggests not giving concurrent radio-chemotherapy because of very high acute exacerbation rates.\n\nFor advanced lung cancer, chemotherapy is suggested in medically fit patients, as survival benefits outweigh the increased toxicity risks. For stage IV disease, evidence for immunotherapy was limited, so a conditional recommendation for either option was issued. Evidence on targeted therapy was insufficient to support a recommendation.\n\nThe authors conclude that, given the poor prognosis of both conditions and the treatment-associated risks, management requires multidisciplinary assessment of competing risks and patient preferences in experienced interstitial lung disease and oncology centres. The authors include Argyris Tzouvelekis, Merel E. Hellemons and Michael Kreuter.",
+  "key_quote": "Managing patients with idiopathic pulmonary fibrosis (IPF) and concomitant lung cancer is a major clinical challenge",
+  "tags": [
+    "ild",
+    "lung-cancer",
+    "guidelines",
+    "therapeutics"
+  ],
+  "people": [
+    "Argyris Tzouvelekis",
+    "Merel E. Hellemons",
+    "Charlotte Billiet",
+    "Torsten Gerriet Blum",
+    "Jacques Cadranel",
+    "Laura Fabbri",
+    "Sabina A. Guler",
+    "Julien Guiot",
+    "Georgia Hardavella",
+    "Nils Hoyer",
+    "Steve Jones",
+    "Atsushi Miyamoto",
+    "Joyce S. Lee",
+    "Sara Piciucchi",
+    "Sara Ricciardi",
+    "Anne-Marie Russell",
+    "Ilona Tietzova",
+    "Thomy Tonia",
+    "Juan Carlos Trujillo-Reyes",
+    "Carlo Vancheri",
+    "Michael Kreuter"
+  ],
+  "for_patients": "A European guideline now sets out suggestions for treating lung cancer in people who also have idiopathic pulmonary fibrosis, depending on the stage of the cancer. It says care should involve specialist teams weighing the risks and each person's preferences.",
+  "category": "research",
+  "score": 9.0,
+  "created_at": "2026-12-15T20:11:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2132890974783173088",
+    "url": "https://x.com/EuroRespSoc/status/2132890974783173088"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2132890974783173088",
+    "source": "x",
+    "url": "https://x.com/EuroRespSoc/status/2132890974783173088",
+    "title": "",
+    "author_name": "ERS",
+    "author_handle": "EuroRespSoc",
+    "author_url": "https://x.com/EuroRespSoc",
+    "published_at": "2026-12-15T17:30:10+00:00",
+    "extra": {
+      "tweet_id": "2132890974783173088",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4CZC72g",
+        "https://x.com/EuroRespSoc/status/2132890974783173088/photo/1"
+      ],
+      "author_followers": 31686,
+      "author_id": "121685027",
+      "page_fetched": true,
+      "linked_url": "https://channel.ersnet.org/media-122801-ers-clinical-practice-guidelines-for-the-management-of-patients-with-ipf-and-lung-cancer"
+    }
+  },
+  "status": "ready"
+}
