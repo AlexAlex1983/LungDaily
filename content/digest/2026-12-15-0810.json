@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Tuesday, 15 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Patient Organisation Round-up: December 2026",
+      "url": "https://europeanlung.org/en/news-and-blog/patient-organisation-round-up-december-2026/",
+      "publisher": "European Lung Foundation",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The European Lung Foundation's round-up covers a COPD awareness campaign for university students in Ghana and the ninth Tour de France of COPD, whose participants logged 11,737 km. It also reports a new policy paper on bronchiectasis care in Italy and a WHO/Europe and International Respiratory Coalition workshop in Budapest with participants from 14 countries."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Nasal samples from 559 people aged 6 to 21 with asthma in four studies revealed two new T2-low profiles, T1-high and T1-high/T17-high. T1 profiles accounted for 25% to 45% of participants, compared with 23% to 32% for T2 profiles, and the T1-high/T17-high profile was associated with higher viral abundance. Published in JAMA Pediatrics."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "Pan American Health Organization",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO's 2026-2031 roadmap aims to help countries in Latin America and the Caribbean cut the proportion of premature deaths attributable to air pollution by 50% by 2040, compared with 2015. Air pollution was responsible for approximately 411,000 deaths in the Americas in 2021, according to WHO estimates cited by PAHO."
+    },
+    {
+      "title": "Stricter EU air quality rules take effect to cut harmful pollution",
+      "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+      "publisher": "European Commission",
+      "published_date": "2026-12-11",
+      "topic": "air_pollution",
+      "summary": "The revised EU Ambient Air Quality Directive has entered into application, with pollutant standards aligned more closely with WHO recommendations. It also establishes a right to claim compensation for health damage caused by violations of the rules."
+    },
+    {
+      "title": "FDA Completes End of Phase 2 Meeting for CS2009 in First-Line NSCLC",
+      "url": "https://www.onclive.com/view/fda-completes-end-of-phase-2-meeting-for-cs2009-in-first-line-nsclc",
+      "publisher": "OncLive",
+      "published_date": "2026-12-14",
+      "topic": "lung_cancer",
+      "summary": "CStone Pharmaceuticals completed an end-of-phase 2 meeting with the FDA on two planned phase 3 trials of CS2009, a PD-1/VEGFA/CTLA-4 trispecific antibody, against pembrolizumab-based treatment in first-line non-small cell lung cancer. In an ongoing phase 1/2 trial, the objective response rate was 87.5% among 24 previously untreated patients with PD-L1 TPS of at least 50% who received CS2009 alone."
+    }
+  ]
+}

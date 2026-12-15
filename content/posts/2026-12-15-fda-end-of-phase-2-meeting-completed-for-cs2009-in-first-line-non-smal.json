@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-15-fda-end-of-phase-2-meeting-completed-for-cs2009-in-first-line-non-smal",
+  "headline": "FDA end of phase 2 meeting completed for CS2009 in first-line non-small cell lung cancer",
+  "dek": "CStone Pharmaceuticals says it has aligned with the FDA on key elements of two planned multiregional phase 3 trials of its PD-1/VEGFA/CTLA-4 trispecific antibody.",
+  "body": "CStone Pharmaceuticals has completed an end of phase 2 meeting with the US Food and Drug Administration (FDA) on CS2009, a PD-1/VEGFA/CTLA-4 trispecific antibody. The meeting aligned on key elements of two planned multiregional phase 3 trials in first-line non-small cell lung cancer (NSCLC) without actionable genomic alterations, according to the company's news release, reported by OncLive.\n\nThe first trial will compare CS2009 monotherapy with pembrolizumab (Keytruda) in squamous or nonsquamous NSCLC with a PD-L1 tumour proportion score (TPS) of at least 50%. The second will compare CS2009 plus chemotherapy with pembrolizumab plus chemotherapy in squamous or nonsquamous disease. Jason Yang, MD, PhD, CStone's chief executive officer, said that reaching consensus with the FDA \"reinforces our confidence in the development path forward\".\n\nThe plans follow data from the ongoing phase 1/2 CS2009-101 trial (NCT06741644), which has enrolled more than 300 patients in China and Australia and was presented at the 2026 ESMO Congress. Among previously untreated patients with a TPS of at least 50% who received monotherapy (n = 24), the objective response rate was 87.5% and the disease control rate 95.8%. In previously untreated squamous NSCLC, CS2009 plus paclitaxel and carboplatin (n = 27) produced an objective response rate of 81.5% and a disease control rate of 100%. Median progression-free survival had not been reached because of limited follow-up.\n\nGrade 3 or higher treatment-related adverse effects occurred in 25.9% of patients on monotherapy (n = 112) and 52.4% of those on CS2009 plus chemotherapy (n = 63).\n\nCStone expects written minutes from the FDA within about 30 days and is preparing to start the phase 3 programme. It plans to submit a US investigational new drug application for the trials and is pursuing partnerships for global development. The FDA previously cleared an IND application for CS2009 in February 2026.",
+  "key_quote": "reinforces our confidence in the development path forward",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Jason Yang"
+  ],
+  "for_patients": "Two larger trials are planned of CS2009, an experimental drug, in people with newly diagnosed non-small cell lung cancer without actionable gene changes. They will compare it with pembrolizumab-based treatment. Earlier-stage study results have been reported.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-15T08:12:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.onclive.com/view/fda-completes-end-of-phase-2-meeting-for-cs2009-in-first-line-nsclc"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0bdd7973e303a804",
+    "source": "rss",
+    "url": "https://www.onclive.com/view/fda-completes-end-of-phase-2-meeting-for-cs2009-in-first-line-nsclc",
+    "title": "FDA Completes End of Phase 2 Meeting for CS2009 in First-Line NSCLC",
+    "author_name": "OncLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "CStone Pharmaceuticals completed an end-of-phase 2 meeting with the FDA on two planned phase 3 trials of CS2009, a PD-1/VEGFA/CTLA-4 trispecific antibody, against pembrolizumab-based treatment in first-line non-small cell lung cancer. In an ongoing phase 1/2 trial, the objective response rate was 87.5% among 24 previously untreated patients with PD-L1 TPS of at least 50% who received CS2009 alone.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

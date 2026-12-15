@@ -812,5 +812,27 @@
     "title": "An AI-designed pill for lung fibrosis, tested in 71 patients for 12 weeks. Top dose: FVC +98.4 mL vs -20.3 mL on placebo. The main goal was safety. What the pap",
     "url": "https://x.com/BIO99_BIO99/status/2132687093738639381",
     "why": "writer: Teaser post; drug unnamed, no approval, too thin for a body"
+  },
+  {
+    "at": "2026-12-15T08:12:38+00:00",
+    "id": "rss:60754707a1024e9e",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "EurekAlert!",
+    "title": "Study finds asthma, allergy-related immune patterns may begin in first weeks of life",
+    "url": "https://www.eurekalert.org/news-releases/1155979",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-15T08:13:07+00:00",
+    "id": "rss:9af2500858e2556d",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Centre for Research on Energy and Clean Air",
+    "title": "Ready to fire: The health and economic costs of the planned Hsieh-Ho gas power units in Taiwan",
+    "url": "https://energyandcleanair.org/publication/the-health-and-economic-costs-of-the-planned-hsieh-ho-gas-power-units-in-taiwan/",
+    "why": "writer: Source describes study scope only; no findings or figures reported."
   }
 ]

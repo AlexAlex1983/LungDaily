@@ -1,65 +1,5 @@
 [
   {
-    "id": "rss:4a77c46515e3a7b3",
-    "source": "rss",
-    "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
-    "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
-    "text": "PAHO launches regional roadmap to strengthen action on air quality and health Pan American Health Organization (PAHO)\n\nARTICLE PAGE TEXT:\nNew framework aims to reduce the health burden of air pollution through stronger health systems, better data, and cross-sector collaboration.\nWashington, D.C., 14 December 2026 (PAHO) – The Pan American Health Organization (PAHO) launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026–2031) to strengthen the role of the health sector in addressing air pollution. The roadmap aims to help countries reduce the proportion of premature deaths attributable to air pollution by 50% by 2040, compared with 2015 levels.\nAir pollution remains one of the leading environmental risks to health in the Americas. According to recent estimates from the World Health Organization (WHO) , air pollution was responsible for approximately 411,000 deaths in the Americas in 2021, while nearly 74 million people in the region still rely on polluting fuels for cooking and heating. Exposure to polluted air increases the risk of stroke, heart disease, chronic respiratory diseases, lung cancer, and acute respiratory infections.\n“Ministries of Health make a distinctive contribution to this agenda. They can help raise awareness of the health impacts of air pollution, identify the populations most at risk, strengthen public health surveillance and protection, and help ensure that decisions in transport, energy, environment, and urban development integrate health considerations,” said Daniel Buss, PAHO Chief of the Climate Change and Environmental Determinants of Health Unit.\nAir pollution also imposes significant economic costs. According to a 2022 World Bank report , the health impacts of air pollution in Latin America and the Caribbean were estimated to cost the equivalent of 3.4% of regional gross domestic product (GDP) in 2019, largely due to premature mortality.\nChildren, older adults, people with pre-existing health conditions and communities in vulnerable situations, including low-income households, are disproportionately affected. Addressing these health inequalities requires incorporating health evidence into public policies and investment decisions.\n“Bringing together the efforts of different sectors is essential because no single sector has the answer to this challenge. This is not a document developed behind a desk, but one that reflects the work and priorities of the region,” said Juan José Castillo, Air Quality Advisor at PAHO, during the launch event.\nInformed by the WHO global roadmap on air pollution and health, the regional document builds on a consultation process initiated in preparation for the Second WHO Global Conference on Air Pollution and Health, held in Cartagena, Colombia, in March 2025. Subsequent technical consultations coordinated by PAHO brought together representatives from 35 countries and more than 12 external institutions, including academic institutions, WHO collaborating centers and civil society organizations.\nPAHO encouraged countries to identify their national priorities and move forward with implementation. To support this process, PAHO and WHO offer a range of technical tools, including AirQ+, CLIMAQ-H, GreenUR, HEAT, and BAR-HAP. These help countries assess the health and economic benefits of reducing air pollution, expanding access to clean household energy, increasing urban green spaces, promoting walking and cycling, and reducing carbon emissions.\nThe roadmap outlines five strategic objectives: strengthening health sector leadership and capacity; improving surveillance, data and evidence; promoting integrated policies to reduce exposure; enhancing risk communication and community engagement; and mobilizing sustainable financing and regional cooperation.\nTo translate these objectives into practice, the roadmap proposes integrating environmental and health data into epidemiological surveillance, strengthening early warning systems, improving communication to protect populations most at risk, and expanding access to clean cooking solutions linked to PAHO’s Elimination Initiative.",
-    "author_name": "Pan American Health Organization (PAHO)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-14T20:18:09+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — WHO air quality and respiratory",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-15T05:10:06+00:00",
-    "triage": {
-      "score": 8.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "PAHO regional air quality and health roadmap; major policy",
-      "at": "2026-12-15T05:10:48+00:00"
-    }
-  },
-  {
-    "id": "rss:9af2500858e2556d",
-    "source": "rss",
-    "url": "https://energyandcleanair.org/publication/the-health-and-economic-costs-of-the-planned-hsieh-ho-gas-power-units-in-taiwan/",
-    "title": "Ready to fire: The health and economic costs of the planned Hsieh-Ho gas power units in Taiwan",
-    "text": "Ready to fire: The health and economic costs of the planned Hsieh-Ho gas power units in Taiwan Centre for Research on Energy and Clean Air\n\nARTICLE PAGE TEXT:\nTaiwan’s planned gas expansion is intended to replace older plants, meet additional electricity demand and balance variable renewable output. The amount of new gas capacity built will also help determine how much fossil fuel generation remains in the system over the following decades.\nAs part of this gas expansion, the state-owned electricity utility, Taipower, plans to redevelop the site of the plant’s original four 500 MW oil-fired units at Hsieh-Ho power plant in Keelung, northern Taiwan with two 1,300 MW gas-fired units and build a liquefied natural gas (LNG) receiving terminal.\nCREA assessed the air pollution emissions from these units over assumed operating lives of 30 years each, covering 2032–2068, and calculated the resulting health impacts and economic costs.\nAuthor(s): Daniel Nesan, Analyst; Kaiyu Chen, Air Quality and Health Scientist; Jamie Kelly, Air Quality Scientist\nPartners: Wild at Heart Legal Defence Association, Taiwan",
-    "author_name": "Centre for Research on Energy and Clean Air",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T02:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — COPD",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-15T05:10:06+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "CREA quantifies health and cost impacts of planned Taiwan gas plants",
-      "at": "2026-12-15T05:10:39+00:00"
-    }
-  },
-  {
     "id": "rss:3282216299c7b4ec",
     "source": "rss",
     "url": "https://www.newswise.com/articles/fighting-for-breath-australia-s-first-major-long-term-copd-study-launches-in-south-australia",
@@ -82,11 +22,41 @@
     "collected_at": "2026-12-15T05:10:06+00:00",
     "triage": {
       "score": 7.0,
-      "category": "events",
+      "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Launch of Australia's first major long-term COPD study",
-      "at": "2026-12-15T05:10:39+00:00"
+      "reason": "Major Australian long-term COPD study launch with GSK partnership",
+      "at": "2026-12-15T08:12:31+00:00"
+    }
+  },
+  {
+    "id": "rss:0a8ec7b7a5d97ced",
+    "source": "rss",
+    "url": "https://www.manilatimes.net/2026/12/14/tmt-newswire/globenewswire/apollo-therapeutics-announces-positive-phase-1-immunogenicity-data-for-apl-10456-the-first-pan-rhinovirus-vaccine-for-the-prevention-of-copd-exacerbations/2489535",
+    "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
+    "text": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations The Manila Times\n\nARTICLE PAGE TEXT:\nFollowing previously reported positive immunogenicity and safety data from Part A of the Phase 1 trial, results from Part B demonstrated 100% seroconversion and sustained vaccine-specific IgG responses following prime and boost vaccinations. Importantly, APL-10456 elicited broad, cross-reactive T-cell responses across all three rhinovirus species (A, B and C). This is a highly significant development given the antigenic diversity that has historically hindered rhinovirus vaccine development. These findings were accompanied by a favorable Th1-polarized immune response, demonstrated by intracellular cytokine staining.\nPart B enrolled 120 healthy adults aged 55 years and older, with 30 participants in each of three dose cohorts and a placebo group, providing a robust assessment of safety and immunogenicity in an age group relevant to the intended COPD patient population. Consistent with Part A, APL-10456 was well tolerated across all dose levels, with a safety profile consistent with that of other similarly adjuvanted vaccines. All participants are continuing to be followed through 12 months after prime-boost immunizations to further characterize the durability of immune responses.\nThese findings confirm for the first time a vaccine that is active against all three RV species and offers potential protection against this respiratory virus that is the most frequent cause of exacerbations of COPD and asthma, as well as raising the intriguing prospect of a vaccine to potentially prevent the common cold in the general population.\n\"For decades, developing an effective vaccine against rhinovirus has been one of the most persistent challenges in respiratory medicine. These results represent an exciting step towards changing that,” said Dr. Richard Mason, Chief Executive Officer of Apollo Therapeutics. \"Achieving 100% seroconversion alongside broad, Th1-polarized cellular immunity in older adults represents an important efficacy milestone for APL-10456. These findings reinforce our differentiated scientific approach and the potential of APL-10456 to address a significant unmet need in respiratory medicine. We look forward to building on these results over the remainder of this trial including generating 12-month durability data.”\nThe Phase 1 findings complement recently published preclinical data in npj Vaccines , demonstrating that APL-10456 generated broad, cross-reactive cellular immunity against 20 rhinovirus strains spanning all three species and accelerated the clearance of viral RNA from the lungs following challenge with a distantly related rhinovirus strain. Collectively, these findings provide further translational support for the vaccine’s differentiated approach to addressing rhinovirus antigenic diversity.\n\"The extensive antigenic diversity of rhinoviruses has historically limited the feasibility of conventional vaccine approaches,” said Dr. Richard Butt, Chief Scientific Officer of Apollo Therapeutics. \"What’s particularly striking is the ability of APL-10456 to elicit broad, Th1-polarized and polyfunctional T-cell responses across all three rhinovirus species, without a corresponding increase in Th2-associated responses. These findings provide compelling evidence of the breadth and quality of the cellular immune response generated by APL-10456, key aspects of vaccine efficacy, and reinforce the promise of this differentiated vaccine approach. These findings are consistent with our previously reported Part A results, and our preclinical findings recently published in npj Vaccines . They further support our approach of inducing broad cross-reactive cellular immunity to facilitate rapid viral clearance, irrespective of the infecting rhinovirus strain. The robust immune responses observed in older adults further strengthen the scientific rationale for advancing APL-10456 into Phase 2 clinical development in patients with COPD.”\nPlanning is now underway for a randomized, double-blind, placebo-controlled Phase 2 clinical trial",
+    "author_name": "The Manila Times",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T12:05:21+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — COPD",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-15T08:12:18+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "approvals",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Phase 1 data for pan-rhinovirus COPD exacerbation vaccine candidate",
+      "at": "2026-12-15T08:12:31+00:00"
     }
   },
   {
@@ -116,12 +86,12 @@
     },
     "collected_at": "2026-12-14T17:09:33+00:00",
     "triage": {
-      "score": 8.0,
+      "score": 7.0,
       "category": "policy",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official on EU agreement raising tobacco, vape and pouch taxes",
-      "at": "2026-12-15T05:10:15+00:00"
+      "reason": "WHO official on EU tobacco and vape tax agreement",
+      "at": "2026-12-15T08:12:31+00:00"
     }
   },
   {
@@ -153,37 +123,8 @@
       "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official sharing new GBD NCD and air pollution death figures",
-      "at": "2026-12-15T05:10:15+00:00"
-    }
-  },
-  {
-    "id": "rss:60754707a1024e9e",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5",
-    "title": "Study finds asthma, allergy-related immune patterns may begin in first weeks of life",
-    "text": "Study finds asthma, allergy-related immune patterns may begin in first weeks of life EurekAlert!",
-    "author_name": "EurekAlert!",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-15T00:52:15+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — asthma"
-    },
-    "collected_at": "2026-12-15T05:10:06+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study on early-life immune patterns preceding asthma and allergy",
-      "at": "2026-12-15T05:10:39+00:00"
+      "reason": "WHO official shares new global NCD and respiratory death figures",
+      "at": "2026-12-15T08:12:31+00:00"
     }
   },
   {
@@ -211,8 +152,41 @@
       "category": "approvals",
       "author_type": "media",
       "duplicate": false,
-      "reason": "FDA end-of-phase 2 meeting for NSCLC drug; regulatory milestone",
-      "at": "2026-12-15T05:10:48+00:00"
+      "reason": "FDA end-of-phase 2 meeting milestone for CS2009 in NSCLC",
+      "at": "2026-12-15T08:12:31+00:00"
+    }
+  },
+  {
+    "id": "rss:a7bbd95237d9c16e",
+    "source": "rss",
+    "url": "https://europeanlung.org/en/news-and-blog/patient-organisation-round-up-december-2026/",
+    "title": "Patient Organisation Round-up: December 2026",
+    "text": "ARTICLE PAGE TEXT:\nHome » Patient Organisation Round-up: December 2026\nCatch up on the latest news and activities from patient organisations around the world.\nAs 2026 comes to an end, we would like to celebrate the achievements of the ELF Patient Organisation Network and thank all our members for another inspiring year.\nThroughout the year, organisations across the network have shared news, events, campaigns, research opportunities and patient stories that have informed, connected and supported people living with lung conditions around the world. From awareness campaigns and educational resources to policy engagement and research collaborations, members have continued to demonstrate the power of the patient voice in improving lung health.\nBelow are just some of the updates shared by organisations across our network in recent months.\nThe Italian Bronchiectasis Association (AIB) took part in the presentation of a new policy paper examining the challenges faced by people living with bronchiectasis in Italy.\nDeveloped by clinicians, patient organisations and institutional representatives, the paper highlights barriers to diagnosis and treatment and sets out recommendations to support earlier and more consistent care. The proposals focus on reducing differences in care across Italy and helping people access the support they need sooner.\nThe Costa Rican Association of Pulmonary Hypertension and Respiratory Diseases (ACHIPER) took part in a meeting marking Latin American Pulmonary Hypertension Day, bringing together organisations from across the region to discuss the challenges faced by people living with pulmonary hypertension.\nDiscussions focused on access to treatment, differences in care across Latin America and priorities for future advocacy. The event also supported the development of a regional roadmap for 2027–2028, helping organisations work together to address gaps in care and improve outcomes for people living with pulmonary hypertension.\nAmici Contro la Sarcoidosi Italia (ACSI Italy) is celebrating 15 years of supporting people affected by sarcoidosis and their families.\nSince its founding in 2011, the organisation has helped build a national community for people living with the condition, bringing patients, families and healthcare professionals together through information, support and advocacy. Among its initiatives is the annual Sarcoidosis Congress, which has become a key meeting point for experts and the sarcoidosis community.\nThe Spanish Pulmonary Fibrosis Patients and Families Association (AFEFPI) took part in the presentation of the Fibrosis with Voice Pathway report at the Spanish Senate, helping bring the experiences of people living with pulmonary fibrosis into discussions about healthcare policy.\nDrawing on insights from patients, healthcare professionals and health leaders across Spain, the report highlights barriers to diagnosis, care and support. Its recommendations include reducing delays in diagnosis, improving coordination between specialists and expanding access to respiratory rehabilitation and psychological support for patients and families.\nThe Portuguese Severe Asthma Association (AAG) held its first national meeting, “AREJAR!”, bringing together patients, caregivers, family members and healthcare professionals for a day of shared learning and discussion.\nSessions explored severe asthma treatment, inhaler use, vaccination and prevention, while patients shared their experiences of living with the condition. Conversations about stigma, mental wellbeing and everyday challenges highlighted the value of connecting with others who understand the realities of severe asthma.\nFollowing the success of the event, AAG announced AREJAR em Rede, a new monthly online peer-support space for people with asthma, severe asthma and their caregivers.\nMNT Mon Poumon Mon Air took part in the third FHU RESPIRE congress, a collaboration between hospitals, universities and research institutions working to improve lung health.\nThe",
+    "author_name": "European Lung Foundation",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "copd",
+      "scout_summary": "The European Lung Foundation's round-up covers a COPD awareness campaign for university students in Ghana and the ninth Tour de France of COPD, whose participants logged 11,737 km. It also reports a new policy paper on bronchiectasis care in Italy and a WHO/Europe and International Respiratory Coalition workshop in Budapest with participants from 14 countries.",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-15T08:12:18+00:00",
+    "triage": {
+      "score": 5.0,
+      "category": "events",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Patient organisation roundup; generic activity summary, no single story.",
+      "at": "2026-12-15T08:12:37+00:00"
     }
   }
 ]

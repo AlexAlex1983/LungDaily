@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-15-paho-launches-20262031-regional-roadmap-on-air-quality-and-health-for",
+  "headline": "PAHO launches 2026–2031 regional roadmap on air quality and health for Latin America and the Caribbean",
+  "dek": "The roadmap aims to help countries cut the proportion of premature deaths attributable to air pollution by 50% by 2040, compared with 2015 levels.",
+  "body": "The Pan American Health Organization (PAHO) has launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026–2031), designed to strengthen the health sector's role in addressing air pollution. The announcement was made in Washington, D.C. on 14 December 2026.\n\nThe roadmap sets out five strategic objectives: strengthening health sector leadership and capacity; improving surveillance, data and evidence; promoting integrated policies to reduce exposure; enhancing risk communication and community engagement; and mobilising sustainable financing and regional cooperation. Proposed actions include integrating environmental and health data into epidemiological surveillance, strengthening early warning systems, and expanding access to clean cooking solutions linked to PAHO's Elimination Initiative.\n\nPAHO cited World Health Organization (WHO) estimates that air pollution was responsible for approximately 411,000 deaths in the Americas in 2021, and that nearly 74 million people in the region still rely on polluting fuels for cooking and heating. Exposure increases the risk of stroke, heart disease, chronic respiratory diseases, lung cancer and acute respiratory infections. A 2022 World Bank report estimated the health impacts of air pollution in the region cost the equivalent of 3.4% of regional GDP in 2019, largely due to premature mortality.\n\nDaniel Buss, PAHO Chief of the Climate Change and Environmental Determinants of Health Unit, said ministries of health can help raise awareness of the health impacts, identify the most at-risk populations, strengthen public health surveillance and protection, and help ensure that decisions in transport, energy, environment and urban development integrate health considerations.\n\nThe document is informed by the WHO global roadmap on air pollution and health and builds on a consultation process begun ahead of the Second WHO Global Conference on Air Pollution and Health in Cartagena, Colombia, in March 2025. Later technical consultations coordinated by PAHO involved representatives from 35 countries and more than 12 external institutions. PAHO encouraged countries to identify national priorities and begin implementation, and pointed to tools including AirQ+, CLIMAQ-H, GreenUR, HEAT and BAR-HAP.",
+  "key_quote": "no single sector has the answer to this challenge. This is not a document developed behind a desk, but one that reflects the work and priorities of the region",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "global-health",
+    "equity"
+  ],
+  "people": [
+    "Daniel Buss",
+    "Juan José Castillo"
+  ],
+  "for_patients": "The Pan American Health Organization has launched a plan to help countries in Latin America and the Caribbean reduce deaths linked to air pollution, which raises the risk of lung cancer and chronic respiratory diseases. It aims for a 50% cut in the proportion of such deaths by 2040.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-15T08:13:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4a77c46515e3a7b3",
+    "source": "rss",
+    "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+    "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+    "author_name": "Pan American Health Organization (PAHO)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T20:18:09+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
