@@ -1,5 +1,36 @@
 [
   {
+    "id": "linkedin:7538673087379230720",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/american-thoracic-society_2_when-kids-start-using-flavored-e-cigarettes-activity-7538673087379230720-Dsq1",
+    "title": "",
+    "text": "When kids start using flavored e-cigarettes, they are more likely to progress to using combustible tobacco. As Devika Rao, MD, University of Texas Southwestern Medical Center, explains on the ATS Breathe Easy podcast, flavored e-cigarettes are not a harm-reduction tool, as is so often claimed.\n\nWatch now or tune in wherever you listen to podcasts: https://lnkd.in/dcsynuMU",
+    "author_name": "American Thoracic Society",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/american-thoracic-society_2/posts",
+    "author_headline": "51,379 followers",
+    "published_at": "2026-12-15T18:35:25+00:00",
+    "metrics": {
+      "likes": 3,
+      "reposts": 1,
+      "comments": 1
+    },
+    "extra": {
+      "urn": "urn:li:ugcPost:7538673086158495744",
+      "embed_url": "",
+      "via": "profiles"
+    },
+    "collected_at": "2026-12-16T05:08:39+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "voices",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Expert podcast on flavored e-cigarettes and youth progression",
+      "at": "2026-12-16T05:08:59+00:00"
+    }
+  },
+  {
     "id": "x:2132907186070106348",
     "source": "x",
     "url": "https://x.com/atscommunity/status/2132907186070106348",
@@ -96,6 +127,35 @@
       "duplicate": false,
       "reason": "WHO official shares new NCD and air pollution mortality figures",
       "at": "2026-12-15T20:19:18+00:00"
+    }
+  },
+  {
+    "id": "rss:7ccd19d8e927967e",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWt4MU9TN1BsNmtDTW5XOUxpVFQ0bU02Nm9SU3Z6UEphVFBmYU5xNUJMaklYdnk0dEU1dFRROVZPdGNPNTVDVHlPYTJOVGtmQzBBa3M5bzhzQ2RtMmNSWE1lM2RGWGZOdjlTeHZaZnF0dzNUazNVNlYwVkItN2pOaEItNnJ4VlR1MVA0MnRLX1FPZ21GQ2c0?oc=5",
+    "title": "The U.S. Government and Global Tuberculosis Efforts",
+    "text": "The U.S. Government and Global Tuberculosis Efforts KFF",
+    "author_name": "KFF",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-15T21:50:07+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory"
+    },
+    "collected_at": "2026-12-16T05:08:39+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "KFF analysis of US role in global TB funding",
+      "at": "2026-12-16T05:09:13+00:00"
     }
   }
 ]

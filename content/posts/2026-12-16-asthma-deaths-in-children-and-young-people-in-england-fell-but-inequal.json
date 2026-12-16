@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-16-asthma-deaths-in-children-and-young-people-in-england-fell-but-inequal",
+  "headline": "Asthma deaths in children and young people in England fell, but inequalities persist, Thorax study finds",
+  "dek": "A cohort study of 826,100 young people with asthma found fatal asthma incidence fell between 2002 and 2022, while non-White and most-deprived groups remained over-represented among severe cases.",
+  "body": "Asthma deaths among children and young people (CYP) in England fell between 2002 and 2022, but ethnic and socioeconomic inequalities remain, according to a retrospective cohort study published in Thorax.\n\nThe researchers, led by Aleksandra Gawlik-Lipinski, used routine data from the Clinical Practice Research Datalink, Hospital Episode Statistics and the Office for National Statistics. They included people with asthma aged 5-21 years, a cohort of 826,100 of whom 15% were non-White and 24% lived in the most-deprived quintile. Annual incidence of asthma deaths was calculated for 2002-2022, and of intensive care unit (ICU) admissions, used as a marker of near-fatal asthma, for 2008-2022. Uncontrolled asthma was defined as at least one course of oral corticosteroids, six or more bronchodilators, or at least one asthma attack in the past year, and its prevalence was assessed for 2008-2019.\n\nThe cohort included 113 asthma deaths and 1,955 near-fatal presentations. The population-based fatal asthma incidence rate fell from 0.27 per 100,000 per year in 2002-2004 to 0.07 per 100,000 per year in 2020-2022. Near-fatal asthma incidence rose from 2008 and plateaued around 2017, with lower rates in 2020-2022. Trends were similar in the general population and among children with asthma.\n\nNon-White and most-deprived children were over-represented among both fatal and near-fatal cases. Among deaths, 20% were Black or South Asian and 39% were in the most-deprived group; among near-fatal presentations, 36% were non-White and 34% were in the most-deprived group. Mean annual prevalence of uncontrolled asthma was 19.4% (95% CI 18.9 to 19.9%) and was stable from 2008 to 2019. It was highest in the most-deprived quintile, among South Asians and in children aged 5-11.\n\nThe authors concluded that although asthma deaths and near-fatal attacks are falling overall and uncontrolled asthma prevalence is stable, health inequalities between ethnic and socioeconomic groups remain. They noted that UK outcomes in this age group remain worse than in other high-income countries.",
+  "key_quote": "Although overall asthma deaths and near-fatal attacks are falling, and the prevalence of uncontrolled asthma remains stable, there remains evidence of health inequalities between ethnic and socioeconomic groups.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "equity"
+  ],
+  "people": [
+    "Aleksandra Gawlik-Lipinski",
+    "Jonathan Broomfield",
+    "Sharmin Shabnam"
+  ],
+  "for_patients": "A study of over 800,000 young people with asthma in England found deaths from asthma fell between 2002 and 2022. Children from non-White and more deprived backgrounds were still more likely to be among the most serious cases.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-16T05:09:26+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193307/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43193307",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193307/",
+    "title": "Trends in fatal, near-fatal asthma and uncontrolled asthma in children and young people in England: retrospective cohort study.",
+    "author_name": "Aleksandra Gawlik-Lipinski, Jonathan Broomfield, Sharmin Shabnam et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225046",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Aleksandra Gawlik-Lipinski"
+    }
+  },
+  "status": "ready"
+}
