@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Wednesday, 16 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Multidimensional COPD Criteria Detect Mortality Risk Missed by GOLD Definition",
+      "url": "https://www.pulmonologyadvisor.com/news/multidimensional-copd-criteria-mortality-risk/",
+      "publisher": "Pulmonology Advisor",
+      "published_date": "2026-12-15",
+      "topic": "copd",
+      "summary": "In the Swedish SCAPIS cohort of 29,281 adults, diagnostic criteria combining imaging and clinical features with spirometry gave a similar COPD prevalence to GOLD but identified different people. Among symptomatic participants, those meeting only the multidimensional criteria had a higher risk of all-cause death (HR 2.58; 95% CI, 1.66-4.01), while those meeting only GOLD criteria did not (HR 0.94; 95% CI, 0.44-2.00). The study was published in JAMA Internal Medicine."
+    },
+    {
+      "title": "Allergy & Asthma Network Research Reveals Gaps in Caregiver Confidence and Access to Biologic Treatments for Children with Asthma",
+      "url": "https://allergyasthmanetwork.org/press-page/caregiver-confidence-access-pediatric-asthma-biologics/",
+      "publisher": "Allergy & Asthma Network",
+      "published_date": "2026-12-15",
+      "topic": "asthma",
+      "summary": "In a late-2023 survey of 500 US caregivers of children aged 6 to 17 with a recent asthma attack, 92% of children showed signs of poorly controlled asthma and 24% had used a biologic in the previous 12 months. Only 46% of caregivers agreed that biologics are safe for children with asthma. The study was published in Frontiers in Pediatrics and funded by Sanofi-Regeneron."
+    },
+    {
+      "title": "Air pollution linked to a 22 per cent higher risk of dying from dementia",
+      "url": "https://www.mcgill.ca/newsroom/node/330846",
+      "publisher": "McGill University",
+      "published_date": "2026-12-15",
+      "topic": "air_pollution",
+      "summary": "Among 2.1 million adults in Montreal and Toronto followed between 2001 and 2019, each increase of 10,000 ultrafine particles per cubic centimetre of air was associated with a 22% higher risk of dying from dementia. The study tracked deaths rather than new diagnoses, so it cannot show whether exposure contributes to disease onset. Published in Epidemiology."
+    },
+    {
+      "title": "FDA Approves FoundationOne CDx as Companion Diagnostic for Taletrectinib in ROS1+ NSCLC",
+      "url": "https://www.onclive.com/view/fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectinib-in-ros1-nsclc",
+      "publisher": "OncLive",
+      "published_date": "2026-12-15",
+      "topic": "lung_cancer",
+      "summary": "The FDA approved the FoundationOne CDx tissue test to identify adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer who may be eligible for taletrectinib (Ibtrozi). It is the first companion diagnostic approved in the US for the drug, and the test analyses 324 genes."
+    },
+    {
+      "title": "Lung Cancer Research Foundation and Bayer Pharmaceuticals Announce New Research Awards Focused on HER2-Mutant Lung Cancer in Women",
+      "url": "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-and-bayer-pharmaceuticals-announce-new-research-awards-focused-on-her2-mutant-lung-cancer-in-women-302944181.html",
+      "publisher": "Lung Cancer Research Foundation (PR Newswire)",
+      "published_date": "2026-12-15",
+      "topic": "lung_cancer",
+      "summary": "The Lung Cancer Research Foundation and Bayer announced two 2027 funding opportunities for research on HER2-mutant non-small cell lung cancer in women. The awards are aimed at early- and mid-career investigators."
+    }
+  ]
+}

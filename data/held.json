@@ -5694,5 +5694,54 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-devika-rao-flavoured-e-cigarettes-are-not-a-harm-reduction-tool",
+    "headline": "Devika Rao: Flavoured e-cigarettes are not a harm-reduction tool",
+    "dek": "The American Thoracic Society highlighted a podcast in which Devika Rao, MD, of UT Southwestern Medical Center, challenged the harm-reduction claim for flavoured e-cigarettes.",
+    "body": "The American Thoracic Society (ATS) shared an episode of its Breathe Easy podcast on LinkedIn featuring Devika Rao, MD, of the University of Texas Southwestern Medical Center.\n\nAccording to the ATS post, children who start using flavoured e-cigarettes are more likely to progress to using combustible tobacco.\n\nThe post said Rao explains on the podcast that flavoured e-cigarettes are not a harm-reduction tool, \"as is so often claimed\".\n\nThe episode is available to watch online and on podcast platforms, the ATS said.",
+    "key_quote": "flavored e-cigarettes are not a harm-reduction tool, as is so often claimed.",
+    "tags": [
+      "vaping",
+      "tobacco",
+      "paediatrics"
+    ],
+    "people": [
+      "Devika Rao"
+    ],
+    "for_patients": "The American Thoracic Society says children who start with flavoured e-cigarettes are more likely to go on to use tobacco that is smoked. A doctor on its podcast said these products are not a harm-reduction tool.",
+    "category": "voices",
+    "score": 7.0,
+    "created_at": "2026-12-16T08:10:32+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 85 words outside limits",
+        "The article is thin. It restates the short ATS LinkedIn post (children using flavoured e-cigarettes are more likely to progress to combustible tobacco, Rao says they are not a harm-reduction tool, the episode is available to watch) and adds nothing else. A reader learns almost nothing beyond the headline, such as evidence, data or Rao's reasoning.",
+        "The headline and key_quote present the wording as Rao's own, but the source only gives ATS's paraphrase of her position. The phrase 'as is so often claimed' is ATS's wording, not a verified Rao quote, so attributing it to her risks putting words in her mouth."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7538673086158495744",
+      "url": "https://www.linkedin.com/posts/american-thoracic-society_2_when-kids-start-using-flavored-e-cigarettes-activity-7538673087379230720-Dsq1"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7538673087379230720",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/american-thoracic-society_2_when-kids-start-using-flavored-e-cigarettes-activity-7538673087379230720-Dsq1",
+      "title": "",
+      "author_name": "American Thoracic Society",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/american-thoracic-society_2/posts",
+      "published_at": "2026-12-15T18:35:25+00:00",
+      "extra": {
+        "urn": "urn:li:ugcPost:7538673086158495744",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]

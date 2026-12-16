@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-multidimensional-copd-criteria-identify-mortality-risk-missed-by-gold",
+  "headline": "Multidimensional COPD criteria identify mortality risk missed by GOLD definition, study finds",
+  "dek": "A population-based Swedish study found that adding CT findings and clinical features to COPD diagnosis detected at-risk individuals missed by GOLD criteria, with similar overall disease rates.",
+  "body": "A multidimensional approach to diagnosing chronic obstructive pulmonary disease (COPD) identifies people at increased risk of all-cause mortality who are missed by conventional criteria, according to a study published in JAMA Internal Medicine. Both methods detected comparable overall disease rates.\n\nThe researchers used data from the Swedish Cardiopulmonary Bioimage Study (SCAPIS), a random sample of adults aged 50 to 64 recruited between 2013 and 2018. Participants underwent postbronchodilator spirometry, chest CT and assessment of respiratory symptoms at six university hospitals. The diagnostic classification analysis included 29,281 participants, 51.3% of them women. Mortality data came from the Swedish National Cause of Death Register, with follow-up through 30 September 2024.\n\nThe GOLD-based classification required chronic respiratory symptoms and a postbronchodilator FEV1/FVC ratio below 0.70. The multidimensional framework had one major criterion (airflow obstruction) and five minor criteria: emphysema on CT, bronchial wall thickening on CT, chronic bronchitis, dyspnoea and impaired respiratory quality of life. People with airflow obstruction needed at least one minor criterion; those without needed at least three.\n\nApplied to the whole study population, the multidimensional criteria gave a COPD prevalence of 4.6%. Of those classified as having COPD, 16.8% had no airflow obstruction. Among 6,016 participants with respiratory symptoms, 15.1% met the multidimensional criteria and 14.2% met GOLD criteria. The two definitions identified 628 people in common, while 281 met only the multidimensional criteria and 225 met only GOLD. Relative to GOLD, the multidimensional criteria had a sensitivity of 73.6% and a specificity of 94.6%.\n\nThose meeting only the multidimensional criteria were more often women (56.2% vs 40.9%), current smokers (32.7% vs 26.7%) and had obesity (39.9% vs 22.2%). They also had higher prevalence of coronary artery disease (5.0% vs 2.7%) and congestive heart failure (4.3% vs 0.0%). The findings, the report said, highlight the need to define how asymptomatic individuals should be identified and managed in routine care.",
+  "key_quote": "identifies individuals at increased risk of all-cause mortality who are missed by conventional criteria",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [],
+  "for_patients": "A Swedish study of adults aged 50 to 64 found that diagnosing COPD using scans and symptoms as well as breathing tests picked up some people at higher risk of death whom the standard definition missed.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-16T08:10:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.pulmonologyadvisor.com/news/multidimensional-copd-criteria-mortality-risk/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d83a7e1e2d6a363d",
+    "source": "rss",
+    "url": "https://www.pulmonologyadvisor.com/news/multidimensional-copd-criteria-mortality-risk/",
+    "title": "Multidimensional COPD Criteria Detect Mortality Risk Missed by GOLD Definition",
+    "author_name": "Pulmonology Advisor",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "copd",
+      "scout_summary": "In the Swedish SCAPIS cohort of 29,281 adults, diagnostic criteria combining imaging and clinical features with spirometry gave a similar COPD prevalence to GOLD but identified different people. Among symptomatic participants, those meeting only the multidimensional criteria had a higher risk of all-cause death (HR 2.58; 95% CI, 1.66-4.01), while those meeting only GOLD criteria did not (HR 0.94; 95% CI, 0.44-2.00). The study was published in JAMA Internal Medicine.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
