@@ -28,37 +28,8 @@
       "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares NCD and air pollution death figures",
-      "at": "2026-12-16T14:30:16+00:00"
-    }
-  },
-  {
-    "id": "rss:4ae08c6c45724801",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzMDJoWEpmRVNaMGZ2WXZQMW5jT3lnWWFLX2xPeEQ4Y1p4RHZTME1qUUxMX0llR3lUVHFXTjRkQUhteHdlOWpsaXRtU2tKSDFhLVNvbGJaVHJSYTl5SFRlYk5CTDJsNE1fdkM5NDJUc2wwOFR2V1NONA?oc=5",
-    "title": "Asthma approval expands Trimbow options",
-    "text": "Asthma approval expands Trimbow options PharmaTimes",
-    "author_name": "PharmaTimes",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-16T11:51:51+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — asthma"
-    },
-    "collected_at": "2026-12-16T14:30:06+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Trimbow asthma label expansion; regulatory approval, thin detail",
-      "at": "2026-12-16T14:30:25+00:00"
+      "reason": "WHO official shares substantive NCD and air pollution mortality data",
+      "at": "2026-12-16T17:11:10+00:00"
     }
   }
 ]

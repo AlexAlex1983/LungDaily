@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-02T17:10:15+00:00",
-    "id": "x:2128157529980932259",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Review: Registries of patients with idiopathic pulmonary fibrosis (IPF) have provided valuable insights into the course of the disease, its",
-    "url": "https://x.com/ERSpublications/status/2128157529980932259",
-    "why": "writer: Single-sentence teaser with no findings, data or study details."
-  },
-  {
-    "at": "2026-12-02T17:10:16+00:00",
-    "id": "x:2128157285989982503",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): What is the vaccine effectiveness of adjuvanted respiratory syncytial virus (RSV) prefusion F3 vaccinat",
-    "url": "https://x.com/accpchest/status/2128157285989982503",
-    "why": "writer: Post only poses a research question; no findings or results stated."
-  },
-  {
     "at": "2026-12-02T17:45:14+00:00",
     "id": "x:2128142268926206390",
     "kind": "writer",
@@ -790,5 +768,27 @@
     "title": "European Respiratory Journal: Neonatal pulmonary hypertension is not a single diagnosis but a time-dependent spectrum of evolving physiological phenotypes; clas",
     "url": "https://x.com/ERSpublications/status/2133200617111765388",
     "why": "writer: Single-sentence teaser with no study details, data or methods."
+  },
+  {
+    "at": "2026-12-16T17:11:24+00:00",
+    "id": "rss:b77e8ddf37bc4f29",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "News-Medical",
+    "title": "Study reveals shifting asthma burden across China over three decades",
+    "url": "https://www.news-medical.net/news/20261216/Study-reveals-shifting-asthma-burden-across-China-over-three-decades.aspx",
+    "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-16T17:11:28+00:00",
+    "id": "x:2133230835998302707",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Res: Physiological quotients showed prognostic performance comparable to GLI-based metrics for mortality and modestly improved prediction of respirator",
+    "url": "https://x.com/ERSpublications/status/2133230835998302707",
+    "why": "writer: Single-sentence teaser; no methods, population or figures for an article"
   }
 ]
