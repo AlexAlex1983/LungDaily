@@ -5743,5 +5743,108 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-stephen-v-liu-adeppt-adagrasib-data-suggest-performance-status-matters",
+    "headline": "Stephen V Liu: ADEPPT adagrasib data suggest performance status matters more than age in KRAS G12C NSCLC",
+    "dek": "Liu summarised phase II ETOP ADEPPT results for adagrasib in older patients and those with poor performance status, writing that performance status seems more relevant than age.",
+    "body": "Stephen V Liu, a thoracic oncologist, highlighted results from the phase II ETOP ADEPPT trial in a post on X. The trial, published in the Journal of Thoracic Oncology (JTO), tested adagrasib in elderly patients and those with poor performance status (PS) who have KRAS G12C-mutated non-small cell lung cancer (NSCLC).\n\nAccording to Liu, patients aged 70 or over had a response rate of 31%, median progression-free survival of 7.6 months and overall survival of 9.5 months. In patients with PS2, the response rate was 18%, progression-free survival 2.7 months and overall survival 4.3 months. Liu also noted one fatal treatment-related adverse event.\n\nLiu concluded: \"Again, PS seems more relevant than age.\" His bio describes him as chief of haematology and oncology at Georgetown and head of developmental therapeutics at the Lombardi Cancer Center.",
+    "key_quote": "Again, PS seems more relevant than age.",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Stephen V Liu"
+    ],
+    "for_patients": "A phase II trial tested the drug adagrasib in older people and in people with poorer general fitness who have KRAS G12C lung cancer. Results were weaker in the poorer-fitness group than in the older group.",
+    "category": "voices",
+    "score": 7.0,
+    "created_at": "2026-12-16T11:09:24+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says \"median progression-free survival of 7.6 months\", but the source only says \"PFS 7.6m\" and never says median. That detail is added.",
+        "In the source, the one fatal TRAE appears in the PS2 clause. The article presents it as a separate trial-wide note (\"Liu also noted one fatal treatment-related adverse event\") and drops the PS2 context. That could mislead readers about which group it occurred in.",
+        "The article states as fact that the trial was published in the Journal of Thoracic Oncology. The source only tags @JTOonline, so this is inferred rather than stated."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2133135041249104217",
+      "url": "https://x.com/StephenVLiu/status/2133135041249104217"
+    },
+    "mentions": [
+      "JTOonline"
+    ],
+    "source": {
+      "id": "x:2133135041249104217",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2133135041249104217",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-16T09:40:00+00:00",
+      "extra": {
+        "tweet_id": "2133135041249104217",
+        "query_kind": "voices",
+        "links": [
+          "https://www.jto.org/article/S1556-0864(26)02776-0/abstract"
+        ],
+        "author_followers": 30958,
+        "author_id": "377425889",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-16-single-questionnaire-item-helps-predict-small-airways-dysfunction-in-c",
+    "headline": "Single questionnaire item helps predict small airways dysfunction in COPD, SCOOP study reports",
+    "dek": "A COPD-specific tool built on one symptom question and patient characteristics showed acceptable discrimination for small airways dysfunction, improving when lung function tests were added.",
+    "body": "Researchers have developed a COPD-specific Small Airways Dysfunction Tool (SADT-c) to predict small airways dysfunction (SAD) using a short questionnaire and clinical data, according to a report published on Nature's website. The tool was developed in the SCOOP study, which the authors describe as \"SADT in COPD and Oscillometry in obstructive airway disease in primary care\".\n\nOne questionnaire item, \"Weather changes make me become short of breath faster\", combined with patient characteristics showed acceptable discrimination, with an area under the curve (AUC) of 0.75. Adding spirometry raised the AUC to 0.87, and adding oscillometry raised it to 0.996.\n\nThe work builds on an earlier tool from the ATLANTIS study, which predicted SAD in asthma. In that study, the asthma version (SADT-a) combined with patient characteristics gave an AUC of 0.74, rising to 0.87 with spirometry and 0.96 with oscillometry. The authors write that it was unknown whether the tool could be used in COPD, or whether different questionnaire items would be needed.\n\nTo develop the COPD version, the team used the original 63-item SADT questionnaire as a content pool. They selected the ten items most strongly associated with SAD in the asthma study, and the scientific advisory board recommended seven further items considered potentially relevant to COPD. The resulting 17 items formed the candidate SADT-c questionnaire. Participants with asthma, or with both asthma and COPD, were excluded from all development analyses. Cognitive interviews were conducted with 10 SCOOP participants.\n\nThe authors state that calibration was not formally assessed and that external validation was not performed, alongside the limited sample size. They suggest that a simple question can support identification of oscillometry-defined SAD in clinical practice, particularly where access to advanced lung function testing is limited.",
+    "key_quote": "Weather changes make me become short of breath faster",
+    "tags": [
+      "copd",
+      "diagnostics",
+      "primary-care"
+    ],
+    "people": [],
+    "for_patients": "Researchers developed a short questionnaire-based tool to help identify damage to the smallest airways in people with COPD. It is at an early stage: it has not yet been tested in other groups of patients.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-16T11:09:49+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Headline overstates the source: it says a single questionnaire item \"helps predict\" SAD, but the source says calibration was not formally assessed and external validation was not performed. The source frames the tool as a development study with a small sample, and the AUC of 0.75 is for the item combined with patient characteristics, not the item alone.",
+        "The article says the earlier asthma tool was developed in the ATLANTIS study and gives its AUCs, but the quote it presents as the SADT-a question is not included; this is minor. More significant: the article does not state that the SADT-a AUC values come from a separate asthma study, so the comparison is only partly clear.",
+        "The dek says the tool \"showed acceptable discrimination\" for SAD in COPD without noting that the oscillometry AUC of 0.996 and other figures are unvalidated development-sample results. This adds to the overstatement.",
+        "The article is thin on SCOOP findings: it gives no sample size, participant numbers, or how SAD was defined, and much of the body is background on the asthma tool and item selection. A reader learns little beyond the headline and the AUC values.",
+        "for_patients: it says the tool is \"to help identify damage to the smallest airways\". The source describes \"dysfunction\", not damage. It also says the tool \"has not yet been tested in other groups of patients\", but the source says external validation was not performed and the sample was limited, which is not the same claim. It also omits that the tool is meant for clinical use alongside patient characteristics and tests, and it does not mention that the findings are preliminary because of the limited sample size."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.nature.com/articles/s41533-026-00587-2"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:f55b30cc3aa5d213",
+      "source": "rss",
+      "url": "https://www.nature.com/articles/s41533-026-00587-2",
+      "title": "Development of a tool to detect small airways dysfunction (SADT-c) in COPD",
+      "author_name": "Nature",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-15T17:18:11+00:00",
+      "extra": {
+        "feed": "Google News — COPD",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

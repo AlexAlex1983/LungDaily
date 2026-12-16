@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-16-survey-only-about-half-of-us-caregivers-confident-in-benefits-and-safe",
+  "headline": "Survey: only about half of US caregivers confident in benefits and safety of paediatric asthma biologics",
+  "dek": "A survey of 500 US caregivers, published in Frontiers in Pediatrics, found confidence in biologics was higher among those whose children had been prescribed one.",
+  "body": "Only about half of surveyed US caregivers of children with asthma expressed confidence in the potential benefits and safety of biologic treatments, according to a study published in Frontiers in Pediatrics and announced by Allergy & Asthma Network on 15 December 2026.\n\nThe study, titled Perceptions of Biologic Treatment for Children with Asthma in a Survey of US Caregivers, analysed responses from 500 caregivers of children aged 6 to 17. All of the children had experienced at least one asthma attack or flare-up in the 12 months before the survey, which was conducted in October and November 2023.\n\nCaregivers whose children had been prescribed a biologic were significantly more likely to recognise the potential benefits and safety of these treatments than those whose children had not. Among caregivers whose children had used biologics, 53% reported fewer asthma flare-ups and 45% reported reduced reliance on rescue inhalers.\n\nThe research also examined financial and practical barriers to biologic treatment. The network said the findings point to the importance of identifying financial barriers early in treatment decisions and connecting families with available financial assistance.\n\nDr Donna (De De) Gardner, Chief Research & Programs Officer at Allergy & Asthma Network and study lead, said advances in treatment are \"only as meaningful as the ability of patients and families to understand, access and confidently navigate their treatment options\". Dr Vivian Hernandez-Trujillo said the findings reinforce the importance of conversations between healthcare providers and caregivers that address individual concerns and communicate the potential benefits and risks of treatment.\n\nThe study was funded by Sanofi-Regeneron, which, according to the announcement, was not involved in participant recruitment, data collection, analysis or manuscript preparation.",
+  "key_quote": "Advances in asthma treatment are only as meaningful as the ability of patients and families to understand, access and confidently navigate their treatment options",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [
+    "Donna Gardner",
+    "Vivian Hernandez-Trujillo"
+  ],
+  "for_patients": "In a US survey of 500 caregivers of children with asthma, only about half were confident in the benefits and safety of biologics (advanced asthma medicines). Among those whose children had used them, 53% reported fewer flare-ups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-16T11:09:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://allergyasthmanetwork.org/press-page/caregiver-confidence-access-pediatric-asthma-biologics/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:49311af54f577e49",
+    "source": "rss",
+    "url": "https://allergyasthmanetwork.org/press-page/caregiver-confidence-access-pediatric-asthma-biologics/",
+    "title": "Allergy & Asthma Network Research Reveals Gaps in Caregiver Confidence and Access to Biologic Treatments for Children with Asthma",
+    "author_name": "Allergy & Asthma Network",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "In a late-2023 survey of 500 US caregivers of children aged 6 to 17 with a recent asthma attack, 92% of children showed signs of poorly controlled asthma and 24% had used a biologic in the previous 12 months. Only 46% of caregivers agreed that biologics are safe for children with asthma. The study was published in Frontiers in Pediatrics and funded by Sanofi-Regeneron.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

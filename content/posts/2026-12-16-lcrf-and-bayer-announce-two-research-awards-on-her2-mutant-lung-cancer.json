@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-16-lcrf-and-bayer-announce-two-research-awards-on-her2-mutant-lung-cancer",
+  "headline": "LCRF and Bayer announce two research awards on HER2-mutant lung cancer in women",
+  "dek": "The Lung Cancer Research Foundation and Bayer Pharmaceuticals will fund two 2027 awards examining why HER2-mutant NSCLC predominantly affects women and people who have never smoked.",
+  "body": "The Lung Cancer Research Foundation (LCRF), in collaboration with Bayer Pharmaceuticals, has announced two new research funding opportunities on HER2-mutant non-small cell lung cancer (NSCLC) in women. They are the 2027 LCRF | Bayer Early Investigator Award and the 2027 LCRF | Bayer Research Award, both on HER2-mutant NSCLC in women.\n\nThe awards will support research into why HER2-mutant NSCLC predominantly affects women and people with no smoking history, and how sex- and hormone-related biology may influence the development, behaviour and treatment of these tumours. They are intended for investigators at different career stages, including emerging researchers and established scientists.\n\nAntoinette Wozniak, LCRF Chief Scientific Officer, said lung cancer in women \"remains an area where there are significant questions we have not yet answered\", particularly for women who have never smoked. She said factors such as genetics, hormones and metabolism may influence the disease. Lucia Regales, Global Medical Lead-Oncology at Bayer Pharmaceuticals, said the collaboration creates an opportunity to focus the research community on an important and complex question in lung cancer.\n\nAccording to the announcement, HER2 mutations occur in up to 4% of NSCLC. They define an actionable subset for which targeted therapies are available, although resistance can limit the durability of treatment. The role of hormonal signalling in HER2-mutant tumour biology and treatment response remains poorly understood. NSCLC in never-smokers accounts for an estimated 10% to 25% of all lung cancer cases and is more likely to occur in women.\n\nThe awards build on a partnership announced by the two organisations in 2024 to support research into strategies for lung cancers with HER2 mutations and other HER2 alterations. Both opportunities are open to investigators at eligible US and international institutions. Requests for Proposals will be announced in early 2027.",
+  "key_quote": "Lung cancer in women remains an area where there are significant questions we have not yet answered",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [
+    "Antoinette Wozniak",
+    "Lucia Regales"
+  ],
+  "for_patients": "Two new research awards will fund studies into why HER2-mutant lung cancer is more common in women and people who have never smoked. The work focuses on how hormones and biology may affect these tumours.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-16T11:09:33+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-and-bayer-pharmaceuticals-announce-new-research-awards-focused-on-her2-mutant-lung-cancer-in-women-302944181.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:51c74e39dd29cdbf",
+    "source": "rss",
+    "url": "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-and-bayer-pharmaceuticals-announce-new-research-awards-focused-on-her2-mutant-lung-cancer-in-women-302944181.html",
+    "title": "Lung Cancer Research Foundation and Bayer Pharmaceuticals Announce New Research Awards Focused on HER2-Mutant Lung Cancer in Women",
+    "author_name": "Lung Cancer Research Foundation (PR Newswire)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "The Lung Cancer Research Foundation and Bayer announced two 2027 funding opportunities for research on HER2-mutant non-small cell lung cancer in women. The awards are aimed at early- and mid-career investigators.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
