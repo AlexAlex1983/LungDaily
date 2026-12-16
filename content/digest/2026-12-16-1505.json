@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Wednesday, 16 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Asthma approval expands Trimbow options",
+      "url": "https://pharmatimes.com/news/asthma-approval-expands-trimbow-options/",
+      "publisher": "PharmaTimes",
+      "published_date": "2026-12-16",
+      "topic": "asthma",
+      "summary": "The UK regulator MHRA approved Chiesi's Trimbow 88/5/9 µg (beclometasone, formoterol and glycopyrronium) in the NEXThaler dry-powder inhaler for maintenance treatment of asthma in adults. It is for adults not adequately controlled on a long-acting beta2-agonist plus medium-dose inhaled corticosteroid who had at least one exacerbation in the previous year. The dry-powder device contains no propellant."
+    },
+    {
+      "title": "Chemical constituents of fine particulate matter and gaseous air pollutants are associated with pediatric respiratory hospitalizations in Lanzhou, China: a time-series study",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full",
+      "publisher": "Frontiers in Public Health",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "Across 6,705 respiratory admissions of children aged 0-14 at two Lanzhou hospitals in 2023-2024, each 19.7 μg/m3 increase in nitrogen dioxide was associated with a 10% higher rate of same-day admissions (IRR 1.102; 95% CI, 1.040-1.167). The association was no longer significant when the analysis was limited to May-October, and the authors could not adjust for influenza or RSV activity. They caution against a causal interpretation."
+    },
+    {
+      "title": "Concomitant antiplatelet therapy is associated with improved outcomes in patients with advanced non-small cell lung cancer receiving immune checkpoint inhibitors",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1985749/full",
+      "publisher": "Frontiers in Immunology",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "In a retrospective single-center study in Japan of 258 patients with advanced non-small cell lung cancer treated with immune checkpoint inhibitors, the 30 already taking antiplatelet drugs had longer overall survival (adjusted HR 0.329; 95% CI, 0.187-0.577). Interstitial lung disease was recorded more often in that group (36.7% vs 18.0%). The authors say the findings do not establish causation and need prospective confirmation."
+    },
+    {
+      "title": "BC Platforms and Lifen Research join forces to advance lung cancer research",
+      "url": "https://www.prnewswire.com/news-releases/bc-platforms-and-lifen-research-join-forces-to-advance-lung-cancer-research-302963743.html",
+      "publisher": "BC Platforms (PR Newswire)",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "BC Platforms announced that life science companies working with it can explore research based on Lifen Research's LUCC Lung cohort. The cohort follows 34,000 lung cancer patients at 32 healthcare centers in France, with clinical data continuously updated using Lifen's AI technology."
+    }
+  ]
+}

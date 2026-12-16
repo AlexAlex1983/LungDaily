@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-12-02T05:09:20+00:00",
-    "id": "rss:af8b6d8ccf36319b",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Australian Government Department of Health, Disability and Ageing",
-    "title": "Australians with severe asthma to benefit from new listing on the PBS",
-    "url": "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/australians-with-severe-asthma-to-benefit-from-new-listing-on-the-pbs",
-    "why": "source too thin (20 words of text)"
-  },
-  {
-    "at": "2026-12-02T05:09:21+00:00",
-    "id": "rss:4599f6d25d7a606a",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "University of Leicester",
-    "title": "Common painkillers linked to greater risk of pneumonia and lung infections in COPD patients",
-    "url": "https://le.ac.uk/news/2026/november/copd-strong-painkiller-pneumonia-hospital-leicester",
-    "why": "source too thin (17 words of text)"
-  },
-  {
-    "at": "2026-12-02T08:08:40+00:00",
-    "id": "rss:62f45d3fa870ff25",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Royal Australian College of General Practitioners (RACGP)",
-    "title": "New PBS option to treat severe asthma",
-    "url": "https://www1.racgp.org.au/newsgp/clinical/depemokimab-is-available-as-an-option-for-patients",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-02T11:09:11+00:00",
-    "id": "x:2128079277979533691",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "touchRESPIRATORY",
-    "title": "🫁 How can we close the global oxygen gap?\n\nAt ATS 2026, the ATS International Health Committee explored the challenges of hypoxemia assessment and equitable acc",
-    "url": "https://x.com/tmmRESPIRATORY/status/2128079277979533691",
-    "why": "writer: Teaser post linking to an interview; no substantive facts or statements."
-  },
-  {
-    "at": "2026-12-02T14:30:52+00:00",
-    "id": "rss:8ca589dbd903f301",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "PharmaDispatch",
-    "title": "GSK secures PBS listings for new severe asthma and myeloma treatments",
-    "url": "https://pharmadispatch.com/news/gsk-secures-pbs-listings-for-new-severe-asthma-and-myeloma-treatments",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-02T14:31:21+00:00",
-    "id": "x:2128127248364404937",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJOR: This case supports independent bosutinib-associated pulmonary vascular toxicity and highlights the importance of early recognition of PAH. Prompt drug wi",
-    "url": "https://x.com/ERSpublications/status/2128127248364404937",
-    "why": "writer: Only a one-sentence case report conclusion; no patient or study details"
-  },
-  {
-    "at": "2026-12-02T14:31:24+00:00",
-    "id": "x:2128127135248183806",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): Original research shows that mediastinal lymph node size, count, and longitudinal progression are acces",
-    "url": "https://x.com/accpchest/status/2128127135248183806",
-    "why": "writer: Teaser post with one finding sentence and no data, methods or authors."
-  },
-  {
     "at": "2026-12-02T17:10:15+00:00",
     "id": "x:2128157529980932259",
     "kind": "writer",
@@ -845,5 +768,27 @@
     "title": "IDEAYA reaches FDA deal on IDE849 Phase 3 lung cancer trial plan",
     "url": "https://scanx.trade/stock-market-news/companies/ideaya-reaches-fda-deal-ide849-phase-3-lung-cancer-trial-plan/49717026",
     "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-16T14:30:38+00:00",
+    "id": "rss:1d0f53968bc50673",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "UNECE",
+    "title": "UNECE Air Convention Parties adopt updated guidance to cut air pollution from transport",
+    "url": "https://unece.org/environment/press/unece-air-convention-parties-adopt-updated-guidance-cut-air-pollution-transport",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-16T14:31:35+00:00",
+    "id": "x:2133200617111765388",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Journal: Neonatal pulmonary hypertension is not a single diagnosis but a time-dependent spectrum of evolving physiological phenotypes; clas",
+    "url": "https://x.com/ERSpublications/status/2133200617111765388",
+    "why": "writer: Single-sentence teaser with no study details, data or methods."
   }
 ]

@@ -5846,5 +5846,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-16-mhra-approves-trimbow-nexthaler-dry-powder-inhaler-for-maintenance-tre",
+    "headline": "MHRA approves Trimbow NEXThaler dry-powder inhaler for maintenance treatment of asthma in adults",
+    "dek": "Chiesi UK and Ireland said the MHRA has approved Trimbow 88/5/9 µg via the NEXThaler device for adults whose asthma is not adequately controlled on current maintenance therapy.",
+    "body": "Chiesi UK and Ireland has announced that the Medicines and Healthcare products Regulatory Agency (MHRA) has approved Trimbow (beclometasone dipropionate/formoterol fumarate dihydrate/glycopyrronium) 88/5/9 µg, delivered via the NEXThaler dry-powder inhaler, for the maintenance treatment of asthma in adults.\n\nThe therapy is approved for adults who are not adequately controlled on a maintenance combination of a long-acting beta2-agonist and a medium dose of inhaled corticosteroid, and who have had one or more asthma exacerbations in the previous year.\n\nAn estimated 7.2 million people in the UK are living with asthma, and almost half (48%) have uncontrolled symptoms despite available treatments, according to the announcement. Chiesi said the approval broadens its respiratory portfolio while supporting the move towards lower-carbon respiratory treatments.\n\nThe dry-powder formulation produces an extrafine aerosol. Unlike pressurised metered-dose inhalers, dry-powder inhalers are breath actuated and contain no propellants. The NHS recognises them as one of the lower-carbon inhaler options.\n\nLaura Rush, an independent respiratory nurse specialist in the South West, said having a range of effective treatment options and devices is important because people differ in their needs, preferences and abilities to use an inhaler. She described lower-carbon inhalers as a welcome development that allows environmental impact to be considered alongside clinical suitability and patient preference.\n\nRalph Blom, General Manager of Chiesi UK and Ireland, called the approval \"an important step\" in the company's commitment to people with respiratory disease. He said reducing the environmental impact of its products is a priority as Chiesi works towards Net Zero by 2035.",
+    "key_quote": "Driving choice, access and flexibility is a priority for Chiesi, as is reducing the environmental impact of our products as we work towards Net Zero by 2035.",
+    "tags": [
+      "asthma",
+      "therapeutics",
+      "policy"
+    ],
+    "people": [
+      "Laura Rush",
+      "Ralph Blom"
+    ],
+    "for_patients": "The MHRA has approved a three-medicine dry-powder inhaler, Trimbow NEXThaler, for adults whose asthma is not well controlled on their current maintenance treatment and who have had at least one flare-up in the past year.",
+    "category": "approvals",
+    "score": 8.0,
+    "created_at": "2026-12-16T14:30:54+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "for_patients: says the inhaler is for adults whose asthma is not well controlled on \"their current maintenance treatment\". The source limits this to adults not controlled on a maintenance combination of a long-acting beta2-agonist and a medium-dose inhaled corticosteroid. The vaguer wording could lead readers to think it applies after any maintenance treatment, which overstates who is eligible.",
+        "The dek has the same looseness: \"current maintenance therapy\" drops the LABA plus medium-dose ICS specification that the source and the article body give.",
+        "Minor: the article says the 7.2 million and 48% figures come \"according to the announcement\", but the source does not attribute them to Chiesi or to the announcement."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pharmatimes.com/news/asthma-approval-expands-trimbow-options/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:e29bffe115eb064a",
+      "source": "rss",
+      "url": "https://pharmatimes.com/news/asthma-approval-expands-trimbow-options/",
+      "title": "Asthma approval expands Trimbow options",
+      "author_name": "PharmaTimes",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "extra": {
+        "feed": "Editor digest",
+        "web_search": true,
+        "topic": "asthma",
+        "scout_summary": "The UK regulator MHRA approved Chiesi's Trimbow 88/5/9 µg (beclometasone, formoterol and glycopyrronium) in the NEXThaler dry-powder inhaler for maintenance treatment of asthma in adults. It is for adults not adequately controlled on a long-acting beta2-agonist plus medium-dose inhaled corticosteroid who had at least one exacerbation in the previous year. The dry-powder device contains no propellant.",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

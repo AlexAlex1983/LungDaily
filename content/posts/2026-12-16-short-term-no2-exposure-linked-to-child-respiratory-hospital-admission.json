@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-16-short-term-no2-exposure-linked-to-child-respiratory-hospital-admission",
+  "headline": "Short-term NO2 exposure linked to child respiratory hospital admissions in Lanzhou, China",
+  "dek": "A two-year time-series study found nitrogen dioxide was robustly associated with paediatric respiratory hospitalisations, while links with PM2.5 constituents were described as exploratory.",
+  "body": "Short-term exposure to nitrogen dioxide (NO2) was robustly associated with respiratory hospitalisations among children in Lanzhou, China, according to a time-series study published in Frontiers in Public Health.\n\nThe researchers linked daily hospitalisation records from two major hospitals with air quality, PM2.5 chemical speciation and meteorological data between 1 January 2023 and 31 December 2024. They analysed 10,738 admissions among children aged 0–14 years, of which 6,705 were respiratory admissions. Speciation data were available for 171 sampling days. Poisson generalised linear models with single-day lags of 0–7 were fitted for each pollutant, and quasi-Poisson and negative binomial models were used to check robustness to overdispersion.\n\nNO2 was associated with respiratory hospitalisations at lag 0, with an incidence rate ratio (IRR) of 1.102 (95% CI: 1.040–1.167) per interquartile range of 19.7 μg/m³. The association remained significant after overdispersion correction and after mutual adjustment for PM2.5, SO2 and O3 (IRR = 1.184, 95% CI: 1.086–1.291). Associations of PM10 and CO with overall respiratory admissions were attenuated after dispersion correction. O3 showed inverse associations, which the authors said likely reflect residual seasonal confounding.\n\nIn exploratory analyses with false discovery rate control, nitrate, ammonium, chloride, manganese, chromium and nickel were significantly associated with respiratory admissions. The largest age-specific NO2 estimate was in school-age children (IRR = 1.202, 95% CI: 1.103–1.310), although most differences between age groups were not statistically significant.\n\nThe authors said the associations for specific PM2.5 constituents, including secondary inorganic ions and transition metals, are exploratory and require confirmation with continuous speciation monitoring. The study was carried out by researchers from The Second People’s Hospital of Lanzhou, the Gansu Provincial Center for Disease Control and Prevention and Lanzhou University.",
+  "key_quote": "Short-term NO2 exposure was robustly associated with pediatric respiratory hospitalizations in Lanzhou.",
+  "tags": [
+    "air-pollution",
+    "paediatrics",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A study in Lanzhou, China found that days with higher nitrogen dioxide air pollution were linked to more children aged 0–14 being admitted to hospital with breathing problems. The findings for specific components of fine particles are early and need confirming.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-16T14:31:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:57f88c38d4ec771d",
+    "source": "rss",
+    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full",
+    "title": "Chemical constituents of fine particulate matter and gaseous air pollutants are associated with pediatric respiratory hospitalizations in Lanzhou, China: a time-series study",
+    "author_name": "Frontiers in Public Health",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Across 6,705 respiratory admissions of children aged 0-14 at two Lanzhou hospitals in 2023-2024, each 19.7 μg/m3 increase in nitrogen dioxide was associated with a 10% higher rate of same-day admissions (IRR 1.102; 95% CI, 1.040-1.167). The association was no longer significant when the analysis was limited to May-October, and the authors could not adjust for influenza or RSV activity. They caution against a causal interpretation.",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-16-short-term-no2-exposure-linked-to-child-respiratory-hospital-admission.jpg",
+    "caption": "Lag-specific associations between air pollutant exposure and pediatric respiratory hospitalizations in Lanzhou, 2023–2024. Results are incidence rate ratios (IRRs) per interquartile range (IQR) increase with 95% confidence intervals (shaded areas) from separate Poisson models at each single-day lag 0–7. Filled dots indicate statistically significant associations ( p < 0.05); open dots indicate non",
+    "credit": "Frontiers in Public Health",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full"
+  },
+  "status": "ready"
+}
