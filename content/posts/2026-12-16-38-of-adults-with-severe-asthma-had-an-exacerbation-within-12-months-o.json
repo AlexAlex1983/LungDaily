@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o",
+  "slug": "2026-12-16-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o",
   "headline": "38% of adults with severe asthma had an exacerbation within 12 months of stopping a biologic",
   "dek": "A summary of 18 studies in 6,153 adults, shared on X by Angela Quental, found that most of the 46 who restarted treatment regained control.",
   "body": "Across 18 studies including 6,153 adults with severe asthma, 38% had an exacerbation within 12 months of stopping a biologic, according to a summary of the evidence posted on X by Angela Quental, MD.\n\nQuental, an attending physician in pulmonary and critical care medicine at UConn Health, described the certainty of the evidence as \"very low\", noting that the data were mostly on omalizumab. She nonetheless called the findings \"practical\".\n\nOf the 46 people who restarted treatment, 42 regained control of their asthma, she wrote, meaning most of those who resumed therapy recovered control. Quental's work focuses on asthma in pregnancy, severe asthma and maternal critical illness, according to her profile.",
@@ -45,5 +45,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T09:30:17+00:00",
+  "shared": {}
 }

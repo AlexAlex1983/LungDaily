@@ -388,7 +388,8 @@
     "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": "ctscan/ctscan-02.jpg",
     "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with": "globe/globe-08.jpg",
     "2026-12-16-eu-countries-agree-higher-minimum-tobacco-tax-and-first-bloc-wide-tax": "tobacco/tobacco-14.jpg",
-    "2026-12-16-asthma-deaths-in-children-and-young-people-in-england-fell-but-inequal": "asthma/asthma-02.jpg"
+    "2026-12-16-asthma-deaths-in-children-and-young-people-in-england-fell-but-inequal": "asthma/asthma-02.jpg",
+    "2026-12-16-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o": "pharma/pharma-21.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -502,7 +503,7 @@
     "asthma/asthma-07.jpg": 341,
     "globe/globe-20.jpg": 110,
     "research/research-17.jpg": 240,
-    "pharma/pharma-21.jpg": 249,
+    "pharma/pharma-21.jpg": 390,
     "tobacco/tobacco-02.jpg": 113,
     "tobacco/tobacco-01.jpg": 114,
     "ctscan/ctscan-07.jpg": 315,
@@ -609,5 +610,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 389
+  "counter": 390
 }
