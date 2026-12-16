@@ -9,6 +9,7 @@
   python -m lungdaily.run amplify
   python -m lungdaily.run check-handles a,b,c  look up X handles (name, bio, followers) before adding voices
   python -m lungdaily.run linkedin-test    send the newest article to the Make webhook once (setup)
+  python -m lungdaily.run linkedin-post <name>  post one approved round-up (content/linkedin/<name>.txt + .png)
   python -m lungdaily.run linkedin         share new articles on the LinkedIn page (after deploy)
   python -m lungdaily.run follow           follow relevant respiratory accounts on X
   python -m lungdaily.run social           after deploy: LinkedIn + Bluesky + "you've been featured" emails
@@ -64,6 +65,9 @@ def main(argv: list[str]) -> int:
     elif cmd == "linkedin-test":
         from . import linkedin_share
         return 0 if linkedin_share.send_test() else 3
+    elif cmd == "linkedin-post" and len(argv) > 1:
+        from . import linkedin_share
+        return 0 if linkedin_share.post_roundup(argv[1]) else 3
     elif cmd == "linkedin":
         from . import linkedin_share
         linkedin_share.run_pending()

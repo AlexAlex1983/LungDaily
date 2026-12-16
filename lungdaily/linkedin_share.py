@@ -429,6 +429,73 @@ def send_test() -> bool:
     return bool(ok)
 
 
+# --- Editor-approved round-up post (manual "LinkedIn post" workflow) ----------------------------
+
+ROUNDUPS = ROOT / "content" / "linkedin"
+_PAGE_TAG = re.compile(r"@\[([^\]]+)\]")
+
+
+def roundup_texts(raw: str) -> tuple[str, str]:
+    """(plain text, LinkedIn little text) of a round-up file. @[Name] becomes a real page tag when
+    voices.yaml has a linkedin_id for that name; otherwise just the name."""
+    from .util import load_yaml
+    ids = {v["name"]: str(v["linkedin_id"]) for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_id")}
+    little, pos = "", 0
+    for m in _PAGE_TAG.finditer(raw):
+        name = m.group(1)
+        little += escape(raw[pos:m.start()])
+        little += f"@[{escape(name)}](urn:li:organization:{ids[name]})" if name in ids else escape(name)
+        pos = m.end()
+    return _PAGE_TAG.sub(r"\1", raw).strip(), (little + escape(raw[pos:])).strip()
+
+
+def post_roundup(name: str) -> bool:
+    """Send content/linkedin/<name>.txt + .png to the page once (data/linkedin_roundups.json)."""
+    import time
+    from .util import DATA, now, read_json, write_json
+    if not re.fullmatch(r"[0-9a-z-]+", name):
+        log.warning("LinkedIn round-up: bad name")
+        return False
+    state_path = DATA / "linkedin_roundups.json"
+    state = read_json(state_path, {})
+    if name in state:
+        log.warning("LinkedIn round-up %s was already sent at %s", name, state[name])
+        return False
+    if not make_webhook():
+        log.warning("LinkedIn round-up: MAKE_LINKEDIN_WEBHOOK secret is not set")
+        return False
+    text, little = roundup_texts((ROUNDUPS / f"{name}.txt").read_text(encoding="utf-8"))
+    if len(text) > 3000:
+        log.warning("LinkedIn round-up: %d characters, LinkedIn allows 3000", len(text))
+        return False
+    image_url = f"https://raw.githubusercontent.com/AlexAlex1983/LungDaily/main/content/linkedin/{name}.png"
+    if not image_ready(image_url):
+        log.warning("LinkedIn round-up: image is not online")
+        return False
+    # saved before sending: after a timeout we cannot know whether Make posted, and must not post twice
+    write_json(state_path, {**state, name: now().isoformat(timespec="seconds")})
+    title = text.splitlines()[0]
+    r = requests.post(make_webhook(), json={
+        "slug": name, "url": "https://lungdaily.org/", "title": title, "summary": "",
+        "text": text, "text_escaped": little, "image_url": image_url, "category": "Round-up"}, timeout=60)
+    if r.status_code >= 400:
+        write_json(state_path, state)
+        log.warning("LinkedIn round-up: Make refused it (%s)", r.status_code)
+        return False
+    log.info("LinkedIn round-up accepted by Make: %s", name)
+    if _env("MAKE_LINKEDIN_READ_WEBHOOK"):      # is it really on the page?
+        time.sleep(60)
+        try:
+            seen = requests.post(_env("MAKE_LINKEDIN_READ_WEBHOOK"), json={
+                "org_urn": f"urn:li:organization:{org_id()}", "posts": 5}, timeout=120).text
+            # a phrase from the first bullet, so an older round-up with the same title does not count
+            probe = next((ln for ln in text.splitlines() if ln.startswith("🔹")), title)[2:40]
+            log.info("LinkedIn round-up found on the page: %s", probe in seen)
+        except requests.RequestException:
+            log.warning("LinkedIn round-up: could not read the page back")
+    return True
+
+
 # --- Learning people's LinkedIn ids from the editor's own "Featured: @name" tags -----------------
 # LinkedIn only turns "@Name" into a real tag when the post carries the person's hidden member id
 # (urn:li:person:...), and there is no public way to look that id up. But every time the editor tags

@@ -226,6 +226,9 @@ assert "Source: @[Global Initiative for Asthma](urn:li:organization:111)" in _t,
 assert "Featuring: @[European Respiratory Society](urn:li:organization:222)" in _t, _t
 assert "GINA \\(2026\\)" in _t and "{hashtag|\\#|COPD}" in _t, _t
 _r2 = dict(_r, source={"author_name": "Medical Xpress"})
+_rp, _rl = linkedin_share.roundup_texts("A (@[European Respiratory Society], @[Nobody Here])")
+assert _rp == "A (European Respiratory Society, Nobody Here)"
+assert _rl == "A \\(@[European Respiratory Society](urn:li:organization:222), Nobody Here\\)", _rl
 assert "Source: Medical Xpress" in linkedin_share.little_text(_r2, "u", [], linkedin_share.linkedin_mentions(_r2))
 # people: tagged only with linkedin_tag_people on, matched by LinkedIn profile URL, exact profile name
 _vd["voices"].append({"name": "Jane Roe", "linkedin": "https://www.linkedin.com/in/jane-roe-1/", "linkedin_name": "Jane Roe, MD",
