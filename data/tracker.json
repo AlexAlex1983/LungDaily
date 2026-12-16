@@ -1355,5 +1355,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-16T06:00:29+00:00"
+  },
+  "2026-12-16-grail-wins-fda-approval-for-galleri-multi-cancer-blood-test-priced-at": {
+    "kind": "approval",
+    "body": "U.S. Food and Drug Administration (FDA)",
+    "subject": "Galleri",
+    "condition": "multiple cancer types",
+    "country": "U.S.",
+    "outcome": "approved",
+    "date": "2026-12-16",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-16T10:45:19+00:00"
   }
 }

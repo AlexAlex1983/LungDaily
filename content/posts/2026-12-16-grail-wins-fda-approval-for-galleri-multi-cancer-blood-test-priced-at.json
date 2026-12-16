@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-grail-wins-fda-approval-for-galleri-multi-cancer-blood-test-priced-at",
+  "slug": "2026-12-16-grail-wins-fda-approval-for-galleri-multi-cancer-blood-test-priced-at",
   "headline": "GRAIL wins FDA approval for Galleri multi-cancer blood test, priced at US$799",
   "dek": "The blood test is designed to screen adults aged 50 and older for multiple cancer types from one sample, though studies showed it missed about two in three cancers.",
   "body": "GRAIL has received U.S. Food and Drug Administration (FDA) approval for Galleri, a blood test designed to screen adults aged 50 and older for multiple cancer types using a single blood sample, according to grafa.com.\n\nIn the PATHFINDER 2 study, 49% of Galleri-detected cancers were diagnosed at stages I or II. Adding the test to recommended breast, cervical, colorectal and lung cancer screenings identified nearly seven times as many cancers within 12 months, the report said.\n\nThe report also noted limits on the test's performance. Clinical studies showed that Galleri missed approximately two out of three cancers across all cancer types. A negative result does not rule out cancer or eliminate the need for recommended individual cancer screenings.\n\nGRAIL has reduced Galleri's self-pay price from US$949 to US$799. For 2026, the company expects test volume growth of at least 28.5%, screening revenue growth of at least 15% and cash burn of no more than US$300 million.\n\nThe company uses next-generation sequencing and machine learning to identify cancer-related DNA signals. Galleri is designed to detect signals associated with approximately 100 cancer types and subtypes through a single blood draw.\n\nGRAIL shares (NASDAQ:GRAL) rose sharply after FDA staff reviewers reported no major concerns about the safety and analytical performance of the test, according to the same report.",
@@ -38,5 +38,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T10:45:17+00:00",
+  "shared": {}
 }
