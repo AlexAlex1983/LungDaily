@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-salivary-specimens-after-forced-cough-yield-similar-tb-naat-results-to",
+  "slug": "2026-12-16-salivary-specimens-after-forced-cough-yield-similar-tb-naat-results-to",
   "headline": "Salivary specimens after forced cough yield similar TB NAAT results to mucoid sputum, South African study finds",
   "dek": "A nested analysis in South African primary care found Mycobacterium tuberculosis yield did not differ between salivary and mucoid specimens, questioning routine rejection of salivary samples.",
   "body": "Salivary-appearing specimens collected after forced cough had diagnostic yields comparable to mucoid specimens when tested with nucleic acid amplification tests (NAATs) for TB, according to a study in IJTLD open.\n\nThe authors, led by R H Berhanu, L Genade and S-A Meehan, noted that pulmonary TB diagnosis relies on sputum testing, but many people, particularly asymptomatic individuals identified through active case finding, struggle to produce sputum. Laboratories often reject low-volume (≤1 mL) or salivary-appearing specimens because of concerns about poor yield. The authors said this practice rests largely on evidence from the smear microscopy era, which may not apply to NAATs.\n\nThe team carried out a nested analysis within the Targeted Universal Testing for TB-Plus study. Adults at high risk of TB (those with HIV, prior TB or close contact with a case) were recruited from South African primary care clinics regardless of symptoms. Participants were coached on forced cough efforts. Specimens were visually graded as salivary (no mucoid content), one-quarter, half or mostly mucoid, and tested using public-sector NAATs.\n\nOf 11,430 participants, 10,592 (93%) produced specimens, and 22% of graded specimens were salivary. Overall Mycobacterium tuberculosis yield was 3.4% (198/5,800; 95% confidence interval 3.0-3.9) and did not differ by mucoid content. Yield was similar for salivary and mucoid specimens (3.9% versus 3.3%, P = 0.2), and 26% of positive results came from salivary specimens.\n\nThe authors concluded that visual assessment did not predict NAAT yield, suggesting that routine rejection of salivary samples is outdated in the NAAT era.",
@@ -47,5 +47,7 @@
       "first_author": "R H Berhanu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T10:00:19+00:00",
+  "shared": {}
 }

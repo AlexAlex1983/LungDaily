@@ -389,7 +389,8 @@
     "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with": "globe/globe-08.jpg",
     "2026-12-16-eu-countries-agree-higher-minimum-tobacco-tax-and-first-bloc-wide-tax": "tobacco/tobacco-14.jpg",
     "2026-12-16-asthma-deaths-in-children-and-young-people-in-england-fell-but-inequal": "asthma/asthma-02.jpg",
-    "2026-12-16-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o": "pharma/pharma-21.jpg"
+    "2026-12-16-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o": "pharma/pharma-21.jpg",
+    "2026-12-16-salivary-specimens-after-forced-cough-yield-similar-tb-naat-results-to": "xray/xray-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -608,7 +609,8 @@
     "data/data-14.jpg": 371,
     "globe/globe-17.jpg": 375,
     "xray/xray-04.jpg": 376,
-    "globe/globe-03.jpg": 378
+    "globe/globe-03.jpg": 378,
+    "xray/xray-02.jpg": 391
   },
-  "counter": 390
+  "counter": 391
 }
