@@ -1367,5 +1367,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-16T10:45:19+00:00"
+  },
+  "2026-12-16-european-commission-extends-enflonsia-approval-to-children-up-to-24-mo": {
+    "kind": "approval",
+    "body": "European Commission",
+    "subject": "ENFLONSIA (clesrovimab)",
+    "condition": "RSV lower respiratory tract disease",
+    "country": "European Union",
+    "outcome": "label expanded",
+    "date": "2026-12-16",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-16T15:45:24+00:00"
   }
 }
