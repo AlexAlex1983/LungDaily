@@ -1343,5 +1343,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-15T20:00:19+00:00"
+  },
+  "2026-12-16-eu-countries-agree-higher-minimum-tobacco-tax-and-first-bloc-wide-tax": {
+    "kind": "policy",
+    "body": "EU countries",
+    "subject": "minimum tobacco tax and first bloc-wide tax on vapes",
+    "condition": "",
+    "country": "EU",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-16",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-16T06:00:29+00:00"
   }
 }

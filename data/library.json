@@ -386,7 +386,8 @@
     "2026-12-15-meta-analysis-smoking-rural-residence-and-deprivation-linked-to-lower": "ctscan/ctscan-11.jpg",
     "2026-12-15-fda-approves-rna-based-alk-fusion-companion-diagnostic-indication-for": "pharma/pharma-24.jpg",
     "2026-12-15-phase-ii-sosimerasib-study-in-previously-treated-kras-g12c-nsclc-repor": "ctscan/ctscan-02.jpg",
-    "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with": "globe/globe-08.jpg"
+    "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with": "globe/globe-08.jpg",
+    "2026-12-16-eu-countries-agree-higher-minimum-tobacco-tax-and-first-bloc-wide-tax": "tobacco/tobacco-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 201,
@@ -488,7 +489,7 @@
     "data/data-02.jpg": 97,
     "pollution/pollution-10.jpg": 273,
     "asthma/asthma-14.jpg": 311,
-    "tobacco/tobacco-14.jpg": 100,
+    "tobacco/tobacco-14.jpg": 388,
     "ctscan/ctscan-04.jpg": 308,
     "globe/globe-09.jpg": 102,
     "globe/globe-15.jpg": 103,
@@ -607,5 +608,5 @@
     "xray/xray-04.jpg": 376,
     "globe/globe-03.jpg": 378
   },
-  "counter": 387
+  "counter": 388
 }
