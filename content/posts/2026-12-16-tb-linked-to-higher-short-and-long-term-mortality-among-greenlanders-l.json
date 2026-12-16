@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-15-tb-linked-to-higher-short-and-long-term-mortality-among-greenlanders-l",
+  "slug": "2026-12-16-tb-linked-to-higher-short-and-long-term-mortality-among-greenlanders-l",
   "headline": "TB linked to higher short- and long-term mortality among Greenlanders living in Denmark",
   "dek": "A nationwide Danish register study found mortality was 39.7 versus 5.9 per 1,000 person-years in Greenlanders with and without TB, with risk remaining raised beyond 10 years.",
   "body": "Greenlanders living in Denmark with tuberculosis (TB) face substantially higher short- and long-term mortality than those without the disease, according to a cohort study published in IJTLD Open.\n\nThe researchers, led by A L Rossel, C H Hansen and K F Rex, ran a nationwide retrospective register-based study of adult Greenlanders living in Denmark from 2005 to 2022. They noted that this population has an extraordinarily high TB burden and marked socio-economic vulnerability, and that it remains uncertain how much long-term mortality after TB reflects sequelae of the disease versus underlying socio-economic and health-related vulnerability.\n\nOf 23,345 Greenlanders in the study, 699 had TB. Mortality was 39.7 per 1,000 person-years among those with TB and 5.9 among those without. Using Cox models with time-varying adjustment for socio-economic, demographic and clinical covariates, TB was associated with increased mortality (adjusted hazard ratio [aHR] 2.8, 95% confidence interval [CI] 2.3-3.3). The association was strongest in the first six months after diagnosis (aHR 10.7, 95% CI 7.7-14.8) and remained present more than 10 years later (aHR 1.9, 95% CI 1.1-3.3).\n\nSocio-economic vulnerability, alcohol use disorder, comorbidity and older age were important predictors of mortality. The authors concluded that reducing deaths requires follow-up beyond TB treatment, along with support targeting comorbidity, alcohol use disorder and socio-economic disadvantage.",
@@ -45,5 +45,7 @@
       "first_author": "A L Rossel"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T10:30:18+00:00",
+  "shared": {}
 }
