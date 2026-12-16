@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-16-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub",
+  "headline": "Nerandomilast slowed lung function decline in US patients with PPF, subgroup analysis finds",
+  "dek": "A subgroup analysis of US participants in the Phase 3 FIBRONEER-ILD trial found that both doses of Jascayd preserved lung function versus placebo, with significance at the higher dose only.",
+  "body": "The oral therapy Jascayd (nerandomilast) slowed lung function decline in US patients with progressive pulmonary fibrosis (PPF), according to a subgroup analysis of the global Phase 3 FIBRONEER-ILD trial. The study was published in the journal Lung.\n\nThe analysis covered 139 US patients, 11.8% of the 1,176 trial participants who received at least one dose of Jascayd or a placebo. Their average age was 69.4 years. Compared with the overall trial population, the US group included higher proportions of men and white participants, and a smaller percentage of people with autoimmune interstitial lung disease. US participants were also more likely to be using oxygen therapy and taking nintedanib (Ofev).\n\nParticipants received Jascayd at 9 mg or 18 mg, or a placebo, twice daily. After 52 weeks, the adjusted average decline in forced vital capacity (FVC) was 115.2 mL in the 9 mg group and 53.4 mL in the 18 mg group, against 160.4 mL with placebo. Only the higher dose produced a statistically significant difference from placebo.\n\nA smaller percentage of US patients in each Jascayd group had an acute exacerbation of lung disease, a hospitalisation for breathing problems, or died, compared with the placebo group. These differences were not statistically significant. The researchers noted that the trial was not designed to assess treatment effects in particular subgroups.\n\n\"In conclusion, the effects of [Jascayd] in US patients in the FIBRONEER-ILD trial were consistent with those in the overall trial population,\" the researchers wrote. FIBRONEER-ILD was funded by Boehringer Ingelheim, which markets Jascayd.",
+  "key_quote": "In conclusion, the effects of [Jascayd] in US patients in the FIBRONEER-ILD trial were consistent with those in the overall trial population",
+  "tags": [
+    "ild",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "In a US subgroup of a clinical trial, people with progressive pulmonary fibrosis taking Jascayd lost less lung function over a year than those on placebo. The difference was statistically significant only at the higher dose.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-16T20:13:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pulmonaryfibrosisnews.com/news/oral-therapy-may-slow-lung-function-decline-people-ppf/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:78c2442a5d726af7",
+    "source": "rss",
+    "url": "https://pulmonaryfibrosisnews.com/news/oral-therapy-may-slow-lung-function-decline-people-ppf/",
+    "title": "Oral therapy may slow lung function decline in people with PPF",
+    "author_name": "Pulmonary Fibrosis News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T13:00:19+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

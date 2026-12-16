@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-02T17:45:14+00:00",
-    "id": "x:2128142268926206390",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): Original thoracic oncology research shows that lung cancer screening provides an opportune time to prov",
-    "url": "https://x.com/accpchest/status/2128142268926206390",
-    "why": "writer: Teaser post with one general claim, no study details or data."
-  },
-  {
-    "at": "2026-12-02T20:11:07+00:00",
-    "id": "x:2128188833812410710",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "Global Allergy & Airways Patient Platform",
-    "title": "New study on pediatric asthma: Nearly half of 951 HCPs in 78 countries rely on clinical assessments. Limited use of airway inflammation tests or monitoring betw",
-    "url": "https://x.com/gaapporg/status/2128188833812410710",
-    "why": "writer: Only a brief social post with a few statistics; too thin for an article"
-  },
-  {
     "at": "2026-12-03T08:08:32+00:00",
     "id": "x:2128386161848746167",
     "kind": "writer",
@@ -790,5 +768,16 @@
     "title": "ERJ Open Res: Physiological quotients showed prognostic performance comparable to GLI-based metrics for mortality and modestly improved prediction of respirator",
     "url": "https://x.com/ERSpublications/status/2133230835998302707",
     "why": "writer: Single-sentence teaser; no methods, population or figures for an article"
+  },
+  {
+    "at": "2026-12-16T20:13:37+00:00",
+    "id": "x:2133253322773614843",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "ICYMI: Earlier this fall, CHEST and the American Thoracic Society (@atscommunity) filed a joint amicus brief in support of a lawsuit challenging the @FDATobacco",
+    "url": "https://x.com/accpchest/status/2133253322773614843",
+    "why": "writer: Single-sentence post with a link; too few facts for a full article"
   }
 ]
