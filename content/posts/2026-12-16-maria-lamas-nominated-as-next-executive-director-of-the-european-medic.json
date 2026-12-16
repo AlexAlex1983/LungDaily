@@ -39,5 +39,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-16T15:30:21+00:00",
+  "shared": {}
 }
