@@ -45,5 +45,7 @@
       "first_author": "Diego Jose Maselli"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T10:00:21+00:00",
+  "shared": {}
 }

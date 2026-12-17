@@ -396,7 +396,8 @@
     "2026-12-17-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub": "research/research-16.jpg",
     "2026-12-17-asthma-lung-uk-marks-six-years-since-ella-adoo-kissi-debrah-s-second-i": "pollution/pollution-07.jpg",
     "2026-12-17-biologics-raise-odds-of-clinical-remission-in-moderate-to-severe-asthm": "asthma/asthma-08.jpg",
-    "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po": "asthma/asthma-04.jpg"
+    "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po": "asthma/asthma-04.jpg",
+    "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien": "airways/airways-23.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -538,7 +539,7 @@
     "xray/xray-06.jpg": 137,
     "lungs/lungs-18.jpg": 138,
     "globe/globe-07.jpg": 140,
-    "airways/airways-23.jpg": 141,
+    "airways/airways-23.jpg": 398,
     "asthma/asthma-19.jpg": 357,
     "airways/airways-21.jpg": 143,
     "airways/airways-25.jpg": 144,
@@ -619,5 +620,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 397
+  "counter": 398
 }
