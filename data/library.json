@@ -393,7 +393,8 @@
     "2026-12-16-salivary-specimens-after-forced-cough-yield-similar-tb-naat-results-to": "xray/xray-02.jpg",
     "2026-12-16-tb-linked-to-higher-short-and-long-term-mortality-among-greenlanders-l": "xray/xray-12.jpg",
     "2026-12-16-lcrf-and-bayer-announce-two-research-awards-on-her2-mutant-lung-cancer": "ctscan/ctscan-08.jpg",
-    "2026-12-17-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub": "research/research-16.jpg"
+    "2026-12-17-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub": "research/research-16.jpg",
+    "2026-12-17-asthma-lung-uk-marks-six-years-since-ella-adoo-kissi-debrah-s-second-i": "pollution/pollution-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -489,7 +490,7 @@
     "ctscan/ctscan-01.jpg": 307,
     "pollution/pollution-04.jpg": 358,
     "cells/cells-15.jpg": 93,
-    "pollution/pollution-07.jpg": 259,
+    "pollution/pollution-07.jpg": 395,
     "airways/airways-27.jpg": 321,
     "pollution/pollution-16.jpg": 270,
     "data/data-02.jpg": 97,
@@ -616,5 +617,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 394
+  "counter": 395
 }
