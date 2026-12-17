@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien",
+  "headline": "Eosinophilic endotype found in about one in five bronchiectasis patients and linked to lower lung function",
+  "dek": "A cross-sectional analysis of 2,122 patients in a US registry found eosinophilic bronchiectasis was associated with greater symptom burden and lower FEV1, but not independently with exacerbation risk.",
+  "body": "About one in five patients with bronchiectasis in a large US registry had an eosinophilic endotype, according to a cross-sectional analysis published in Chest. The study used data from the US Bronchiectasis and Nontuberculous Mycobacteria Research Registry (BRR).\n\nThe analysis included 2,122 patients, of whom 400 (18.9%) had an eosinophilic endotype, defined as a blood eosinophil count of at least 300 cells/μL. Compared with patients below that threshold, they had worse lung function (FEV1 70.9% vs 75.7% predicted, p <0.001), more frequent exacerbations (44.5% vs 37.3%, p = 0.008) and were more likely to report respiratory symptoms.\n\nAfter statistical modelling, the exacerbation finding did not hold. The eosinophilic endotype was not associated with exacerbation risk in unadjusted analysis (RR 1.18; 95% CI 0.99-1.40) or adjusted analysis (RR 0.97; 95% CI 0.78-1.20). Eosinophilia was, however, associated with lower FEV1 % predicted in both unadjusted (mean difference -4.75; 95% CI -7.54 to -1.95) and adjusted analyses (mean difference -3.68; 95% CI -6.56 to -0.82).\n\nAmong patients with an eosinophilic endotype, NTM infection was associated with increased dyspnoea, but not with differences in lung function or exacerbations. The authors, led by Diego Jose Maselli, concluded that the findings support further investigation of eosinophilic bronchiectasis as a potentially treatable endotype.",
+  "key_quote": "Eosinophilic bronchiectasis was identified in approximately one of every five patients in the BRR and was associated with greater symptom burden and impaired lung function.",
+  "tags": [
+    "bronchiectasis",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Diego Jose Maselli",
+    "Amanda E Brunton",
+    "Radmila Choate"
+  ],
+  "for_patients": "A US registry study found that about one in five people with bronchiectasis had high levels of eosinophils (a type of white blood cell), which was linked to more symptoms and lower lung function. Researchers say this group needs further study.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T05:10:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198660/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43198660",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198660/",
+    "title": "Eosinophilic Bronchiectasis: Clinical Outcomes from the Bronchiectasis and Nontuberculous Mycobacteria Research Registry.",
+    "author_name": "Diego Jose Maselli, Amanda E Brunton, Radmila Choate et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.11.047",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Diego Jose Maselli"
+    }
+  },
+  "status": "ready"
+}

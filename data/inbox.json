@@ -28,8 +28,95 @@
       "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares substantive NCD and air pollution mortality data",
-      "at": "2026-12-16T17:11:10+00:00"
+      "reason": "WHO official shares substantive global NCD and air pollution death figures",
+      "at": "2026-12-17T05:08:37+00:00"
+    }
+  },
+  {
+    "id": "rss:9cbbff11749fdf3a",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext?rss=yes",
+    "title": "[Articles] Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
+    "text": "For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.",
+    "author_name": "The Lancet (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T23:30:07+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "The Lancet"
+    },
+    "collected_at": "2026-12-17T05:08:30+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Lancet RCT: oseltamivir ineffective in critically ill influenza",
+      "at": "2026-12-17T05:09:16+00:00"
+    }
+  },
+  {
+    "id": "rss:fd79ec68b0ae6436",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00399-1/fulltext?rss=yes",
+    "title": "[Editorial] The UK's influenza strategy: improving but not fast enough",
+    "text": "In the northern hemisphere, the winter months are well underway and with them the associated peaks in seasonal influenza, respiratory syncytial virus (RSV), and rhinovirus. Although seasonal peaks in respiratory viruses are normal, data from the UK Health Security Agency showed influenza rates increasing earlier and more sharply than last year. This could leave hospitals unprepared for the number of patients needing care at this time of the year, as well as overlapping with the busy holiday period and a potential uptick in COVID-19 cases from the PJ.2.1 variant.",
+    "author_name": "The Lancet Respiratory Medicine (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T23:30:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Lancet Respiratory Medicine"
+    },
+    "collected_at": "2026-12-17T05:08:30+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "policy",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Editorial on UK influenza strategy and winter respiratory pressures",
+      "at": "2026-12-17T05:09:16+00:00"
+    }
+  },
+  {
+    "id": "rss:16d6688803c29c3e",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00351-6/fulltext?rss=yes",
+    "title": "[Comment] RSV immunisation to prevent asthma: a testable hypothesis",
+    "text": "The association between severe respiratory viral illness in infancy and later asthma risk was first recognised in the late 1950s. Since then, the association between severe respiratory syncytial virus (RSV) disease and asthma has been replicated dozens of times. The signal is not subtle. Furthermore, multilevel evidence exists for an RSV–asthma causal association: infection precedes asthma, the association is strong and consistent, there is a severity-dependent relationship, pathways exist explaining the relationship, observational and underpowered randomised controlled trial (RCT) data suggest that removing exposure or decreasing severity reduces asthma risk, and there is precedent that viruses can lead to long-term morbidity or chronic disease.",
+    "author_name": "The Lancet Respiratory Medicine (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-16T23:30:01+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Lancet Respiratory Medicine"
+    },
+    "collected_at": "2026-12-17T05:08:30+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "Expert comment proposing RSV immunisation as asthma prevention test",
+      "at": "2026-12-17T05:09:16+00:00"
     }
   }
 ]

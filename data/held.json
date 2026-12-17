@@ -5949,5 +5949,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-chest-and-ats-file-joint-amicus-brief-challenging-fda-e-cigarette-and",
+    "headline": "CHEST and ATS file joint amicus brief challenging FDA e-cigarette and nicotine pouch policy",
+    "dek": "The American College of Chest Physicians said it and the American Thoracic Society backed a lawsuit against an FDA guidance policy on unauthorised e-cigarettes and nicotine pouches.",
+    "body": "The American College of Chest Physicians (CHEST) said that it and the American Thoracic Society (ATS) filed a joint amicus brief earlier this autumn. The brief supports a lawsuit challenging the US Food and Drug Administration's guidance policy on e-cigarettes and nicotine pouches.\n\nAccording to the post, the policy allows unauthorised e-cigarettes and nicotine pouches to be distributed, marketed and sold in the US market. The two organisations filed the brief in support of the legal challenge to that policy.\n\nCHEST shared the update on LinkedIn on 16 December 2026, introducing it as a reminder (\"ICYMI\") of the earlier filing and tagging it under advocacy. The post links to a longer item on the filing.",
+    "key_quote": "CHEST and the American Thoracic Society filed a joint amicus brief in support of a lawsuit challenging the FDA's guidance policy",
+    "tags": [
+      "vaping",
+      "tobacco",
+      "policy"
+    ],
+    "people": [],
+    "for_patients": "Two US lung health organisations have backed a lawsuit challenging an FDA policy that allows unauthorised e-cigarettes and nicotine pouches to be sold in the US.",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-12-17T05:09:50+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It restates the one-sentence LinkedIn post three times (headline, dek, body) and adds nothing a reader could not get from the headline. It gives no court, case name, date of filing, or arguments, and no reasoning from CHEST or ATS. The last paragraph only describes the post's own format: the ICYMI framing, the advocacy tag and the link."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7539019034676146177",
+      "url": "https://www.linkedin.com/posts/american-college-of-chest-physicians_advocacy-activity-7539019035921895427-U70R"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7539019035921895427",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/american-college-of-chest-physicians_advocacy-activity-7539019035921895427-U70R",
+      "title": "",
+      "author_name": "American College of Chest Physicians",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/american-college-of-chest-physicians/posts",
+      "published_at": "2026-12-16T17:30:06+00:00",
+      "extra": {
+        "urn": "urn:li:share:7539019034676146177",
+        "embed_url": "",
+        "via": "profiles",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

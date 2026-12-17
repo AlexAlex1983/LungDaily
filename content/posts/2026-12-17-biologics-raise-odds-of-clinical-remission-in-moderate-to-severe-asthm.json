@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-17-biologics-raise-odds-of-clinical-remission-in-moderate-to-severe-asthm",
+  "headline": "Biologics raise odds of clinical remission in moderate-to-severe asthma versus placebo, meta-analysis finds",
+  "dek": "A meta-analysis of five placebo-controlled trials found biologics increased the odds of clinical remission at 12 months, though rates varied by definition and many placebo patients also achieved remission.",
+  "body": "Biologic therapies increased the likelihood of clinical remission in asthma compared with placebo, according to a systematic review and meta-analysis published in the European Respiratory Review. The authors, led by Yuto Hamada, Dennis Thomas and Yuma Fukutomi, noted that the effect of biologics on clinical remission had not previously been evaluated in a meta-analysis.\n\nThe team included placebo-controlled randomised trials of biologics that assessed clinical remission at 12 months in participants aged 12 years or older with moderate-to-severe asthma. They searched PubMed, Embase, CINAHL and CENTRAL from inception to 25 August 2025. Five trials involving 3,770 participants, reported in four publications, were included.\n\nBiologics increased the odds of remission for both definitions examined, with low between-study heterogeneity (I2 4.1-15.8%). The odds ratio was 1.99 (95% CI 1.55-2.54) for four-component remission and 1.75 (95% CI 1.20-2.56) for three-component remission.\n\nRemission rates ranged from 25.7% to 31.2% in the biologic arms and from 14.8% to 20.2% in the placebo arms across definitions, with high between-study heterogeneity (I2 91.8-95.9%). Stricter symptom-control thresholds lowered the estimated four- and three-component remission rates by approximately 10-15 percentage points in both arms.\n\nThe authors concluded that remission rates varied by definition and that a reasonable proportion of participants in the placebo arms also achieved clinical remission. The review was registered with PROSPERO (CRD420261368998).",
+  "key_quote": "Biologics increased the likelihood of achieving clinical remission in asthma compared with placebo.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Yuto Hamada",
+    "Dennis Thomas",
+    "Yuma Fukutomi"
+  ],
+  "for_patients": "A review of five trials in people aged 12 and over with moderate-to-severe asthma found that those given biologic medicines were more likely to reach clinical remission at 12 months than those given placebo. Some people on placebo also reached remission.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T05:10:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198971/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43198971",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198971/",
+    "title": "Treatment effects of biologic therapies compared with placebo on clinical remission in asthma: a systematic review and meta-analysis.",
+    "author_name": "Yuto Hamada, Dennis Thomas, Yuma Fukutomi et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-10-16T00:00:00+00:00",
+    "extra": {
+      "journal": "European respiratory review : an official journal of the European Respiratory Society",
+      "doi": "10.1183/16000617.0221-2026",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Yuto Hamada"
+    }
+  },
+  "status": "ready"
+}

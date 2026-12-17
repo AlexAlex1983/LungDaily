@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po",
+  "headline": "Nasal DNA methylation at HLA-DPA1/HLA-DPB1 linked to early-life air pollution and childhood asthma",
+  "dek": "A study of 239 children in the New York area found higher nasal methylation in a chromosome 6 region in those with asthma, with associations to four air pollutants.",
+  "body": "Researchers have reported that DNA methylation in the HLA-DPA1/HLA-DPB1 region of the nasal epithelium is associated with both childhood asthma and early-life exposure to air pollutants. The findings were published in The Journal of Allergy and Clinical Immunology.\n\nThe study recruited 239 children aged 6 to 12 years, with and without asthma, from the New York metropolitan area. Of these, 183 (77%) had asthma, and 43.5% of the cohort was female. The mean age was 9.8 years (standard deviation 1.8). Outdoor air pollutant levels from the prenatal period through infancy were obtained from the US Environmental Protection Agency. Nasal samples were collected and genome-wide DNA methylation profiling was performed.\n\nThe authors identified a region on chromosome 6 that showed higher methylation in nasal epithelium in children with asthma in midchildhood (regional Δβ = 0.023, family-wise error rate = 0.016). The region mapped to the HLA-DPA1 promoter region and an exon of HLA-DPB1. Exposure ranges were reported for particulate matter below 2.5 μm (0-86 μg/m3), ozone (0-0.095 ppm), sulfur dioxide (0-52.4 ppb) and nitrogen dioxide (0-81.3 ppb).\n\nIn children with asthma, all four pollutants were associated with methylation of CpGs within this differentially methylated region at multiple time points. The authors concluded that increased methylation at the HLA-DPA1/HLA-DPB1 region in nasal epithelium may impair antigen presentation and contribute to immune dysregulation.",
+  "key_quote": "Increased methylation at the HLA-DPA1/HLA-DPB1 region in nasal epithelium may impair antigen presentation and contribute to immune dysregulation.",
+  "tags": [
+    "asthma",
+    "air-pollution",
+    "paediatrics"
+  ],
+  "people": [
+    "Yoojin Chun",
+    "Lingdi Zhang",
+    "Galina Grishina"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T05:10:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198863/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43198863",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198863/",
+    "title": "DNA methylation in the HLA-DPA1/HLA-DPB1 region links early-life air pollutant exposure to childhood asthma.",
+    "author_name": "Yoojin Chun, Lingdi Zhang, Galina Grishina et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "journal": "The Journal of allergy and clinical immunology",
+      "doi": "10.1016/j.jaci.2026.11.023",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yoojin Chun"
+    }
+  },
+  "status": "ready"
+}
