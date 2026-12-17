@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-17-smoking-cessation-alongside-lung-cancer-screening-was-cost-saving-in-j",
+  "headline": "Smoking cessation alongside lung cancer screening was cost-saving in JAMA Network Open analysis",
+  "dek": "An economic evaluation of four randomised trials found every cessation strategy delivered with screening was cost-saving versus screening alone, with the most intensive approaches giving the greatest health gains.",
+  "body": "Every smoking cessation strategy delivered alongside lung cancer screening was cost-saving compared with screening alone, according to an economic evaluation published in JAMA Network Open. The most intensive approaches produced the greatest health gains at a very low cost per quality-adjusted life-year (QALY).\n\nThe analysis was led by Pianpian Cao, PhD, MPH, of Purdue University. It pooled data from four randomised clinical trials within the National Cancer Institute's Smoking Cessation at Lung Examination (SCALE) Collaboration, then projected long-term outcomes with an established lung cancer microsimulation model. It included 2,520 screening-eligible people who currently smoked, across 23 trial arms grouped into eight treatment classes by intensity of pharmacotherapy and counselling.\n\nMean costs ranged from $38.96 per participant in the lowest-intensity class to $803.10 in the highest. Self-reported quit rates ranged from 10.1% to 27.3%. Over a lifetime, high-intensity pharmacotherapy with low-intensity counselling had the lowest costs ($1.54 billion per 100,000 people eligible for screening). High-intensity pharmacotherapy with high-intensity counselling achieved the most QALYs, at $991.15 per QALY. Screening alone had the highest lifetime costs and the fewest QALYs.\n\nIn sensitivity analyses, ratios never exceeded $12,075 per QALY, below the commonly used $50,000 to $100,000 thresholds.\n\nStella B. Ogake, MD, FCCP, of The Ohio State University, said the findings take \"cost off the table as a reason not to offer treatment\". She cautioned that absolute figures should be read as optimistic, given self-reported quit rates and the assumption of full participation, limitations the authors also acknowledged. Dr Cao and colleagues suggested proactive quitline referral may be a cost-effective short-term approach for resource-limited practices.",
+  "key_quote": "Every cessation strategy studied was cost-saving compared with screening alone, which takes cost off the table as a reason not to offer treatment.",
+  "tags": [
+    "screening",
+    "lung-cancer",
+    "tobacco",
+    "trial"
+  ],
+  "people": [
+    "Pianpian Cao",
+    "Stella B. Ogake"
+  ],
+  "for_patients": "A modelling study found that offering help to quit smoking at the time of lung cancer screening cost less overall than screening alone. More intensive support gave the greatest health gains in the analysis.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T08:11:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.chestphysician.org/adding-smoking-cessation-to-lung-cancer-screening-saves-money-study-shows/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fb6b3eb8f2e5dfaa",
+    "source": "rss",
+    "url": "https://www.chestphysician.org/adding-smoking-cessation-to-lung-cancer-screening-saves-money-study-shows/",
+    "title": "Adding smoking cessation to lung cancer screening saves money, study shows",
+    "author_name": "CHEST Physician",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "An economic evaluation pooling four randomized trials (2,520 people who smoked and were eligible for screening) found every cessation strategy delivered with lung cancer screening was cost-saving compared with screening alone. The most intensive approach gave the greatest health gains, at $991 per quality-adjusted life-year. Quit rates were self-reported and the model assumed full participation; the study was published in JAMA Network Open.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

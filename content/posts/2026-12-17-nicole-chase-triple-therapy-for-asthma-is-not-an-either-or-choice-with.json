@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-17-nicole-chase-triple-therapy-for-asthma-is-not-an-either-or-choice-with",
+  "headline": "Nicole Chase: Triple therapy for asthma is not an either/or choice with biologics",
+  "dek": "Speaking to HCPLive after presenting at ACAAI 2026, the allergist discussed dose selection, where triple therapy sits alongside biologics, and the limits of post hoc KALOS and LOGOS data.",
+  "body": "Nicole Chase, MD, an allergist/immunologist at St. Paul Allergy & Asthma and associate professor of medicine at the University of Minnesota Medical School, discussed triple therapy and biologics in an HCPLive Q&A. She had presented a post hoc biomarker analysis of the KALOS and LOGOS trials as a late-breaking abstract at the American College of Allergy, Asthma & Immunology 2026 Annual Scientific Meeting in Phoenix.\n\nThe analysis found that adding glycopyrronium to budesonide/formoterol benefited patients with uncontrolled asthma irrespective of type 2 biomarker levels. With the higher dose of budesonide/glycopyrronium/formoterol, trough FEV1 improved by 64 to 94 mL across subgroups defined by blood eosinophil count or FeNO. Severe exacerbation rate ratios ranged from 0.79 to 0.93, with the 95% confidence interval including 1 in 5 of the 6 subgroups.\n\nChase said the higher dose is the approved one and \"the one to use in practice\", and that the lower-dose data mainly show dose response. She said randomisation to the lower dose was stopped during COVID, leaving smaller groups and wider confidence intervals.\n\nOn biologics, Chase said she does not see the choice as either/or. She described triple therapy as a reasonable next step for patients uncontrolled on ICS/LABA but not yet in biologic territory, and said a biologic should be considered for patients with high eosinophils or FeNO who keep exacerbating or need oral steroids. She noted the trials did not compare the two approaches.\n\nChase cautioned that the subgroups were not powered on their own or tested for interaction, and should be read as a consistent direction rather than separate findings. Biomarkers were measured at baseline only, and the population was not enriched for frequent exacerbators.",
+  "key_quote": "These trials didn't compare triple therapy with biologics, so this is clinical judgment rather than something the data answer directly.",
+  "tags": [
+    "asthma",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Nicole Chase"
+  ],
+  "for_patients": "In an analysis of two trials in people whose asthma was not controlled on their usual inhalers, adding a third medicine to the inhaler improved lung function regardless of blood and breath markers of type 2 inflammation.",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-17T08:11:26+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.hcplive.com/view/triple-therapy-biologics-asthma-care-nicole-chase-md"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a222e186fea4f1ad",
+    "source": "rss",
+    "url": "https://www.hcplive.com/view/triple-therapy-biologics-asthma-care-nicole-chase-md",
+    "title": "Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD",
+    "author_name": "HCPLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "asthma",
+      "scout_summary": "In an interview, Nicole Chase, MD, discusses which dose of budesonide/glycopyrrolate/formoterol to use in asthma and where triple therapy fits alongside biologics. She also explains how to read post hoc data from the KALOS and LOGOS trials.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

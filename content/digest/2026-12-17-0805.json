@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Thursday, 17 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "A year-end analysis says COPD went from no approved biologics to two, dupilumab and mepolizumab, within roughly 18 months. Both are for patients with an eosinophilic, exacerbation-prone phenotype. It also covers payer eligibility thresholds and non-type 2 agents in development."
+    },
+    {
+      "title": "Study reveals shifting asthma burden across China over three decades",
+      "url": "https://news-medical.net/news/20261216/Study-reveals-shifting-asthma-burden-across-China-over-three-decades.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-16",
+      "topic": "asthma",
+      "summary": "An analysis of Global Burden of Disease 2023 data for China from 1990 to 2023 found that tobacco use remains the leading contributor to asthma burden, especially among males. Population aging was the primary factor behind changes in asthma mortality. The study was published in the Chinese Medical Journal in September 2026."
+    },
+    {
+      "title": "Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD",
+      "url": "https://www.hcplive.com/view/triple-therapy-biologics-asthma-care-nicole-chase-md",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "asthma",
+      "summary": "In an interview, Nicole Chase, MD, discusses which dose of budesonide/glycopyrrolate/formoterol to use in asthma and where triple therapy fits alongside biologics. She also explains how to read post hoc data from the KALOS and LOGOS trials."
+    },
+    {
+      "title": "Air pollution threatens health, economy; experts seek coordinated national action",
+      "url": "https://dailypioneer.com/india/air-pollution-threatens-health-economy-experts-seek-coordinated-national-action",
+      "publisher": "Daily Pioneer",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "Healthcare experts at a conference in New Delhi said air pollution affects the heart, kidneys, brain, pregnancy outcomes and mental well-being as well as respiratory health. An AIIMS oncologist highlighted evidence linking PM2.5 exposure to lung and breast cancers. Speakers called for coordinated action beyond seasonal responses."
+    },
+    {
+      "title": "Adding smoking cessation to lung cancer screening saves money, study shows",
+      "url": "https://www.chestphysician.org/adding-smoking-cessation-to-lung-cancer-screening-saves-money-study-shows/",
+      "publisher": "CHEST Physician",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "An economic evaluation pooling four randomized trials (2,520 people who smoked and were eligible for screening) found every cessation strategy delivered with lung cancer screening was cost-saving compared with screening alone. The most intensive approach gave the greatest health gains, at $991 per quality-adjusted life-year. Quit rates were self-reported and the model assumed full participation; the study was published in JAMA Network Open."
+    }
+  ]
+}

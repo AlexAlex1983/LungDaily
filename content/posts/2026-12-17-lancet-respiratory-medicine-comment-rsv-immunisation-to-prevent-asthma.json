@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-17-lancet-respiratory-medicine-comment-rsv-immunisation-to-prevent-asthma",
+  "headline": "Lancet Respiratory Medicine comment: RSV immunisation to prevent asthma is a testable hypothesis",
+  "dek": "A Comment in The Lancet Respiratory Medicine says evidence supports a causal link between RSV and asthma, framing immunisation as a way to test asthma prevention.",
+  "body": "A Comment published in The Lancet Respiratory Medicine sets out the case for testing whether immunisation against respiratory syncytial virus (RSV) could prevent asthma.\n\nAccording to the Comment, the link between severe respiratory viral illness in infancy and later asthma risk was first recognised in the late 1950s. It says the association between severe RSV disease and asthma has since been replicated dozens of times, and describes the signal as \"not subtle\".\n\nThe Comment states that multilevel evidence exists for a causal association between RSV and asthma. It lists several elements: infection precedes asthma; the association is strong and consistent; the relationship depends on severity; and pathways exist that could explain it. It adds that observational data and underpowered randomised controlled trial (RCT) data suggest that removing exposure or decreasing severity reduces asthma risk. It also notes that there is precedent for viruses leading to long-term morbidity or chronic disease.",
+  "key_quote": "The signal is not subtle.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A commentary argues that severe RSV infection in infancy is linked to later asthma, and that preventing it by immunisation is an idea that can be tested in studies.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-17T08:11:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00351-6/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:16d6688803c29c3e",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00351-6/fulltext?rss=yes",
+    "title": "[Comment] RSV immunisation to prevent asthma: a testable hypothesis",
+    "author_name": "The Lancet Respiratory Medicine (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T23:30:01+00:00",
+    "extra": {
+      "feed": "Lancet Respiratory Medicine"
+    }
+  },
+  "status": "ready"
+}
