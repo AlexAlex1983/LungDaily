@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-17-jose-luis-castro-europe-knows-how-to-treat-lung-disease-yet-inequality",
+  "headline": "José Luis Castro: Europe knows how to treat lung disease, yet inequality leaves many behind",
+  "dek": "The WHO special envoy for chronic respiratory diseases wrote that effective asthma and COPD care exists in Europe but its benefits are divided along socioeconomic lines.",
+  "body": "José Luis Castro, the Director-General's Special Envoy for Chronic Respiratory Diseases at the World Health Organization, wrote in an editorial on respiratoryhealth.org that the gap between what medicine can achieve and what people experience is his main concern about respiratory inequality in Europe.\n\nCastro said knowledge of asthma and chronic obstructive pulmonary disease (COPD) has advanced remarkably, with effective treatments available and diagnostic techniques well established. He argued that people with fewer resources often face greater risks and more difficulty obtaining care, and that this reflects political choices about whose needs shape services and where societies invest.\n\nHe cited WHO and ERS figures from 2025: about 81.7 million people live with chronic respiratory diseases across the WHO European Region, and these conditions cause nearly 400,000 deaths a year, almost 80% of them attributable to COPD. Estimated productivity losses among people aged 30-74 amount to $20.7 billion.\n\nCastro wrote that respiratory diseases are too often treated as an unavoidable burden rather than an opportunity for prevention, earlier diagnosis and better care. Without timely spirometry and clinical assessment, he said, opportunities to begin treatment and support smoking cessation may be missed. He also referred to a study of 683,716 Scottish schoolchildren (Fleming et al., 2019), which found that children treated for asthma missed more school and had poorer academic outcomes, with absenteeism partly explaining the difference.\n\nEarlier diagnosis, Castro wrote, is critical, but its benefits depend on what follows, including referral pathways, appropriate medicines and continuing support.",
+  "key_quote": "When effective interventions exist but remain beyond people’s reach, inequality is not simply an unfortunate feature of disease.",
+  "tags": [
+    "copd",
+    "asthma",
+    "equity",
+    "who",
+    "policy"
+  ],
+  "people": [
+    "José Luis Castro"
+  ],
+  "for_patients": "A WHO envoy wrote that effective treatments for asthma and COPD exist in Europe, but people with fewer resources often find it harder to get diagnosis and care. He called for earlier diagnosis followed by proper treatment and support.",
+  "category": "voices",
+  "score": 9.5,
+  "created_at": "2026-12-17T15:08:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.respiratoryhealth.org/editorials/europe-knows-how-to-treat-lung-disease"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-1baca936808d1931",
+    "source": "rss",
+    "url": "https://www.respiratoryhealth.org/editorials/europe-knows-how-to-treat-lung-disease",
+    "title": "Europe Knows How to Treat Lung Disease: Why Are So Many People Still Left Behind?",
+    "author_name": "respiratoryhealth.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T15:07:49.780894+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
