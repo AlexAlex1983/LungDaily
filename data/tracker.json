@@ -1384,5 +1384,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-17T08:00:27+00:00"
+  },
+  "2026-12-17-lupin-launches-esiflo-250-greenhaler-in-india-with-low-emission-hfa-15": {
+    "kind": "approval",
+    "body": "Indian drug regulator",
+    "subject": "Esiflo 250 GreenHaler",
+    "condition": "asthma and chronic obstructive pulmonary disease (COPD)",
+    "country": "India",
+    "outcome": "approved",
+    "date": "2026-12-17",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-17T13:00:32+00:00"
   }
 }
