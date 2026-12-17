@@ -395,7 +395,8 @@
     "2026-12-16-lcrf-and-bayer-announce-two-research-awards-on-her2-mutant-lung-cancer": "ctscan/ctscan-08.jpg",
     "2026-12-17-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub": "research/research-16.jpg",
     "2026-12-17-asthma-lung-uk-marks-six-years-since-ella-adoo-kissi-debrah-s-second-i": "pollution/pollution-07.jpg",
-    "2026-12-17-biologics-raise-odds-of-clinical-remission-in-moderate-to-severe-asthm": "asthma/asthma-08.jpg"
+    "2026-12-17-biologics-raise-odds-of-clinical-remission-in-moderate-to-severe-asthm": "asthma/asthma-08.jpg",
+    "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po": "asthma/asthma-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -421,7 +422,7 @@
     "airways/airways-04.jpg": 244,
     "ctscan/ctscan-10.jpg": 339,
     "ctscan/ctscan-05.jpg": 356,
-    "asthma/asthma-04.jpg": 263,
+    "asthma/asthma-04.jpg": 397,
     "research/research-12.jpg": 350,
     "airways/airways-02.jpg": 255,
     "research/research-14.jpg": 355,
@@ -618,5 +619,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 396
+  "counter": 397
 }
