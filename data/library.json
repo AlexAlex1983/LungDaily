@@ -399,7 +399,8 @@
     "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po": "asthma/asthma-04.jpg",
     "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien": "airways/airways-23.jpg",
     "2026-12-17-lancet-respiratory-medicine-comment-rsv-immunisation-to-prevent-asthma": "asthma/asthma-10.jpg",
-    "2026-12-17-lupin-launches-esiflo-250-greenhaler-in-india-with-low-emission-hfa-15": "pollution/pollution-16.jpg"
+    "2026-12-17-lupin-launches-esiflo-250-greenhaler-in-india-with-low-emission-hfa-15": "pollution/pollution-16.jpg",
+    "2026-12-17-cutting-pm2-5-to-10-g-m3-could-add-24-6-surviving-infants-per-1-000-wo": "pollution/pollution-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -499,7 +500,7 @@
     "airways/airways-27.jpg": 321,
     "pollution/pollution-16.jpg": 400,
     "data/data-02.jpg": 97,
-    "pollution/pollution-10.jpg": 273,
+    "pollution/pollution-10.jpg": 401,
     "asthma/asthma-14.jpg": 311,
     "tobacco/tobacco-14.jpg": 388,
     "ctscan/ctscan-04.jpg": 308,
@@ -622,5 +623,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 400
+  "counter": 401
 }
