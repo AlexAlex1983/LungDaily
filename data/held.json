@@ -6103,5 +6103,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-british-thoracic-society-highlights-need-to-better-understand-oxygen-t",
+    "headline": "British Thoracic Society highlights need to better understand oxygen therapy guidelines after patient safety report",
+    "dek": "The BTS said a review of NRLS and LFPSE data found that fully applying existing oxygen therapy and respiratory care standards should improve NHS patient safety.",
+    "body": "The British Thoracic Society (BTS) has called for a better understanding of oxygen therapy and related guidelines, following a report that identified areas for improvement relating to oxygen toxicity and Acute Hypercapnic Respiratory Failure.\n\nIn a LinkedIn post, the society said its Quality Improvement Committee had recently reviewed the report from the National Reporting and Learning System (NRLS) and the Learn from Patient Safety Events System (LFPSE). According to the BTS, the report concluded that fully applying existing standards for oxygen therapy and respiratory care should improve patient safety in the NHS.\n\nThe BTS said it encourages respiratory professionals to use NRAP live resources to guide local Quality Improvement projects and to share best practice. The post links to an analysis of the report.",
+    "key_quote": "fully applying existing standards for oxygen therapy and respiratory care should improve patient safety in the NHS",
+    "tags": [
+      "policy",
+      "guidelines",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-12-17T14:29:54+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. The headline, dek and body all say the same thing: BTS wants better understanding of oxygen therapy, and a report concluded that applying existing standards should improve safety. The article gives no specifics on what the report found about oxygen toxicity or Acute Hypercapnic Respiratory Failure, such as numbers, incident types or recommendations. A reader learns almost nothing beyond the headline.",
+        "The dek says \"a review of NRLS and LFPSE data found\" but the source says the report from those systems concluded this. It does not say a review of the data made the finding. This is a minor wording drift."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7539329792177999872",
+      "url": "https://www.linkedin.com/posts/british-thoracic-society_we-are-highlighting-the-need-to-better-understand-activity-7539329792953749505-Ah_L"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7539329792953749505",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/british-thoracic-society_we-are-highlighting-the-need-to-better-understand-activity-7539329792953749505-Ah_L",
+      "title": "",
+      "author_name": "British Thoracic Society (BTS)",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/british-thoracic-society/posts",
+      "published_at": "2026-12-17T14:04:56+00:00",
+      "extra": {
+        "urn": "urn:li:share:7539329792177999872",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Thursday, 17 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Associations between ambient air pollution and AECOPD hospitalization: modification by meteorological factors",
+      "url": "https://link.springer.com/article/10.1186/s12890-026-05126-w",
+      "publisher": "BMC Pulmonary Medicine",
+      "published_date": "2026-12-10",
+      "topic": "air_pollution",
+      "summary": "A time-series study of 17,435 hospitalizations for COPD exacerbations in Wanzhou District, China (2018-2022) associated short-term exposure to NO2, PM2.5 and SO2 with admissions. High wind speed strengthened the associations for PM2.5 and PM10, while rainfall weakened the one for NO2. The study is observational and does not establish causation."
+    },
+    {
+      "title": "Lupin launches Esiflo GreenHaler, reducing inhaler emissions by over 90%",
+      "url": "https://businessupturn.com/business/lupin-launches-esiflo-greenhaler-reducing-inhaler-emissions-by-over-90/",
+      "publisher": "Business Upturn",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "Lupin launched Esiflo 250 GreenHaler in India, a salmeterol and fluticasone propionate inhaler for asthma and COPD. The company says it is India's first pressurized metered-dose inhaler developed with the propellant HFA 152a. It estimates a cut of over 90% in propellant-related greenhouse gas emissions compared with conventional formulations."
+    },
+    {
+      "title": "Global Fire Emissions Hit a Record Low in 2026, Despite El Niño Impact",
+      "url": "https://healthpolicy-watch.news/global-fire-emissions-hit-a-record-low-in-2026-despite-el-nino-impact/",
+      "publisher": "Health Policy Watch",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "Copernicus Atmosphere Monitoring Service data show 2026 global fire emissions were the lowest in its 24-year dataset, at around 1,320 megatonnes of carbon up to 12 December. Fires in Indonesia still caused widespread regional haze, and over 400,000 respiratory infections were reported across the country."
+    },
+    {
+      "title": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
+      "url": "https://www.mdanderson.org/newsroom/targeted-therapy-provides-durable-benefit-for-patients-with-her2.h00-159860868.html",
+      "publisher": "UT MD Anderson Cancer Center",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "In updated phase 1/2 SOHO-01 results, oral sevabertinib produced an objective response in 75% of 73 previously untreated patients with advanced HER2-mutant non-small cell lung cancer. Median response duration was 15.1 months and median progression-free survival was 13.5 months. The Bayer-funded study was published in The New England Journal of Medicine."
+    },
+    {
+      "title": "FDA Approves MI Cancer Seek as Companion Diagnostic for ALK Fusions in NSCLC",
+      "url": "https://www.onclive.com/view/fda-approves-mi-cancer-seek-as-companion-diagnostic-for-alk-fusions-in-nsclc",
+      "publisher": "OncLive",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "The FDA approved an additional companion diagnostic indication for Caris Life Sciences' MI Cancer Seek, to detect defined ALK fusion transcripts in patients with non-small cell lung cancer. The test uses whole-transcriptome sequencing and can help identify patients eligible for four ALK-targeted therapies."
+    }
+  ]
+}

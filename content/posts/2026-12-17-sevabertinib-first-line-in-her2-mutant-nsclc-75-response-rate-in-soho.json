@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-17-sevabertinib-first-line-in-her2-mutant-nsclc-75-response-rate-in-soho",
+  "headline": "Sevabertinib first-line in HER2-mutant NSCLC: 75% response rate in SOHO-01 update",
+  "dek": "Stephen V Liu reports that the SOHO-01 update in NEJM shows a 75% response rate for first-line sevabertinib, plus intracranial and resistance data.",
+  "body": "An update from the SOHO-01 study, published in the New England Journal of Medicine, reports results for first-line sevabertinib in non-small-cell lung cancer (NSCLC) with HER2 mutations. The findings were summarised in a post on X by thoracic oncologist Stephen V Liu.\n\nLiu wrote that, in the first-line setting, the response rate was 75%, the duration of response was 15.1 months and progression-free survival was 13.5 months.\n\nIn previously treated patients with central nervous system (CNS) metastases, the intracranial response rate was 26%, he said.\n\nLiu also highlighted analyses of circulating tumour DNA (ctDNA) at the time of resistance. These showed HER2 T862A in 16% and RAS-MAPK or PI3K-PTEN bypass in 17%.",
+  "key_quote": "In previously treated pts with CNS metastases, intracranial RR 26%.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "An update from a study of sevabertinib, a treatment for lung cancer with a HER2 mutation, reports that 75% of people given it as first treatment responded. It also looked at spread to the brain and at why the drug stops working.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-17T14:29:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2133546819040793084",
+    "url": "https://x.com/StephenVLiu/status/2133546819040793084"
+  },
+  "mentions": [
+    "NEJM"
+  ],
+  "source": {
+    "id": "x:2133546819040793084",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2133546819040793084",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-17T12:56:15+00:00",
+    "extra": {
+      "tweet_id": "2133546819040793084",
+      "query_kind": "voices",
+      "links": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603"
+      ],
+      "author_followers": 30961,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-17-global-fire-emissions-in-2026-lowest-in-24-years-copernicus-data-show",
+  "headline": "Global fire emissions in 2026 lowest in 24 years, Copernicus data show",
+  "dek": "The Copernicus Atmosphere Monitoring Service reports record-low global fire emissions despite intense fires in several regions and an ongoing El Niño, with major air quality impacts in Indonesia and Europe.",
+  "body": "Global fire emissions in 2026 were the lowest in the 24 years of the dataset, according to the Copernicus Atmosphere Monitoring Service (CAMS). Fires released around 1,320 megatonnes of carbon globally up to 12 December, Health Policy Watch reported.\n\nMark Parrington, senior scientist at CAMS, said it had nonetheless been a busy year for monitoring large-scale fires with significant effects on air quality. He said El Niño has intensified fire emissions and haze across Indonesia since the end of July, and is anticipated to have further impacts on fire emissions in other regions in 2027.\n\nAccording to the report, persistent fires in Indonesia since July affected air pollution in several neighbouring countries. It said thousands of people have died because of the fires and that over 400,000 respiratory infections were reported across Indonesia. Haze also worsened air quality in Singapore and Peninsular Malaysia. Overall emissions in Asia remained below the region's highest annual level to date.\n\nIn south-western Europe, successive summer heatwaves created conditions favourable to wildfires in Spain, Portugal and France. Late-July fires in Gironde and Landes in France led to the evacuation of 200,000 people and pushed air quality into the European Air Quality Index's 'extremely poor' category.\n\nSmoke from Siberia reached the North Pole, and smoke from Canadian wildfires affected air quality in the US, where New York was hosting the FIFA World Cup final. Parrington said tracking fire emissions and smoke helps authorities assess potential air quality and public health risks.",
+  "key_quote": "El Niño has had a clear impact in intensifying fire emissions and haze across Indonesia since the end of July",
+  "tags": [
+    "air-pollution",
+    "global-health",
+    "policy"
+  ],
+  "people": [
+    "Mark Parrington"
+  ],
+  "for_patients": "Wildfire smoke worsened air quality in several parts of the world this year. In Indonesia, over 400,000 respiratory infections were reported during the fires, according to the report.",
+  "category": "research",
+  "score": 5.0,
+  "created_at": "2026-12-17T14:30:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://healthpolicy-watch.news/global-fire-emissions-hit-a-record-low-in-2026-despite-el-nino-impact/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7d640e9c10db9f72",
+    "source": "rss",
+    "url": "https://healthpolicy-watch.news/global-fire-emissions-hit-a-record-low-in-2026-despite-el-nino-impact/",
+    "title": "Global Fire Emissions Hit a Record Low in 2026, Despite El Niño Impact",
+    "author_name": "Health Policy Watch",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Copernicus Atmosphere Monitoring Service data show 2026 global fire emissions were the lowest in its 24-year dataset, at around 1,320 megatonnes of carbon up to 12 December. Fires in Indonesia still caused widespread regional haze, and over 400,000 respiratory infections were reported across the country.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

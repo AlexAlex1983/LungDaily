@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-17-sevabertinib-produces-durable-responses-in-previously-untreated-her2-m",
+  "headline": "Sevabertinib produces durable responses in previously untreated HER2-mutant NSCLC in SOHO-01 trial",
+  "dek": "Updated phase 1/2 results in the New England Journal of Medicine show a 75% response rate in untreated patients, activity in brain metastases and potential resistance mechanisms.",
+  "body": "The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in advanced HER2-mutant non-small cell lung cancer (NSCLC), according to updated analyses from the phase 1/2 SOHO-01 trial. The research was led by investigators at The University of Texas MD Anderson Cancer Center and published in The New England Journal of Medicine.\n\nAmong 73 previously untreated patients, the objective response rate was 75%, including complete responses in four patients. More than 90% had some degree of tumour shrinkage. Responses lasted a median of 15.1 months. Median progression-free survival was 13.5 months overall and 16.4 months in patients with HER2 tyrosine kinase domain mutations and non-squamous histology.\n\nIn 31 patients with active, clinically stable brain metastases, intracranial responses were seen in 26%, including complete responses in several cases. Diarrhoea was the most common treatment-related adverse event and was generally manageable. No treatment-related interstitial lung disease or pneumonitis was observed.\n\nResearchers also analysed circulating tumour DNA collected before treatment and at progression. They identified potential acquired resistance mechanisms in nearly one-third of evaluable patients. The most common was the HER2 T862A mutation, while others involved RAS/MAPK and PI3K/PTEN signalling.\n\n\"Targeted therapies have transformed outcomes for patients with HER2-mutant lung cancer, but resistance remains the biggest challenge to achieving long-term disease control,\" said principal investigator Xiuning Le, associate professor of Thoracic Medical Oncology. Earlier SOHO-01 findings supported the US Food and Drug Administration's accelerated approval of sevabertinib in September 2026. The findings are being further evaluated in the ongoing phase 3 SOHO-02 trial.",
+  "key_quote": "resistance remains the biggest challenge to achieving long-term disease control",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Xiuning Le"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-17T14:29:28+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.mdanderson.org/newsroom/targeted-therapy-provides-durable-benefit-for-patients-with-her2.h00-159860868.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1b38e79705b78448",
+    "source": "rss",
+    "url": "https://www.mdanderson.org/newsroom/targeted-therapy-provides-durable-benefit-for-patients-with-her2.h00-159860868.html",
+    "title": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
+    "author_name": "UT MD Anderson Cancer Center",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "In updated phase 1/2 SOHO-01 results, oral sevabertinib produced an objective response in 75% of 73 previously untreated patients with advanced HER2-mutant non-small cell lung cancer. Median response duration was 15.1 months and median progression-free survival was 13.5 months. The Bayer-funded study was published in The New England Journal of Medicine.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
