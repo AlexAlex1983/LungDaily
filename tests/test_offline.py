@@ -428,6 +428,26 @@ _sf = lambda iso: str((int(_dt.datetime.fromisoformat(iso).timestamp() * 1000) -
 assert _rs._since_id_ok(_sf("2026-11-06T10:00:00+00:00"))
 assert not _rs._since_id_ok(_sf("2026-10-30T09:00:00+00:00"))
 assert not _rs._since_id_ok("not-an-id")
+# ...also by the collector: a quiet query (e.g. people) must not fail forever on its old since_id
+from lungdaily.sources import x as _xs
+_stale, _fresh, _sent = _sf("2026-10-30T09:00:00+00:00"), _sf("2026-11-06T10:00:00+00:00"), {}
+class _XResp:
+    status_code = 200
+    def raise_for_status(self): pass
+    def json(self): return {"data": [], "meta": {}}
+_old = (_xs.requests.get, _xs.build_queries, _xs.read_json, _xs.write_json)
+_xs.requests.get = lambda url, headers=None, params=None, timeout=None: (_sent.update({params["query"]: params}), _XResp())[1]
+_xs.build_queries = lambda: [("people", "q-stale"), ("keywords", "q-fresh")]
+_xs.read_json = lambda *a, **k: {"q-stale": _stale, "q-fresh": _fresh}
+_xs.write_json = lambda *a, **k: None
+import os as _xos
+_xos.environ["X_BEARER_TOKEN"] = "test"
+try:
+    _xs.collect()
+finally:
+    _xos.environ.pop("X_BEARER_TOKEN", None)
+    _xs.requests.get, _xs.build_queries, _xs.read_json, _xs.write_json = _old
+assert "since_id" not in _sent["q-stale"] and _sent["q-fresh"]["since_id"] == _fresh
 _rs.note_featured(_ers["slug"], "European Respiratory Society", "press@ersnet.org")
 assert _rs.record(_ers["slug"], "ERS", "ERSpublications", "x", "https://x.com/ERSpublications/status/9")
 assert not _rs.record(_ers["slug"], "ERS", "ERSpublications", "x", "https://x.com/ERSpublications/status/9")   # dedupe

@@ -12,6 +12,7 @@ import os
 import requests
 
 from ..util import DATA, iso, load_yaml, log, parse_date, read_json, settings, write_json
+from ..reshares import _since_id_ok
 from . import make_item
 
 SEARCH_URL = "https://api.x.com/2/tweets/search/recent"
@@ -66,7 +67,9 @@ def collect(kinds: set[str] | None = None) -> list[dict]:
             "expansions": "author_id",
             "user.fields": "name,username,description,verified,public_metrics",
         }
-        if state.get(q):
+        # A query with no new posts for a week keeps an old since_id; X answers 400 to those, the state
+        # would never advance and the query would fail on every run. Start afresh instead.
+        if state.get(q) and _since_id_ok(state[q]):
             params["since_id"] = state[q]
         try:
             r = requests.get(SEARCH_URL, headers=headers, params=params, timeout=30)
