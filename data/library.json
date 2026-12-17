@@ -397,7 +397,8 @@
     "2026-12-17-asthma-lung-uk-marks-six-years-since-ella-adoo-kissi-debrah-s-second-i": "pollution/pollution-07.jpg",
     "2026-12-17-biologics-raise-odds-of-clinical-remission-in-moderate-to-severe-asthm": "asthma/asthma-08.jpg",
     "2026-12-17-nasal-dna-methylation-at-hla-dpa1-hla-dpb1-linked-to-early-life-air-po": "asthma/asthma-04.jpg",
-    "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien": "airways/airways-23.jpg"
+    "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien": "airways/airways-23.jpg",
+    "2026-12-17-lancet-respiratory-medicine-comment-rsv-immunisation-to-prevent-asthma": "asthma/asthma-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -443,7 +444,7 @@
     "ctscan/ctscan-11.jpg": 384,
     "airways/airways-09.jpg": 275,
     "ctscan/ctscan-02.jpg": 386,
-    "asthma/asthma-10.jpg": 269,
+    "asthma/asthma-10.jpg": 399,
     "lungs/lungs-04.jpg": 45,
     "cells/cells-05.jpg": 46,
     "ctscan/ctscan-08.jpg": 393,
@@ -620,5 +621,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 398
+  "counter": 399
 }
