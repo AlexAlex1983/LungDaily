@@ -392,7 +392,8 @@
     "2026-12-16-38-of-adults-with-severe-asthma-had-an-exacerbation-within-12-months-o": "pharma/pharma-21.jpg",
     "2026-12-16-salivary-specimens-after-forced-cough-yield-similar-tb-naat-results-to": "xray/xray-02.jpg",
     "2026-12-16-tb-linked-to-higher-short-and-long-term-mortality-among-greenlanders-l": "xray/xray-12.jpg",
-    "2026-12-16-lcrf-and-bayer-announce-two-research-awards-on-her2-mutant-lung-cancer": "ctscan/ctscan-08.jpg"
+    "2026-12-16-lcrf-and-bayer-announce-two-research-awards-on-her2-mutant-lung-cancer": "ctscan/ctscan-08.jpg",
+    "2026-12-17-nerandomilast-slowed-lung-function-decline-in-us-patients-with-ppf-sub": "research/research-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -502,7 +503,7 @@
     "tobacco/tobacco-06.jpg": 105,
     "airways/airways-26.jpg": 331,
     "asthma/asthma-15.jpg": 322,
-    "research/research-16.jpg": 218,
+    "research/research-16.jpg": 394,
     "asthma/asthma-07.jpg": 341,
     "globe/globe-20.jpg": 110,
     "research/research-17.jpg": 240,
@@ -615,5 +616,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 393
+  "counter": 394
 }
