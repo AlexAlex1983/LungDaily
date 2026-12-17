@@ -845,5 +845,27 @@
     "title": "J&J-backed Airfield Bio lands $285M series A ahead of phase 2 flight for COPD bispecific",
     "url": "https://www.fiercebiotech.com/biotech/airfield-bio-lands-285m-series-pursuit-early-stage-copd-bispecific",
     "why": "source too thin (19 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:11:00+00:00",
+    "id": "rss:6aec4db2ce89df0f",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Pharmaceutical Technology",
+    "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
+    "url": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/",
+    "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-17T17:11:26+00:00",
+    "id": "x:2133608181876031791",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "Original research suggests that a single moderate exacerbation identifies patients at increased risk of future exacerbations and mortality, supporting their cla",
+    "url": "https://x.com/accpchest/status/2133608181876031791",
+    "why": "writer: Single-sentence teaser with no study design, data or authors"
   }
 ]

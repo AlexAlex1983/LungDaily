@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-17-depemokimab-s-reduction-in-asthma-exacerbations-maintained-over-two-ye",
+  "headline": "Depemokimab's reduction in asthma exacerbations maintained over two years, Dr. Wechsler says",
+  "dek": "Dr. Wechsler discussed SWIFT-1 and 2 and the AGILE extension, saying depemokimab's effect on exacerbations in severe eosinophilic asthma was sustained with no new safety signals.",
+  "body": "Dr. Wechsler discussed long-term findings on depemokimab, a long-acting anti-IL-5 therapy, in severe eosinophilic asthma in an interview published by DocWireNews. The interview covered the SWIFT-1 and 2 trials and the AGILE extension study.\n\nDr. Wechsler said depemokimab is a monoclonal antibody with a modified YTE within the CH2 domain of the Fc region, which allows an increased half-life, extended dosing and enhanced binding affinity. SWIFT-1 and 2 enrolled people with moderate to severe asthma, some degree of eosinophilia and exacerbations in the prior year. The 52-week trials compared depemokimab with placebo. AGILE let participants continue on open-label depemokimab for two years to assess long-term safety and exacerbation rates.\n\nAccording to Dr. Wechsler, patients had more than two exacerbations a year at baseline. In SWIFT-1 and 2 this fell to around 0.51 a year, about a 54% reduction compared with placebo. In the second year, exacerbation rates remained low at roughly 0.55 to 0.58 a year, both in those who continued depemokimab and in those who had received placebo in the first year.\n\nDr. Wechsler said AGILE also showed a sustained reduction in eosinophils and sustained improvements in asthma control, asthma quality of life and lung function. He described the safety and efficacy findings as reassuring and said no new safety signals were observed.",
+  "key_quote": "There were no new safety signals observed, and that is reassuring.",
+  "tags": [
+    "asthma",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Dr. Wechsler"
+  ],
+  "for_patients": "In a two-year follow-up of people with severe eosinophilic asthma, those taking depemokimab had sustained lower rates of asthma attacks and improvements in symptoms and lung function. The investigator said no new safety concerns emerged.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-17T17:11:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.docwirenews.com/videos/long-term-efficacy-and-safety-of-depemokimab-in-severe-eosinophilic-asthma"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:efe4d2c7c777dc68",
+    "source": "rss",
+    "url": "https://www.docwirenews.com/videos/long-term-efficacy-and-safety-of-depemokimab-in-severe-eosinophilic-asthma",
+    "title": "Long-Term Efficacy and Safety of Depemokimab in Severe Eosinophilic Asthma",
+    "author_name": "DocWireNews",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T16:21:36+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
