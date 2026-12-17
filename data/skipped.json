@@ -812,5 +812,27 @@
     "title": "ERJ Open Research: The PVD-B65 risk score is a novel 1-year mortality risk assessment tool that has now been validated in the PVDOMICS PH-ILD cohort. This risk ",
     "url": "https://x.com/ERSpublications/status/2133473578217558331",
     "why": "writer: Single-sentence teaser; too few facts for a full article"
+  },
+  {
+    "at": "2026-12-17T11:58:20+00:00",
+    "id": "x:2133472341363396875",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Journal: Data from the FIBRONEER trials support the use of nerandomilast 18 mg twice daily to improve survival in patients with idiopathic ",
+    "url": "https://x.com/ERSpublications/status/2133472341363396875",
+    "why": "writer: Single-sentence teaser with no data; too thin for a useful article"
+  },
+  {
+    "at": "2026-12-17T11:58:24+00:00",
+    "id": "rss:18e3064addd611b2",
+    "kind": "writer",
+    "score": 5.0,
+    "source": "rss",
+    "author": "HCPLive",
+    "title": "The Year COPD Biologics Stopped Being Simple",
+    "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+    "why": "writer: Truncated opinion feature; only introductory framing, no study data or specifics."
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-17-indian-experts-call-for-coordinated-national-action-on-air-pollution-s",
+  "headline": "Indian experts call for coordinated national action on air pollution's health and economic toll",
+  "dek": "At a New Delhi conference, healthcare experts said air pollution affects the heart, kidneys, brain and pregnancy outcomes as well as the lungs, and urged a response beyond seasonal measures.",
+  "body": "Air pollution is becoming a major public health and economic challenge for India, affecting the heart, kidneys, brain, pregnancy outcomes and mental well-being as well as respiratory health, healthcare experts said at a conference in New Delhi on Wednesday.\n\nThe conference, \"Air Pollution and Health: Prevention, Protection and Well-being\", was organised by the Illness to Wellness Foundation. It brought together policymakers, medical experts and healthcare professionals.\n\nAshish Jain, Director and Head of the Institute of Respiratory, Critical Care and Sleep Medicine at Max Smart Super Speciality Hospital, Saket, said pollutants can enter the bloodstream and damage the heart, kidneys and brain. He said children, older people, pregnant women and people with chronic illnesses are particularly vulnerable. GC Khilnani, Chairman of the PSRI Institute of Pulmonary, Critical Care and Sleep Medicine, said air pollution should not be treated as a seasonal problem or confined to Delhi. He called for stronger implementation of pollution-control measures across districts and villages.\n\nRajesh Bhushan, former Secretary in the Union Health and Family Welfare Ministry and Chairperson of the Foundation's Governing Council, said premature deaths, illness, reduced productivity and rising healthcare costs affect the national economy. He said the challenge required a whole-of-government and whole-of-society response. Anil Rajput, Chairperson of the Foundation's Advisory Council, called for collective responsibility, saying cleaner industrial practices and individual action must support government policies and enforcement.\n\nAbhishek Shankar, Associate Professor in the Department of Radiation Oncology at AIIMS, highlighted concerns over fine particulate matter (PM2.5), including evidence linking exposure to lung and breast cancers. Arun Agarwal, Chair of the FICCI Task Force on Active and Healthy Ageing, emphasised sustained public awareness campaigns, particularly those involving children.\n\nTwo sessions examined the effects of air pollution on women's health, pregnancy, foetal development and newborn well-being, as well as respiratory, cardiovascular, skin, eye and mental health.",
+  "key_quote": "air pollution should not be treated as a seasonal problem or confined to Delhi",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "lung-cancer",
+    "global-health"
+  ],
+  "people": [
+    "Anil Rajput",
+    "Ashish Jain",
+    "GC Khilnani",
+    "Rajesh Bhushan",
+    "Arun Agarwal",
+    "Abhishek Shankar"
+  ],
+  "for_patients": "Experts at a Delhi conference said air pollution can harm the heart, kidneys, brain and pregnancy as well as the lungs. They said children, older people, pregnant women and people with chronic illnesses are particularly vulnerable.",
+  "category": "events",
+  "score": 5.0,
+  "created_at": "2026-12-17T11:58:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://dailypioneer.com/india/air-pollution-threatens-health-economy-experts-seek-coordinated-national-action"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:45c46e9a29892652",
+    "source": "rss",
+    "url": "https://dailypioneer.com/india/air-pollution-threatens-health-economy-experts-seek-coordinated-national-action",
+    "title": "Air pollution threatens health, economy; experts seek coordinated national action",
+    "author_name": "Daily Pioneer",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Healthcare experts at a conference in New Delhi said air pollution affects the heart, kidneys, brain, pregnancy outcomes and mental well-being as well as respiratory health. An AIIMS oncologist highlighted evidence linking PM2.5 exposure to lung and breast cancers. Speakers called for coordinated action beyond seasonal responses.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
