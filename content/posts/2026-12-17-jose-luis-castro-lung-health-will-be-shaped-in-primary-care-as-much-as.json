@@ -45,5 +45,7 @@
       "via": "profiles"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-17T20:00:35+00:00",
+  "shared": {}
 }
