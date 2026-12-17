@@ -5995,5 +5995,113 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-17-keynote-189-and-407-at-eight-years-pembrolizumab-plus-chemotherapy-imp",
+    "headline": "KEYNOTE-189 and -407 at eight years: pembrolizumab plus chemotherapy improves overall survival",
+    "dek": "Stephen V Liu highlighted eight-year results from two phase III trials of first-line pembrolizumab plus chemotherapy versus chemotherapy alone, published in the Journal of Thoracic Oncology.",
+    "body": "Stephen V Liu, MD, shared eight-year survival results from the phase III KEYNOTE-189 and KEYNOTE-407 trials in a post on X. Both trials compared first-line chemotherapy plus pembrolizumab with chemotherapy alone. Liu linked the results to the Journal of Thoracic Oncology (@JTOonline).\n\nIn KEYNOTE-189, which enrolled patients with nonsquamous disease, eight-year overall survival (OS) was 16.1% with pembrolizumab plus chemotherapy, compared with 6.2% with chemotherapy alone. The hazard ratio was 0.62.\n\nIn KEYNOTE-407, which enrolled patients with squamous disease, eight-year OS was 11.6% with the pembrolizumab combination versus 7.1% with chemotherapy alone. The hazard ratio was 0.74.\n\nLiu's post summarised the headline survival figures from the two trials.",
+    "key_quote": "For nonsquamous on KN189, 8y OS 16.1% vs 6.2% (HR 0.62). For squamous on KN407, 8y OS 11.6% vs 7.1% (HR 0.74).",
+    "tags": [
+      "lung-cancer",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [
+      "Stephen V Liu"
+    ],
+    "for_patients": "Eight-year results from two large trials found that more people were alive after eight years when pembrolizumab was added to first-line chemotherapy than with chemotherapy alone. The trials covered nonsquamous and squamous types of lung cancer.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-17T11:09:56+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says the results were 'published in the Journal of Thoracic Oncology', and the body says Liu 'linked the results to the Journal of Thoracic Oncology'. The source only tags @JTOonline and includes an unresolved t.co link. It does not say the results were published there or that the link goes to the journal.",
+        "for_patients: it calls the trials 'two large trials', but the source gives no enrolment sizes. It also says 'lung cancer' as fact, which the source never states.",
+        "The article restates the tweet. The closing line, 'Liu's post summarised the headline survival figures', is padding. The body adds no context such as confidence intervals, follow-up details or significance."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2133498939236299133",
+      "url": "https://x.com/StephenVLiu/status/2133498939236299133"
+    },
+    "mentions": [
+      "JTOonline"
+    ],
+    "source": {
+      "id": "x:2133498939236299133",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2133498939236299133",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-17T09:46:00+00:00",
+      "extra": {
+        "tweet_id": "2133498939236299133",
+        "query_kind": "voices",
+        "links": [
+          "https://www.jto.org/article/S1556-0864(26)02709-7/fulltext"
+        ],
+        "author_followers": 30959,
+        "author_id": "377425889",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-17-gsk-places-1-4bn-bet-on-clement-therapeutics-bispecific-antibody-cmt-1",
+    "headline": "GSK places $1.4bn bet on Clement Therapeutics' bispecific antibody CMT-133",
+    "dek": "A post on X says GSK is backing CMT-133, an antibody that blocks both TSLP and IL-33, with a Phase I trial in COPD and asthma now enrolling.",
+    "body": "GSK has placed a $1.4bn bet on Clement Therapeutics' CMT-133, according to a post on X by allsci on 17 December 2026. The post describes CMT-133 as a bispecific antibody that blocks both TSLP and IL-33 simultaneously.\n\nallsci wrote that preclinical data show CMT-133 to be four times more potent than tezepelumab on TSLP. The comparison is described as preclinical, and the post does not say where the data were published.\n\nThe post also states that a Phase I trial in COPD and asthma is now enrolling. It was tagged with the topics respiratory and biotech.",
+    "key_quote": "Preclinical data show 4x greater potency than tezepelumab on TSLP.",
+    "tags": [
+      "copd",
+      "asthma",
+      "trial",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "A early-stage trial of a new antibody for COPD and asthma, called CMT-133, is reported to be enrolling. It has so far been compared with an existing medicine only in preclinical (laboratory) data.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-17T11:10:21+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "thin article: says the source lacks detail ('the post does not say')",
+        "The article is thin. It restates the single-sentence X post almost word for word, and a reader learns nothing beyond the headline. The sentence about the post not saying where the data were published and the sentence about the hashtag topics are filler. Nothing explains what the $1.4B represents, since the post does not say whether it is upfront money, milestones or a deal value.",
+        "The headline and lead state the GSK '$1.4bn bet' as fact. It rests only on a social-media post, with no deal terms or confirmation from the source."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2133503129039581406",
+      "url": "https://x.com/allsci_corp/status/2133503129039581406"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2133503129039581406",
+      "source": "x",
+      "url": "https://x.com/allsci_corp/status/2133503129039581406",
+      "title": "",
+      "author_name": "allsci",
+      "author_handle": "allsci_corp",
+      "author_url": "https://x.com/allsci_corp",
+      "published_at": "2026-12-17T10:02:39+00:00",
+      "extra": {
+        "tweet_id": "2133503129039581406",
+        "query_kind": "keywords",
+        "links": [
+          "https://x.com/allsci_corp/status/2133503129039581406/photo/1"
+        ],
+        "author_followers": 18,
+        "author_id": "1832077594923012096"
+      }
+    },
+    "status": "held"
   }
 ]

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-03T11:08:35+00:00",
-    "id": "rss:57c3c267ef073bfc",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "NAVLIN DAILY",
-    "title": "Australia’s PBS Covers Exdensur for Severe Asthma & Expands Funding for Utrogestan",
-    "url": "https://www.navlindaily.com/article/32802/australia-s-pbs-covers-exdensur-for-severe-asthma-expands-funding-for-utrogestan",
-    "why": "source too thin (14 words of text)"
-  },
-  {
     "at": "2026-12-03T17:11:44+00:00",
     "id": "x:2128535284577140835",
     "kind": "writer",
@@ -801,5 +790,27 @@
     "title": "[Articles] Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
     "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext?rss=yes",
     "why": "source too thin (21 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:09:45+00:00",
+    "id": "rss:3474e3ee54996693",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "New England Journal of Medicine",
+    "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-17T11:10:23+00:00",
+    "id": "x:2133473578217558331",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: The PVD-B65 risk score is a novel 1-year mortality risk assessment tool that has now been validated in the PVDOMICS PH-ILD cohort. This risk ",
+    "url": "https://x.com/ERSpublications/status/2133473578217558331",
+    "why": "writer: Single-sentence teaser; too few facts for a full article"
   }
 ]

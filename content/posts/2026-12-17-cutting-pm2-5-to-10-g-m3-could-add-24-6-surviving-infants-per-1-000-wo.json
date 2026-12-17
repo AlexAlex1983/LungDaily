@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-17-cutting-pm2-5-to-10-g-m3-could-add-24-6-surviving-infants-per-1-000-wo",
+  "headline": "Cutting PM2.5 to 10 µg/m³ could add 24.6 surviving infants per 1,000 women in 48 LMICs, study projects",
+  "dek": "A micro-simulation across 48 low- and middle-income countries estimates that cleaner air would mean more pregnancies, fewer stillbirths and fewer infant deaths, with the largest gains among the poorest households.",
+  "body": "Reducing fine particulate matter (PM2.5) to 10 µg/m³ is associated with 24.6 additional surviving infants per 1,000 women, according to a modelling study published by Nature. The 95% confidence interval was 20.6 to 28.6.\n\nThe authors argue that assessments limited to live births overlook losses that occur before birth, and that such analyses are subject to survival bias. To address this, they built a three-stage framework covering pregnancy, delivery and survival. They then ran a static, discrete-event micro-simulation to estimate how many pregnancies, live births and infants surviving to age one would be gained if PM2.5 were reduced to the World Health Organization interim targets.\n\nThe analysis used data on 148,132 women with pregnancy potential in 48 low- and middle-income countries. It combined machine-learning-derived individual transition probabilities with PM2.5 exposure–response functions. The projected gain in surviving infants came through more pregnancies and fewer stillbirths and infant deaths.\n\nAcross the 48 countries, the authors calculated that this corresponds to 2.97 million additional infants in 2020 (95% confidence interval: 2.36–3.46 million), or 4.71% of all infants. The largest projected gains were in the poorest wealth quintile.\n\nThe authors concluded that cleaner air could reduce early-life losses and narrow health inequalities. In the introduction, they cite the Global Burden of Disease 2021 report, which attributed more than 4.8 million deaths to outdoor PM2.5 exposure in 2021.",
+  "key_quote": "Cleaner air could reduce early-life losses and narrow health inequalities.",
+  "tags": [
+    "air-pollution",
+    "global-health",
+    "equity",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "A modelling study projected that lower air pollution could lead to more pregnancies and fewer stillbirths and infant deaths in 48 lower- and middle-income countries. The biggest projected gains were among the poorest families.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-17T11:10:38+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41467-026-81098-z"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a5403db4886bb659",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41467-026-81098-z",
+    "title": "Early-life losses under cleaner air scenarios: a multi-stage micro-simulation projection across 48 LMICs",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T04:18:43+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
