@@ -400,7 +400,8 @@
     "2026-12-17-eosinophilic-endotype-found-in-about-one-in-five-bronchiectasis-patien": "airways/airways-23.jpg",
     "2026-12-17-lancet-respiratory-medicine-comment-rsv-immunisation-to-prevent-asthma": "asthma/asthma-10.jpg",
     "2026-12-17-lupin-launches-esiflo-250-greenhaler-in-india-with-low-emission-hfa-15": "pollution/pollution-16.jpg",
-    "2026-12-17-cutting-pm2-5-to-10-g-m3-could-add-24-6-surviving-infants-per-1-000-wo": "pollution/pollution-10.jpg"
+    "2026-12-17-cutting-pm2-5-to-10-g-m3-could-add-24-6-surviving-infants-per-1-000-wo": "pollution/pollution-10.jpg",
+    "2026-12-17-sevabertinib-produces-durable-responses-in-previously-untreated-her2-m": "ctscan/ctscan-03.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -460,7 +461,7 @@
     "pharma/pharma-16.jpg": 352,
     "xray/xray-01.jpg": 56,
     "cells/cells-06.jpg": 57,
-    "ctscan/ctscan-03.jpg": 279,
+    "ctscan/ctscan-03.jpg": 402,
     "asthma/asthma-11.jpg": 271,
     "globe/globe-02.jpg": 60,
     "pharma/pharma-12.jpg": 353,
@@ -623,5 +624,5 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392
   },
-  "counter": 401
+  "counter": 402
 }
