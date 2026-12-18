@@ -409,7 +409,8 @@
     "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a": "data/data-11.jpg",
     "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc": "airways/airways-25.jpg",
     "2026-12-18-rsv-antibodies-and-vaccines-reduced-severe-disease-in-trials-second-se": "research/research-01.jpg",
-    "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s": "ctscan/ctscan-16.jpg"
+    "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s": "ctscan/ctscan-16.jpg",
+    "2026-12-18-ers-congress-2027-in-milan-to-run-saturday-to-tuesday-under-new-format": "events/events-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -632,7 +633,8 @@
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392,
     "lungs/lungs-16.jpg": 405,
-    "data/data-11.jpg": 407
+    "data/data-11.jpg": 407,
+    "events/events-12.jpg": 411
   },
-  "counter": 410
+  "counter": 411
 }
