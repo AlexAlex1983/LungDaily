@@ -44,5 +44,7 @@
       "linked_url": "https://www.lung.org/blog/chronic-cough-tips"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T15:30:22+00:00",
+  "shared": {}
 }
