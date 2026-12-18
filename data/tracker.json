@@ -1401,5 +1401,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-18T10:00:39+00:00"
+  },
+  "2026-12-18-msk-says-its-research-contributed-to-17-fda-cancer-drug-approvals-in-2": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "selpercatinib (Retevmo)",
+    "condition": "RET fusion-positive cancers",
+    "country": "US",
+    "outcome": "label expanded",
+    "date": "2026-07-14",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-18T16:30:28+00:00"
   }
 }

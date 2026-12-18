@@ -416,7 +416,8 @@
     "2026-12-18-phase-i-temab-a-response-rates-of-50-in-egfr-wild-type-and-63-in-egfr": "ctscan/ctscan-12.jpg",
     "2026-12-18-new-antibiotic-saskemycin-selectively-kills-mycobacterium-tuberculosis": "cells/cells-14.jpg",
     "2026-12-18-ala-survey-41-of-people-with-chronic-cough-cite-lack-of-provider-conce": "data/data-06.jpg",
-    "2026-12-18-josh-farkas-no-good-data-that-antivirals-help-icu-patients-with-influe": "cells/cells-16.jpg"
+    "2026-12-18-josh-farkas-no-good-data-that-antivirals-help-icu-patients-with-influe": "cells/cells-16.jpg",
+    "2026-12-18-msk-says-its-research-contributed-to-17-fda-cancer-drug-approvals-in-2": "pharma/pharma-23.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -545,7 +546,7 @@
     "research/research-13.jpg": 305,
     "asthma/asthma-17.jpg": 354,
     "pharma/pharma-06.jpg": 413,
-    "pharma/pharma-23.jpg": 253,
+    "pharma/pharma-23.jpg": 418,
     "pharma/pharma-09.jpg": 257,
     "airways/airways-19.jpg": 360,
     "data/data-13.jpg": 130,
@@ -645,5 +646,5 @@
     "data/data-06.jpg": 416,
     "cells/cells-16.jpg": 417
   },
-  "counter": 417
+  "counter": 418
 }
