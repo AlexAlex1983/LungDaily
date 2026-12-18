@@ -6202,5 +6202,106 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-18-airfield-bio-launches-with-285m-series-a-to-develop-copd-and-asthma-an",
+    "headline": "Airfield Bio launches with $285m Series A to develop COPD and asthma antibody",
+    "dek": "The company will advance AB-6725, a bispecific antibody targeting TSLP and IL-33, into clinical development in COPD and asthma, according to a post on X.",
+    "body": "Airfield Bio has launched with $285 million in Series A financing, according to a post on X by Business-News-Today.com.\n\nThe company will use the funds to advance AB-6725, a bispecific antibody targeting TSLP and IL-33. The post said Airfield Bio will pursue clinical development programmes in chronic obstructive pulmonary disease (COPD) and asthma.\n\nThe post named RA Capital Management and Forbion among the backers, alongside other life sciences investors. It described the company's focus as biologic treatments for COPD and asthma.",
+    "key_quote": "AirfieldBio has launched with $285 million in Series A financing to advance AB-6725, a bispecific antibody targeting TSLP and IL-33.",
+    "tags": [
+      "copd",
+      "asthma",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-18T11:09:40+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 87 words outside limits"
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2133870793499320780",
+      "url": "https://x.com/BNTBriefing/status/2133870793499320780"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2133870793499320780",
+      "source": "x",
+      "url": "https://x.com/BNTBriefing/status/2133870793499320780",
+      "title": "",
+      "author_name": "Business-News-Today.com",
+      "author_handle": "BNTBriefing",
+      "author_url": "https://x.com/BNTBriefing",
+      "published_at": "2026-12-18T10:23:37+00:00",
+      "extra": {
+        "tweet_id": "2133870793499320780",
+        "query_kind": "keywords",
+        "links": [
+          "https://pharmadevicenews.com/airfield-bio-launches-with-285m-to-develop-next-generation-biologic-treatments-for-copd-and-asthma/"
+        ],
+        "author_followers": 2111,
+        "author_id": "39928970"
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-18-ctd-ild-shows-better-progression-free-survival-than-non-ctd-ild-in-rou",
+    "headline": "CTD-ILD shows better progression-free survival than non-CTD ILD in routine care, ERJ Open Research study finds",
+    "dek": "ERS Publications said the study found less FVC decline in CTD-ILD, while transplant-free survival was similar between the two groups.",
+    "body": "Connective tissue disease-associated interstitial lung disease (CTD-ILD) was linked to better progression-free survival than non-CTD ILD in routine care, according to a study in ERJ Open Research.\n\nERS Publications, summarising the work on X, said the CTD-ILD group also had less decline in forced vital capacity (FVC). Transplant-free survival was similar in the two groups.\n\nThe post said the findings highlight the value of progression-focused outcomes for evaluating disease course and treatment response.",
+    "key_quote": "CTD-ILD had better progression-free survival and less FVC decline than non-CTD ILD in routine care",
+    "tags": [
+      "ild",
+      "diagnostics",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "A study found that people with interstitial lung disease linked to connective tissue disease had slower worsening of their condition than those with other types of ILD. Survival without a lung transplant was similar in both groups.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-18T11:10:40+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 80 words outside limits",
+        "The article is thin. The body restates the headline and dek (better progression-free survival, less FVC decline, similar transplant-free survival, value of progression-focused outcomes) with no detail beyond the one-sentence X post. A reader learns nothing the headline did not already say, such as cohort size, study design, definitions of progression or any effect sizes."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2133864939844415952",
+      "url": "https://x.com/ERSpublications/status/2133864939844415952"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2133864939844415952",
+      "source": "x",
+      "url": "https://x.com/ERSpublications/status/2133864939844415952",
+      "title": "",
+      "author_name": "ERS publications",
+      "author_handle": "ERSpublications",
+      "author_url": "https://x.com/ERSpublications",
+      "published_at": "2026-12-18T10:00:21+00:00",
+      "extra": {
+        "tweet_id": "2133864939844415952",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/4yPnVGX",
+          "https://x.com/ERSpublications/status/2133864939844415952/photo/1"
+        ],
+        "author_followers": 33586,
+        "author_id": "424241621",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

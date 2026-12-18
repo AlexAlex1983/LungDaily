@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-18-trastuzumab-deruxtecan-shows-strongest-ild-signal-among-anti-breast-ca",
+  "headline": "Trastuzumab deruxtecan shows strongest ILD signal among anti-breast cancer drugs in pharmacovigilance and French cohort study",
+  "dek": "A VigiBase analysis and a multicentre French cohort of 600 treated patients link trastuzumab deruxtecan to early-onset interstitial lung disease with notable morbidity and mortality.",
+  "body": "Trastuzumab deruxtecan (T-DXd) showed the strongest disproportionality signal for interstitial lung disease (ILD) among anti-breast cancer therapies, according to a study in The European Respiratory Journal. The authors combined global pharmacovigilance data with a French real-world cohort.\n\nThe VigiBase/VigiLyze analysis, run on 16 December 2025, identified 20,414 ILD reports linked to anti-breast cancer therapies, 2,232 of them involving T-DXd. For T-DXd, the information component (IC) and IC0.25 were both 6.2. Of the T-DXd reports, 81.0% were serious and 19.6% were fatal.\n\nThe clinical cohort covered patients treated with T-DXd at 11 academic centres in France between April 2019 and November 2023. All ILD cases were centrally adjudicated, giving 67 cases among 600 treated patients. Median onset was 3.4 months, with 60% occurring within four months. Organising pneumonia was the predominant pattern (52.2%), while diffuse alveolar damage predominated among fatal cases. Grade 3 or higher ILD occurred in 19.4%, including six fatalities (9.0%).\n\nPrior ILD (hazard ratio 8.72), a T-DXd dose of 6.4 mg/kg (HR 4.10) and smoking history (HR 1.84) were independently associated with ILD. ILD occurrence was associated with worse overall survival (HR 2.88). Rechallenge led to recurrence in 30.0% of patients.\n\nThe authors concluded that the findings support intensified early radiological surveillance, prompt drug interruption and cautious rechallenge, particularly after grade 2 ILD.",
+  "key_quote": "Global pharmacovigilance demonstrates a distinct and reproducible ILD signal for T-DXd",
+  "tags": [
+    "ild",
+    "lung-cancer",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Lana Elu",
+    "Anthony Canellas",
+    "Kevin Bihan"
+  ],
+  "for_patients": "A study of 600 people treated with trastuzumab deruxtecan in France found that 67 developed interstitial lung disease, a type of lung inflammation and scarring, mostly within the first four months. Prior lung disease and smoking history were linked to higher risk.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T11:10:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205971/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43205971",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205971/",
+    "title": "Trastuzumab deruxtecan-associated interstitial lung disease by VigiBase disproportionality analysis and real-world multicentre cohort report.",
+    "author_name": "Lana Elu, Anthony Canellas, Kevin Bihan et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.00288-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Lana Elu"
+    }
+  },
+  "status": "ready"
+}

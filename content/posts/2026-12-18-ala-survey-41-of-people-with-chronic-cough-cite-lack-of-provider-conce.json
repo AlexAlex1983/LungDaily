@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-18-ala-survey-41-of-people-with-chronic-cough-cite-lack-of-provider-conce",
+  "headline": "ALA survey: 41% of people with chronic cough cite lack of provider concern as a barrier to treatment",
+  "dek": "The American Lung Association surveyed more than 700 people about how chronic cough affects sleep, daily life and their experience of healthcare.",
+  "body": "The American Lung Association (ALA) has published findings from a survey of more than 700 people with chronic cough from almost every US state. The organisation said it wanted to better understand patients' needs and the support that could make a difference. It described chronic cough as a common lung condition that is often misunderstood.\n\nAccording to the survey, 41% of respondents said that a lack of concern about their cough from their healthcare provider was a leading barrier to accessing treatment. One participant said: \"I feel like doctors think I am making it up because my tests are normal.\"\n\nThe survey also pointed to limited contact with clinicians. Only 33.4% said they had seen more than one or two doctors, and 10.9% said they had not seen anyone about their cough.\n\nSymptoms beyond the cough itself were common. For 49.4% of respondents, physical symptoms such as bladder leakage, vomiting or chest pain accompanied the cough. Sleep was also affected: 36.8% said they woke at night and 43.3% were sleepy during the day because of their cough.\n\nOne participant described the wider impact: \"I wake my husband up 2-3 times a night. I feel guilty about that. Also, because I have no energy, we don't go do things that we normally enjoy.\"\n\nThe ALA shared the survey on X, saying respondents described how chronic cough affects their sleep, work, relationships and emotional health, as well as what they want healthcare providers to understand.",
+  "key_quote": "I feel like doctors think I am making it up because my tests are normal",
+  "tags": [
+    "diagnostics",
+    "primary-care"
+  ],
+  "people": [],
+  "for_patients": "A survey of more than 700 people with chronic cough found that many felt their provider showed little concern, and that the cough often disrupted sleep and brought other symptoms such as chest pain or vomiting.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-18T11:10:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2133694732077269435",
+    "url": "https://x.com/LungAssociation/status/2133694732077269435"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2133694732077269435",
+    "source": "x",
+    "url": "https://x.com/LungAssociation/status/2133694732077269435",
+    "title": "",
+    "author_name": "American Lung Association",
+    "author_handle": "LungAssociation",
+    "author_url": "https://x.com/LungAssociation",
+    "published_at": "2026-12-17T22:44:00+00:00",
+    "extra": {
+      "tweet_id": "2133694732077269435",
+      "query_kind": "voices",
+      "links": [
+        "https://on.lung.org/3XHEx5z"
+      ],
+      "author_followers": 44376,
+      "author_id": "17049255",
+      "page_fetched": true,
+      "linked_url": "https://www.lung.org/blog/chronic-cough-tips"
+    }
+  },
+  "status": "ready"
+}

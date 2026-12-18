@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-18-cochrane-review-ics-laba-may-give-small-survival-edge-over-laba-lama-i",
+  "headline": "Cochrane review: ICS/LABA may give small survival edge over LABA/LAMA in high-risk COPD, but raises pneumonia risk",
+  "dek": "An updated Cochrane network meta-analysis of 89 trials found dual inhalers probably cut exacerbations versus LABA alone, with ICS/LABA linked to a small mortality advantage and more pneumonia.",
+  "body": "An updated Cochrane systematic review and network meta-analysis has compared fixed-dose dual inhalers and monotherapies in adults with moderate to very severe chronic obstructive pulmonary disease (COPD). The review, published in The Cochrane Database of Systematic Reviews, updates a 2018 analysis with new randomised evidence.\n\nThe authors included 89 randomised controlled trials with 110,395 participants. Twenty-six trials (49,647 participants) enrolled people at high risk of exacerbations, and 63 trials (60,748 participants) enrolled people at low risk. Searches ran from January 2018 to 11 November 2025. About 53% of studies were at low risk of bias, 22% had some concerns and 25% were at high risk.\n\nIn the high-exacerbation-risk population, the authors concluded that inhaled corticosteroid/long-acting β₂-agonist (ICS/LABA) probably provides a small survival advantage over long-acting β₂-agonist/long-acting muscarinic antagonist (LABA/LAMA). The mortality risk ratio for LABA/LAMA versus ICS/LABA was 1.35 (95% CI 1.03 to 1.76), corresponding to approximately 5 additional deaths per 1000 people over one year (95% CI 0 to 11; moderate-certainty evidence). In the low-risk population, all-cause mortality did not differ across the comparisons analysed.\n\nFor moderate-to-severe exacerbations in the high-risk group, LAMA, ICS/LABA and LABA/LAMA were each probably associated with lower risk than LABA alone (hazard ratios 0.85, 0.85 and 0.83 respectively), with little to no difference between LABA/LAMA and ICS/LABA. ICS/LABA probably increases pneumonia risk compared with LABA (RR 1.43), LAMA (RR 1.59) and LABA/LAMA (RR 1.61) in high-risk patients, and serious adverse events were similar across treatment classes.\n\nDual therapies may increase the proportion of patients achieving a clinically meaningful improvement on the St George's Respiratory Questionnaire, although average changes often did not reach the minimally important difference. The authors wrote that treatment decisions should consider individual exacerbation risk and the balance of benefits and harms. The review had no dedicated funding.",
+  "key_quote": "In high-risk populations, ICS/LABA probably provides a small survival advantage over LABA/LAMA but increases pneumonia risk.",
+  "tags": [
+    "copd",
+    "therapeutics",
+    "trial",
+    "guidelines"
+  ],
+  "people": [
+    "Yuji Oba",
+    "Mona Pathak",
+    "Kurian Chandy"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-18T11:09:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203273/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43203273",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203273/",
+    "title": "Inhaled corticosteroid/long-acting β₂-agonist (ICS/LABA) versus long-acting β₂-agonist/long-acting muscarinic antagonist (LABA/LAMA) and monotherapies for chronic obstructive pulmonary disease (COPD): a systematic review and network meta-analysis.",
+    "author_name": "Yuji Oba, Mona Pathak, Kurian Chandy et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "The Cochrane database of systematic reviews",
+      "doi": "10.1002/14651858.CD015997.pub2",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis",
+        "Review"
+      ],
+      "first_author": "Yuji Oba"
+    }
+  },
+  "status": "ready"
+}
