@@ -46,6 +46,10 @@
   "shared": {
     "linkedin": "make",
     "linkedin_at": "2026-12-18T09:07:53+00:00",
-    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4wnfz4f3l2x"
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n4wnfz4f3l2x",
+    "featured_email": {
+      "to": "media@lungfoundation.com.au",
+      "at": "2026-12-18T10:48:35+00:00"
+    }
   }
 }
