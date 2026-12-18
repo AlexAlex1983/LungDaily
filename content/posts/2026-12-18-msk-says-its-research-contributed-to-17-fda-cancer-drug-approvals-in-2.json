@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-18-msk-says-its-research-contributed-to-17-fda-cancer-drug-approvals-in-2",
+  "headline": "MSK says its research contributed to 17 FDA cancer drug approvals in 2026",
+  "dek": "Memorial Sloan Kettering lists approvals across lung, breast and other cancers, including full approval of selpercatinib for RET fusion-positive cancers.",
+  "body": "Memorial Sloan Kettering Cancer Center (MSK) said its research helped secure US Food and Drug Administration (FDA) approvals for 17 drugs in 2026. According to the centre, the approvals cover common cancers such as lung, breast and pancreatic, as well as rare diseases including soft-tissue sarcoma and cholangiocarcinoma.\n\nFor lung cancer specialists, the most relevant entry is selpercatinib (Retevmo). The FDA granted full approval on 14 July for cancer anywhere in the body that carries a RET gene fusion, based on a trial overseen by Alexander Drilon, MD, Chief of MSK's Early Drug Development Service. Selpercatinib was originally approved for lung and thyroid cancers with RET gene fusions. MSK described the decision as an example of treating cancer by its genetic alteration rather than the location of the tumour.\n\nDr Drilon called the approval a pivotal moment in precision oncology. \"It extends hope across a broad landscape of tumor types, from lung and thyroid to pancreatic, ovarian, and even rare pediatric tumors,\" he said.\n\nMSK also listed several breast cancer approvals. These include vepdegestrant on 1 May, trastuzumab deruxtecan in early-stage HER2-positive disease on 15 May, datopotamab deruxtecan in advanced triple-negative disease on 22 May, and imlunestrant with abemaciclib on 18 September. The list also includes tirabrutinib, which received accelerated approval on 3 December for adults with primary central nervous system lymphoma who have had at least one prior line of therapy.",
+  "key_quote": "It extends hope across a broad landscape of tumor types, from lung and thyroid to pancreatic, ovarian, and even rare pediatric tumors.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Alexander Drilon",
+    "Komal Jhaveri",
+    "Shanu Modi",
+    "Tiffany Traina"
+  ],
+  "for_patients": "The US FDA has fully approved selpercatinib, a targeted drug, for cancers anywhere in the body that carry a RET gene fusion, a rare genetic change. It was previously approved for lung and thyroid cancers with this change.",
+  "category": "approvals",
+  "score": 5.0,
+  "created_at": "2026-12-18T08:13:43+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.mskcc.org/news/msk-research-led-to-17-fda-approvals-for-cancer-drugs-in-2026"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:9caad7069cc8ab33",
+    "source": "rss",
+    "url": "https://www.mskcc.org/news/msk-research-led-to-17-fda-approvals-for-cancer-drugs-in-2026",
+    "title": "MSK Research Led to 17 FDA Approvals for Cancer Drugs in 2026",
+    "author_name": "Memorial Sloan Kettering Cancer Center",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "MSK research contributed to 17 FDA cancer drug approvals in 2026, including lung cancer drugs such as zidesamtinib for advanced ROS1-positive NSCLC after prior ROS1 inhibitor therapy.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

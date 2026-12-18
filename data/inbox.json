@@ -1,5 +1,42 @@
 [
   {
+    "id": "x:2133694732077269435",
+    "source": "x",
+    "url": "https://x.com/LungAssociation/status/2133694732077269435",
+    "title": "",
+    "text": "What is it really like to live with a chronic cough? More than 700 people shared how chronic cough affects their sleep, work, relationships and emotional health, plus what they want healthcare providers to understand. https://t.co/BCYl1E5wZ6\n\nLINKED PAGE (https://www.lung.org/blog/chronic-cough-tips):\nLiving with chronic cough can take a significant social and emotional toll. Yet, because this common lung condition is often misunderstood, only those experiencing it truly appreciate its day-to-day impact. To better understand patients’ needs and the support that could make a difference, we surveyed more than 700 people from almost every state. Here’s what they had to say.\nThe words symptoms and signs are often used interchangeably, but it is helpful to understand the difference between a symptom (what you feel) and a sign (something your healthcare provider can see, measure or verify). Both symptoms and signs are important indicators to diagnose or manage a health condition. But when your tests come back normal, or within what is considered the reference range, it can create a disconnect.\n\"I feel like doctors think I am making it up because my tests are normal,” one survey participant explained. This is a common feeling with 41% of those surveyed reporting that there is a lack of concern about their chronic cough from their healthcare provider is a leading barrier to access treatment .\nBut you can have normal test results and still feel unwell. Both can be true, so a “everything came back normal\" response from a healthcare provider can rub the wrong way because you are not feeling normal. It is helpful to know that when a healthcare provider says this, they are just reporting test results, not judging you. Normal test results can be the start of a longer conversation, not the end of the discussion.\nTracking when your cough gets worse, what triggers your cough and what treatments or actions have and have not worked is important information for your healthcare provider. A referral to a specialist might make sense if you can’t get a clear diagnosis, or your current chronic cough treatment plan isn't working. Specialists can run additional tests to look for the cause of your cough. If a cause can be identified, it may be treated to the point that you cough less or not at all. A pulmonologist will suggest specific tests if lung disease is suspected. An ear, nose and throat specialist will suggest others for upper airway issues. A speech therapist may offer additional help if there is an issue with your vocal cords. Or a gastroenterologist if reflux disease might worsen your cough.\nHowever, only 33.4% of those surveys admit to seeing more than one or two doctors, and 10.9% admit they haven’t seen anyone. \"I would prefer to just stay at home until this is corrected,” one survey participant said.\nIt can be hard to tell, especially if you have already seen a provider and discussed an issue, when to bring it up again with the same or a new provider. One way to address this is to ask when they want you to see them again to check in on your chronic cough. This might be if it gets worse, but also if it doesn't get better by a certain date.\nSometimes addressing a medical concern is like peeling back an onion one layer at a time. That is why sometimes addressing one symptom at a time can improve your health and help work toward the overall goal of managing your chronic cough. For 49.4% of surveyed patients, physical symptoms such as bladder leakage, vomiting or chest pain accompany their cough.\nAnother 36.8% wake up at night and 43.3% are sleepy during the day because of their cough. \"I wake my husband up 2-3 times a night. I feel guilty about that. Also, because I have no energy, we don’t go do things that we normally enjoy,” one survey participant explained.\nSo, consider taking time in future healthcare visits to talk about these issues. Discuss how often your cough interrupts your sleep and create a treatment plan to help you sleep better. Explore what options are available to get you a good night's rest.\nTogether, you can brainstorm treatment ideas to get you closer to your goal. Unfortunately, you still might not get there. The benefit is you are having an open conversation with your healthcare provider about what is bothering you,",
+    "author_name": "American Lung Association",
+    "author_handle": "LungAssociation",
+    "author_url": "https://x.com/LungAssociation",
+    "author_headline": "American Lung Association is the leading organization working to save lives by improving #lunghealth and preventing lung disease. #breathe #breath #lungs",
+    "published_at": "2026-12-17T22:44:00+00:00",
+    "metrics": {
+      "likes": 2,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2133694732077269435",
+      "query_kind": "voices",
+      "links": [
+        "https://on.lung.org/3XHEx5z"
+      ],
+      "author_followers": 44376,
+      "author_id": "17049255",
+      "page_fetched": true,
+      "linked_url": "https://www.lung.org/blog/chronic-cough-tips"
+    },
+    "collected_at": "2026-12-18T05:09:27+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "ALA survey of 700+ people on living with chronic cough",
+      "at": "2026-12-18T08:13:01+00:00"
+    }
+  },
+  {
     "id": "pubmed:43205971",
     "source": "pubmed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43205971/",
@@ -27,192 +64,10 @@
     "triage": {
       "score": 7.0,
       "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Pharmacovigilance plus real-world cohort on trastuzumab deruxtecan lung toxicity",
-      "at": "2026-12-18T05:09:55+00:00"
-    }
-  },
-  {
-    "id": "rss:2cc2e5935fd97093",
-    "source": "rss",
-    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00356-5/fulltext?rss=yes",
-    "title": "[Articles] Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis",
-    "text": "In RCTs, long-acting monoclonal antibodies and RSV vaccines reduced or probably reduced medically attended RSV-related LRTI, hospitalisation, or severe disease during their intended protection periods. Real-world estimates were consistent in direction, although certainty was low or very low for most outcomes. Protection during the second RSV season was not shown after a single dose of nirsevimab in the first season, whereas RSVpreF and RSVpreF3 remained efficacious in the second season, with a reduced pooled point estimate.",
-    "author_name": "The Lancet Respiratory Medicine (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T23:30:01+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Lancet Respiratory Medicine"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 8.0,
-      "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Living meta-analysis of RSV immunisation efficacy, Lancet Respiratory Medicine",
-      "at": "2026-12-18T05:10:04+00:00"
-    }
-  },
-  {
-    "id": "linkedin:7539524966497730560",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/posts/lung-foundation-australia_what-does-the-latest-australian-burden-activity-7539524966497730560-mLV0",
-    "title": "",
-    "text": "🫁 What does the latest Australian Burden of Disease Study reveal about lung health? \n\nThe Australian Institute of Health and Welfare (AIHW)'s Australian Burden of Disease Study 2026 measures the impact of diseases and injuries on Australians' health. \n\nIt measures this in years of healthy life lost, accounting for both time spent living with illness and lives cut short by premature death. \n\nThe latest findings highlight the significant impact of lung disease and the opportunities to improve lung health outcomes. \n\nKey findings include: \n\n🫁 Severe bronchiectasis has been recognised separately for the first time, with an estimated 13,213 years of healthy life lost in 2026 and significant geographic inequities identified. Data from the Australian Bronchiectasis Registry, a Lung Foundation Australia funded project, helped inform these estimates. \n\n🫁 COPD remains one of Australia's leading causes of health loss, ranking third in 2026 and accounting for an estimated 256,525 years of healthy life lost. \n\n🫁 Lung cancer continues to have a substantial impact, ranking seventh for overall health loss. It caused more health loss than any other cancer in 2026.  \n\n🫁 Prevention remains a significant opportunity, with an estimated 72% of health loss from COPD and 79% from lung cancer attributable to risk factors such as tobacco use, air pollution and workplace hazards. \n\nThese findings reinforce the value of better data and the importance of continued investment in prevention, research and care. \n\n📖 Explore the full findings: https://lnkd.in/gsfB3gra \n\nSource: Australian Institute of Health and Welfare, Australian Burden of Disease Study 2026. Figures for 2026 are projected estimates. \n\nData note: Bronchiectasis estimates capture severe bronchiectasis only and do not represent the full health burden of the condition in Australia.",
-    "author_name": "Lung Foundation Australia",
-    "author_handle": "",
-    "author_url": "https://www.linkedin.com/company/lung-foundation-australia/posts",
-    "author_headline": "8,292 followers",
-    "published_at": "2026-12-18T03:00:29+00:00",
-    "metrics": {
-      "likes": 8,
-      "reposts": 1,
-      "comments": 0
-    },
-    "extra": {
-      "urn": "urn:li:ugcPost:7539524964568313856",
-      "embed_url": "",
-      "via": "profiles"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Lung Foundation Australia shares national burden data, first separate bronchiectasis estimate",
-      "at": "2026-12-18T05:09:55+00:00"
-    }
-  },
-  {
-    "id": "rss:0258d6f9f665a152",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVTRzA4QW50WC1wT0xuSUxXYlhfYTlHQjZoUFlqalJUWWNQQVF5NHdtMDFlb2djdUZ5Y2d0dnpheVZHQ1JYN0xsbDRWNm5NOU9hUzJfLVMzWDdYMDdCTVlkUkFOd29Ua2ZkaWljbVlLOFQ5OXlPR3RlcFpUOUFaVWRtRDNDYURjcmZHSFBROG5tMHJPbHpkX0pabUtGVzFuOHlRd2xTdURTdzdETDlUVlVCSkE3OURsSHRFckdzZ09GT1hDWDAw?oc=5",
-    "title": "Asthma drug linked to higher risk of insomnia and nightmares in young children, experts say",
-    "text": "Asthma drug linked to higher risk of insomnia and nightmares in young children, experts say The Independent",
-    "author_name": "The Independent",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T23:30:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — asthma"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study on asthma drug and sleep problems in young children",
-      "at": "2026-12-18T05:10:04+00:00"
-    }
-  },
-  {
-    "id": "rss:56c7bee03f001f42",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RXZ5VmJHWnBoa1Q1cDRyVlZpSTFwZnVfT1dVT1NSeU9IM25yYmQxUHBSMTVRT2l2ZjN1ci12OGMtYlA0SGtaMU9jc0pDWU52anZIaVdEYTVEZXVKYVRreDE0c1AxUQ?oc=5",
-    "title": "New Study Examines Whether Smoking History Alone Is Enough for Lung Cancer Screening - Lung Cancer Europe",
-    "text": "New Study Examines Whether Smoking History Alone Is Enough for Lung Cancer Screening - Lung Cancer Europe Oncodaily",
-    "author_name": "Oncodaily",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T22:46:54+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — lung cancer screening"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study questions smoking history alone for lung screening eligibility",
-      "at": "2026-12-18T05:10:04+00:00"
-    }
-  },
-  {
-    "id": "rss:256f3218791f8bb5",
-    "source": "rss",
-    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00396-6/fulltext?rss=yes",
-    "title": "[Comment] Respiratory syncytial virus immunisation in the real world",
-    "text": "Respiratory syncytial virus (RSV) is a leading cause of lower respiratory tract infection (LRTI) in infants and young children, accounting for an estimated 3·6 million acute LRTI hospital admissions and 101 400 deaths annually among children younger than 5 years worldwide.1 The RSV prevention landscape has changed substantially over the past 5 years. Several RSV prevention products targeting infants have been approved and are increasingly being implemented globally. These products include the maternal RSVpreF vaccine and the long-acting monoclonal antibodies, nirsevimab and clesrovimab, administered to infants.",
-    "author_name": "The Lancet Respiratory Medicine (2026)",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T23:30:05+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Lancet Respiratory Medicine"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Lancet Respiratory Medicine comment on real-world RSV immunisation",
-      "at": "2026-12-18T05:10:04+00:00"
-    }
-  },
-  {
-    "id": "x:2133694732077269435",
-    "source": "x",
-    "url": "https://x.com/LungAssociation/status/2133694732077269435",
-    "title": "",
-    "text": "What is it really like to live with a chronic cough? More than 700 people shared how chronic cough affects their sleep, work, relationships and emotional health, plus what they want healthcare providers to understand. https://t.co/BCYl1E5wZ6",
-    "author_name": "American Lung Association",
-    "author_handle": "LungAssociation",
-    "author_url": "https://x.com/LungAssociation",
-    "author_headline": "American Lung Association is the leading organization working to save lives by improving #lunghealth and preventing lung disease. #breathe #breath #lungs",
-    "published_at": "2026-12-17T22:44:00+00:00",
-    "metrics": {
-      "likes": 2,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2133694732077269435",
-      "query_kind": "voices",
-      "links": [
-        "https://on.lung.org/3XHEx5z"
-      ],
-      "author_followers": 44376,
-      "author_id": "17049255"
-    },
-    "collected_at": "2026-12-18T05:09:27+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Patient survey on chronic cough; generic awareness with some data",
-      "at": "2026-12-18T05:09:35+00:00"
+      "reason": "Notable T-DXd ILD pharmacovigilance and real-world cohort study in EJRS",
+      "at": "2026-12-18T08:13:01+00:00"
     }
   }
 ]

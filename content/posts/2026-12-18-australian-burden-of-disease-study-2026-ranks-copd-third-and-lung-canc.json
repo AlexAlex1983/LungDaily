@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc",
+  "headline": "Australian Burden of Disease Study 2026 ranks COPD third and lung cancer seventh for health loss",
+  "dek": "Lung Foundation Australia highlighted AIHW findings including the first separate estimate for severe bronchiectasis and the share of COPD and lung cancer burden linked to risk factors.",
+  "body": "Lung Foundation Australia summarised findings from the Australian Institute of Health and Welfare (AIHW) Australian Burden of Disease Study 2026 in a LinkedIn post. The study measures the impact of diseases and injuries in years of healthy life lost, covering both time lived with illness and premature death. The figures for 2026 are projected estimates.\n\nSevere bronchiectasis has been recognised separately for the first time, with an estimated 13,213 years of healthy life lost in 2026 and significant geographic inequities identified. According to the organisation, data from the Australian Bronchiectasis Registry, a project funded by Lung Foundation Australia, helped inform these estimates. A data note says the bronchiectasis estimates capture severe bronchiectasis only and do not represent the full health burden of the condition in Australia.\n\nCOPD remains one of the country's leading causes of health loss, ranking third in 2026 with an estimated 256,525 years of healthy life lost. Lung cancer ranked seventh for overall health loss and caused more health loss than any other cancer in 2026.\n\nAn estimated 72% of health loss from COPD and 79% from lung cancer was attributable to risk factors such as tobacco use, air pollution and workplace hazards. Lung Foundation Australia said the findings reinforce the value of better data and the importance of continued investment in prevention, research and care.",
+  "key_quote": "COPD remains one of Australia's leading causes of health loss, ranking third in 2026 and accounting for an estimated 256,525 years of healthy life lost.",
+  "tags": [
+    "copd",
+    "lung-cancer",
+    "bronchiectasis",
+    "tobacco",
+    "air-pollution"
+  ],
+  "people": [],
+  "for_patients": "A national Australian study estimates COPD is the third-largest cause of lost healthy life and lung cancer the seventh. Severe bronchiectasis was counted separately for the first time. Most of the COPD and lung cancer burden was linked to risk factors such as smoking.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-18T08:13:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7539524964568313856",
+    "url": "https://www.linkedin.com/posts/lung-foundation-australia_what-does-the-latest-australian-burden-activity-7539524966497730560-mLV0"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7539524966497730560",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/lung-foundation-australia_what-does-the-latest-australian-burden-activity-7539524966497730560-mLV0",
+    "title": "",
+    "author_name": "Lung Foundation Australia",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/lung-foundation-australia/posts",
+    "published_at": "2026-12-18T03:00:29+00:00",
+    "extra": {
+      "urn": "urn:li:ugcPost:7539524964568313856",
+      "embed_url": "",
+      "via": "profiles"
+    }
+  },
+  "status": "ready"
+}

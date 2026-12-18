@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-18-rsv-antibodies-and-vaccines-reduced-severe-disease-in-trials-second-se",
+  "headline": "RSV antibodies and vaccines reduced severe disease in trials; second-season protection differed by product",
+  "dek": "A rapid living meta-analysis found RSV immunisation reduced or probably reduced medically attended infection and severe disease in trials, with low-certainty real-world evidence.",
+  "body": "A rapid living systematic evidence synthesis and meta-analysis published in The Lancet Respiratory Medicine has assessed the efficacy and real-world effectiveness of respiratory syncytial virus (RSV) immunisation strategies in infants and older adults.\n\nAccording to the study, in randomised controlled trials, long-acting monoclonal antibodies and RSV vaccines reduced, or probably reduced, medically attended RSV-related lower respiratory tract infection (LRTI), hospitalisation, or severe disease during their intended protection periods. Real-world estimates were consistent in direction, although certainty of the evidence was low or very low for most outcomes.\n\nThe analysis also examined protection in a second RSV season. According to the study, protection during the second season was not shown after a single dose of nirsevimab given in the first season. By contrast, RSVpreF and RSVpreF3 remained efficacious in the second season, with a reduced pooled point estimate.",
+  "key_quote": "Protection during the second RSV season was not shown after a single dose of nirsevimab in the first season",
+  "tags": [
+    "guidelines",
+    "paediatrics",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "A review of studies found that RSV antibodies and vaccines reduced severe RSV illness in trials, in infants and older adults. Evidence from real-world use points the same way but is less certain.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-18T08:13:29+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00356-5/fulltext?rss=yes"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:2cc2e5935fd97093",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00356-5/fulltext?rss=yes",
+    "title": "[Articles] Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis",
+    "author_name": "The Lancet Respiratory Medicine (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T23:30:01+00:00",
+    "extra": {
+      "feed": "Lancet Respiratory Medicine"
+    }
+  },
+  "status": "ready"
+}

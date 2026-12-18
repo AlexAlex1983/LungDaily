@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Friday, 18 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "GSK caps 2026 M&A run with up to $1.4B respiratory bispecific deal",
+      "url": "https://www.fiercebiotech.com/biotech/gsk-caps-2026-ma-run-14b-respiratory-bispecific-deal",
+      "publisher": "Fierce Biotech",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "GSK agreed to acquire Clement Therapeutics for up to $1.4 billion, gaining CMT-133, a phase 1 bispecific antibody targeting TSLP and IL-33 for COPD and asthma. The deal includes an undisclosed upfront payment plus milestones."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.eurekalert.org/news-releases/1153748",
+      "publisher": "Adelaide University (EurekAlert press release)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study, led by Adelaide University with SA Health and GSK, is the first major long-term COPD cohort in Australia. It will use AI and deep learning on clinical, imaging and molecular data to identify biomarkers, COPD subtypes and patients at risk of severe decline."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A Thorax study found asthma deaths among UK 10-24-year-olds fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Young people from poorer areas and some ethnic minority groups remain at greatest risk, and the UK still ranks among high-income countries with the highest youth asthma mortality."
+    },
+    {
+      "title": "Asthma, Allergy Risk Might Be Detectable Within The First Weeks Of Life",
+      "url": "https://www.usnews.com/news/health-news/articles/2026-12-17/asthma-allergy-risk-might-be-detectable-within-the-first-weeks-of-life",
+      "publisher": "HealthDay / U.S. News & World Report",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study analysing nasal swabs from more than 400 infants at four US sites found airway gene-activity patterns in the first weeks and months of life linked to later allergic disease. Researchers said it is too early to use these patterns to predict which children will develop asthma."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "PAHO/WHO",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026-2031) to strengthen the health sector's role in tackling air pollution. It is informed by the WHO global roadmap on air pollution and health."
+    },
+    {
+      "title": "FDA Approves Galleri: Can a Multi-Cancer Blood Test Transform Lung Cancer Detection Beyond Low-Dose CT?",
+      "url": "https://oncodaily.com/lung-oncology/galleri-lung",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "The FDA approved GRAIL's Galleri multi-cancer blood test on 15 December 2026. The article notes the approval does not change the recommendation of low-dose CT for lung cancer screening."
+    },
+    {
+      "title": "MSK Research Led to 17 FDA Approvals for Cancer Drugs in 2026",
+      "url": "https://www.mskcc.org/news/msk-research-led-to-17-fda-approvals-for-cancer-drugs-in-2026",
+      "publisher": "Memorial Sloan Kettering Cancer Center",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "MSK research contributed to 17 FDA cancer drug approvals in 2026, including lung cancer drugs such as zidesamtinib for advanced ROS1-positive NSCLC after prior ROS1 inhibitor therapy."
+    }
+  ]
+}
