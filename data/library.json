@@ -404,7 +404,8 @@
     "2026-12-17-sevabertinib-produces-durable-responses-in-previously-untreated-her2-m": "ctscan/ctscan-03.jpg",
     "2026-12-17-sevabertinib-first-line-in-her2-mutant-nsclc-75-response-rate-in-soho": "ctscan/ctscan-13.jpg",
     "2026-12-17-jose-luis-castro-europe-knows-how-to-treat-lung-disease-yet-inequality": "airways/airways-21.jpg",
-    "2026-12-17-jose-luis-castro-lung-health-will-be-shaped-in-primary-care-as-much-as": "lungs/lungs-16.jpg"
+    "2026-12-17-jose-luis-castro-lung-health-will-be-shaped-in-primary-care-as-much-as": "lungs/lungs-16.jpg",
+    "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre": "research/research-17.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -517,7 +518,7 @@
     "research/research-16.jpg": 394,
     "asthma/asthma-07.jpg": 341,
     "globe/globe-20.jpg": 110,
-    "research/research-17.jpg": 240,
+    "research/research-17.jpg": 406,
     "pharma/pharma-21.jpg": 390,
     "tobacco/tobacco-02.jpg": 113,
     "tobacco/tobacco-01.jpg": 114,
@@ -628,5 +629,5 @@
     "xray/xray-12.jpg": 392,
     "lungs/lungs-16.jpg": 405
   },
-  "counter": 405
+  "counter": 406
 }

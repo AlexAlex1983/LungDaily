@@ -46,5 +46,7 @@
       "first_author": "Viktor Wintzell"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T06:00:31+00:00",
+  "shared": {}
 }
