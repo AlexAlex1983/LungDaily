@@ -50,5 +50,7 @@
       "first_author": "Yuji Oba"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T13:00:31+00:00",
+  "shared": {}
 }

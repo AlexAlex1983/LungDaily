@@ -410,7 +410,8 @@
     "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc": "airways/airways-25.jpg",
     "2026-12-18-rsv-antibodies-and-vaccines-reduced-severe-disease-in-trials-second-se": "research/research-01.jpg",
     "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s": "ctscan/ctscan-16.jpg",
-    "2026-12-18-ers-congress-2027-in-milan-to-run-saturday-to-tuesday-under-new-format": "events/events-12.jpg"
+    "2026-12-18-ers-congress-2027-in-milan-to-run-saturday-to-tuesday-under-new-format": "events/events-12.jpg",
+    "2026-12-18-cochrane-review-ics-laba-may-give-small-survival-edge-over-laba-lama-i": "research/research-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -531,7 +532,7 @@
     "airways/airways-16.jpg": 338,
     "pollution/pollution-01.jpg": 284,
     "research/research-01.jpg": 409,
-    "research/research-04.jpg": 262,
+    "research/research-04.jpg": 412,
     "research/research-20.jpg": 267,
     "pollution/pollution-14.jpg": 285,
     "asthma/asthma-12.jpg": 343,
@@ -636,5 +637,5 @@
     "data/data-11.jpg": 407,
     "events/events-12.jpg": 411
   },
-  "counter": 411
+  "counter": 412
 }
