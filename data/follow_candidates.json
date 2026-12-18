@@ -10,10 +10,10 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 89,
+    "seen": 90,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47440
+    "followers": 47441
   },
   "erspublications": {
     "id": "424241621",
@@ -42,10 +42,10 @@
   "lungassociation": {
     "id": "17049255",
     "username": "LungAssociation",
-    "seen": 14,
+    "seen": 15,
     "name": "American Lung Association",
     "bio": "American Lung Association is the leading organization working to save lives by improving #lunghealth and preventing lung disease. #breathe #breath #lungs",
-    "followers": 44376
+    "followers": 44378
   },
   "atscommunity": {
     "id": "50076632",
@@ -1038,5 +1038,13 @@
     "name": "Y C Gary Lee",
     "bio": "Professor, University of Western Australia; Chest Physician, Sir Charles Gairdner Hosp; Head, Pleural Med Unit, Inst for Respiratory Health. Views are my own.",
     "followers": 2829
+  },
+  "samarshadly": {
+    "id": "248058364",
+    "username": "Samarshadly",
+    "seen": 1,
+    "name": "Samar Shadly. MD,IFMCP",
+    "bio": "Integrative Functional Pulmonologist | Consultant Lung Transplant | Pulmonary Hypertension | interstitial lung disease #Functional_Medicine",
+    "followers": 327
   }
 }

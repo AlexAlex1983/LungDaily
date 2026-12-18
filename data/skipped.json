@@ -1,115 +1,5 @@
 [
   {
-    "at": "2026-12-03T17:11:44+00:00",
-    "id": "x:2128535284577140835",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "Angela Quental, MD",
-    "title": "Observational and prescription-based, but useful: in 324,238 Welsh births, risks tied to asthma drugs in pregnancy rose with the number of drug classes and spre",
-    "url": "https://x.com/asquental/status/2128535284577140835",
-    "why": "writer: Single-sentence post; no journal, outcomes or methods to build an article"
-  },
-  {
-    "at": "2026-12-03T17:11:57+00:00",
-    "id": "x:2128533517499855179",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ATS Blue Journal",
-    "title": "Impact of a large-scale mold intervention in public housing on asthma emergency department visits #asthma #NYC @atscommunity \nhttps://t.co/kpfZqLA5vY",
-    "url": "https://x.com/ATSBlueEditor/status/2128533517499855179",
-    "why": "writer: Only a title and link; no findings or facts to report."
-  },
-  {
-    "at": "2026-12-03T17:12:01+00:00",
-    "id": "x:2128504759078326622",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "World Health Organization (WHO)",
-    "title": "For every US$1 spent on disability-inclusive prevention and care of noncommunicable diseases, governments could expect a return of US$10.\n\nDisability inclusion ",
-    "url": "https://x.com/WHO/status/2128504759078326622",
-    "why": "writer: Single statistic in a short post with only links; too thin"
-  },
-  {
-    "at": "2026-12-03T17:12:03+00:00",
-    "id": "x:2128504665440485494",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): Original COPD research highlights that sex-specific machine learning models capture disease-relevant fe",
-    "url": "https://x.com/accpchest/status/2128504665440485494",
-    "why": "writer: Teaser post with no study data, methods or results to report."
-  },
-  {
-    "at": "2026-12-03T17:12:06+00:00",
-    "id": "x:2128519822916890755",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "Less invasive surfactant administration (LISA) reduces the risk for mechanical ventilation and bronchopulmonary dysplasia. This review provides insight into the",
-    "url": "https://x.com/ERSpublications/status/2128519822916890755",
-    "why": "writer: Teaser post with one claim and a link; too thin for an article"
-  },
-  {
-    "at": "2026-12-03T20:10:47+00:00",
-    "id": "rss:47481a067020dd57",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "GenomeWeb",
-    "title": "Illumina’s TruSight Nabs FDA Approval as CDx for Eli Lilly’s Retevmo",
-    "url": "https://www.genomeweb.com/business-news/regulatory/fda/approval/gnw-illumina-expanded-fda-approval-cancer-assay-20261202/",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-03T20:11:10+00:00",
-    "id": "x:2128519735536955604",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read more of the latest research from the upcoming issue (December 8): Original research shows that coexisting emphysema is important in IPF and n",
-    "url": "https://x.com/accpchest/status/2128519735536955604",
-    "why": "writer: Teaser post with one general finding; too thin for an article"
-  },
-  {
-    "at": "2026-12-04T05:09:10+00:00",
-    "id": "rss:2adf47f905337219",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Health and Me",
-    "title": "Nearly 8 In 10 Asian Women With Lung Cancer Never Smoked: JAMA Study",
-    "url": "https://www.healthandme.com/health-news/nearly-8-in-10-asian-women-with-lung-cancer-never-smoked-jama-study-article-156606955",
-    "why": "source too thin (16 words of text)"
-  },
-  {
-    "at": "2026-12-04T11:08:40+00:00",
-    "id": "x:2128800274663760161",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERR: The lung's antifibrotic prostanoid brakes are disabled in IPF and PPF. Treprostinil's multi-receptor engagement has the potential to restore some of these ",
-    "url": "https://x.com/ERSpublications/status/2128800274663760161",
-    "why": "writer: Single-sentence teaser; too little stated for a full article"
-  },
-  {
-    "at": "2026-12-04T14:29:29+00:00",
-    "id": "x:2128851882009354600",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "INSIDE LOOK 👀 Read from the upcoming issue (December 8): What is the vaccine effectiveness of adjuvanted respiratory syncytial virus prefusion F3 vaccination ag",
-    "url": "https://x.com/accpchest/status/2128851882009354600",
-    "why": "writer: Teaser post poses a research question only; no findings or data."
-  },
-  {
     "at": "2026-12-04T20:09:46+00:00",
     "id": "rss:f793e8dc6a9a5d32",
     "kind": "thin",
@@ -867,5 +757,16 @@
     "title": "Original research suggests that a single moderate exacerbation identifies patients at increased risk of future exacerbations and mortality, supporting their cla",
     "url": "https://x.com/accpchest/status/2133608181876031791",
     "why": "writer: Single-sentence teaser with no study design, data or authors"
+  },
+  {
+    "at": "2026-12-18T17:13:37+00:00",
+    "id": "x:2133955468124905944",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "Original research found that among adults hospitalized with acute hypoxemia, peripheral oxygen saturation values measured simultaneously by two pulse oximeters ",
+    "url": "https://x.com/accpchest/status/2133955468124905944",
+    "why": "writer: Single-sentence teaser; no sample size, methods, authors or journal detail for an article."
   }
 ]
