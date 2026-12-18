@@ -417,7 +417,8 @@
     "2026-12-18-new-antibiotic-saskemycin-selectively-kills-mycobacterium-tuberculosis": "cells/cells-14.jpg",
     "2026-12-18-ala-survey-41-of-people-with-chronic-cough-cite-lack-of-provider-conce": "data/data-06.jpg",
     "2026-12-18-josh-farkas-no-good-data-that-antivirals-help-icu-patients-with-influe": "cells/cells-16.jpg",
-    "2026-12-18-msk-says-its-research-contributed-to-17-fda-cancer-drug-approvals-in-2": "pharma/pharma-23.jpg"
+    "2026-12-18-msk-says-its-research-contributed-to-17-fda-cancer-drug-approvals-in-2": "pharma/pharma-23.jpg",
+    "2026-12-18-airfield-bio-launches-with-285m-series-a-to-develop-copd-and-asthma-an": "asthma/asthma-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -478,7 +479,7 @@
     "xray/xray-01.jpg": 56,
     "cells/cells-06.jpg": 57,
     "ctscan/ctscan-03.jpg": 402,
-    "asthma/asthma-11.jpg": 271,
+    "asthma/asthma-11.jpg": 419,
     "globe/globe-02.jpg": 60,
     "pharma/pharma-12.jpg": 353,
     "events/events-02.jpg": 62,
@@ -646,5 +647,5 @@
     "data/data-06.jpg": 416,
     "cells/cells-16.jpg": 417
   },
-  "counter": 418
+  "counter": 419
 }

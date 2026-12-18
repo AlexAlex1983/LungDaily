@@ -6204,55 +6204,6 @@
     "status": "held"
   },
   {
-    "slug": "2026-12-18-airfield-bio-launches-with-285m-series-a-to-develop-copd-and-asthma-an",
-    "headline": "Airfield Bio launches with $285m Series A to develop COPD and asthma antibody",
-    "dek": "The company will advance AB-6725, a bispecific antibody targeting TSLP and IL-33, into clinical development in COPD and asthma, according to a post on X.",
-    "body": "Airfield Bio has launched with $285 million in Series A financing, according to a post on X by Business-News-Today.com.\n\nThe company will use the funds to advance AB-6725, a bispecific antibody targeting TSLP and IL-33. The post said Airfield Bio will pursue clinical development programmes in chronic obstructive pulmonary disease (COPD) and asthma.\n\nThe post named RA Capital Management and Forbion among the backers, alongside other life sciences investors. It described the company's focus as biologic treatments for COPD and asthma.",
-    "key_quote": "AirfieldBio has launched with $285 million in Series A financing to advance AB-6725, a bispecific antibody targeting TSLP and IL-33.",
-    "tags": [
-      "copd",
-      "asthma",
-      "therapeutics"
-    ],
-    "people": [],
-    "for_patients": "",
-    "category": "research",
-    "score": 8.0,
-    "created_at": "2026-12-18T11:09:40+00:00",
-    "checker": {
-      "pass": false,
-      "issues": [
-        "body length 87 words outside limits"
-      ]
-    },
-    "embed": {
-      "type": "x",
-      "tweet_id": "2133870793499320780",
-      "url": "https://x.com/BNTBriefing/status/2133870793499320780"
-    },
-    "mentions": [],
-    "source": {
-      "id": "x:2133870793499320780",
-      "source": "x",
-      "url": "https://x.com/BNTBriefing/status/2133870793499320780",
-      "title": "",
-      "author_name": "Business-News-Today.com",
-      "author_handle": "BNTBriefing",
-      "author_url": "https://x.com/BNTBriefing",
-      "published_at": "2026-12-18T10:23:37+00:00",
-      "extra": {
-        "tweet_id": "2133870793499320780",
-        "query_kind": "keywords",
-        "links": [
-          "https://pharmadevicenews.com/airfield-bio-launches-with-285m-to-develop-next-generation-biologic-treatments-for-copd-and-asthma/"
-        ],
-        "author_followers": 2111,
-        "author_id": "39928970"
-      }
-    },
-    "status": "held"
-  },
-  {
     "slug": "2026-12-18-ctd-ild-shows-better-progression-free-survival-than-non-ctd-ild-in-rou",
     "headline": "CTD-ILD shows better progression-free survival than non-CTD ILD in routine care, ERJ Open Research study finds",
     "dek": "ERS Publications said the study found less FVC decline in CTD-ILD, while transplant-free survival was similar between the two groups.",
