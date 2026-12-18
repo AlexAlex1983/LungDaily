@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-17-depemokimab-s-reduction-in-asthma-exacerbations-maintained-over-two-ye",
+  "slug": "2026-12-18-depemokimab-s-reduction-in-asthma-exacerbations-maintained-over-two-ye",
   "headline": "Depemokimab's reduction in asthma exacerbations maintained over two years, Dr. Wechsler says",
   "dek": "Dr. Wechsler discussed SWIFT-1 and 2 and the AGILE extension, saying depemokimab's effect on exacerbations in severe eosinophilic asthma was sustained with no new safety signals.",
   "body": "Dr. Wechsler discussed long-term findings on depemokimab, a long-acting anti-IL-5 therapy, in severe eosinophilic asthma in an interview published by DocWireNews. The interview covered the SWIFT-1 and 2 trials and the AGILE extension study.\n\nDr. Wechsler said depemokimab is a monoclonal antibody with a modified YTE within the CH2 domain of the Fc region, which allows an increased half-life, extended dosing and enhanced binding affinity. SWIFT-1 and 2 enrolled people with moderate to severe asthma, some degree of eosinophilia and exacerbations in the prior year. The 52-week trials compared depemokimab with placebo. AGILE let participants continue on open-label depemokimab for two years to assess long-term safety and exacerbation rates.\n\nAccording to Dr. Wechsler, patients had more than two exacerbations a year at baseline. In SWIFT-1 and 2 this fell to around 0.51 a year, about a 54% reduction compared with placebo. In the second year, exacerbation rates remained low at roughly 0.55 to 0.58 a year, both in those who continued depemokimab and in those who had received placebo in the first year.\n\nDr. Wechsler said AGILE also showed a sustained reduction in eosinophils and sustained improvements in asthma control, asthma quality of life and lung function. He described the safety and efficacy findings as reassuring and said no new safety signals were observed.",
@@ -39,5 +39,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T10:00:35+00:00",
+  "shared": {}
 }
