@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s",
+  "headline": "Higher comorbidity burden linked to worse outcomes after lung cancer screening in 31,795-person cohort",
+  "dek": "A multicentre cohort study found that people screened for lung cancer with more comorbidities had higher cancer risk, fewer surgeries and markedly higher five-year mortality.",
+  "body": "A study in the Annals of the American Thoracic Society has examined how comorbidity and frailty relate to lung cancer screening outcomes. The Personalized Lung Cancer Screening (PLuS) Study, led by Gerard A Silvestri, Shama Karanth, Alison S Rustagi and colleagues, was a multicentre cohort analysis.\n\nThe cohort comprised 31,795 people who underwent at least one low-dose CT scan for lung cancer screening between 2016 and 2022, identified through the electronic health record. Comorbidity burden was categorised with the Elixhauser Comorbidity Index: 33% of participants had 0-1 comorbidities, 32% had 2-3, and 35% had four or more. The researchers used survival, competing risk and multivariable regression analyses, adjusting for demographic and clinical characteristics.\n\nThe five-year risk of a lung cancer diagnosis rose with comorbidity level, at 2.2%, 2.8% and 3.3% across the three groups (p < 0.001). Among 696 diagnosed cancers, the proportion of interval cancers, defined as those diagnosed within 15 months of a negative screening result, rose from 9.4% to 14.4% and 18.3% (p = 0.028). Surgery rates fell as comorbidity increased, at 50.3%, 45.8% and 39.0% (p = 0.046), while the share of patients receiving no treatment rose from 11% to 16% and 20% (p = 0.037).\n\nFive-year mortality increased substantially with comorbidity burden, at 4.1%, 8.0% and 18.2% (p < 0.001). In adjusted analyses, higher comorbidity burden and greater frailty were each independently associated with worse overall survival.\n\nThe authors concluded that people undergoing screening with a higher comorbidity burden are at increased risk of developing lung cancer but may be less likely to benefit from screening. They said the findings underscore the importance of incorporating comorbidity and frailty assessment into shared decision-making and follow-up for lung cancer screening.",
+  "key_quote": "Individuals undergoing LCS with higher comorbidity burden are at increased risk for developing lung cancer but may be less likely to benefit from screening.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [
+    "Gerard A Silvestri",
+    "Shama Karanth",
+    "Alison S Rustagi"
+  ],
+  "for_patients": "A study of nearly 32,000 people screened for lung cancer found that those with more other health conditions had a higher chance of lung cancer, were less likely to have surgery, and were more likely to die within five years.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T05:11:00+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206147/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206147",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206147/",
+    "title": "Comorbidity, Frailty and Lung Cancer Screening Outcomes in a Multicenter Cohort: The Personalized Lung Cancer Screening (PLuS) Study.",
+    "author_name": "Gerard A Silvestri, Shama Karanth, Alison S Rustagi et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Annals of the American Thoracic Society",
+      "doi": "10.1093/annalsats/aaoag387",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Gerard A Silvestri"
+    }
+  },
+  "status": "ready"
+}

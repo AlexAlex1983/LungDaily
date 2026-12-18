@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre",
+  "headline": "Montelukast linked to 40% higher risk of sleep-related disorders in preschool children",
+  "dek": "A Swedish nationwide cohort study in Thorax found a higher rate of sleep-related disorders with montelukast than with inhaled corticosteroids, with the highest risk in the youngest children.",
+  "body": "Starting montelukast was associated with an increased risk of sleep-related disorders in preschool children compared with inhaled corticosteroids (ICS), according to a nationwide cohort study published in Thorax.\n\nThe researchers, led by Viktor Wintzell, Philip Brenner and Linda Halldner, used Swedish clinical practice data from July 2005 to December 2024. They noted that analyses of spontaneous reports had signalled a possible increase in sleep disturbance with montelukast, particularly in young children, but that observational evidence was scarce. Using a prevalent new-user design, they estimated the equivalent of the per-protocol effect of initiating montelukast versus initiating or continuing ICS. Sleep-related disorders were defined using diagnosis codes and drug dispensings.\n\nThe study identified 69,715 episodes of new montelukast use and 844,758 episodes of ICS use, with mean follow-up of 4.7 and 5.8 months respectively. There were 721 events of sleep-related disorders during montelukast episodes and 6,201 during ICS episodes. Adjusted incidence rates were 2.6 and 1.8 events per 100 patient-years, respectively. The adjusted hazard ratio for montelukast was 1.40 (95% CI 1.28 to 1.53).\n\nIn analyses stratified by age, including a post hoc analysis of children aged 6–17 years, hazard ratios ranged from 1.46 in the youngest children to 0.94 in the oldest. Other subgroup and sensitivity analyses were consistent with the primary analysis.\n\nThe authors concluded that montelukast increased the risk of sleep-related disorders by 40% in preschool children, and that the association appeared to be age-dependent, with higher risk in the youngest children.",
+  "key_quote": "We found that montelukast increased the risk of sleep-related disorders by 40% in preschool children.",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "therapeutics",
+    "pharmacovigilance"
+  ],
+  "people": [
+    "Viktor Wintzell",
+    "Philip Brenner",
+    "Linda Halldner"
+  ],
+  "for_patients": "A large Swedish study found that young children starting montelukast had more sleep-related disorders than those using inhaled corticosteroids, with the highest risk in the youngest children. The risk appeared to fall with age.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-18T05:10:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206139/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43206139",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206139/",
+    "title": "Montelukast and the risk of sleep-related disorders in preschool children: a Swedish nationwide cohort study.",
+    "author_name": "Viktor Wintzell, Philip Brenner, Linda Halldner et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225376",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Viktor Wintzell"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a",
+  "headline": "Bronchiectasis incidence and prevalence in England rose between 2010 and 2025, study finds",
+  "dek": "Analysis of primary care records covering 85,950 adults found incidence and prevalence increased, while exacerbation and mortality trends were more complex.",
+  "body": "The incidence and prevalence of bronchiectasis in England increased between 2010 and 2025, according to a study published in The European Respiratory Journal. The authors, led by Leah N Deshler, Philip W Stone and Sarah Cook, noted that incidence and prevalence are rising globally but that no recent data existed for England.\n\nThe researchers used Clinical Practice Research Datalink (CPRD) Aurum data linked with secondary care data, including adults with bronchiectasis between 1 January 2010 and 31 December 2025. They defined 85,950 patients. Median age at the start of follow-up was 70 years (interquartile range 61-78), and over half were female.\n\nIncidence rose from 0.39 per 1000 person-years (95% CI: 0.38-0.40) in 2010 to 0.55 per 1000 person-years (95% CI: 0.54-0.57) in 2025, excluding a decrease in 2020-2021. Point prevalence increased from 0.19% (95% CI: 0.18-0.19) in 2010 to 0.55% (95% CI: 0.55-0.56) in 2025.\n\nExacerbation rates fell from 53.15 per 100 person-years (95% CI: 52.11-54.20) in 2010 to 45.42 per 100 person-years (95% CI: 44.85-45.99) in 2019. Rates after 2019 showed a sharp decrease in 2020-2021, followed by an increase. Exacerbation rates were higher among those with more frequent exacerbations at baseline.\n\nCrude all-cause mortality rates increased from 2010 and were stable from 2015, apart from a slight increase around 2020 followed by a decrease in 2023. The authors concluded that changes in exacerbation and mortality rates over time were more complex than the rises in incidence and prevalence.",
+  "key_quote": "Incidence and prevalence of bronchiectasis increased, while changes in exacerbation and mortality rates over time were more complex.",
+  "tags": [
+    "bronchiectasis",
+    "primary-care",
+    "diagnostics"
+  ],
+  "people": [
+    "Leah N Deshler",
+    "Philip W Stone",
+    "Sarah Cook"
+  ],
+  "for_patients": "A study of health records in England found that more people were being diagnosed with bronchiectasis, and more people were living with it, in 2025 than in 2010. Flare-ups and death rates changed in less clear-cut ways.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-18T05:10:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205941/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43205941",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205941/",
+    "title": "Incidence, prevalence, and mortality of bronchiectasis in England from 2010 to 2025.",
+    "author_name": "Leah N Deshler, Philip W Stone, Sarah Cook et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "extra": {
+      "journal": "The European respiratory journal",
+      "doi": "10.1183/13993003.00692-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Leah N Deshler"
+    }
+  },
+  "status": "ready"
+}

@@ -6149,5 +6149,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-18-ers-guideline-conditionally-recommends-airway-clearance-techniques-for",
+    "headline": "ERS guideline conditionally recommends airway clearance techniques for children with bronchiectasis or CSLD",
+    "dek": "A European Respiratory Society task force advises against routine airway clearance techniques for otherwise healthy children hospitalised with pneumonia and notes significant evidence gaps.",
+    "body": "A European Respiratory Society (ERS) Task Force has published an evidence-based guideline on airway clearance management (ACM) for children and adolescents with chronic suppurative lung disease (CSLD), bronchiectasis unrelated to cystic fibrosis, or hospitalised pneumonia. The guideline appears in The European Respiratory Journal, with Pamela J Laird, Julie Janssens and Raúl Carrión Sevilla among the authors.\n\nThe interdisciplinary panel used ERS methodology and the Grading of Recommendations, Assessment, Development and Evaluations (GRADE) framework. It conducted systematic reviews and, where possible, meta-analyses. Six PICO questions and two narrative questions underpinned the guideline. ACM covers airway clearance techniques (ACTs) as well as adjunct therapies such as inhaled mucoactive agents and exercise.\n\nFor children and adolescents with CSLD or bronchiectasis, the panel makes conditional recommendations to undertake ACTs, using either device-based or non-device-based modalities. Exercise is not recommended as a substitute for ACTs. The panel could not formulate a recommendation on singing or wind instruments.\n\nFor children and adolescents at risk of bronchiectasis, it conditionally recommends ACTs during acute exacerbations but suggests not using mucoactive agents routinely. It also suggests against ACTs for otherwise healthy children and adolescents hospitalised with pneumonia.\n\nThe authors conclude that significant evidence gaps remain. They highlight the need for robust randomised controlled trials of ACTs, mucoactive agents and exercise as adjunctive therapy in CSLD or bronchiectasis, in both stable and exacerbation states.",
+    "key_quote": "we suggest against using ACTs for otherwise healthy children/adolescents hospitalised with pneumonia",
+    "tags": [
+      "bronchiectasis",
+      "paediatrics",
+      "guidelines",
+      "rehab",
+      "therapeutics"
+    ],
+    "people": [
+      "Pamela J Laird",
+      "Julie Janssens",
+      "Raúl Carrión Sevilla"
+    ],
+    "for_patients": "A European guideline for clinicians sets out when techniques to clear the airways are suggested for children with long-term chest conditions such as bronchiectasis, and suggests against them for otherwise healthy children in hospital with pneumonia.",
+    "category": "research",
+    "score": 9.0,
+    "created_at": "2026-12-18T05:10:28+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says the task force \"advises against routine airway clearance techniques\" for otherwise healthy children hospitalised with pneumonia. The source says \"we suggest against using ACTs\" for this group, with no \"routine\" qualifier. \"Routine\" appears in the source only for mucoactive agents in children at risk of bronchiectasis. The dek therefore softens the recommendation and misattributes the qualifier. The body states the recommendation correctly, so the dek and body disagree."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205944/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43205944",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205944/",
+      "title": "European Respiratory Society guidelines for airway clearance management of children and adolescents with chronic suppurative lung diseases, bronchiectasis unrelated to cystic fibrosis or hospitalised pneumonia.",
+      "author_name": "Pamela J Laird, Julie Janssens, Raúl Carrión Sevilla et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "extra": {
+        "journal": "The European respiratory journal",
+        "doi": "10.1183/13993003.01724-2026",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "first_author": "Pamela J Laird"
+      }
+    },
+    "status": "held"
   }
 ]
