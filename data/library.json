@@ -407,7 +407,8 @@
     "2026-12-17-jose-luis-castro-lung-health-will-be-shaped-in-primary-care-as-much-as": "lungs/lungs-16.jpg",
     "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre": "research/research-17.jpg",
     "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a": "data/data-11.jpg",
-    "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc": "airways/airways-25.jpg"
+    "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc": "airways/airways-25.jpg",
+    "2026-12-18-rsv-antibodies-and-vaccines-reduced-severe-disease-in-trials-second-se": "research/research-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -527,7 +528,7 @@
     "ctscan/ctscan-07.jpg": 315,
     "airways/airways-16.jpg": 338,
     "pollution/pollution-01.jpg": 284,
-    "research/research-01.jpg": 256,
+    "research/research-01.jpg": 409,
     "research/research-04.jpg": 262,
     "research/research-20.jpg": 267,
     "pollution/pollution-14.jpg": 285,
@@ -632,5 +633,5 @@
     "lungs/lungs-16.jpg": 405,
     "data/data-11.jpg": 407
   },
-  "counter": 408
+  "counter": 409
 }

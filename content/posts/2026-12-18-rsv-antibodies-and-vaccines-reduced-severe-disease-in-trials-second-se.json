@@ -37,5 +37,7 @@
       "feed": "Lancet Respiratory Medicine"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T09:30:25+00:00",
+  "shared": {}
 }
