@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Friday, 18 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Year-end review describing how a second COPD biologic, payer-set eligibility thresholds and a wave of non-type 2 agents made COPD a precision-medicine field in 2026."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.eurekalert.org/news-releases/1153748",
+      "publisher": "Adelaide University (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study, run with SA Health and GSK, is Australia's first major long-term COPD study. It will use AI and deep learning on clinical, imaging and molecular data to find biomarkers, COPD subtypes and patients at risk of severe decline."
+    },
+    {
+      "title": "Popular Asthma Drug Increases Risk Of Insomnia, Nightmares Among Preschool Kids",
+      "url": "https://usnews.com/news/health-news/articles/2026-12-18/popular-asthma-drug-increases-risk-of-insomnia-nightmares-among-preschool-kids",
+      "publisher": "HealthDay / U.S. News & World Report",
+      "published_date": "2026-12-18",
+      "topic": "asthma",
+      "summary": "A Swedish study in Thorax tracking more than 69,700 montelukast prescriptions for children aged 6 months to 5 years found about 40% higher risk of sleep disorders compared with children using inhaled steroids."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A Thorax study found asthma deaths among UK young people fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Those in poorer areas and some ethnic minority groups remain at greatest risk, and the UK still has among the highest youth asthma mortality of high-income countries."
+    },
+    {
+      "title": "Asthma, Allergy Risk Might Be Detectable Within The First Weeks Of Life",
+      "url": "https://www.usnews.com/news/health-news/articles/2026-12-17/asthma-allergy-risk-might-be-detectable-within-the-first-weeks-of-life",
+      "publisher": "HealthDay / U.S. News & World Report",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "Analysis of nasal swabs from more than 400 US babies found slower immune development and persistent airway inflammation in some infants, resembling patterns seen in older children with asthma and allergies. Researchers say it is too early to use this to predict asthma."
+    },
+    {
+      "title": "Air pollution linked to a 22% higher risk of dying from dementia",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html",
+      "publisher": "Medical Xpress (McGill University)",
+      "published_date": "2026-12-15",
+      "topic": "air_pollution",
+      "summary": "A population cohort of 2.1 million adults in two Canadian cities found that each increase of 10,000 ultrafine particles per cubic centimetre was associated with a 22% higher risk of dying from dementia. The study, in Epidemiology, tracked deaths rather than new diagnoses."
+    },
+    {
+      "title": "Study: Air quality sensors, education can help residents curb pollution in their homes",
+      "url": "https://www.dotnews.com/2026/12/16/study-air-quality-sensors-education-can-help-residents-curb-pollution-in-their-homes/",
+      "publisher": "Dorchester Reporter",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "A Harvard study of 152 Boston residents found that personal air quality sensors and education helped reduce indoor particle pollution from activities such as cooking and burning candles. Ultrasonic humidifiers were an unexpectedly large source."
+    },
+    {
+      "title": "Sevabertinib shows durable responses in advanced HER2-mutant lung cancer",
+      "url": "https://news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx",
+      "publisher": "News-Medical (MD Anderson Cancer Center)",
+      "published_date": "2026-12-17",
+      "topic": "lung_cancer",
+      "summary": "Research led by MD Anderson found the oral targeted therapy sevabertinib produced durable responses and prolonged disease control in advanced HER2-mutant non-small cell lung cancer, including activity in 31 patients with active brain metastases. The study also identified possible resistance mechanisms and was funded by Bayer."
+    }
+  ]
+}

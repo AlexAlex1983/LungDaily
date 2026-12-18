@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-18-phase-i-temab-a-response-rates-of-50-in-egfr-wild-type-and-63-in-egfr",
+  "headline": "Phase I: Temab-A response rates of 50% in EGFR wild-type and 63% in EGFR-mutant non-squamous NSCLC",
+  "dek": "Stephen V Liu summarised phase I results for telisotuzumab adizutecan, a cMET-directed antibody-drug conjugate, reporting responses across non-squamous and squamous non-small cell lung cancer.",
+  "body": "Stephen V Liu, chief of haematology and oncology at Georgetown and MedStar Georgetown University Hospital, shared results of a phase I study of telisotuzumab adizutecan (Temab-A, ABBV-400) in non-small cell lung cancer (NSCLC). Writing on X, he said the study was published in JCO.\n\nTemab-A is a cMET antibody-drug conjugate (ADC) with a topoisomerase I payload. According to Liu's summary, the response rate in non-squamous, EGFR wild-type NSCLC was 50%, with a duration of response of 5.6 months. In EGFR-mutant NSCLC the response rate was 63%, with a duration of response of 9.8 months. In squamous NSCLC the response rate was 16%, with a duration of response of 5.7 months.\n\nLiu said treatment-related adverse events were haematological, nausea and fatigue. The rate of interstitial lung disease (ILD) was 7%.\n\nIn his assessment, the signal with this topoisomerase I payload ADC \"seems stronger than Teliso-V\" and it represents \"another option\". He added that novel payloads are needed to sequence treatment options.",
+  "key_quote": "Signal with this topo-I payload ADC seems stronger than Teliso-V - another option but need novel payloads to sequence options.",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "An early-stage study of a new targeted drug, telisotuzumab adizutecan, reported tumour responses in some people with non-small cell lung cancer, including those with and without EGFR mutations. Side effects included blood-related problems, nausea, fatigue and, in 7%, lung inflammation (ILD).",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-18T14:30:06+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2133898439188434975",
+    "url": "https://x.com/StephenVLiu/status/2133898439188434975"
+  },
+  "mentions": [
+    "JCO_ASCO"
+  ],
+  "source": {
+    "id": "x:2133898439188434975",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2133898439188434975",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-18T12:13:28+00:00",
+    "extra": {
+      "tweet_id": "2133898439188434975",
+      "query_kind": "voices",
+      "links": [],
+      "author_followers": 30961,
+      "author_id": "377425889"
+    }
+  },
+  "status": "ready"
+}
