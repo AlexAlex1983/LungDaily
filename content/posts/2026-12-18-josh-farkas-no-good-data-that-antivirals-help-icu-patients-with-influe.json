@@ -44,5 +44,7 @@
       "author_id": "873314053"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T15:45:45+00:00",
+  "shared": {}
 }
