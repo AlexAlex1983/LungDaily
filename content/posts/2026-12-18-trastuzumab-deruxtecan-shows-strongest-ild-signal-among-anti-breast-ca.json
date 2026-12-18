@@ -46,5 +46,7 @@
       "first_author": "Lana Elu"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T14:00:22+00:00",
+  "shared": {}
 }

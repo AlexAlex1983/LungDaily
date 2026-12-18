@@ -411,7 +411,8 @@
     "2026-12-18-rsv-antibodies-and-vaccines-reduced-severe-disease-in-trials-second-se": "research/research-01.jpg",
     "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s": "ctscan/ctscan-16.jpg",
     "2026-12-18-ers-congress-2027-in-milan-to-run-saturday-to-tuesday-under-new-format": "events/events-12.jpg",
-    "2026-12-18-cochrane-review-ics-laba-may-give-small-survival-edge-over-laba-lama-i": "research/research-04.jpg"
+    "2026-12-18-cochrane-review-ics-laba-may-give-small-survival-edge-over-laba-lama-i": "research/research-04.jpg",
+    "2026-12-18-trastuzumab-deruxtecan-shows-strongest-ild-signal-among-anti-breast-ca": "pharma/pharma-06.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -539,7 +540,7 @@
     "research/research-19.jpg": 291,
     "research/research-13.jpg": 305,
     "asthma/asthma-17.jpg": 354,
-    "pharma/pharma-06.jpg": 250,
+    "pharma/pharma-06.jpg": 413,
     "pharma/pharma-23.jpg": 253,
     "pharma/pharma-09.jpg": 257,
     "airways/airways-19.jpg": 360,
@@ -637,5 +638,5 @@
     "data/data-11.jpg": 407,
     "events/events-12.jpg": 411
   },
-  "counter": 412
+  "counter": 413
 }
