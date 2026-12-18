@@ -406,7 +406,8 @@
     "2026-12-17-jose-luis-castro-europe-knows-how-to-treat-lung-disease-yet-inequality": "airways/airways-21.jpg",
     "2026-12-17-jose-luis-castro-lung-health-will-be-shaped-in-primary-care-as-much-as": "lungs/lungs-16.jpg",
     "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre": "research/research-17.jpg",
-    "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a": "data/data-11.jpg"
+    "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a": "data/data-11.jpg",
+    "2026-12-18-australian-burden-of-disease-study-2026-ranks-copd-third-and-lung-canc": "airways/airways-25.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -551,7 +552,7 @@
     "airways/airways-23.jpg": 398,
     "asthma/asthma-19.jpg": 357,
     "airways/airways-21.jpg": 404,
-    "airways/airways-25.jpg": 144,
+    "airways/airways-25.jpg": 408,
     "city/city-11.jpg": 145,
     "airways/airways-24.jpg": 146,
     "data/data-09.jpg": 147,
@@ -631,5 +632,5 @@
     "lungs/lungs-16.jpg": 405,
     "data/data-11.jpg": 407
   },
-  "counter": 407
+  "counter": 408
 }
