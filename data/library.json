@@ -412,7 +412,8 @@
     "2026-12-18-higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-s": "ctscan/ctscan-16.jpg",
     "2026-12-18-ers-congress-2027-in-milan-to-run-saturday-to-tuesday-under-new-format": "events/events-12.jpg",
     "2026-12-18-cochrane-review-ics-laba-may-give-small-survival-edge-over-laba-lama-i": "research/research-04.jpg",
-    "2026-12-18-trastuzumab-deruxtecan-shows-strongest-ild-signal-among-anti-breast-ca": "pharma/pharma-06.jpg"
+    "2026-12-18-trastuzumab-deruxtecan-shows-strongest-ild-signal-among-anti-breast-ca": "pharma/pharma-06.jpg",
+    "2026-12-18-phase-i-temab-a-response-rates-of-50-in-egfr-wild-type-and-63-in-egfr": "ctscan/ctscan-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -493,7 +494,7 @@
     "city/city-03.jpg": 76,
     "asthma/asthma-03.jpg": 289,
     "globe/globe-04.jpg": 78,
-    "ctscan/ctscan-12.jpg": 298,
+    "ctscan/ctscan-12.jpg": 414,
     "ctscan/ctscan-09.jpg": 299,
     "airways/airways-20.jpg": 288,
     "research/research-03.jpg": 379,
@@ -638,5 +639,5 @@
     "data/data-11.jpg": 407,
     "events/events-12.jpg": 411
   },
-  "counter": 413
+  "counter": 414
 }
