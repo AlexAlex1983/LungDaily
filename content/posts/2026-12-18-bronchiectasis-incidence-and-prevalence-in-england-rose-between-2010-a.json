@@ -45,5 +45,7 @@
       "first_author": "Leah N Deshler"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-18T08:00:21+00:00",
+  "shared": {}
 }

@@ -405,7 +405,8 @@
     "2026-12-17-sevabertinib-first-line-in-her2-mutant-nsclc-75-response-rate-in-soho": "ctscan/ctscan-13.jpg",
     "2026-12-17-jose-luis-castro-europe-knows-how-to-treat-lung-disease-yet-inequality": "airways/airways-21.jpg",
     "2026-12-17-jose-luis-castro-lung-health-will-be-shaped-in-primary-care-as-much-as": "lungs/lungs-16.jpg",
-    "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre": "research/research-17.jpg"
+    "2026-12-18-montelukast-linked-to-40-higher-risk-of-sleep-related-disorders-in-pre": "research/research-17.jpg",
+    "2026-12-18-bronchiectasis-incidence-and-prevalence-in-england-rose-between-2010-a": "data/data-11.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -627,7 +628,8 @@
     "globe/globe-03.jpg": 378,
     "xray/xray-02.jpg": 391,
     "xray/xray-12.jpg": 392,
-    "lungs/lungs-16.jpg": 405
+    "lungs/lungs-16.jpg": 405,
+    "data/data-11.jpg": 407
   },
-  "counter": 406
+  "counter": 407
 }
