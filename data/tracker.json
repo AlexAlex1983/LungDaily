@@ -1437,5 +1437,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-19T13:45:24+00:00"
+  },
+  "2026-12-19-herthena-lung02-her3-dxd-improves-response-rate-but-not-overall-surviv": {
+    "kind": "readout",
+    "body": "Annals of Oncology",
+    "subject": "HERTHENA-Lung02",
+    "condition": "EGFR-positive non-small cell lung cancer (NSCLC)",
+    "country": "",
+    "outcome": "mixed results",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T14:40:14+00:00"
   }
 }

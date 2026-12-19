@@ -421,7 +421,8 @@
     "2026-12-18-airfield-bio-launches-with-285m-series-a-to-develop-copd-and-asthma-an": "asthma/asthma-11.jpg",
     "2026-12-19-california-board-approves-emergency-ban-on-high-silica-artificial-ston": "cells/cells-09.jpg",
     "2026-12-19-ats-and-california-thoracic-society-welcome-ban-on-high-silica-artific": "cells/cells-13.jpg",
-    "2026-12-19-biomass-and-pollution-related-copd-most-common-across-nepal-peru-and-u": "airways/airways-24.jpg"
+    "2026-12-19-biomass-and-pollution-related-copd-most-common-across-nepal-peru-and-u": "airways/airways-24.jpg",
+    "2026-12-19-herthena-lung02-her3-dxd-improves-response-rate-but-not-overall-surviv": "pharma/pharma-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -551,7 +552,7 @@
     "asthma/asthma-17.jpg": 354,
     "pharma/pharma-06.jpg": 413,
     "pharma/pharma-23.jpg": 418,
-    "pharma/pharma-09.jpg": 257,
+    "pharma/pharma-09.jpg": 423,
     "airways/airways-19.jpg": 360,
     "data/data-13.jpg": 130,
     "airways/airways-18.jpg": 370,
@@ -652,5 +653,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 422
+  "counter": 423
 }
