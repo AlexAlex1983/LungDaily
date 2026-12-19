@@ -1461,5 +1461,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-19T15:31:19+00:00"
+  },
+  "2026-12-19-mexico-city-records-22-clean-air-days-in-2026-as-authorities-propose-p": {
+    "kind": "air",
+    "body": "federal and local authorities",
+    "subject": "a dozen measures to tackle pollution",
+    "condition": "",
+    "country": "Mexico",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T16:30:26+00:00"
   }
 }
