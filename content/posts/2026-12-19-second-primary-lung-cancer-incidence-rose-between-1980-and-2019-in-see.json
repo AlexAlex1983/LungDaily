@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-19-second-primary-lung-cancer-incidence-rose-between-1980-and-2019-in-see",
+  "headline": "Second primary lung cancer incidence rose between 1980 and 2019 in SEER registry analysis",
+  "dek": "A Scientific Reports study of cancer survivors found rising crude incidence of second primary lung cancer, a median overall survival of 1.08 years, and a peak in relative risk around five years after the first cancer.",
+  "body": "Second primary lung cancer (SPLC) became more common among cancer survivors over four decades, according to a population-based study published in Scientific Reports.\n\nThe researchers used data from eight Surveillance, Epidemiology, and End Results (SEER) registries. They identified 2,828,312 adults diagnosed with a first primary cancer between 1975 and 2019, of whom 57,532 (2.03%) subsequently developed SPLC.\n\nFrom 1980 to 2019, crude SPLC incidence rose from 1.93 to 8.19 per 100,000 SEER population (average annual percent change 3.71%; 95% CI 3.55–3.93%). The proportion of SPLC among newly diagnosed lung cancers increased from 3.83% to 15.13% (average annual percent change 3.50%; 95% CI 3.34–3.70%). Both measures showed small, statistically nonsignificant upward trends in their final segments.\n\nIn the survival analysis of 50,879 patients, median overall survival was 1.08 years and five-year overall survival was 17.9%. Among 50,247 deceased patients in the full cohort, 58.6% of deaths were classified as SPLC-related.\n\nThe overall standardised incidence ratio was 1.13 (95% CI 1.12–1.14). It peaked around five years after the first cancer at 1.27 (95% CI 1.23–1.31) and varied by the site of the first cancer. Among patients with SPLC, 7,041 (12.2%) had paired lung or bronchus primaries; in 4,875 of those pairs (69.2%) the two tumours differed in morphology code.\n\nThe authors concluded that further studies should assess whether these risk patterns can guide surveillance.",
+  "key_quote": "Second primary lung cancer (SPLC) is an increasing challenge among cancer survivors.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "A large registry study found that new, separate lung cancers in people who had already had another cancer became more common between 1980 and 2019. Median survival after such a lung cancer was about one year.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-19T15:02:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41598-026-84520-0"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:499ef2ee845c8ce1",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41598-026-84520-0",
+    "title": "A population-based study of second primary lung cancer examines incidence trends, relative risk and survival",
+    "author_name": "Scientific Reports (Nature)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A SEER-based study of adults with a first primary cancer diagnosed 1975-2019 examined incidence trends, relative risk and survival of second primary lung cancer. Overall survival at 1, 3 and 5 years was 50.7%, 26.2% and 17.9%.",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-19-second-primary-lung-cancer-incidence-rose-between-1980-and-2019-in-see.jpg",
+    "caption": "Fig. 1",
+    "credit": "Scientific Reports (Nature)",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41598-026-84520-0"
+  },
+  "status": "ready"
+}

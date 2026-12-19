@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-19-mexico-city-records-22-clean-air-days-in-2026-as-authorities-propose-p",
+  "headline": "Mexico City records 22 clean-air days in 2026 as authorities propose pollution measures",
+  "dek": "Official data show clean-air days fell from 64 last year to 22 this year, prompting federal and local authorities to propose a dozen measures, while experts warn ozone will be hard to control.",
+  "body": "Mexico City and its metropolitan area, home to more than 20 million people, have recorded just 22 days of clean air in 2026, according to official data. The figure compares with 64 last year and more than 100 annually between 2020 and 2023.\n\nThis week, federal and local authorities proposed a dozen measures to tackle pollution, Reuters reported. They include adjustments to the Hoy No Circula programme, which restricts driving on certain days based on licence plates and vehicle emissions, tighter controls on vehicle and industrial emissions, and cleaner petrol. They also proposed updating vehicle emissions testing regulations in 2027. The announcement followed two ozone-related pollution emergencies in December, which are unusual for winter. Mexico's environment ministry said ozone concentrations have risen over the past four years. Environment secretary Alicia Bárcena said: \"What we want is to alleviate the pollution problem in the Valley of Mexico.\"\n\nRicardo Torres, a researcher at the National Autonomous University of Mexico, said authorities appeared to be relying on rainfall rather than steps to curb emissions and control ozone. \"There is no specific control of emissions, no scientifically oriented control to manage ozone,\" he said. He recommended improving traffic flow and tightening controls on diesel trucks, but cautioned that this would not necessarily reduce ozone concentrations.\n\nOzone forms when emissions from vehicles and industry react in sunlight, a process worsened by the capital's geography, which makes it hard for pollutants to disperse. Reuters noted that the gas can inflame airways, reduce lung function and aggravate respiratory illnesses such as asthma. The World Meteorological Organisation warned in September that heat waves could worsen ozone pollution, and Mexico's meteorological service forecasts an unusually warm spring linked to El Niño.\n\nHoy No Circula was introduced in 1989. A government assessment published in 2024 warned that vehicle restrictions have failed to contain high ozone concentrations. Ramiro Barrios, an official with the Megalopolis Environmental Commission, said the programme originally restricted 20% of vehicles daily but now restricts only 4%. He said air quality had improved considerably since the 1990s, but further ozone reductions were proving harder because of complex atmospheric reactions and rising temperatures.",
+  "key_quote": "There is no specific control of emissions, no scientifically oriented control to manage ozone",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "asthma"
+  ],
+  "people": [
+    "Sergio Tovar",
+    "Ricardo Torres",
+    "Ramiro Barrios",
+    "Alicia Bárcena"
+  ],
+  "for_patients": "Mexico City has had far fewer clean-air days this year, and authorities have proposed new pollution measures. Ozone, a pollutant that can inflame airways and aggravate asthma, is a main concern for people in the city.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-19T15:02:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-18-mexico-city-struggles-to-curb-pollution-as-clean-air-days-plunge/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:e4f7e8ae5fd3f925",
+    "source": "rss",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-18-mexico-city-struggles-to-curb-pollution-as-clean-air-days-plunge/",
+    "title": "Mexico City struggles to curb pollution as clean-air days plunge",
+    "author_name": "Reuters (via TimesLive)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Mexico City has recorded only 22 clean-air days in 2026, down from 64 last year and more than 100 a year in 2020-2023, according to official data. Ozone, which can inflame airways and aggravate asthma, is the main concern, and authorities are proposing new measures.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
