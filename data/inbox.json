@@ -31,41 +31,5 @@
       "reason": "WHO official flags Ireland's national ban on all nicotine products for children.",
       "at": "2026-12-19T20:09:41+00:00"
     }
-  },
-  {
-    "id": "x:2134227313029951578",
-    "source": "x",
-    "url": "https://x.com/ERSpublications/status/2134227313029951578",
-    "title": "",
-    "text": "Breathe: Despite rapid advances in the field, several important challenges remain before AI can be widely implemented in ILD care. Multimodal AI approaches have the potential to improve diagnostic precision and support personalised medicine in ILD. https://t.co/tabIcQ2w76 https://t.co/MGLHiKLoQA",
-    "author_name": "ERS publications",
-    "author_handle": "ERSpublications",
-    "author_url": "https://x.com/ERSpublications",
-    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "published_at": "2026-12-19T10:00:18+00:00",
-    "metrics": {
-      "likes": 2,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2134227313029951578",
-      "query_kind": "voices",
-      "links": [
-        "https://bit.ly/4AGpmZs",
-        "https://x.com/ERSpublications/status/2134227313029951578/photo/1"
-      ],
-      "author_followers": 33588,
-      "author_id": "424241621"
-    },
-    "collected_at": "2026-12-19T11:08:27+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "ERS Breathe review on AI in ILD; general overview, no new data.",
-      "at": "2026-12-19T20:09:41+00:00"
-    }
   }
 ]
