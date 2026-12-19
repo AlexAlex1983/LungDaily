@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-19-german-respiratory-society-issues-first-german-language-guidelines-on",
+  "headline": "German Respiratory Society issues first German-language guidelines on adult bronchiectasis management",
+  "dek": "The consensus-based guidelines, published in Respiration, cover diagnosis, drug and non-drug treatment, exacerbations, comorbidities and special life stages.",
+  "body": "The German Respiratory Society has published consensus-based guidelines on the management of adult bronchiectasis, described as the first German-language guidelines focused on the condition in adults. They appear in the journal Respiration, with Felix C Ringshausen, Ingo Baumann and Andrés de Roux among the authors.\n\nAccording to the abstract, bronchiectasis is a chronic and often progressive respiratory disease marked by irreversible dilation of the bronchi. It has many different causes and is frequently associated with a significant symptom burden, multiple complications and reduced quality of life. The authors note that global prevalence has risen markedly in recent years, placing a substantial economic burden on healthcare systems.\n\nThe guidelines stress the role of thoracic imaging, particularly computed tomography, in diagnosing and distinguishing bronchiectasis. They also highlight the importance of identifying the underlying cause to guide treatment decisions.\n\nRecommendations cover both non-pharmacological and pharmacological approaches. Non-drug interventions include smoking cessation, physiotherapy, physical training, pulmonary rehabilitation, noninvasive ventilation, thoracic surgery and lung transplantation. On the drug side, the guidelines emphasise long-term use of mucolytics, bronchodilators, anti-inflammatory agents and antibiotics.\n\nThe document also addresses upper airway involvement, common comorbidities and acute exacerbations. It covers sociomedical issues, disability rights, and the role of patient education and self-management. Special life stages are considered as well, including the transition from paediatric to adult care, family planning, pregnancy, parenthood and palliative care.\n\nThe stated overarching goal was to promote comprehensive, consensus-driven and patient-centred care that accounts for individual risks and needs.",
+  "key_quote": "The overarching goal was to promote comprehensive, consensus-driven, and patient-centered care that accounts for individual risks and needs.",
+  "tags": [
+    "bronchiectasis",
+    "guidelines",
+    "rehab",
+    "therapeutics",
+    "diagnostics"
+  ],
+  "people": [
+    "Felix C Ringshausen",
+    "Ingo Baumann",
+    "Andrés de Roux"
+  ],
+  "for_patients": "German respiratory specialists have published new guidelines on caring for adults with bronchiectasis. They cover diagnosis, treatments with and without medicines, flare-ups, and life stages such as pregnancy and moving from children's to adult care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-19T12:33:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194622/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43194622",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194622/",
+    "title": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.",
+    "author_name": "Felix C Ringshausen, Ingo Baumann, Andrés de Roux et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-05T00:00:00+00:00",
+    "extra": {
+      "journal": "Respiration; international review of thoracic diseases",
+      "doi": "10.1159/000551643",
+      "pub_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "first_author": "Felix C Ringshausen"
+    }
+  },
+  "status": "ready"
+}

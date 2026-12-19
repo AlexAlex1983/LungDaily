@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-19-biomass-and-pollution-related-copd-most-common-across-nepal-peru-and-u",
+  "headline": "Biomass and pollution-related COPD most common across Nepal, Peru and Uganda, with substantial overlap of causes",
+  "dek": "A Thorax analysis of 1004 people with COPD in three low- and middle-income countries found that 39.5% met criteria for more than one etiotype.",
+  "body": "Biomass and pollution-related disease was the most common form of chronic obstructive pulmonary disease (COPD) in a population-based study in Nepal, Peru and Uganda, according to research published in Thorax.\n\nThe authors, led by Patricia Alupo, Bruce Kirenga and Sibei Liu, carried out a post hoc analysis of the Global Excellence in COPD Outcomes (GECo) study. COPD was defined by post-bronchodilator spirometry and classified into five GOLD 2026 etiotypes: cigarette-smoking (COPD-C), asthma-related (COPD-A), biomass and pollution-related (COPD-P), infection-related (COPD-I) and COPD of unknown cause (COPD-U).\n\nAmong 1004 participants, 69.5% had COPD-P, 36.7% COPD-A, 26.5% COPD-C, 8.3% COPD-I and 2.7% COPD-U. Because 39.5% of participants (n=397) met the criteria for more than one etiotype, the categories overlapped substantially and the figures exceed 100%.\n\nThe groups differed in several respects. COPD-C occurred predominantly in males (92.1%), whereas COPD-P had the highest proportion of female participants (53.9%). COPD-A had the highest symptom burden, with a mean COPD Assessment Test score of 14.5 and a St. George's Respiratory Questionnaire total of 33.6. It also had the greatest airflow limitation, with a mean FEV₁ z-score of -2.20. COPD-U had the least severe impairment, with a z-score of -1.43.\n\nThe authors said the findings support the view that COPD comprises multiple, often overlapping etiotypes rather than discrete disease entities, particularly in low- and middle-income countries where diverse exposures coexist. They said this highlights the need for etiotype-specific approaches to management, and that longitudinal studies are needed to understand disease progression and treatment response.",
+  "key_quote": "COPD comprises multiple often overlapping etiotypes rather than discrete disease entities, particularly in LMICs where diverse exposures coexist.",
+  "tags": [
+    "copd",
+    "air-pollution",
+    "global-health",
+    "diagnostics"
+  ],
+  "people": [
+    "Patricia Alupo",
+    "Bruce Kirenga",
+    "Sibei Liu"
+  ],
+  "for_patients": "A study of 1004 people with COPD in Nepal, Peru and Uganda found that most cases were linked to biomass or pollution exposure, and many people had more than one cause. The researchers said long-term studies are still needed.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-19T12:33:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212107/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43212107",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212107/",
+    "title": "Etiotypes of chronic obstructive pulmonary disease in low- and middle-income countries: a population-based cross-sectional study.",
+    "author_name": "Patricia Alupo, Bruce Kirenga, Sibei Liu et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225306",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Patricia Alupo"
+    }
+  },
+  "status": "ready"
+}

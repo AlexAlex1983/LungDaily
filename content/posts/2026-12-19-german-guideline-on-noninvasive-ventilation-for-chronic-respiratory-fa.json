@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-19-german-guideline-on-noninvasive-ventilation-for-chronic-respiratory-fa",
+  "headline": "German guideline on noninvasive ventilation for chronic respiratory failure replaces 2017 version",
+  "dek": "The updated national guideline covers COPD, thoraco-restrictive diseases, obesity-hypoventilation syndrome and neuromuscular diseases, and adds treatment pathways and a revised section on ethics.",
+  "body": "A revised German national guideline on noninvasive ventilation for chronic respiratory failure has been published in the journal Respiration. The authors include Sarah Bettina Stanzel, Jens Spiesshoefer and Franziska C Trudzinski.\n\nThe guideline gives recommendations for treating chronic respiratory failure in several underlying conditions: chronic obstructive pulmonary disease (COPD), thoraco-restrictive diseases, obesity-hypoventilation syndrome and neuromuscular diseases. According to the authors, it aims to improve the treatment of patients with chronic respiratory insufficiency using noninvasive ventilation. It also aims to make the indications and therapy recommendations accessible to everyone involved in the treatment process.\n\nThe document is based on the latest scientific evidence and replaces the previous guideline from 2017. It gives detailed recommendations on applying noninvasive ventilation, on ventilation settings and on follow-up after treatment starts.\n\nThe authors list several new features. These include new recommendations on patient care and numerous detailed treatment pathways intended to make the guideline more user-friendly. A completely revised section addresses ethical issues and offers recommendations for end-of-life care. The authors describe the guideline as an important tool for physicians and other healthcare professionals seeking to optimise the care of patients with chronic respiratory failure.",
+  "key_quote": "It is based on the latest scientific evidence and replaces the previous guideline from 2017.",
+  "tags": [
+    "guidelines",
+    "copd",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Sarah Bettina Stanzel",
+    "Jens Spiesshoefer",
+    "Franziska C Trudzinski"
+  ],
+  "for_patients": "A new German guideline sets out recommendations on breathing support (noninvasive ventilation) for long-term respiratory failure in conditions including COPD, obesity-hypoventilation syndrome and neuromuscular diseases. It also includes recommendations on end-of-life care.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-19T12:33:13+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194623/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43194623",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194623/",
+    "title": "German National Guideline for Treating Chronic Respiratory Failure with Noninvasive Ventilation.",
+    "author_name": "Sarah Bettina Stanzel, Jens Spiesshoefer, Franziska C Trudzinski et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-05T00:00:00+00:00",
+    "extra": {
+      "journal": "Respiration; international review of thoracic diseases",
+      "doi": "10.1159/000546843",
+      "pub_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "first_author": "Sarah Bettina Stanzel"
+    }
+  },
+  "status": "ready"
+}

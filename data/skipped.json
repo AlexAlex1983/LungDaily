@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-12-04T20:09:46+00:00",
-    "id": "rss:f793e8dc6a9a5d32",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Business Wire",
-    "title": "TAGRISSO® (osimertinib) plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive",
-    "url": "https://www.businesswire.com/news/home/20261204784195/en/TAGRISSO-osimertinib-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-EGFR-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years",
-    "why": "source too thin (26 words of text)"
-  },
-  {
-    "at": "2026-12-05T05:09:00+00:00",
-    "id": "rss:fda96ff58a39939b",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "AllSci",
-    "title": "CSPC’s EGFR ADC extends median PFS to 10.1 months vs 5.7 with chemo",
-    "url": "https://allsci.com/news/clinical-trials/sys6010-lung-cancer-cspc-pharmaceuticals-egfr-adc/",
-    "why": "source too thin (17 words of text)"
-  },
-  {
-    "at": "2026-12-05T05:09:01+00:00",
-    "id": "rss:1f0ca086e9b152cc",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Clinical Oncology News",
-    "title": "Broad Genomic Testing Linked to Modest Survival Gain in NSCLC",
-    "url": "https://www.clinicaloncology.com/Lung-Cancer/Article/12-26/Genomic-Testing-Linked-to-Modest-Survival-Gain-in-NSCLC/82311",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-05T05:09:04+00:00",
-    "id": "rss:1099905d7cf571dc",
-    "kind": "writer",
-    "score": 9.0,
-    "source": "rss",
-    "author": "The Cancer Letter",
-    "title": "FDA grants an accelerated approval to neladalkib for ALK+ NSCLC",
-    "url": "https://cancerletter.com/drugs-and-targets/20261204_10a/",
-    "why": "writer: Paywalled snippet; indication truncated, too little factual content for an article"
-  },
-  {
-    "at": "2026-12-05T08:17:05+00:00",
-    "id": "rss:f77f479a6007af64",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "더파마뉴스",
-    "title": "Korean biotech Voronoi wins trial approval for lung cancer candidate VRN11",
-    "url": "https://thepharmanews.net/en/article/voronoi-vrn11-lungcancer-mx871pl1",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-05T08:17:30+00:00",
-    "id": "x:2129093468442017879",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: Antimicrobial resistance is a global priority, yet data in chronic lung disease remain limited. The PRESIDE prospective study has the potenti",
-    "url": "https://x.com/ERSpublications/status/2129093468442017879",
-    "why": "writer: Teaser post with no study findings, design or data to report."
-  },
-  {
-    "at": "2026-12-05T11:09:09+00:00",
-    "id": "x:2129153918277910533",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Review: Aerobic training benefits COPD, but trial reports often lack essential intervention and participant details, limiting reproducibili",
-    "url": "https://x.com/ERSpublications/status/2129153918277910533",
-    "why": "writer: Single-sentence teaser with no data, methods or study details to expand on."
-  },
-  {
     "at": "2026-12-07T08:10:54+00:00",
     "id": "rss:72c2644ae53ddf80",
     "kind": "thin",
@@ -768,5 +691,16 @@
     "title": "Original research found that among adults hospitalized with acute hypoxemia, peripheral oxygen saturation values measured simultaneously by two pulse oximeters ",
     "url": "https://x.com/accpchest/status/2133955468124905944",
     "why": "writer: Single-sentence teaser; no sample size, methods, authors or journal detail for an article."
+  },
+  {
+    "at": "2026-12-19T12:32:14+00:00",
+    "id": "rss:60856e445563209c",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "CBC",
+    "title": "Federal government launches first national strategy for the elimination of tuberculosis",
+    "url": "https://www.cbc.ca/news/health/tuberculosis-national-strategy-9.7468248",
+    "why": "source too thin (12 words of text)"
   }
 ]

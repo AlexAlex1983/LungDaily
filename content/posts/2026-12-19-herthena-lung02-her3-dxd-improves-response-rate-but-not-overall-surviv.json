@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-19-herthena-lung02-her3-dxd-improves-response-rate-but-not-overall-surviv",
+  "headline": "HERTHENA-Lung02: HER3-DXd improves response rate but not overall survival in EGFR+ NSCLC",
+  "dek": "Phase III results published in Annals of Oncology show patritumab deruxtecan beat chemotherapy on response rate and progression-free survival, with no overall survival difference, Stephen V Liu reported.",
+  "body": "Stephen V Liu, MD, wrote on X that results of the phase III HERTHENA-Lung02 trial have been published in Annals of Oncology. Liu is chief of Hematology & Oncology at Georgetown and MedStar Georgetown University Hospital.\n\nThe trial compared patritumab deruxtecan (HER3-DXd) with chemotherapy in EGFR-positive non-small cell lung cancer (NSCLC) after treatment with a TKI.\n\nAccording to Liu's summary, HER3-DXd produced a higher response rate than chemotherapy, at 35% versus 25%. Progression-free survival also favoured HER3-DXd, with a hazard ratio of 0.77 and median durations of 5.8 months versus 5.4 months.\n\nOverall survival did not differ between the two arms. Liu reported 15.9 months with HER3-DXd versus 16 months with chemotherapy, with a hazard ratio of 0.98.",
+  "key_quote": "HER3-DXd had higher RR (35% vs 25%), PFS HR 0.77 (5.8 vs 5.4m), but no OS difference (15.9 vs 16m, HR 0.98)",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A trial compared the drug patritumab deruxtecan with chemotherapy in people with EGFR-positive non-small cell lung cancer who had previously been treated with a TKI. More tumours responded to the drug, but overall survival was similar in both groups.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-19T12:32:31+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2134242349375234396",
+    "url": "https://x.com/StephenVLiu/status/2134242349375234396"
+  },
+  "mentions": [
+    "Annals_Oncology"
+  ],
+  "source": {
+    "id": "x:2134242349375234396",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2134242349375234396",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-19T11:00:03+00:00",
+    "extra": {
+      "tweet_id": "2134242349375234396",
+      "query_kind": "voices",
+      "links": [
+        "https://www.annalsofoncology.org/article/S0923-7534(26)08777-6/fulltext"
+      ],
+      "author_followers": 30960,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
