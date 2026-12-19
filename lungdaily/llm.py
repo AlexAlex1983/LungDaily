@@ -20,6 +20,20 @@ class LLMError(RuntimeError):
     pass
 
 
+def _check(r, role: str) -> None:
+    """Raise LLMError with the API's own error message (400 bodies say what is wrong:
+    low credit, unknown model, bad request). Non-retryable 4xx raise LLMFatal."""
+    if r.status_code in (429, 500, 502, 503, 529):
+        raise LLMError(f"HTTP {r.status_code}: {r.text[:300]}")
+    if r.status_code >= 400:
+        msg = f"HTTP {r.status_code} ({role}, model {getattr(r, '_ld_model', '?')}): {r.text[:500]}"
+        raise LLMFatal(msg)
+
+
+class LLMFatal(LLMError):
+    """A request the API rejects outright (4xx other than 429): retrying will not help."""
+
+
 def _extract_json(text: str):
     text = text.strip()
     fence = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
@@ -60,15 +74,17 @@ def ask_json(role: str, system: str, user: str, fake=None):
     for attempt in range(4):
         try:
             r = requests.post(API_URL, headers=headers, json=body, timeout=120)
-            if r.status_code in (429, 500, 502, 503, 529):
-                raise LLMError(f"HTTP {r.status_code}: {r.text[:200]}")
-            r.raise_for_status()
+            r._ld_model = body["model"]
+            _check(r, role)
             data = r.json()
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
             if data.get("stop_reason") == "max_tokens":
                 log.warning("LLM %s reply hit max_tokens (%s) — raise models.%s in settings.yaml",
                             role, body["max_tokens"], "triage_max_tokens" if role == "triage" else "max_tokens")
             return _extract_json(text)
+        except LLMFatal as e:
+            log.error("LLM %s request rejected: %s", role, e)
+            raise
         except (requests.RequestException, LLMError, ValueError) as e:
             last = e
             wait = 5 * (attempt + 1)
@@ -100,15 +116,17 @@ def ask_web(system: str, user: str, max_uses: int = 8, role: str = "scout", fake
     for attempt in range(6):
         try:
             r = requests.post(API_URL, headers=headers, json=body, timeout=300)
-            if r.status_code in (429, 500, 502, 503, 529):
-                raise LLMError(f"HTTP {r.status_code}: {r.text[:200]}")
-            r.raise_for_status()
+            r._ld_model = body["model"]
+            _check(r, role)
             data = r.json()
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
             if data.get("stop_reason") == "pause_turn":   # long search turn: let it continue
                 messages.append({"role": "assistant", "content": data["content"]})
                 continue
             return _extract_json(text)
+        except LLMFatal as e:
+            log.error("LLM %s web request rejected: %s", role, e)
+            raise
         except (requests.RequestException, LLMError, ValueError) as e:
             last = e
             log.warning("LLM %s web attempt %d failed: %s", role, attempt + 1, e)

@@ -895,8 +895,42 @@ def check_workflows() -> None:
     print("ok: slot clock waits instead of replacing a waiting Pipeline run")
 
 
+def check_llm_errors() -> None:
+    """A 400 from the Anthropic API must log the API's own message and not be retried
+    (19 Dec 2026: triage failed with bare '400 Bad Request' for a day, cause unknown)."""
+    sys.path.insert(0, str(PROJECT))
+    import lungdaily.llm as llm
+
+    class R:
+        status_code = 400
+        text = '{"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low"}}'
+    calls = []
+    old_post, old_sleep, old_key = llm.requests.post, llm.time.sleep, os.environ.get("ANTHROPIC_API_KEY")
+    llm.requests.post = lambda *a, **k: calls.append(1) or R()
+    llm.time.sleep = lambda s: None
+    os.environ["ANTHROPIC_API_KEY"] = "test"
+    fake = os.environ.pop("LUNGDAILY_FAKE_LLM", None)
+    try:
+        try:
+            llm.ask_json("triage", "s", "u")
+            raise AssertionError("400 must raise")
+        except llm.LLMError as e:
+            assert "credit balance is too low" in str(e) and "HTTP 400" in str(e), e
+        assert len(calls) == 1, "a 400 must not be retried"
+    finally:
+        llm.requests.post, llm.time.sleep = old_post, old_sleep
+        if old_key is None:
+            os.environ.pop("ANTHROPIC_API_KEY", None)
+        else:
+            os.environ["ANTHROPIC_API_KEY"] = old_key
+        if fake is not None:
+            os.environ["LUNGDAILY_FAKE_LLM"] = fake
+    print("ok: LLM 400 errors show the API message and are not retried")
+
+
 def main() -> int:
     check_workflows()
+    check_llm_errors()
     tmp = Path(tempfile.mkdtemp(prefix="lungdaily-test-"))
     dst = tmp / "proj"
     shutil.copytree(PROJECT, dst, ignore=shutil.ignore_patterns("site", "__pycache__", ".git"))
