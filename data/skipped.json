@@ -724,5 +724,27 @@
     "title": "E.P.A. Weakens Limits on Pollution From Trucks",
     "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-19T17:11:14+00:00",
+    "id": "x:2134166896949768451",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ Open Research: SpO2 recovery time following the 6MWT is a simple, clinically accessible prognostic marker in ILD, with recovery &gt;120 s identifying higher",
+    "url": "https://x.com/ERSpublications/status/2134166896949768451",
+    "why": "writer: Single-sentence teaser with no study design, sample size or data."
+  },
+  {
+    "at": "2026-12-19T17:11:16+00:00",
+    "id": "x:2134023499949703564",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "American Thoracic Society (ATS)",
+    "title": "What could the FDA do to curb flavored e-cigarette sales to children? @SairamJabba, DVM, PhD, @DukeMedSchool, highlights tactics the FDA could implement on the ",
+    "url": "https://x.com/atscommunity/status/2134023499949703564",
+    "why": "writer: Teaser post for a podcast episode; the tactics themselves are not stated"
   }
 ]

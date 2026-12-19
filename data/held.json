@@ -6306,5 +6306,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-19-trimbow-now-covered-under-ramq-for-moderate-or-severe-copd-in-quebec",
+    "headline": "Trimbow now covered under RAMQ for moderate or severe COPD in Quebec",
+    "dek": "Methapharm has announced RAMQ coverage of Trimbow for maintenance treatment of moderate or severe COPD, COPD Canada reported.",
+    "body": "Trimbow is now covered under RAMQ for the maintenance treatment of moderate or severe chronic obstructive pulmonary disease (COPD) in Quebec, according to an announcement by Methapharm.\n\nCOPD Canada, a national non-profit patient advocacy association, shared the news on X on 19 December. It described Trimbow as a new triple therapy for COPD that is now available in Quebec, and the post linked to further information.\n\nOn its website, Methapharm describes itself as a company that delivers respiratory diagnostics, specialty products and commercial expertise to healthcare providers across North America. It says it has spent over three decades filling critical healthcare gaps with therapies and diagnostic products, and that it manages regulatory approvals, supply chain logistics and medical support.",
+    "key_quote": "Trimbow is now covered under RAMQ for maintenance treatment of moderate or severe chronic obstructive pulmonary disease (COPD).",
+    "tags": [
+      "copd",
+      "therapeutics",
+      "policy"
+    ],
+    "people": [],
+    "for_patients": "Trimbow, a triple therapy for COPD, is now covered under RAMQ in Quebec for maintenance treatment of moderate or severe COPD, according to Methapharm.",
+    "category": "approvals",
+    "score": 6.0,
+    "created_at": "2026-12-19T17:11:30+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. Beyond the headline, the only fact is that Trimbow is now covered under RAMQ for maintenance treatment of moderate or severe COPD. The rest restates the COPD Canada post. The last paragraph pads with generic Methapharm corporate boilerplate (three decades, regulatory approvals, supply chain) that has nothing to do with the coverage news. A reader learns almost nothing beyond the headline."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2134329953919607181",
+      "url": "https://x.com/COPDCanada/status/2134329953919607181"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2134329953919607181",
+      "source": "x",
+      "url": "https://x.com/COPDCanada/status/2134329953919607181",
+      "title": "",
+      "author_name": "COPD Canada",
+      "author_handle": "COPDCanada",
+      "author_url": "https://x.com/COPDCanada",
+      "published_at": "2026-12-19T16:48:09+00:00",
+      "extra": {
+        "tweet_id": "2134329953919607181",
+        "query_kind": "keywords",
+        "links": [
+          "https://methapharm.com",
+          "https://x.com/COPDCanada/status/2134329953919607181/photo/1"
+        ],
+        "author_followers": 1367,
+        "author_id": "497225379",
+        "page_fetched": true,
+        "linked_url": "https://methapharm.com/"
+      }
+    },
+    "status": "held"
   }
 ]
