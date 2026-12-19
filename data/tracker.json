@@ -1449,5 +1449,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-19T14:40:14+00:00"
+  },
+  "2026-12-19-thirona-s-lungq-5-ai-software-receives-ce-marking-under-eu-mdr-for-lun": {
+    "kind": "approval",
+    "body": "",
+    "subject": "LungQ 5",
+    "condition": "lung cancer",
+    "country": "EU",
+    "outcome": "approved",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T15:31:19+00:00"
   }
 }
