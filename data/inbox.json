@@ -1,26 +1,5 @@
 [
   {
-    "id": "rss:e25721d915022033",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWR3bXlaa2M4ZXJpcXloSWU4UHdwNVRwNkJhOUtlM3FhTXN6ODMwc29WUmZOTDllZWtlRlpNSzNqdEE5S0hSRy1WV2V1SHprelN3NmNDNXRVRGI5bnluV0c2amN6c1dlWWIzWS1rdEJRbzFpRTRWLUFJbk15YXltdHdNd1RqcC0y?oc=5",
-    "title": "FDA approves multi-cancer early detection test: what should employers do?",
-    "text": "FDA approves multi-cancer early detection test: what should employers do? Substack",
-    "author_name": "Substack",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-17T10:06:07+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — respiratory approvals"
-    },
-    "collected_at": "2026-12-19T17:10:46+00:00"
-  },
-  {
     "id": "x:2133985253567983950",
     "source": "x",
     "url": "https://x.com/KulikovUNIATF/status/2133985253567983950",
@@ -45,82 +24,12 @@
     },
     "collected_at": "2026-12-18T20:13:26+00:00",
     "triage": {
-      "score": 8.0,
+      "score": 7.0,
       "category": "policy",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Ireland bans sales of all nicotine products to children; WHO official comments",
-      "at": "2026-12-19T17:10:57+00:00"
-    }
-  },
-  {
-    "id": "x:2134318511073735144",
-    "source": "x",
-    "url": "https://x.com/KulikovUNIATF/status/2134318511073735144",
-    "title": "",
-    "text": "One of my most shared posts this year was a reminder that #airpollution starts at home.\n\nA @PLOSONE  study of 25,579 pregnant women in India 🇮🇳 found that one in two was anaemic. \n\nAmong women whose households cooked with firewood, dung or crop waste, the share rose to nearly six in ten. \n\nExposure was estimated from fuel type and #kitchen location rather than measured directly, so causality is not proven.\n\nImproving #CleanCooking is a quiet but powerful lever for maternal health.\n\nhttps://t.co/9fq1UF3uYd",
-    "author_name": "Dr Alexey Kulikov",
-    "author_handle": "KulikovUNIATF",
-    "author_url": "https://x.com/KulikovUNIATF",
-    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
-    "published_at": "2026-12-19T16:02:41+00:00",
-    "metrics": {
-      "likes": 6,
-      "reposts": 2,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2134318511073735144",
-      "query_kind": "voices",
-      "links": [
-        "https://x.com/KulikovUNIATF/status/2134318511073735144/photo/1"
-      ],
-      "author_followers": 63350,
-      "author_id": "737362108397060096"
-    },
-    "collected_at": "2026-12-19T17:10:46+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "WHO official shares PLOS ONE study on cooking fuel and maternal anaemia",
-      "at": "2026-12-19T17:10:57+00:00"
-    }
-  },
-  {
-    "id": "x:2133985770360774868",
-    "source": "x",
-    "url": "https://x.com/ERSpublications/status/2133985770360774868",
-    "title": "",
-    "text": "Breathe: The SOLACE Knowledge Hub is a living, pan-European platform designed to support countries in implementing equitable, high-quality lung cancer screening programmes by sharing best practices, tools and evidence across borders https://t.co/EMLWjCaxgA",
-    "author_name": "ERS publications",
-    "author_handle": "ERSpublications",
-    "author_url": "https://x.com/ERSpublications",
-    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "published_at": "2026-12-18T18:00:29+00:00",
-    "metrics": {
-      "likes": 1,
-      "reposts": 1,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2133985770360774868",
-      "query_kind": "voices",
-      "links": [
-        "https://bit.ly/3T25rm6"
-      ],
-      "author_followers": 33584,
-      "author_id": "424241621"
-    },
-    "collected_at": "2026-12-18T20:13:26+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "policy",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "ERS SOLACE hub launch supporting European lung cancer screening programmes",
-      "at": "2026-12-19T17:10:57+00:00"
+      "reason": "WHO official flags Ireland's national ban on all nicotine products for children.",
+      "at": "2026-12-19T20:09:41+00:00"
     }
   },
   {
@@ -155,8 +64,8 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Breathe review on challenges to AI adoption in ILD care",
-      "at": "2026-12-19T17:10:57+00:00"
+      "reason": "ERS Breathe review on AI in ILD; general overview, no new data.",
+      "at": "2026-12-19T20:09:41+00:00"
     }
   }
 ]
