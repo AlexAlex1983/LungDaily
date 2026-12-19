@@ -423,7 +423,8 @@
     "2026-12-19-ats-and-california-thoracic-society-welcome-ban-on-high-silica-artific": "cells/cells-13.jpg",
     "2026-12-19-biomass-and-pollution-related-copd-most-common-across-nepal-peru-and-u": "airways/airways-24.jpg",
     "2026-12-19-herthena-lung02-her3-dxd-improves-response-rate-but-not-overall-surviv": "pharma/pharma-09.jpg",
-    "2026-12-19-german-guideline-on-noninvasive-ventilation-for-chronic-respiratory-fa": "globe/globe-05.jpg"
+    "2026-12-19-german-guideline-on-noninvasive-ventilation-for-chronic-respiratory-fa": "globe/globe-05.jpg",
+    "2026-12-19-german-respiratory-society-issues-first-german-language-guidelines-on": "airways/airways-28.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -580,7 +581,7 @@
     "pollution/pollution-06.jpg": 303,
     "research/research-02.jpg": 323,
     "pharma/pharma-08.jpg": 293,
-    "airways/airways-28.jpg": 156,
+    "airways/airways-28.jpg": 425,
     "airways/airways-30.jpg": 157,
     "research/research-10.jpg": 324,
     "pharma/pharma-10.jpg": 296,
@@ -654,5 +655,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 424
+  "counter": 425
 }

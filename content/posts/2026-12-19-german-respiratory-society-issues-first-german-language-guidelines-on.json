@@ -48,5 +48,7 @@
       "first_author": "Felix C Ringshausen"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T15:21:33+00:00",
+  "shared": {}
 }
