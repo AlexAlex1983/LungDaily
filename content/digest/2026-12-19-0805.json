@@ -1,0 +1,77 @@
+{
+  "edition": "Health news digest – Saturday, 19 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.eurekalert.org/news-releases/1153748",
+      "publisher": "Adelaide University (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study, run by Adelaide University with Flinders University, SA Health and GSK, will follow 4,500 people with COPD for three years. It will use AI and genetic sequencing to identify early warning signs of serious complications and patients most at risk of decline."
+    },
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Year-end review of COPD biologics in 2026: a second approved biologic, payer-set eosinophil thresholds and a wave of non-type 2 agents moving COPD towards precision medicine."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A retrospective study in Thorax found asthma deaths among UK 10-24-year-olds fell from 0.27 to 0.07 per 100,000 per year over 20 years. Risk remains highest in deprived areas and some ethnic minority groups, and the UK still ranks among high-income countries with the highest youth asthma mortality."
+    },
+    {
+      "title": "Asthma, Allergy Risk Might Be Detectable Within The First Weeks Of Life",
+      "url": "https://www.usnews.com/news/health-news/articles/2026-12-17/asthma-allergy-risk-might-be-detectable-within-the-first-weeks-of-life",
+      "publisher": "U.S. News & World Report (HealthDay)",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study analysing nasal swabs from more than 400 US infants found airway gene-expression signals in the first weeks and months of life linked to later asthma and allergic disease, suggesting prevention needs to start much earlier."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Researchers identified two new T1-high paediatric asthma profiles within the T2-low subtype, which has no targeted therapies yet is the more common form. The profiles were characterised from nasal swabs and linked to respiratory viral triggers (JAMA Pediatrics)."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "PAHO/WHO",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026-2031), aiming to cut the proportion of premature deaths attributable to air pollution by 50% by 2040 versus 2015. It sets five strategic objectives, including surveillance, integrated policies, risk communication and financing."
+    },
+    {
+      "title": "The Next Congress Must Confront AI's Hidden Health Costs",
+      "url": "https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs",
+      "publisher": "TIME",
+      "published_date": "2026-12-18",
+      "topic": "air_pollution",
+      "summary": "Op-ed citing a projection that pollution linked to US data centres could cause about 600,000 asthma symptom cases and 1,300 deaths in 2028, with public health costs above $20 billion. It calls for health impact assessments before major data centre projects are approved."
+    },
+    {
+      "title": "Galleri multi-cancer blood test: what the FDA approval means",
+      "url": "https://lungcancereurope.eu/news/galleri-multi-cancer-blood-test-what-the-fda-approval-means",
+      "publisher": "Lung Cancer Europe",
+      "published_date": "2026-12-17",
+      "topic": "lung_cancer",
+      "summary": "The FDA approved GRAIL's Galleri multi-cancer detection test for adults 50 and over; in PATHFINDER 2, 106 of 138 people flagged had cancer (PPV 77%). The test is not approved in the EU and does not replace low-dose CT lung cancer screening."
+    },
+    {
+      "title": "A population-based study of second primary lung cancer examines incidence trends, relative risk and survival",
+      "url": "https://www.nature.com/articles/s41598-026-84520-0",
+      "publisher": "Scientific Reports (Nature)",
+      "published_date": "2026-12-18",
+      "topic": "lung_cancer",
+      "summary": "A SEER-based study of adults with a first primary cancer diagnosed 1975-2019 examined incidence trends, relative risk and survival of second primary lung cancer. Overall survival at 1, 3 and 5 years was 50.7%, 26.2% and 17.9%."
+    }
+  ]
+}
