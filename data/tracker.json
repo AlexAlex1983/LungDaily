@@ -1425,5 +1425,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-19T13:00:25+00:00"
+  },
+  "2026-12-19-ats-and-california-thoracic-society-welcome-ban-on-high-silica-artific": {
+    "kind": "policy",
+    "body": "California Occupational Safety and Health Standards Board",
+    "subject": "",
+    "condition": "silicosis",
+    "country": "California",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T13:45:24+00:00"
   }
 }

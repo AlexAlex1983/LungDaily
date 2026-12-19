@@ -51,5 +51,9 @@
       "linked_url": "https://site.thoracic.org/press-releases/american-thoracic-society-and-california-thoracic-society-applaud-new-actions-to-prevent-silicosis-among-countertop-workers"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T13:45:20+00:00",
+  "shared": {
+    "x": "2134286133919977770"
+  }
 }
