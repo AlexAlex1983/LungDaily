@@ -426,7 +426,8 @@
     "2026-12-19-german-guideline-on-noninvasive-ventilation-for-chronic-respiratory-fa": "globe/globe-05.jpg",
     "2026-12-19-german-respiratory-society-issues-first-german-language-guidelines-on": "airways/airways-28.jpg",
     "2026-12-19-second-primary-lung-cancer-incidence-rose-between-1980-and-2019-in-see": "ctscan/ctscan-09.jpg",
-    "2026-12-19-mexico-city-records-22-clean-air-days-in-2026-as-authorities-propose-p": "pollution/pollution-01.jpg"
+    "2026-12-19-mexico-city-records-22-clean-air-days-in-2026-as-authorities-propose-p": "pollution/pollution-01.jpg",
+    "2026-12-19-ascend-4-final-analysis-reports-longer-survival-with-first-line-ceriti": "pharma/pharma-20.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -560,7 +561,7 @@
     "airways/airways-19.jpg": 360,
     "data/data-13.jpg": 130,
     "airways/airways-18.jpg": 370,
-    "pharma/pharma-20.jpg": 264,
+    "pharma/pharma-20.jpg": 428,
     "pollution/pollution-08.jpg": 297,
     "pharma/pharma-04.jpg": 268,
     "data/data-08.jpg": 135,
@@ -657,5 +658,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 427
+  "counter": 428
 }
