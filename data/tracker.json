@@ -1413,5 +1413,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2026-12-18T16:30:28+00:00"
+  },
+  "2026-12-19-california-board-approves-emergency-ban-on-high-silica-artificial-ston": {
+    "kind": "policy",
+    "body": "California Occupational Safety and Health Standards Board",
+    "subject": "",
+    "condition": "silicosis",
+    "country": "California",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-19",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-19T13:00:25+00:00"
   }
 }
