@@ -424,7 +424,8 @@
     "2026-12-19-biomass-and-pollution-related-copd-most-common-across-nepal-peru-and-u": "airways/airways-24.jpg",
     "2026-12-19-herthena-lung02-her3-dxd-improves-response-rate-but-not-overall-surviv": "pharma/pharma-09.jpg",
     "2026-12-19-german-guideline-on-noninvasive-ventilation-for-chronic-respiratory-fa": "globe/globe-05.jpg",
-    "2026-12-19-german-respiratory-society-issues-first-german-language-guidelines-on": "airways/airways-28.jpg"
+    "2026-12-19-german-respiratory-society-issues-first-german-language-guidelines-on": "airways/airways-28.jpg",
+    "2026-12-19-second-primary-lung-cancer-incidence-rose-between-1980-and-2019-in-see": "ctscan/ctscan-09.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -506,7 +507,7 @@
     "asthma/asthma-03.jpg": 289,
     "globe/globe-04.jpg": 78,
     "ctscan/ctscan-12.jpg": 414,
-    "ctscan/ctscan-09.jpg": 299,
+    "ctscan/ctscan-09.jpg": 426,
     "airways/airways-20.jpg": 288,
     "research/research-03.jpg": 379,
     "asthma/asthma-05.jpg": 294,
@@ -655,5 +656,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 425
+  "counter": 426
 }

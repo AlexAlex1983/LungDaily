@@ -47,5 +47,7 @@
     "licence": "CC BY 4.0",
     "source_url": "https://www.nature.com/articles/s41598-026-84520-0"
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-19T15:45:20+00:00",
+  "shared": {}
 }
