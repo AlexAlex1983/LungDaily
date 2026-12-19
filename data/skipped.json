@@ -702,5 +702,16 @@
     "title": "Federal government launches first national strategy for the elimination of tuberculosis",
     "url": "https://www.cbc.ca/news/health/tuberculosis-national-strategy-9.7468248",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2026-12-19T14:31:08+00:00",
+    "id": "linkedin:7539721316183015424",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "linkedin",
+    "author": "American College of Chest Physicians",
+    "title": "Original research found that among adults hospitalized with acute hypoxemia, peripheral oxygen saturation values measured simultaneously by two pulse oximeters ",
+    "url": "https://www.linkedin.com/posts/american-college-of-chest-physicians_meded-journalabrchestcritcare-journalchest-activity-7539721316183015424-Btdm",
+    "why": "writer: Single-sentence teaser with link; too thin for a 110-word article"
   }
 ]

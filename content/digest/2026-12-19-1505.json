@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Saturday, 19 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Top 10 Pulmonology Videos of 2026: COPD, Asthma, IPF, PH",
+      "url": "https://www.hcplive.com/view/top-10-pulmonology-videos-2026",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-18",
+      "topic": "copd",
+      "summary": "HCPLive's 2026 pulmonology roundup highlights phase 3 OBERON and TITANIA data in which tozorakimab reduced moderate-to-severe COPD exacerbations across all blood eosinophil counts. It also notes the updated GOLD report now places patients with one moderate exacerbation in the past year in the high-risk group."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.eurekalert.org/news-releases/1153748",
+      "publisher": "Adelaide University (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study (SACCS), led by Adelaide University's School of Public Health with SA Health and GSK, is Australia's first major long-term COPD cohort. Researchers will apply AI and deep learning to clinical, imaging and molecular data to identify biomarkers, COPD subtypes and patients at risk of severe decline."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A University of Leicester study in Thorax found asthma deaths among 10-24-year-olds in the UK fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Young people from poorer areas and some ethnic minority backgrounds remain at greatest risk, and the UK still has among the highest youth asthma mortality of high-income countries."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "University of Pittsburgh and UPMC researchers identified two new paediatric asthma profiles (T1-high and T1-high/T17-high) within the T2-low subtype using nasal swabs, published in JAMA Pediatrics. The profiles are linked to respiratory viral abundance and could guide targeted therapies for T2-low asthma, which currently has none."
+    },
+    {
+      "title": "Asthma, Allergy Risk Might Be Detectable Within The First Weeks Of Life",
+      "url": "https://www.usnews.com/news/health-news/articles/2026-12-17/asthma-allergy-risk-might-be-detectable-within-the-first-weeks-of-life",
+      "publisher": "U.S. News & World Report (HealthDay)",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study analysing nasal swabs from more than 400 infants at four US sites found airway gene-activity signals in the first weeks and months of life associated with later asthma and allergic disease. The authors suggest prevention efforts may need to start much earlier than previously thought."
+    },
+    {
+      "title": "Mexico City struggles to curb pollution as clean-air days plunge",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-18-mexico-city-struggles-to-curb-pollution-as-clean-air-days-plunge/",
+      "publisher": "Reuters (via TimesLive)",
+      "published_date": "2026-12-18",
+      "topic": "air_pollution",
+      "summary": "Mexico City has recorded only 22 clean-air days in 2026, down from 64 last year and more than 100 a year in 2020-2023, according to official data. Ozone, which can inflame airways and aggravate asthma, is the main concern, and authorities are proposing new measures."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "PAHO/WHO",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026-2031), aiming to cut the proportion of premature deaths attributable to air pollution by 50% by 2040 compared with 2015. It sets five strategic objectives including surveillance, integrated policies and sustainable financing, and flags indoor air quality in health facilities as an emerging priority."
+    },
+    {
+      "title": "MSK Research Led to 17 FDA Approvals for Cancer Drugs in 2026",
+      "url": "https://www.mskcc.org/news/msk-research-led-to-17-fda-approvals-for-cancer-drugs-in-2026",
+      "publisher": "Memorial Sloan Kettering Cancer Center",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "MSK reports its research contributed to 17 FDA cancer drug approvals in 2026, including lung cancer. Among them is zidesamtinib for advanced ROS1-positive lung cancer previously treated with at least one other ROS1 inhibitor."
+    }
+  ]
+}

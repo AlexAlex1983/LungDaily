@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-19-thirona-s-lungq-5-ai-software-receives-ce-marking-under-eu-mdr-for-lun",
+  "headline": "Thirona's LungQ 5 AI software receives CE marking under EU MDR for lung nodule procedures",
+  "dek": "The Dutch company's software, classed as a Class IIb medical device, maps peripheral airways and target nodules to support minimally invasive lung cancer procedures.",
+  "body": "Thirona, a Dutch company specialising in AI-powered lung image analysis, has obtained CE certification for LungQ 5 under the EU Medical Device Regulation (EU) 2017/745. The software is classified as a Class IIb medical device, according to IO+.\n\nThe new version introduces peripheral airway segmentation and target nodule analysis. It focuses on small, peripheral lung nodules that have traditionally been difficult to locate and treat. The software uses clinically validated segmentation frameworks and deep learning models to map lung anatomy and the relationship between nodules and surrounding structures, which is intended to help bronchoscopists and surgeons optimise treatment plans and minimise procedural risks.\n\nDr Eva van Rikxoort, CEO and founder of Thirona, said the technology helps clinicians both locate treatment targets and understand their anatomical context. According to the report, a clinical study showed that AI-identified navigation pathways for bronchoscopy matched manually defined pathways to within a centimetre.\n\nLungQ 5 acts as a layer that adds anatomical detail to existing systems, the report said. It has been used in studies involving more than 14,000 participants and is being rolled out in countries including Spain, the Netherlands and France.\n\nThirona recently raised €7.5 million, including a €2.5 million grant from the European Innovation Council (EIC). The company is also involved in the EIC-funded LungQ-Care project, which receives an EU contribution of nearly €2.5 million and aims to develop an AI-powered clinical decision support system for lung cancer treatment.",
+  "key_quote": "",
+  "tags": [
+    "lung-cancer",
+    "ai",
+    "diagnostics",
+    "policy"
+  ],
+  "people": [
+    "Eva van Rikxoort"
+  ],
+  "for_patients": "A Dutch AI software tool that maps the lungs and small nodules to help doctors plan minimally invasive lung cancer procedures has received CE marking in the EU. It is intended for use by clinicians such as bronchoscopists and surgeons.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-19T14:31:03+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://ioplus.nl/en/posts/thironas-lungq-5-receives-ce-marking-for-lung-cancer-treatment"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3fc771bb6c25cd89",
+    "source": "rss",
+    "url": "https://ioplus.nl/en/posts/thironas-lungq-5-receives-ce-marking-for-lung-cancer-treatment",
+    "title": "Thirona’s LungQ 5 receives CE marking for lung cancer treatment",
+    "author_name": "IO+",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T20:36:03+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,36 +1,5 @@
 [
   {
-    "id": "linkedin:7539721316183015424",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/posts/american-college-of-chest-physicians_meded-journalabrchestcritcare-journalchest-activity-7539721316183015424-Btdm",
-    "title": "",
-    "text": "Original research found that among adults hospitalized with acute hypoxemia, peripheral oxygen saturation values measured simultaneously by two pulse oximeters from different manufacturers were shown to differ by a clinically meaningful amount approximately one-third of the time.\n\nRead more: https://hubs.la/Q04G-xkM0\n#MedEd #Journal_CHESTCritCare #JournalCHEST #ARDS #RespiratoryFailure #CriticalCare #CritCare #FOAM",
-    "author_name": "American College of Chest Physicians",
-    "author_handle": "",
-    "author_url": "https://www.linkedin.com/company/american-college-of-chest-physicians/posts",
-    "author_headline": "41,754 followers",
-    "published_at": "2026-12-18T16:00:43+00:00",
-    "metrics": {
-      "likes": 7,
-      "reposts": 2,
-      "comments": 0
-    },
-    "extra": {
-      "urn": "urn:li:share:7539721315318927360",
-      "embed_url": "",
-      "via": "profiles"
-    },
-    "collected_at": "2026-12-19T05:08:50+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "Original research showing pulse oximeter discrepancies in hypoxemic adults",
-      "at": "2026-12-19T12:30:54+00:00"
-    }
-  },
-  {
     "id": "rss:499ef2ee845c8ce1",
     "source": "rss",
     "url": "https://www.nature.com/articles/s41598-026-84520-0",
@@ -59,8 +28,78 @@
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Population-based SEER study on second primary lung cancer",
-      "at": "2026-12-19T12:31:33+00:00"
+      "reason": "SEER registry study of second primary lung cancer incidence and survival",
+      "at": "2026-12-19T14:30:34+00:00"
+    }
+  },
+  {
+    "id": "rss:e4f7e8ae5fd3f925",
+    "source": "rss",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-18-mexico-city-struggles-to-curb-pollution-as-clean-air-days-plunge/",
+    "title": "Mexico City struggles to curb pollution as clean-air days plunge",
+    "text": "ARTICLE PAGE TEXT:\nBuildings and houses are shrouded in smog, as authorities ordered traffic restrictions due to air pollution in Mexico City, Mexico, on February 17 2026. Picture: Reuters/Henry Romero As Sergio Tovar paints Mexico City’s Palace of Fine Arts, his eyes are red and irritated. The 62-year-old street artist says the city’s polluted air is taking a toll on his health.\n“Working outdoors in a city like this, the pollution affects us terribly,” he said, pointing to his eyes. “But I have no other way to work.”\nTovar is among more than 20-million residents of Mexico City and its sprawling metropolitan area grappling with deteriorating air quality.\nThe metropolis has recorded just 22 days of clean air in 2026, down from 64 last year and more than 100 annually between 2020 and 2023, according to official data.\nThe sharp decline has prompted authorities to propose new measures to tackle pollution. But experts warn that rising temperatures and the difficulty of controlling ozone, one of the capital’s main pollutants, could make cleaning up the air increasingly difficult.\nRicardo Torres, a researcher at the National Autonomous University of Mexico, said authorities appeared to be relying on rainfall to improve air quality rather than taking steps to curb emissions and control ozone pollution.\n“There is no specific control of emissions, no scientifically oriented control to manage ozone,” he said.\nOzone forms when emissions from vehicles and industry react in sunlight, a process exacerbated by the capital’s geography, which makes it difficult for pollutants to disperse. The gas can inflame airways, reduce lung function and aggravate respiratory illnesses such as asthma.\nClimate change could make matters worse. The World Meteorological Organisation warned in September that heat waves could worsen ozone pollution, while Mexico’s meteorological service forecasts an unusually warm spring linked to El Niño.\nMexico City has battled pollution for decades. In 1989, it introduced its “Hoy No Circula” programme to restrict driving on certain days based on licence plates and vehicle emissions.\nBut its effectiveness has long been questioned. A government assessment published in 2024 warned that vehicle restrictions have failed to contain high ozone concentrations.\nA 2008 study published in the Journal of Political Economy suggested the restrictions may have even encouraged residents to buy additional, sometimes more polluting, vehicles to get around the rules.\nThe restrictions have also weakened over time.\n“Originally, it restricted the daily circulation of 20% of vehicles. Currently, it’s only 4%,” said Ramiro Barrios, an official with the Megalopolis Environmental Commission, which co-ordinates environmental policies in central Mexico.\nThis week, federal and local authorities proposed a dozen measures to tackle pollution, including adjustments to Hoy No Circula, tighter controls on vehicle and industrial emissions and cleaner petrol. They also proposed updating vehicle emissions testing regulations in 2027.\nThe announcement followed two ozone-related pollution emergencies in December, unusual for winter. Ozone concentrations have risen over the past four years, according to Mexico’s environment ministry.\n“What we want is to alleviate the pollution problem in the Valley of Mexico,” environment secretary Alicia Bárcena said.\nBut Barrios said that while air quality had improved considerably since the 1990s, further reductions in ozone were proving increasingly difficult because of complex atmospheric reactions and rising temperatures.\nTorres recommended improving traffic flow and tightening controls on diesel trucks, though he cautioned that such measures would not necessarily reduce ozone concentrations.\n“The ozone problem is going to continue. It seems inevitable,” he said.\nWould you like to comment on this article? Sign up (it's quick and free) or sign in now.\nPlease read our Comment Policy before commenting.",
+    "author_name": "Reuters (via TimesLive)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Mexico City has recorded only 22 clean-air days in 2026, down from 64 last year and more than 100 a year in 2020-2023, according to official data. Ozone, which can inflame airways and aggravate asthma, is the main concern, and authorities are proposing new measures.",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-19T14:30:21+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "policy",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Mexico City clean-air decline and proposed new pollution measures",
+      "at": "2026-12-19T14:30:39+00:00"
+    }
+  },
+  {
+    "id": "x:2134166896949768451",
+    "source": "x",
+    "url": "https://x.com/ERSpublications/status/2134166896949768451",
+    "title": "",
+    "text": "ERJ Open Research: SpO2 recovery time following the 6MWT is a simple, clinically accessible prognostic marker in ILD, with recovery &gt;120 s identifying higher risk patients and improving risk stratification beyond established 6MWT parameters https://t.co/58CURVtPrM https://t.co/3l5Zt7PpiH",
+    "author_name": "ERS publications",
+    "author_handle": "ERSpublications",
+    "author_url": "https://x.com/ERSpublications",
+    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
+    "published_at": "2026-12-19T06:00:13+00:00",
+    "metrics": {
+      "likes": 7,
+      "reposts": 4,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2134166896949768451",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4yGvyQ0",
+        "https://x.com/ERSpublications/status/2134166896949768451/photo/1"
+      ],
+      "author_followers": 33586,
+      "author_id": "424241621",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-19T08:12:58+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "ERJ Open Research: SpO2 recovery after 6MWT predicts ILD risk",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   },
   {
@@ -92,114 +131,8 @@
       "category": "policy",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official reports Ireland's ban on all child nicotine sales",
-      "at": "2026-12-19T12:30:36+00:00"
-    }
-  },
-  {
-    "id": "x:2133932368586997823",
-    "source": "x",
-    "url": "https://x.com/KulikovUNIATF/status/2133932368586997823",
-    "title": "",
-    "text": "Looking back at 2026, chronic respiratory 🫁diseases were one of the themes I returned to most often.\n\nChronic obstuctive pulmonary disease #COPD is the third leading cause of death worldwide, with 3.4 million deaths in 2023, about 6% of all deaths globally.\n\nOn #WorldCOPDDay in November we focused on a disease that is still too often diagnosed late. The research I shared this year kept pointing the same way: #lunghealth is shaped early, and shaped by the air we breathe. \n\nCOPD cannot be cured, but it can improve when people avoid #smoking and air pollution and get vaccinated. \n\nEarly diagnosis and access to basic care for COPD and #asthma remain our strongest tools. \n\nhttps://t.co/J88yRTCING",
-    "author_name": "Dr Alexey Kulikov",
-    "author_handle": "KulikovUNIATF",
-    "author_url": "https://x.com/KulikovUNIATF",
-    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
-    "published_at": "2026-12-18T14:28:17+00:00",
-    "metrics": {
-      "likes": 4,
-      "reposts": 4,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2133932368586997823",
-      "query_kind": "voices",
-      "links": [
-        "https://x.com/KulikovUNIATF/status/2133932368586997823/photo/1"
-      ],
-      "author_followers": 63341,
-      "author_id": "737362108397060096"
-    },
-    "collected_at": "2026-12-18T17:13:08+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "voices",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "WHO official's substantive view on COPD burden and early diagnosis",
-      "at": "2026-12-18T17:13:16+00:00"
-    }
-  },
-  {
-    "id": "x:2134068945196024136",
-    "source": "x",
-    "url": "https://x.com/StephenVLiu/status/2134068945196024136",
-    "title": "",
-    "text": "Final analysis of phase III ASCEND-4 trial (1L ceritinib vs chemo for ALK+ NSCLC). With 9y follow up, PFS 16.8 vs 7.2m (HR 0.56), OS 62.9 vs 40.7m (HR 0.76). PROs, RR, TTR all favor TKI. More of a historical note at this point.\n\nhttps://t.co/Pqtz30LdAg",
-    "author_name": "Stephen V Liu, MD",
-    "author_handle": "StephenVLiu",
-    "author_url": "https://x.com/StephenVLiu",
-    "author_headline": "Chief of Hematology & Oncology @Georgetown @MedStarGUH, Head of Developmental Therapeutics @LombardiCancer, Thoracic Oncologist #TexasLung27 #DCLung27 #HereWeGo",
-    "published_at": "2026-12-18T23:31:00+00:00",
-    "metrics": {
-      "likes": 3,
-      "reposts": 2,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2134068945196024136",
-      "query_kind": "voices",
-      "links": [
-        "https://www.lungcancerjournal.info/article/S0169-5002(26)00798-1/abstract"
-      ],
-      "author_followers": 30958,
-      "author_id": "377425889"
-    },
-    "collected_at": "2026-12-19T05:08:50+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "person",
-      "duplicate": false,
-      "reason": "Liu shares final ASCEND-4 ceritinib trial survival data",
-      "at": "2026-12-19T12:30:36+00:00"
-    }
-  },
-  {
-    "id": "x:2134166896949768451",
-    "source": "x",
-    "url": "https://x.com/ERSpublications/status/2134166896949768451",
-    "title": "",
-    "text": "ERJ Open Research: SpO2 recovery time following the 6MWT is a simple, clinically accessible prognostic marker in ILD, with recovery &gt;120 s identifying higher risk patients and improving risk stratification beyond established 6MWT parameters https://t.co/58CURVtPrM https://t.co/3l5Zt7PpiH",
-    "author_name": "ERS publications",
-    "author_handle": "ERSpublications",
-    "author_url": "https://x.com/ERSpublications",
-    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "published_at": "2026-12-19T06:00:13+00:00",
-    "metrics": {
-      "likes": 7,
-      "reposts": 4,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2134166896949768451",
-      "query_kind": "voices",
-      "links": [
-        "https://bit.ly/4yGvyQ0",
-        "https://x.com/ERSpublications/status/2134166896949768451/photo/1"
-      ],
-      "author_followers": 33586,
-      "author_id": "424241621"
-    },
-    "collected_at": "2026-12-19T08:12:58+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "ERJ Open Research study on SpO2 recovery prognosis in ILD",
-      "at": "2026-12-19T12:31:24+00:00"
+      "reason": "WHO official reports Ireland's ban on all nicotine products for children",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   },
   {
@@ -229,12 +162,47 @@
     },
     "collected_at": "2026-12-19T11:08:27+00:00",
     "triage": {
-      "score": 6.0,
-      "category": "research",
+      "score": 7.0,
+      "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Shares UK Biobank air pollution and dementia study; indirect respiratory link",
-      "at": "2026-12-19T12:31:33+00:00"
+      "reason": "WHO official shares UK Biobank air pollution and dementia study data",
+      "at": "2026-12-19T14:30:34+00:00"
+    }
+  },
+  {
+    "id": "x:2133932368586997823",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2133932368586997823",
+    "title": "",
+    "text": "Looking back at 2026, chronic respiratory 🫁diseases were one of the themes I returned to most often.\n\nChronic obstuctive pulmonary disease #COPD is the third leading cause of death worldwide, with 3.4 million deaths in 2023, about 6% of all deaths globally.\n\nOn #WorldCOPDDay in November we focused on a disease that is still too often diagnosed late. The research I shared this year kept pointing the same way: #lunghealth is shaped early, and shaped by the air we breathe. \n\nCOPD cannot be cured, but it can improve when people avoid #smoking and air pollution and get vaccinated. \n\nEarly diagnosis and access to basic care for COPD and #asthma remain our strongest tools. \n\nhttps://t.co/J88yRTCING",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "author_headline": "Technical Officer, @WHO Department of #NCDs and #mentalhealth. UN NCD Task Force Secretariat. Support countries achieve #health related #SDGs. PhD MPH MD.",
+    "published_at": "2026-12-18T14:28:17+00:00",
+    "metrics": {
+      "likes": 4,
+      "reposts": 4,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2133932368586997823",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/KulikovUNIATF/status/2133932368586997823/photo/1"
+      ],
+      "author_followers": 63341,
+      "author_id": "737362108397060096"
+    },
+    "collected_at": "2026-12-18T17:13:08+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "voices",
+      "author_type": "person",
+      "duplicate": false,
+      "reason": "WHO official's year-end COPD recap with mortality figures, mostly reflective",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   },
   {
@@ -269,37 +237,8 @@
       "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "ATS podcast with Duke expert on FDA flavoured e-cigarette policy",
-      "at": "2026-12-19T12:30:46+00:00"
-    }
-  },
-  {
-    "id": "rss:3fc771bb6c25cd89",
-    "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWs1YmZSSnpKZHV6OWo0cVRJdmQ2ZzV3U0g1WDFhc3FwWDdZM3ZzRUhxYjVocnVBcUhFWW8xUFlNbndLMWRqdUtrN3g0SkE4eEJMX2xUaTJyeDZoSkIwMWdCcUk3RkZGdm43dkFHZEFrTVpaRHZkZnRYaS1jdVVrSUgtRV9JTFgybXp6UExNTW8zaVU?oc=5",
-    "title": "Thirona’s LungQ 5 receives CE marking for lung cancer treatment",
-    "text": "Thirona’s LungQ 5 receives CE marking for lung cancer treatment IO+",
-    "author_name": "IO+",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-18T20:36:03+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Google News — lung cancer screening"
-    },
-    "collected_at": "2026-12-19T05:08:50+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "approvals",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "CE marking for lung CT analysis software; device approval",
-      "at": "2026-12-19T12:31:14+00:00"
+      "reason": "ATS podcast with expert on FDA action against flavoured e-cigarettes",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   },
   {
@@ -330,11 +269,11 @@
     "collected_at": "2026-12-18T20:13:26+00:00",
     "triage": {
       "score": 6.0,
-      "category": "policy",
+      "category": "events",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "ERS SOLACE hub for equitable lung cancer screening programmes",
-      "at": "2026-12-19T12:30:36+00:00"
+      "reason": "ERS launches SOLACE hub supporting lung cancer screening programmes across Europe",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   },
   {
@@ -366,11 +305,11 @@
     "collected_at": "2026-12-19T11:08:27+00:00",
     "triage": {
       "score": 6.0,
-      "category": "research",
+      "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "ERS Breathe summary on AI in ILD care",
-      "at": "2026-12-19T12:31:33+00:00"
+      "reason": "Breathe review on challenges and promise of multimodal AI in ILD",
+      "at": "2026-12-19T14:30:34+00:00"
     }
   }
 ]

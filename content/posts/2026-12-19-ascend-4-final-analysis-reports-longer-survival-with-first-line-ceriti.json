@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-19-ascend-4-final-analysis-reports-longer-survival-with-first-line-ceriti",
+  "headline": "ASCEND-4 final analysis reports longer survival with first-line ceritinib than chemotherapy in ALK+ NSCLC",
+  "dek": "Stephen V Liu shared final phase III results after nine years of follow-up, with progression-free and overall survival both favouring ceritinib.",
+  "body": "Thoracic oncologist Stephen V Liu wrote on X that the final analysis of the phase III ASCEND-4 trial has been reported. The trial compared first-line ceritinib with chemotherapy in ALK-positive non-small cell lung cancer (NSCLC).\n\nWith nine years of follow-up, median progression-free survival (PFS) was 16.8 months with ceritinib versus 7.2 months with chemotherapy (hazard ratio 0.56), according to Liu's summary. Median overall survival (OS) was 62.9 months versus 40.7 months (hazard ratio 0.76).\n\nLiu said patient-reported outcomes, response rate and time to response also favoured the tyrosine kinase inhibitor (TKI). He described the analysis as \"more of a historical note at this point\".",
+  "key_quote": "PFS 16.8 vs 7.2m (HR 0.56), OS 62.9 vs 40.7m (HR 0.76)",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "In a long-term trial in ALK-positive non-small cell lung cancer, people given ceritinib as their first treatment had longer survival, and longer before their cancer progressed, than those given chemotherapy.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-19T14:30:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2134068945196024136",
+    "url": "https://x.com/StephenVLiu/status/2134068945196024136"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2134068945196024136",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2134068945196024136",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-18T23:31:00+00:00",
+    "extra": {
+      "tweet_id": "2134068945196024136",
+      "query_kind": "voices",
+      "links": [
+        "https://www.lungcancerjournal.info/article/S0169-5002(26)00798-1/abstract"
+      ],
+      "author_followers": 30958,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
