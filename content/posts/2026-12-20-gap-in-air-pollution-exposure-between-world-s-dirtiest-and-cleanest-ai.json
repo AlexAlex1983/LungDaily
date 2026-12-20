@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-20-gap-in-air-pollution-exposure-between-world-s-dirtiest-and-cleanest-ai",
+  "headline": "Gap in air pollution exposure between world's dirtiest and cleanest air widened from 4.2 to 6.7 times since 1998",
+  "dek": "A GALA Health analysis of 27 years of satellite-based data finds the most-exposed tenth of people breathe air 6.7 times dirtier than the least-exposed tenth.",
+  "body": "A new analysis by GALA Health finds that the divide in air quality between the world's most and least polluted places has grown, even though average air quality has improved in recent years. The organisation calls the measure the Breathing Gap.\n\nGALA Health ranked the world's population by the fine-particle pollution (PM2.5) they breathe, and compared the most-exposed tenth with the least-exposed tenth. In 1998 the most-exposed group breathed air 4.2 times dirtier than the least-exposed group. The gap widened almost every year until 2016–2018, when it peaked at about 7 times, and it stood at 6.7 times in 2024.\n\nBoth ends of the scale moved in opposite directions. The least-exposed tenth went from 10.2 to 8.1 µg/m³, while the most-exposed tenth went from 42.6 to 54.5 µg/m³, almost 11 times the WHO guideline of 5 µg/m³.\n\nDeath rates from air pollution have fallen in most of the world, but fastest where they were already low, according to the analysis. Between 2010 and 2023, the gap in age-standardised death rates between the highest- and lowest-burden tenths rose from 12 to 18 times.\n\nGALA Health said this matters for chronic respiratory diseases such as COPD and asthma, noting that people breathing the dirtiest air are often the least likely to get a breathing test, a diagnosis or an affordable inhaler. It set out three priorities: directing clean-air finance and technical support to where exposure is highest, acting locally because many solutions are decided by county and city authorities, and preparing health systems in high-exposure areas for early detection and care of chronic respiratory disease.\n\nThe analysis draws on data from the Atmospheric Composition Analysis Group at Washington University in St. Louis, population data, and IHME Global Burden of Disease figures, all via Our World in Data.",
+  "key_quote": "The people breathing the dirtiest air are often the ones least likely to get a breathing test, a diagnosis or an affordable inhaler.",
+  "tags": [
+    "air-pollution",
+    "copd",
+    "asthma",
+    "equity",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A GALA Health analysis found the gap between the most and least polluted air people breathe has grown since 1998. It said those breathing the dirtiest air are often least likely to get a breathing test, diagnosis or affordable inhaler.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-20T10:40:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://galahealth.org/article.html?p=the-breathing-gap"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-c4724c62def59cba",
+    "source": "rss",
+    "url": "https://galahealth.org/article.html?p=the-breathing-gap",
+    "title": "The Breathing Gap: the world's dirtiest air is pulling further away from its cleanest",
+    "author_name": "GALA Health",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-20",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
