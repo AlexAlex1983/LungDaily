@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-20-gemcitabine-plus-ramucirumab-median-os-13-3-months-in-real-world-pleur",
+  "headline": "Gemcitabine plus ramucirumab: median OS 13.3 months in real-world pleural mesothelioma cohort",
+  "dek": "Stephen V Liu highlighted a real-world analysis of 37 patients with pleural mesothelioma treated with gemcitabine plus ramucirumab, most of whom had previously received nivolumab and ipilimumab.",
+  "body": "Thoracic oncologist Stephen V Liu, MD, wrote on X about a real-world analysis of gemcitabine plus ramucirumab in pleural mesothelioma, tagging the journal @ClinicalLung. The analysis included 37 patients.\n\nAccording to the figures Liu shared, the disease control rate (DCR) was 62%. Median progression-free survival (mPFS) was 4.7 months and median overall survival (mOS) was 13.3 months.\n\nLiu noted that most patients in the analysis had received prior nivolumab and ipilimumab.\n\nHe also reported that overall survival was similar across histological subtypes: 12.9 months among patients with epithelioid disease and 14 months among those with non-epithelioid subtypes.\n\nThe post links to the publication. The figures above are as summarised by Liu on X.",
+  "key_quote": "DCR 62%, mPFS 4.7m, mOS 13.3m.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "A real-world analysis of 37 people with pleural mesothelioma treated with gemcitabine plus ramucirumab reported median overall survival of 13.3 months. Most had previously received nivolumab and ipilimumab.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-20T05:09:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2134463041802514543",
+    "url": "https://x.com/StephenVLiu/status/2134463041802514543"
+  },
+  "mentions": [
+    "ClinicalLung"
+  ],
+  "source": {
+    "id": "x:2134463041802514543",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2134463041802514543",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-20T01:37:00+00:00",
+    "extra": {
+      "tweet_id": "2134463041802514543",
+      "query_kind": "voices",
+      "links": [
+        "https://www.clinical-lung-cancer.com/article/S1525-7304(26)00170-1/fulltext"
+      ],
+      "author_followers": 30968,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
