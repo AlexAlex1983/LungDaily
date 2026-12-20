@@ -1,0 +1,77 @@
+{
+  "edition": "Health news digest – Sunday, 20 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Year-end review of COPD biologics in 2026: a second approved biologic, payer-drawn eosinophil thresholds and a wave of non-type 2 agents have made COPD a precision-medicine frontier."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.news-medical.net/news/20261216/Fighting-for-breath-Australiae28099s-first-major-long-term-COPD-study-launches-in-South-Australia.aspx",
+      "publisher": "News-Medical (Adelaide University release)",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study (SACCS), led by Adelaide University with Flinders University, SA Health and GSK, will recruit adults aged 35-80 with COPD. It will use AI on clinical, imaging and molecular data to find biomarkers and patients at risk of severe decline."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A Thorax study found UK asthma deaths among young people fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Risk remains highest in poorer areas and some ethnic minority groups, and the UK still has among the highest youth asthma mortality of high-income countries."
+    },
+    {
+      "title": "Childhood asthma and allergy risk established during first year of life",
+      "url": "https://www.med.wisc.edu/news/asthma-allergy-risk-established-in-infancy/",
+      "publisher": "University of Wisconsin School of Medicine and Public Health",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study of more than 400 infants in the CANOE cohort used nasal swabs to track airway immune development and found early gene-expression signals linked to later asthma and allergy. Authors suggest prevention may need to start in the first weeks and months of life."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh via EurekAlert",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Pittsburgh/UPMC researchers identified two new paediatric asthma profiles (T1-high and T1-high/T17-high) within the T2-low subtype, which lacks targeted therapies. The profiles were characterised from nasal swabs and linked to respiratory viral abundance (JAMA Pediatrics)."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "PAHO/WHO",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO launched the Roadmap on Air Quality and Health for Latin America and the Caribbean (2026-2031) to strengthen the health sector's role in tackling air pollution through better data, surveillance and cross-sector collaboration. It is informed by the WHO global roadmap on air pollution and health."
+    },
+    {
+      "title": "Air pollution linked to a 22% higher risk of dying from dementia",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-15",
+      "topic": "air_pollution",
+      "summary": "A McGill population-based cohort of 2.1 million adults found that living in areas with higher ultrafine particle pollution was associated with a 22% higher risk of dying from dementia. Results were published in Epidemiology."
+    },
+    {
+      "title": "Clinical Studies Show AI Helps Find Missed Lung Nodules, Early-Stage Lung Cancers on Routine Chest X-rays",
+      "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+      "publisher": "Imaging Technology News",
+      "published_date": "2026-12-17",
+      "topic": "lung_cancer",
+      "summary": "Qure.ai reported interim results from a ~50,000-patient randomized trial at University Hospitals Cleveland and two retrospective studies presented at RSNA 2026. An AI second read on routine chest X-rays surfaced nodules missing from original reports, including four stage I lung cancers."
+    },
+    {
+      "title": "FDA Approves Galleri: Can a Multi-Cancer Blood Test Transform Lung Cancer Detection Beyond Low-Dose CT?",
+      "url": "https://oncodaily.com/lung-oncology/galleri-lung",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-16",
+      "topic": "lung_cancer",
+      "summary": "The FDA approved GRAIL's Galleri multi-cancer blood test on 15 December 2026. The article reviews the evidence for lung cancer and notes the approval does not change recommendations for low-dose CT screening."
+    }
+  ]
+}

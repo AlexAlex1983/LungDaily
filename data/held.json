@@ -6358,5 +6358,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-20-lenvatinib-in-thymic-epithelial-tumours-34-response-rate-in-real-world",
+    "headline": "Lenvatinib in thymic epithelial tumours: 34% response rate in real-world outcomes",
+    "dek": "Stephen V Liu shared real-world results for lenvatinib in thymic epithelial tumours, reporting a 34% overall response rate and median overall survival of 24.2 months.",
+    "body": "Thoracic oncologist Stephen V Liu summarised real-world outcomes with lenvatinib in patients with thymic epithelial tumours in a post on X.\n\nAccording to the figures he shared, the overall response rate was 34% and the disease control rate was 83%. Real-world progression-free survival (rwPFS) was 7.2 months, and real-world overall survival (rwOS) was 24.2 months.\n\nBy subtype, the response rate was 30% in thymoma and 37% in thymic carcinoma.\n\nLiu also listed the adverse events reported. Hypertension occurred in 36% of patients, fatigue in 23% and mucositis in 17%.\n\nThe post gave these results in summary form and linked to further material.",
+    "key_quote": "Overall RR 34%, DCR 83%, rwPFS 7.2m, rwOS 24.2m.",
+    "tags": [
+      "therapeutics",
+      "lung-cancer"
+    ],
+    "people": [
+      "Stephen V Liu"
+    ],
+    "for_patients": "A real-world analysis of lenvatinib, a cancer drug, in thymic tumours reported that tumours responded in about a third of patients. Side effects included high blood pressure, tiredness and mouth sores.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-20T14:29:11+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The dek says \"median overall survival of 24.2 months\", but the source only says \"rwOS 24.2m\". It never says the figure is a median, so \"median\" is an unsupported addition. The dek should say \"overall survival of 24.2 months\" or \"rwOS of 24.2 months\"."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2134611771940016471",
+      "url": "https://x.com/StephenVLiu/status/2134611771940016471"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2134611771940016471",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2134611771940016471",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-20T11:28:00+00:00",
+      "extra": {
+        "tweet_id": "2134611771940016471",
+        "query_kind": "voices",
+        "links": [
+          "https://www.lungcancerjournal.info/article/S0169-5002(26)00789-0/abstract"
+        ],
+        "author_followers": 30970,
+        "author_id": "377425889",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
