@@ -1,0 +1,61 @@
+{
+  "edition": "Health news digest – Sunday, 20 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.eurekalert.org/news-releases/1153748",
+      "publisher": "Adelaide University (via EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study (SACCS), run by Adelaide University with Flinders University, SA Health and GSK, will follow 4,500 people with COPD for three years. It uses AI and genetic sequencing to identify biomarkers and patients at risk of severe decline."
+    },
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "A year-in-review of COPD biologics in 2026: a second approved biologic, payer disputes over eosinophil thresholds, and a wave of non-type 2 agents pushing COPD toward precision medicine."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A retrospective study in Thorax found UK asthma deaths in 10–24-year-olds fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Risk remains highest in deprived areas and some ethnic minority groups, and UK rates remain among the highest in high-income countries."
+    },
+    {
+      "title": "Childhood asthma and allergy risk established during first year of life",
+      "url": "https://www.med.wisc.edu/news/asthma-allergy-risk-established-in-infancy/",
+      "publisher": "University of Wisconsin School of Medicine and Public Health",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study of nasal swabs from more than 400 infants in the CANOE cohort found early airway immune gene-expression patterns linked to later allergic disease. These patterns resemble those seen in established allergic asthma in older children."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (via EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "University of Pittsburgh/UPMC researchers identified two T2-low paediatric asthma profiles (T1-high and T1-high/T17-high) from nasal-swab transcriptomics, associated with respiratory viral abundance. Published in JAMA Pediatrics."
+    },
+    {
+      "title": "Chronic Respiratory Disease and Air Pollution in WHO Member States with Different Economies",
+      "url": "https://www.mdpi.com/2673-3986/7/6/177",
+      "publisher": "Epidemiologia (MDPI)",
+      "published_date": "2026-12-17",
+      "topic": "air_pollution",
+      "summary": "An open-access study analysing chronic respiratory disease mortality attributable to air pollution globally, compared across WHO Member States grouped by economic level."
+    },
+    {
+      "title": "Chemical constituents of fine particulate matter and gaseous air pollutants are associated with pediatric respiratory hospitalizations in Lanzhou, China: a time-series study",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full",
+      "publisher": "Frontiers in Public Health",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "A time-series analysis in Lanzhou, China linking PM2.5 chemical constituents and gaseous pollutants to daily paediatric respiratory hospital admissions, with pneumonia and bronchitis as secondary outcomes."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-20-chmp-recommends-moderna-s-mrna-influenza-vaccine-mflusiva-for-adults-a",
+  "headline": "CHMP recommends Moderna's mRNA influenza vaccine mFlusiva for adults aged 50 and older",
+  "dek": "The EMA committee issued a positive opinion on 11 December 2026; the European Commission will make the final authorisation decision.",
+  "body": "The European Medicines Agency's Committee for Medicinal Products for Human Use (CHMP) has recommended marketing authorisation for mFlusiva, Moderna's mRNA vaccine, to prevent seasonal influenza in adults aged 50 years and older. The positive opinion was published on 11 December 2026. According to the company, it makes mFlusiva the first mRNA-based seasonal influenza vaccine to receive a CHMP recommendation.\n\nThe European Commission will now review the opinion before issuing a final decision. The FDA approved the vaccine in August and Health Canada authorised it in November, while reviews continue in Australia and Taiwan, according to the company. If approved, the authorisation would be valid in all EU member states as well as Iceland, Liechtenstein and Norway.\n\nThe opinion rests on a randomised, observer-blind, active-controlled phase 3 trial (NCT06602024) enrolling 40,805 adults aged 50 years and older across 11 countries. It compared mFlusiva with a licensed standard-dose influenza vaccine, with the efficacy end point being protocol-defined influenza-like illness confirmed by RT-PCR. Overall relative vaccine efficacy was 26.6% (95% CI, 16.7%-35.4%), and 27.4% (95% CI, 12.1%-40.0%) among adults aged 65 and older. According to Moderna, point estimates were consistent across age groups and across the A/H1N1, A/H3N2 and B/Victoria strains.\n\nModerna reported an acceptable safety profile across the phase 3 programme. A separate trial (NCT05827978) in 2,992 adults aged 65 and older in the United States provided supportive immunogenicity data, with a quadrivalent version eliciting superior immunogenicity compared with Efluelda, Sanofi's high-dose inactivated vaccine.\n\n\"We are proud to bring the first mRNA-based flu vaccine to Europe, pending authorization,\" said Stéphane Bancel, Moderna's chief executive officer.",
+  "key_quote": "We are proud to bring the first mRNA-based flu vaccine to Europe, pending authorization",
+  "tags": [
+    "policy",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stéphane Bancel"
+  ],
+  "for_patients": "European regulators' scientific committee has recommended an mRNA flu vaccine for adults aged 50 and over. The European Commission must still make the final decision on whether it can be used in the EU.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-20T08:19:49+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.contagionlive.com/view/chmp-backs-mrna-influenza-vaccine-for-adults-50-and-older"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4481c040bf609b53",
+    "source": "rss",
+    "url": "https://www.contagionlive.com/view/chmp-backs-mrna-influenza-vaccine-for-adults-50-and-older",
+    "title": "CHMP Backs mRNA Influenza Vaccine For Adults 50 and Older",
+    "author_name": "Contagion Live",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-17T18:49:46+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
