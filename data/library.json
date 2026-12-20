@@ -429,7 +429,8 @@
     "2026-12-19-mexico-city-records-22-clean-air-days-in-2026-as-authorities-propose-p": "pollution/pollution-01.jpg",
     "2026-12-19-ascend-4-final-analysis-reports-longer-survival-with-first-line-ceriti": "pharma/pharma-20.jpg",
     "2026-12-20-gemcitabine-plus-ramucirumab-median-os-13-3-months-in-real-world-pleur": "ctscan/ctscan-14.jpg",
-    "2026-12-20-chmp-recommends-moderna-s-mrna-influenza-vaccine-mflusiva-for-adults-a": "pharma/pharma-04.jpg"
+    "2026-12-20-chmp-recommends-moderna-s-mrna-influenza-vaccine-mflusiva-for-adults-a": "pharma/pharma-04.jpg",
+    "2026-12-20-montelukast-linked-to-higher-risk-of-sleep-problems-in-young-children": "research/research-20.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -551,7 +552,7 @@
     "pollution/pollution-01.jpg": 427,
     "research/research-01.jpg": 409,
     "research/research-04.jpg": 412,
-    "research/research-20.jpg": 267,
+    "research/research-20.jpg": 431,
     "pollution/pollution-14.jpg": 285,
     "asthma/asthma-12.jpg": 343,
     "research/research-19.jpg": 291,
@@ -660,5 +661,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 430
+  "counter": 431
 }
