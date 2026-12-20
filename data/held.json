@@ -6409,5 +6409,51 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-20-early-life-indoor-allergen-exposure-not-linked-to-higher-childhood-ast",
+    "headline": "Early-life indoor allergen exposure not linked to higher childhood asthma risk in urban cohort",
+    "dek": "A study of 509 children found that infant exposure to common indoor allergens was not generally associated with asthma or wheeze, and some associations were inverse.",
+    "body": "Early-life exposure to common indoor allergens may not increase the risk of childhood asthma or wheezing, according to a study reported by EMJ. The findings were published in the Journal of Allergy and Clinical Immunology.\n\nResearchers analysed data from 509 children. Bedroom dust samples collected during the first 3 years of life were used to assess exposure to five indoor allergens: dust mite, cockroach, mouse, cat and dog. Allergen-specific immunoglobulin E (IgE) was assessed between ages 3 and 16 years. Asthma was evaluated from ages 7 to 16, and current wheeze from ages 3 to 16.\n\nExposure to house dust mite, cockroach and mouse allergens was associated with allergen-specific sensitisation across childhood, whereas exposure to cat and dog allergens was not associated with corresponding sensitisation. Sensitisation at age 3 was generally associated with asthma and wheeze later in childhood, which the report says indicates that early allergic immune responses may help identify children at increased risk.\n\nThe relationship between exposure and respiratory outcomes did not follow the same pattern. Early exposure to house dust mite and dog allergens was not associated with asthma or wheeze, while exposure to cat, cockroach and mouse allergens showed inverse associations with these outcomes at certain ages.\n\nThe researchers concluded that early-life indoor allergen exposure was not associated with increased childhood asthma risk in this high-risk urban population. They said the results challenge the idea that reducing indoor allergen exposure in infancy should be a universal strategy for preventing asthma. Further investigation into the mechanisms behind the inverse associations, particularly those independent of allergen-specific sensitisation, may help identify new approaches to prevention, they added.",
+    "key_quote": "early-life indoor allergen exposure was not associated with increased childhood asthma risk in this high-risk urban population",
+    "tags": [
+      "asthma",
+      "paediatrics",
+      "diagnostics"
+    ],
+    "people": [
+      "Lee E"
+    ],
+    "for_patients": "A study of 509 city-dwelling children found that being exposed to common household allergens in infancy was not generally linked to asthma or wheeze later in childhood. Some exposures were linked to a lower likelihood of these problems.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-20T17:11:29+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Attribution: the article says the researchers 'said the results challenge the idea that reducing indoor allergen exposure in infancy should be a universal strategy' and that further investigation 'may help identify new approaches to prevention, they added'. In the source these are EMJ's own statements. Only the 'concluded that early-life indoor allergen exposure was not associated…' sentence is attributed to the researchers.",
+        "Minor: the 'diagnostics' tag is not supported by the source, which is about exposure and outcomes, not diagnostics."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.emjreviews.com/allergy-immunology/news/early-life-allergen-exposure-may-not-increase-childhood-asthma/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:6716f7c12d9a44b0",
+      "source": "rss",
+      "url": "https://www.emjreviews.com/allergy-immunology/news/early-life-allergen-exposure-may-not-increase-childhood-asthma/",
+      "title": "Early-Life Allergen Exposure May Not Increase Childhood Asthma",
+      "author_name": "EMJ",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-20T15:03:25+00:00",
+      "extra": {
+        "feed": "Google News — asthma",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

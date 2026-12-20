@@ -10,18 +10,18 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 92,
+    "seen": 93,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "followers": 47446
+    "followers": 47445
   },
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 74,
+    "seen": 75,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33593
+    "followers": 33595
   },
   "iaslc": {
     "id": "61241883",
@@ -146,10 +146,10 @@
   "pulmcrit": {
     "id": "873314053",
     "username": "PulmCrit",
-    "seen": 38,
+    "seen": 39,
     "name": "Josh Farkas MD 💊",
     "bio": "Author of the Internet Book of Critical Care (100% free, link below) 🖋️ Board certified in critical care, pulmonology, and neurocritical care 🤓 No COI💰",
-    "followers": 65629
+    "followers": 65625
   },
   "copddoc": {
     "id": "356203202",
@@ -730,10 +730,10 @@
   "amlungcsi": {
     "id": "1088956963319209984",
     "username": "AmLungCSI",
-    "seen": 1,
+    "seen": 2,
     "name": "ALCSI",
     "bio": "The American Lung Cancer Screening Initiative: we aim to spread awareness about the importance of lung cancer screening for high-risk individuals.",
-    "followers": 1313
+    "followers": 1319
   },
   "annalsats": {
     "id": "3019960030",
@@ -1046,5 +1046,13 @@
     "name": "Samar Shadly. MD,IFMCP",
     "bio": "Integrative Functional Pulmonologist | Consultant Lung Transplant | Pulmonary Hypertension | interstitial lung disease #Functional_Medicine",
     "followers": 327
+  },
+  "apccmpd": {
+    "id": "1360137380",
+    "username": "APCCMPD",
+    "seen": 1,
+    "name": "APCCMPD",
+    "bio": "Association of Pulmonary & Critical Care Medicine Program Directors | Training & mentoring the next generation of educators in #PCCM #meded #pulmCCM #PCCMedEd",
+    "followers": 3137
   }
 }

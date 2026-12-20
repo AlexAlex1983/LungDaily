@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-20-montelukast-linked-to-higher-risk-of-sleep-problems-in-young-children",
+  "headline": "Montelukast linked to higher risk of sleep problems in young children, Thorax study reports",
+  "dek": "A Swedish analysis of prescriptions for children aged six months to five years found montelukast was associated with insomnia, nightmares and sleepwalking, with babies appearing particularly vulnerable.",
+  "body": "A drug prescribed to ease asthma symptoms has been linked to a higher risk of insomnia, nightmares and sleepwalking in young children, according to a study published in the journal Thorax.\n\nResearchers examined data on children in Sweden who were prescribed montelukast for the first time or given a steroid inhaler between July 2005 and December 2024. The analysis included 69,715 prescriptions of montelukast and 844,758 of steroid inhalers for children aged six months to five years.\n\nThe researchers found that the medicine increased the risk of sleep disorders by 40%. Babies aged between six and 24 months appeared to be particularly vulnerable, they said.\n\nExperts said the findings could help \"inform clinical guidelines and decisions\" around prescribing montelukast to young children.\n\nOn the NHS, montelukast can be prescribed to patients from six months through to adulthood for asthma. It can also help ease the symptoms of hay fever in those aged 15 and above.",
+  "key_quote": "inform clinical guidelines and decisions",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "therapeutics",
+    "guidelines"
+  ],
+  "people": [],
+  "for_patients": "A Swedish study of young children found that those prescribed the asthma medicine montelukast had a higher risk of sleep problems, including insomnia, nightmares and sleepwalking. Babies aged six to 24 months appeared most affected.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-20T17:11:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.doctors.net.uk/news/asthma-drug-linked-to-higher-risk-of-nightmares-and-insomnia-in-young-children"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:695a9cae011d4d07",
+    "source": "rss",
+    "url": "https://www.doctors.net.uk/news/asthma-drug-linked-to-higher-risk-of-nightmares-and-insomnia-in-young-children",
+    "title": "Asthma drug linked to higher risk of nightmares and insomnia in young children",
+    "author_name": "Doctors.net.uk",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-18T17:30:40+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

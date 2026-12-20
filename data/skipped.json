@@ -779,5 +779,38 @@
     "title": "Upstream Bio publishes Phase 2 CRSwNP trial data in The Lancet",
     "url": "https://www.investing.com/news/company-news/upstream-bio-publishes-phase-2-crswnp-trial-data-in-the-lancet-93CH-5092322",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-20T17:11:11+00:00",
+    "id": "rss:21ad3a6c97c3fd8d",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "scanx.trade",
+    "title": "Cipla Receives US FDA Approval for Generic Advair Diskus in All Three Strengths",
+    "url": "https://scanx.trade/stock-market-news/companies/cipla-receives-us-fda-approval-for-generic-advair-diskus-in-all-three-strengths/46722389",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-20T17:11:14+00:00",
+    "id": "rss:97276a11d1b07e6f",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "Ahram Online",
+    "title": "Following Egyptian Drug Authority approval, GSK launches Nucala for severe asthma in Egypt - Health - Egypt",
+    "url": "https://english.ahram.org.eg/NewsContent/1/1236/586205/Egypt/Health/Following-Egyptian-Drug-Authority-approval,-GSK-la.aspx",
+    "why": "source too thin (17 words of text)"
+  },
+  {
+    "at": "2026-12-20T17:11:16+00:00",
+    "id": "x:2134680313871687847",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "Breathe: Domiciliary NIV is becoming increasingly adaptive and connected, but current evidence suggests that automated modes and telemonitoring should be viewed",
+    "url": "https://x.com/ERSpublications/status/2134680313871687847",
+    "why": "writer: Single-sentence teaser with no study details; too thin for an article"
   }
 ]
