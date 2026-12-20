@@ -24,12 +24,12 @@
     },
     "collected_at": "2026-12-18T20:13:26+00:00",
     "triage": {
-      "score": 8.0,
+      "score": 7.0,
       "category": "policy",
       "author_type": "person",
       "duplicate": false,
-      "reason": "Ireland bans all nicotine product sales to children; WHO official's post",
-      "at": "2026-12-20T17:10:56+00:00"
+      "reason": "WHO official reports Ireland's ban on all nicotine product sales to children",
+      "at": "2026-12-20T20:10:57+00:00"
     }
   }
 ]
