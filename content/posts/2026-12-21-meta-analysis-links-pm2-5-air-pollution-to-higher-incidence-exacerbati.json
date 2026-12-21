@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-21-meta-analysis-links-pm2-5-air-pollution-to-higher-incidence-exacerbati",
+  "headline": "Meta-analysis links PM2.5 air pollution to higher incidence, exacerbations and mortality in fibrotic ILD",
+  "dek": "A systematic review of 37 studies found harmful associations between air pollutants, especially PM2.5, and outcomes in fibrotic interstitial lung disease, with major gaps in representation from low- and middle-income countries.",
+  "body": "A systematic review and meta-analysis published in the Annals of the American Thoracic Society has examined how air pollution relates to outcomes in fibrotic interstitial lung disease (fILD) and interstitial lung abnormalities (ILA). The authors, led by Sudarshan Bala, Mira Russell and Gustavo Fernandez, set out to quantify associations with incidence, baseline severity, lung function decline, acute exacerbations, hospitalisations and mortality.\n\nThe team searched Medline, EMBASE and the Cochrane Library, with data extracted in duplicate, and assessed risk of bias using the Newcastle-Ottawa Scale. Of 9,736 studies identified, 37 were included. Most focused on idiopathic pulmonary fibrosis and on end-stage outcomes such as exacerbations and mortality.\n\nThirty-two studies reported harmful associations between at least one gaseous or particulate matter pollutant and fILD outcomes. In meta-analyses, per 1 µg/m3 increase, PM2.5 showed the strongest associations with ILD incidence (HR 1.14, 95% CI 1.12–1.17), exacerbations (HR 1.06, 95% CI 1.01–1.10) and mortality (HR 1.12, 95% CI 1.08–1.16). Where studied, human-derived PM2.5 constituents, such as sulfate and ammonium, were generally associated with adverse outcomes.\n\nSeventeen studies used pollutant assessment methods more prone to exposure misclassification, while twenty used higher-accuracy multimodal approaches. The authors also identified major gaps in global representation, particularly in low- and middle-income countries.\n\nThe authors concluded that air pollution, especially PM2.5, is consistently associated with increased fILD incidence and adverse outcomes. They described it as a potentially modifiable risk factor with important implications for prevention and disease progression.",
+  "key_quote": "Air pollution, especially PM2.5, is consistently associated with increased fILD incidence and adverse outcomes",
+  "tags": [
+    "ild",
+    "air-pollution",
+    "global-health"
+  ],
+  "people": [
+    "Sudarshan Bala",
+    "Mira Russell",
+    "Gustavo Fernandez"
+  ],
+  "for_patients": "A review of 37 studies found that exposure to air pollution, particularly fine particles known as PM2.5, was linked to a higher risk of developing fibrotic lung disease, as well as flare-ups and death. The studies show an association, not proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-21T17:14:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43220757/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43220757",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43220757/",
+    "title": "Air pollution and interstitial lung disease outcomes: A systematic review and meta-analysis.",
+    "author_name": "Sudarshan Bala, Mira Russell, Gustavo Fernandez et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "journal": "Annals of the American Thoracic Society",
+      "doi": "10.1093/annalsats/aaoag390",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Sudarshan Bala"
+    }
+  },
+  "status": "ready"
+}

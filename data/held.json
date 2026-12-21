@@ -6507,5 +6507,59 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-21-amivantamab-plus-lazertinib-median-overall-survival-of-41-months-in-at",
+    "headline": "Amivantamab plus lazertinib: median overall survival of 41 months in atypical EGFR NSCLC",
+    "dek": "An overall survival update in 49 patients receiving first-line amivantamab and lazertinib shows a three-year survival rate of 55%, according to thoracic oncologist Stephen V Liu.",
+    "body": "An overall survival (OS) update for first-line amivantamab plus lazertinib in atypical EGFR-mutant non-small cell lung cancer (NSCLC) has been published in JTO, according to Stephen V Liu, MD. Liu is Chief of Hematology & Oncology at Georgetown and MedStar Georgetown University Hospital, and a thoracic oncologist.\n\nWriting on X, Liu said the analysis included 49 patients. Median OS was 41 months, and the three-year OS rate was 55%.\n\nLiu also commented on how the results compared across mutation types. He wrote that, with this combination, outcomes were similar for PACC and classical mutations, and suggested that structural limitations \"may not apply to ami\", his abbreviation for amivantamab. This is Liu's interpretation, posted alongside the paper's figures.",
+    "key_quote": "outcomes similar for PACC and classical mutations - structural limitations may not apply to ami",
+    "tags": [
+      "lung-cancer",
+      "therapeutics"
+    ],
+    "people": [
+      "Stephen V Liu"
+    ],
+    "for_patients": "In a study of 49 people with less common EGFR-mutation lung cancer who had amivantamab plus lazertinib as their first treatment, median survival was 41 months, and 55% were alive at three years.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-21T17:14:03+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article says Liu's interpretation was \"posted alongside the paper's figures.\" The source is a short text post with a link, and it mentions no figures, so this detail is unsupported.",
+        "The article says Liu is Chief at \"MedStar Georgetown University Hospital.\" The source bio gives only the handle @MedStarGUH, so the full name is an inference rather than something the source states. This is minor."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2135021094528577729",
+      "url": "https://x.com/StephenVLiu/status/2135021094528577729"
+    },
+    "mentions": [
+      "JTOonline"
+    ],
+    "source": {
+      "id": "x:2135021094528577729",
+      "source": "x",
+      "url": "https://x.com/StephenVLiu/status/2135021094528577729",
+      "title": "",
+      "author_name": "Stephen V Liu, MD",
+      "author_handle": "StephenVLiu",
+      "author_url": "https://x.com/StephenVLiu",
+      "published_at": "2026-12-21T14:34:30+00:00",
+      "extra": {
+        "tweet_id": "2135021094528577729",
+        "query_kind": "voices",
+        "links": [
+          "https://www.jto.org/article/S1556-0864(26)02785-1/fulltext"
+        ],
+        "author_followers": 30976,
+        "author_id": "377425889",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

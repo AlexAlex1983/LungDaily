@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-21-san-marino-to-open-online-enrolment-for-lung-cancer-screening-from-1-j",
+  "headline": "San Marino to open online enrolment for lung cancer screening from 1 January 2027",
+  "dek": "The Social Security Institute has begun sending invitations to residents aged 55 to 74, with an online questionnaire to follow through the electronic health record.",
+  "body": "San Marino's Social Security Institute (Istituto per la Sicurezza Sociale, ISS) is launching an early diagnosis screening programme for lung cancer. From 1 January 2027, the enrolment questionnaire can be completed online, according to Insider.sm.\n\nIn recent days, the ISS has sent the first invitation letters to residents aged between 55 and 74 who were born in January. People wishing to join through the electronic health record (Fascicolo sanitario elettronico) will need to wait until the online version of the questionnaire goes live at the start of the new year.\n\nThose who have already received an invitation letter do not have to wait for the digital service. \"It remains possible to join straight away by filling in the paper version of the questionnaire, which can be handed in in person at your local health centre,\" the Social Security Institute clarified.",
+  "key_quote": "It remains possible to join straight away by filling in the paper version of the questionnaire, which can be handed in in person at your local health centre",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-21T17:14:53+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://insider.sm/en/san-marino-lung-cancer-screening-online-signup/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5f3b804d5d394f90",
+    "source": "rss",
+    "url": "https://insider.sm/en/san-marino-lung-cancer-screening-online-signup/",
+    "title": "San Marino launches lung cancer screening programme, online sign-up from January 1",
+    "author_name": "Insider.sm",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T14:22:08+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

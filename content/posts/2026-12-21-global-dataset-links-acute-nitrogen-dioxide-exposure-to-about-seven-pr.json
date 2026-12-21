@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-21-global-dataset-links-acute-nitrogen-dioxide-exposure-to-about-seven-pr",
+  "headline": "Global dataset links acute nitrogen dioxide exposure to about seven premature deaths per 100,000 people",
+  "dek": "Researchers built a daily 1-km global nitrogen dioxide dataset for 2018–2022 and report that over 62% of the world's population lives where the WHO daily guideline is exceeded at least once a year.",
+  "body": "A study published on nature.com has characterised global patterns of acute nitrogen dioxide (NO2) exposure and its health impacts. The authors say these patterns have been poorly described because surface observations are limited.\n\nTo address this, the researchers used satellite observations and machine learning to develop a global, daily, seamless surface NO2 dataset at 1-km resolution covering 2018–2022. They report strong day-to-day variability, pronounced pollution hotspots and marked global disparities in acute exposure.\n\nAccording to the study, only 19% of inhabited land exceeds the World Health Organization daily NO2 guideline of 25 μg m−3 at least once per year. However, more than 62% of the global population lives in these affected areas, and nearly all megacities experience at least one such exceedance annually.\n\nThe authors estimate that acute NO2 exposure was associated with approximately seven premature deaths per 100,000 population globally in 2019 (95% confidence interval: 5–8).\n\nThe dataset also showed sharp NO2 declines during COVID-19 lockdowns, followed by widespread rebounds. The authors say this demonstrates the pollutant's sensitivity to abrupt changes in human activity.\n\nThe dataset, called GlobalHighNO2, and the code used for the analysis are available via Zenodo, according to the paper.",
+  "key_quote": "These findings reveal the widespread and under-recognized extent of acute nitrogen dioxide exposure.",
+  "tags": [
+    "air-pollution",
+    "who",
+    "global-health",
+    "equity"
+  ],
+  "people": [],
+  "for_patients": "A worldwide study found that short-term high levels of nitrogen dioxide, a polluting gas, affect a large share of the global population. The researchers linked this exposure to premature deaths.",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2026-12-21T17:14:18+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41561-026-02145-4"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:0f5428155392bfb5",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41561-026-02145-4",
+    "title": "Widespread acute exposure and health impacts of surface nitrogen dioxide",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T12:36:51+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-21-yale-lung-tissue-study-frames-copd-as-an-evolving-cellular-ecosystem",
+  "headline": "Yale lung tissue study frames COPD as an evolving cellular ecosystem",
+  "dek": "A Nature Genetics paper profiling lung tissue from 141 people suggests COPD is better understood through varying cell neighbourhoods than as a single disease, according to a WHO officer.",
+  "body": "A study published in Nature Genetics in January 2026 profiled lung tissue from 141 people across stages of chronic obstructive pulmonary disease (COPD), according to a post on X by Dr Alexey Kulikov, a Technical Officer in the WHO Department of NCDs and Mental Health. Kulikov described it as one of the year's most important COPD papers.\n\nHe wrote that Yale researchers analysed more than 1.5 million cells, using single-cell sequencing combined with spatial and proteomic analyses. He described it as the largest study of its kind.\n\nAccording to Kulikov, the main finding is that COPD is better seen not as one disease with varying severity but as an evolving cellular ecosystem. He wrote that distinct cell \"neighbourhoods\" differ between patients and track lung function, severity and symptoms.\n\nKulikov said this helps explain why two people with the same diagnosis can follow very different paths. He added that the work also points to biomarkers and more personalised treatment for lung health.",
+  "key_quote": "COPD is better seen not as one disease with varying severity but as an evolving cellular ecosystem.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Alexey Kulikov"
+  ],
+  "for_patients": "A large study of lung tissue from 141 people suggests COPD may be better understood as a changing mix of cells in the lung than as one disease. This may help explain why people with the same diagnosis can have very different experiences.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-21T17:14:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2135031405323153909",
+    "url": "https://x.com/KulikovUNIATF/status/2135031405323153909"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2135031405323153909",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2135031405323153909",
+    "title": "",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "published_at": "2026-12-21T15:15:28+00:00",
+    "extra": {
+      "tweet_id": "2135031405323153909",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/KulikovUNIATF/status/2135031405323153909/photo/1"
+      ],
+      "author_followers": 63350,
+      "author_id": "737362108397060096"
+    }
+  },
+  "status": "ready"
+}
