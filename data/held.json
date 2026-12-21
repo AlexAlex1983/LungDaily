@@ -6561,5 +6561,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-21-ers-publications-ai-s-value-in-respiratory-diagnosis-depends-on-improv",
+    "headline": "ERS publications: AI's value in respiratory diagnosis depends on improving the right decision",
+    "dek": "In a post on X referencing Breathe, ERS publications said AI is entering respiratory diagnosis and that its worth is not measured by performance alone.",
+    "body": "ERS publications, the account for the European Respiratory Society's journals and books, said in a post on X that artificial intelligence (AI) is entering respiratory diagnosis. The post was labelled with the journal Breathe.\n\nAccording to the post, AI is arriving through imaging, lung function testing, digital biomarkers and patient-facing tools.\n\nThe post said the value of these technologies \"depends not on performance alone, but on improving the right decision at the right point in the pathway\".",
+    "key_quote": "Its value depends not on performance alone, but on improving the right decision at the right point in the pathway.",
+    "tags": [
+      "ai",
+      "diagnostics"
+    ],
+    "people": [],
+    "for_patients": "",
+    "category": "voices",
+    "score": 6.0,
+    "created_at": "2026-12-21T20:10:58+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 79 words outside limits",
+        "The expansion \"European Respiratory Society\" does not appear in the source. The author bio only says \"ERS publications\" and lists journals, so naming the society is unsupported.",
+        "The article is thin. It only restates the one-sentence teaser post: the headline, dek, body and key quote all repeat the same claim. It gives no detail from the Breathe piece itself, such as which decisions or pathway points are meant. A reader learns almost nothing beyond the headline."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2135043925953925499",
+      "url": "https://x.com/ERSpublications/status/2135043925953925499"
+    },
+    "mentions": [],
+    "source": {
+      "id": "x:2135043925953925499",
+      "source": "x",
+      "url": "https://x.com/ERSpublications/status/2135043925953925499",
+      "title": "",
+      "author_name": "ERS publications",
+      "author_handle": "ERSpublications",
+      "author_url": "https://x.com/ERSpublications",
+      "published_at": "2026-12-21T16:05:13+00:00",
+      "extra": {
+        "tweet_id": "2135043925953925499",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/4AD1QMN",
+          "https://x.com/ERSpublications/status/2135043925953925499/photo/1"
+        ],
+        "author_followers": 33598,
+        "author_id": "424241621",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]

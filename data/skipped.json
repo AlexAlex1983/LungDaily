@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-07T20:09:36+00:00",
-    "id": "x:2129969346290008249",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Review: Respiratory morbidity was commonly reported among the included studies, but current evidence remains heterogeneous and insufficient",
-    "url": "https://x.com/ERSpublications/status/2129969346290008249",
-    "why": "writer: Single-sentence teaser with no study details to support an article"
-  },
-  {
     "at": "2026-12-08T05:10:02+00:00",
     "id": "rss:a1da4dbfb4819956",
     "kind": "thin",
@@ -768,5 +757,16 @@
     "title": "ERJ Open Research: Dupilumab reduces exacerbations and improves lung function in patients with COPD and type 2 inflammation from phase 3 trials BOREAS and NOTUS",
     "url": "https://x.com/ERSpublications/status/2135042743483187507",
     "why": "writer: Single-sentence post; too little detail for a 110-word article."
+  },
+  {
+    "at": "2026-12-21T20:10:58+00:00",
+    "id": "x:2135065264169304408",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "Among young children with asthma, is initiation of inhaled corticosteroids associated with changes in severe asthma exacerbation trajectories?\n\nRead the origina",
+    "url": "https://x.com/accpchest/status/2135065264169304408",
+    "why": "writer: Post only poses a research question with a link; no findings stated."
   }
 ]

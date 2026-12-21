@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-21-fda-approves-foundationone-cdx-as-first-companion-diagnostic-for-augty",
+  "headline": "FDA approves FoundationOne CDx as first companion diagnostic for Augtyro in ROS1+ advanced NSCLC",
+  "dek": "Foundation Medicine said the FDA has approved its tissue-based test to identify patients who may benefit from Bristol-Myers Squibb's repotrectinib in ROS1-positive non-small cell lung cancer.",
+  "body": "Foundation Medicine announced on 21 December 2026 that the US Food and Drug Administration (FDA) has approved FoundationOne CDx as a companion diagnostic for Augtyro (repotrectinib), which is developed by Bristol-Myers Squibb Company. According to the company, it is the first FDA-approved companion diagnostic in the United States to identify patients who may benefit from Augtyro for ROS1-positive (ROS1+) advanced non-small cell lung cancer (NSCLC). The company said the test is covered by Medicare for this indication.\n\nAugtyro is a next-generation tyrosine kinase inhibitor indicated for adults with locally advanced or metastatic ROS1+ NSCLC, according to the announcement. The release describes ROS1+ NSCLC as a rare but often aggressive form of lung cancer, in which part of the ROS1 gene fuses with part of another gene, leading to cell growth and cancer.\n\nFoundation Medicine said FoundationOne CDx is the only tissue-based comprehensive genomic profiling test approved by the FDA to detect fusions based on DNA alone. The company said it now offers more than 25 FDA-approved companion diagnostic indications for NSCLC and over 100 across all approved indications, which it described as more than any other comprehensive genomic profiling company.\n\nChadi Nabhan, chief medical officer at Foundation Medicine, said the approval \"further validates the precision and quality of Foundation Medicine's tissue-based CGP test for identifying actionable fusions\". David Benson, chief executive officer of GO2 for Lung Cancer, said that identifying the right treatment \"starts with knowing what is driving the cancer\" and that new companion diagnostics are helping bridge the gap between scientific discovery and personalised care.\n\nThe announcement was issued as a paid press release through Business Wire.",
+  "key_quote": "Today's FDA approval further validates the precision and quality of Foundation Medicine's tissue-based CGP test for identifying actionable fusions",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Chadi Nabhan",
+    "David Benson"
+  ],
+  "for_patients": "The US FDA has approved a tissue-based genetic test to help identify people with advanced ROS1-positive non-small cell lung cancer who may benefit from the targeted medicine Augtyro (repotrectinib).",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-21T20:10:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-foundationone-cdx-first-193000689.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:dc6d7a70e13b4caf",
+    "source": "rss",
+    "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-foundationone-cdx-first-193000689.html",
+    "title": "FDA Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Augtyro® (repotrectinib) for ROS1+ Advanced Non-Small Cell Lung Cancer",
+    "author_name": "Yahoo Finance",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T19:30:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
