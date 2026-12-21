@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-07T08:10:54+00:00",
-    "id": "rss:72c2644ae53ddf80",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "Oncodaily",
-    "title": "Benjamin Besse: LAGOON Results Raise Questions About Chemotherapy Outcomes in Second-Line SCLC",
-    "url": "https://oncodaily.com/science/benjamin-besse-sclc-648585",
-    "why": "source too thin (14 words of text)"
-  },
-  {
     "at": "2026-12-07T11:10:14+00:00",
     "id": "rss:d8dc047495d74007",
     "kind": "writer",
@@ -823,5 +812,16 @@
     "title": "In 1,700 Lung Tumors, Yale Researchers Found KRAS Drove Growth More in Smokers and EGFR in Never-Smokers",
     "url": "https://www.medicaldaily.com/yale-study-lung-cancer-kras-egfr-smoking-history-482629",
     "why": "writer: Only a headline and unrelated page text; no study facts provided."
+  },
+  {
+    "at": "2026-12-21T11:08:57+00:00",
+    "id": "rss:3fd43ae57388500a",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "The Hitavada",
+    "title": "Former AIIMS Director Dr Guleria conferred ‘SR Gupta Oration Award’",
+    "url": "https://www.thehitavada.com/Encyc/2026/12/21/former-aiims-director-dr-guleria-conferred-sr-gupta-oration-award.html",
+    "why": "source too thin (12 words of text)"
   }
 ]

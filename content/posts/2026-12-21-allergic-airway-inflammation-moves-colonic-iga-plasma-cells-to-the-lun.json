@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-21-allergic-airway-inflammation-moves-colonic-iga-plasma-cells-to-the-lun",
+  "headline": "Allergic airway inflammation moves colonic IgA plasma cells to the lung, study reports",
+  "dek": "A study in patients with type 2 asthma and in allergic mice describes a trade-off between airway immune regulation and intestinal barrier defence.",
+  "body": "Allergic airway inflammation mobilises IgA plasma cells from the colon to the lung while reducing their numbers in the colon, according to a study published on the Nature website.\n\nThe researchers reported that patients with type 2 asthma had increased circulating IgA plasma cells, a pattern also seen in allergic mice. Adoptive transfer experiments and tracking of Citrobacter rodentium-specific responses showed that this redistribution has functional consequences in both tissues.\n\nIn the lung, the recruited IgA plasma cells restrained neutrophilic airway inflammation. In the colon, their loss impaired IgA surveillance of dysbiosis-associated taxa, including Enterobacteriaceae, and increased susceptibility to enteric inflammation.\n\nAnalyses of patient plasma and mouse models pointed to a conserved chemotactic axis. Type 2 asthma was associated with elevated circulating IL-5, CCL20 and MMP-10. These mediators were also raised in allergic mice and enriched within lung inflammatory niches. In chemotaxis assays, they directly promoted IgA plasma cell migration.\n\nThe authors describe a mucosal immune trade-off in which recruitment of gut-educated IgA plasma cells enhances airway immune regulation at the expense of intestinal barrier defence. They identify IgA plasma cell trafficking as a targetable axis in mucosal inflammatory disease. The IgA-seq data have been deposited in the NCBI Sequence Read Archive under BioProject PRJNA1295016.",
+  "key_quote": "the recruitment of gut-educated IgA plasma cells enhances airway immune regulation at the expense of intestinal barrier defense",
+  "tags": [
+    "asthma",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "Researchers found that in type 2 asthma, and in allergic mice, antibody-producing immune cells may move from the gut to the lungs. This may help calm airway inflammation but weaken the gut's defences. The work is early-stage research.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-21T11:09:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41423-026-01505-9"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ab5895d1b95dc95a",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41423-026-01505-9",
+    "title": "Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T09:10:29+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
