@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:10:53+00:00",
+  "fetched_at": "2026-12-21T23:54:38+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -327,21 +327,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07910409"
         },
         {
-          "nct": "NCT07904195",
-          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
-          "phase": "Phase 3",
-          "sponsor": "Inmunotek S.L.",
-          "countries": [
-            "Portugal",
-            "Spain"
-          ],
-          "n_countries": 2,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 250,
-          "url": "https://clinicaltrials.gov/study/NCT07904195"
-        },
-        {
           "nct": "NCT07903805",
           "title": "Asthma and Primary Arterial Hypertension: an Inflammatory Link?",
           "phase": "—",
@@ -354,6 +339,21 @@
           "status": "RECRUITING",
           "enrollment": 74,
           "url": "https://clinicaltrials.gov/study/NCT07903805"
+        },
+        {
+          "nct": "NCT07904052",
+          "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis. MM09-SIT-063.",
+          "phase": "Phase 3",
+          "sponsor": "Inmunotek S.L.",
+          "countries": [
+            "Portugal",
+            "Spain"
+          ],
+          "n_countries": 2,
+          "first_posted": "2026-10-29",
+          "status": "RECRUITING",
+          "enrollment": 250,
+          "url": "https://clinicaltrials.gov/study/NCT07904052"
         }
       ]
     },
@@ -361,20 +361,6 @@
       "slug": "lung-cancer",
       "label": "Lung cancer",
       "rows": [
-        {
-          "nct": "NCT08001994",
-          "title": "Fast Analysis and Surgical Treatment - Thorax",
-          "phase": "N/A",
-          "sponsor": "University Hospital, Strasbourg, France",
-          "countries": [
-            "France"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-18",
-          "status": "RECRUITING",
-          "enrollment": 20,
-          "url": "https://clinicaltrials.gov/study/NCT08001994"
-        },
         {
           "nct": "NCT08002371",
           "title": "Does High-dose Radiotherapy Prolong Survival in Limited-stage Small-cell Lung Cancer?",
@@ -395,18 +381,18 @@
           "url": "https://clinicaltrials.gov/study/NCT08002371"
         },
         {
-          "nct": "NCT07994740",
-          "title": "SBRT With Continuous CBCT Image Guidance in Few Targeted Breath-Holds for Lung Metastases",
+          "nct": "NCT08001994",
+          "title": "Fast Analysis and Surgical Treatment - Thorax",
           "phase": "N/A",
-          "sponsor": "University of Zurich",
+          "sponsor": "University Hospital, Strasbourg, France",
           "countries": [
-            "Switzerland"
+            "France"
           ],
           "n_countries": 1,
-          "first_posted": "2026-12-15",
+          "first_posted": "2026-12-18",
           "status": "RECRUITING",
-          "enrollment": 17,
-          "url": "https://clinicaltrials.gov/study/NCT07994740"
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT08001994"
         },
         {
           "nct": "NCT07994324",
@@ -421,6 +407,20 @@
           "status": "RECRUITING",
           "enrollment": 100,
           "url": "https://clinicaltrials.gov/study/NCT07994324"
+        },
+        {
+          "nct": "NCT07994740",
+          "title": "SBRT With Continuous CBCT Image Guidance in Few Targeted Breath-Holds for Lung Metastases",
+          "phase": "N/A",
+          "sponsor": "University of Zurich",
+          "countries": [
+            "Switzerland"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 17,
+          "url": "https://clinicaltrials.gov/study/NCT07994740"
         },
         {
           "nct": "NCT07994727",
@@ -493,6 +493,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07972237"
         },
         {
+          "nct": "NCT07969260",
+          "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
+          "phase": "N/A",
+          "sponsor": "Huashan Hospital",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-02",
+          "status": "RECRUITING",
+          "enrollment": 30,
+          "url": "https://clinicaltrials.gov/study/NCT07969260"
+        },
+        {
           "nct": "NCT07969689",
           "title": "Clinical Treatments and Survival Outcomes in Patients With Lung Cancer",
           "phase": "—",
@@ -505,20 +519,6 @@
           "status": "RECRUITING",
           "enrollment": 15000,
           "url": "https://clinicaltrials.gov/study/NCT07969689"
-        },
-        {
-          "nct": "NCT07968974",
-          "title": "Combination SBRT and PEF Therapy for Oligoprogressive NSCLC",
-          "phase": "N/A",
-          "sponsor": "NYU Langone Health",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-02",
-          "status": "RECRUITING",
-          "enrollment": 30,
-          "url": "https://clinicaltrials.gov/study/NCT07968974"
         },
         {
           "nct": "NCT07969234",
