@@ -45,5 +45,7 @@
       "first_author": "Sudarshan Bala"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T18:04:58+00:00",
+  "shared": {}
 }

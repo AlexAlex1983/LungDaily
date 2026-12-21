@@ -433,7 +433,8 @@
     "2026-12-20-montelukast-linked-to-higher-risk-of-sleep-problems-in-young-children": "research/research-20.jpg",
     "2026-12-21-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china": "globe/globe-01.jpg",
     "2026-12-21-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi": "asthma/asthma-16.jpg",
-    "2026-12-21-allergic-airway-inflammation-moves-colonic-iga-plasma-cells-to-the-lun": "cells/cells-08.jpg"
+    "2026-12-21-allergic-airway-inflammation-moves-colonic-iga-plasma-cells-to-the-lun": "cells/cells-08.jpg",
+    "2026-12-21-meta-analysis-links-pm2-5-air-pollution-to-higher-incidence-exacerbati": "cells/cells-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -442,7 +443,7 @@
     "cells/cells-08.jpg": 434,
     "globe/globe-13.jpg": 383,
     "globe/globe-08.jpg": 387,
-    "cells/cells-07.jpg": 7,
+    "cells/cells-07.jpg": 435,
     "airways/airways-05.jpg": 221,
     "airways/airways-12.jpg": 226,
     "asthma/asthma-08.jpg": 396,
@@ -664,5 +665,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 434
+  "counter": 435
 }
