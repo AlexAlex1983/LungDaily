@@ -1,0 +1,77 @@
+{
+  "edition": "Health news digest – Monday, 21 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Year-end review arguing that a second approved biologic, payer disputes over eosinophil thresholds and a wave of non-type 2 agents turned COPD into a precision-medicine field in 2026."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.news-medical.net/news/20261216/Fighting-for-breath-Australiae28099s-first-major-long-term-COPD-study-launches-in-South-Australia.aspx",
+      "publisher": "News-Medical (Adelaide University release)",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "The South Australian COPD Cohort Study, run by Adelaide University with Flinders University, SA Health and GSK, will recruit adults aged 35-80 with COPD to identify those at risk of serious complications earlier."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A Thorax study found asthma deaths among UK 10-24-year-olds fell from 0.27 to 0.07 per 100,000 per year over 20 years. Young people in poorer areas and some ethnic minority groups remain at greatest risk, and the UK still ranks high among high-income countries."
+    },
+    {
+      "title": "Childhood asthma and allergy risk established during first year of life",
+      "url": "https://www.med.wisc.edu/news/asthma-allergy-risk-established-in-infancy/",
+      "publisher": "University of Wisconsin School of Medicine and Public Health",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Nasal-swab gene-expression analysis of more than 400 infants in the CANOE study, published in JAMA Pediatrics, found early airway immune patterns linked to later asthma and allergies, suggesting prevention may need to start in the first months of life."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (EurekAlert release)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Researchers at the University of Pittsburgh and UPMC identified two new T2-low paediatric asthma profiles (T1-high and T1-high/T17-high) linked to respiratory viral load, using a simple nasal swab. Results were published in JAMA Pediatrics."
+    },
+    {
+      "title": "Pune: Asthma Cases Rise 117% In 2026, PMC Yet To Study Health Impact Of Construction Dust",
+      "url": "https://mypunepulse.com/pune-asthma-cases-rise-117-in-2026-pmc-yet-to-study-health-impact-of-construction-dust",
+      "publisher": "Pune Pulse",
+      "published_date": "2026-12-21",
+      "topic": "asthma",
+      "summary": "Pune recorded a sharp rise in reported asthma cases in 2026 amid construction and road dust, while the municipal corporation has not yet studied the health impact of air pollution."
+    },
+    {
+      "title": "PAHO launches regional roadmap to strengthen action on air quality and health",
+      "url": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publisher": "PAHO/WHO",
+      "published_date": "2026-12-14",
+      "topic": "air_pollution",
+      "summary": "PAHO launched the Roadmap on Air Quality and Health for Latin America and the Caribbean 2026-2031 to strengthen the health sector's role on air pollution through stronger health systems, better data and cross-sector collaboration."
+    },
+    {
+      "title": "Air pollution linked to a 22% higher risk of dying from dementia",
+      "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html",
+      "publisher": "Medical Xpress (McGill University)",
+      "published_date": "2026-12-15",
+      "topic": "air_pollution",
+      "summary": "A population-based cohort of 2.1 million adults in Epidemiology found each increase of 10,000 ultrafine particles per cubic centimetre was associated with a 22% higher risk of dying from dementia."
+    },
+    {
+      "title": "Clinical Studies Show AI Helps Find Missed Lung Nodules, Early-Stage Lung Cancers on Routine Chest X-rays",
+      "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+      "publisher": "Imaging Technology News",
+      "published_date": "2026-12-17",
+      "topic": "lung_cancer",
+      "summary": "Interim results from a roughly 50,000-patient randomized trial at University Hospitals Cleveland and two retrospective studies presented at RSNA 2026 showed an AI second read on routine chest X-rays surfaced nodules missing from original reports, including four stage I lung cancers."
+    }
+  ]
+}
