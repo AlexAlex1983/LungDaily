@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-20-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china",
+  "slug": "2026-12-21-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china",
   "headline": "WHO reports three MERS-CoV cases, including one death, in Urumqi, China",
   "dek": "China notified WHO on 18 December 2026 of three laboratory-confirmed MERS-CoV cases in Urumqi, Xinjiang. All three patients had underlying medical conditions.",
   "body": "The World Health Organization (WHO) published a Disease Outbreak News item on Middle East respiratory syndrome (MERS) in China. It said the National Disease Control and Prevention Administration of China notified WHO on 18 December 2026 of three laboratory-confirmed MERS-CoV cases in Urumqi, Xinjiang, including one death.\n\nThe first patient, a man aged 50-59, was admitted on 21 November 2026 and later recovered. The second, a woman aged over 80 with a history of recurrent respiratory illness, was admitted on 17 November. Her condition improved, but she remained in hospital receiving treatment at the time of reporting. The third, a woman aged over 70, was hospitalised on 19 November at the same hospital as case 2. She was admitted to intensive care on 27 November, developed multiple organ failure and died on 2 December.\n\nGenomic sequencing identified the virus as MERS-CoV clade B, lineage 5. According to WHO, it showed 99.87% genetic similarity to sequences from dromedary and Bactrian camels in Kazakhstan in December 2025, and clustered with contemporary camel MERS-CoV sequences from Saudi Arabia.\n\nContacts were identified for each case: 188 for case 1, 96 for case 2 and 83 for case 3. All were placed under medical observation. None of the three patients reportedly travelled internationally or outside Urumqi in the 14 days before symptom onset.\n\nWHO said investigations into a possible link between cases 2 and 3 are underway.",
@@ -46,5 +46,7 @@
       "linked_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T06:00:24+00:00",
+  "shared": {}
 }
