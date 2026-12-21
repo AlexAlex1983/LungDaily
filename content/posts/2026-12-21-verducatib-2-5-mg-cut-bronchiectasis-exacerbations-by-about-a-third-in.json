@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-21-verducatib-2-5-mg-cut-bronchiectasis-exacerbations-by-about-a-third-in",
+  "headline": "Verducatib 2.5 mg cut bronchiectasis exacerbations by about a third in two-year extension data",
+  "dek": "Extension data to week 104 support taking the 2.5 mg dose of verducatib into phase 3, according to a panel discussion reported by Managed Healthcare Executive.",
+  "body": "Extension data to week 104 support carrying a single dose of verducatib into phase 3 in bronchiectasis, according to a panel discussion reported by Managed Healthcare Executive.\n\nDr. Swenson described the move from the AIRLEAF trial into the CLAIRLEAF extension, which ran to week 104. The combined AIRLEAF and CLAIRLEAF population included roughly 300 participants followed to week 104. Patients who had previously received placebo were re-randomised to a verducatib dose, so the comparator arm became the 1 mg dose, which had shown no real efficacy in phase 2.\n\nAgainst that comparator, the 2.5 mg dose cut the exacerbation rate by essentially a third. Safety remained consistent with the known profile through week 104, which Dr. Swenson called reassuring. On the basis of these data, investigators selected the 2.5 mg dose for the phase 3 AIRTIVITY trial.\n\nDr. Sala said the findings were consistent and that the signal persists in the extension. He argued that the real test now lies in phase 3, where a single dose will be used. Dr. Swenson added that studying one dose simplifies the phase 3 design.\n\nOn long-term monitoring and adherence, Dr. Sala said he was glad to see a profile similar to what clinicians have experienced with brensocatib, because it suggests patients can stay on treatment long term. He noted that persistence is a major challenge in bronchiectasis, including consistent use of airway clearance and tolerability of many other therapies.\n\nIn a follow-up segment, the experts will discuss what payers need to see before coverage decisions are made.",
+  "key_quote": "Safety remained consistent with the known profile through week 104",
+  "tags": [
+    "bronchiectasis",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Dr. Swenson",
+    "Dr. Sala"
+  ],
+  "for_patients": "In a two-year extension of a bronchiectasis trial, a 2.5 mg dose of verducatib was linked to about a third fewer flare-ups than a 1 mg dose. This dose will now be tested in a phase 3 trial.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-21T14:29:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.managedhealthcareexecutive.com/view/two-year-extension-data-for-verducatib-in-bronchiectasis"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:abd1e625166f2d51",
+    "source": "rss",
+    "url": "https://www.managedhealthcareexecutive.com/view/two-year-extension-data-for-verducatib-in-bronchiectasis",
+    "title": "Two-year extension data for verducatib in bronchiectasis",
+    "author_name": "Managed Healthcare Executive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T13:12:18+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

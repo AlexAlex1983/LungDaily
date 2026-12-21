@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Monday, 21 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A retrospective study in Thorax found asthma deaths among 10–24-year-olds in the UK fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Young people from deprived areas and some ethnic minority groups remain at highest risk, and the UK still has among the highest youth asthma mortality of high-income countries."
+    },
+    {
+      "title": "Childhood asthma and allergy risk established during first year of life",
+      "url": "https://www.med.wisc.edu/news/asthma-allergy-risk-established-in-infancy/",
+      "publisher": "University of Wisconsin School of Medicine and Public Health",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study from the CANOE cohort analysed nasal swabs from more than 400 infants and found airway immune gene-expression patterns linked to later asthma and allergy within the first weeks and months of life. The authors say prevention efforts may need to start much earlier than previously assumed."
+    },
+    {
+      "title": "Fighting for breath: Australia's first major long-term COPD study launches in South Australia",
+      "url": "https://www.news-medical.net/news/20261216/Fighting-for-breath-Australiae28099s-first-major-long-term-COPD-study-launches-in-South-Australia.aspx",
+      "publisher": "News-Medical",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Adelaide University, Flinders University, SA Health and GSK launched the South Australian COPD Cohort Study, which will follow 4,500 people with COPD for three years. It will use AI and genetic sequencing to identify patients at risk of serious complications earlier and tailor treatment."
+    },
+    {
+      "title": "Chronic Respiratory Disease and Air Pollution in WHO Member States with Different Economies",
+      "url": "https://www.mdpi.com/2673-3986/7/6/177",
+      "publisher": "Epidemiologia (MDPI)",
+      "published_date": "2026-12-17",
+      "topic": "air_pollution",
+      "summary": "An open-access analysis of 183 countries grouped by World Bank income level found that mortality from chronic respiratory disease and lower respiratory infections attributable to air pollution rises progressively from high- to low-income countries, including higher COPD mortality in lower-middle and low-income countries."
+    }
+  ]
+}
