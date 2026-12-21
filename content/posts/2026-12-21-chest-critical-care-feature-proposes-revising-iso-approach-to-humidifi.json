@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-20-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi",
+  "slug": "2026-12-21-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi",
   "headline": "CHEST Critical Care feature proposes revising ISO approach to humidification in ventilation",
   "dek": "A Special Feature in CHEST Critical Care sets out limitations of the current ISO approach and proposes humidity thresholds tailored to clinical settings.",
   "body": "A Special Feature article in CHEST Critical Care highlights limitations of the current International Organization for Standardization (ISO) approach and proposes several key revisions, according to a post by the American College of Chest Physicians (CHEST) on X.\n\nThe proposed changes include adopting validated hygrometric measurements and using physiologic expiratory humidity, given as approximately 35 mg H2O/L, as a reference.\n\nThe article also proposes defining humidity thresholds adapted to clinical settings. These are at least 28 mg H2O/L for prolonged ventilation and 20-25 mg H2O/L for the operating room, with intermediate values for short-term ventilation.\n\nThe post links to the full article.",
@@ -42,5 +42,7 @@
       "author_id": "34827666"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-21T08:00:24+00:00",
+  "shared": {}
 }

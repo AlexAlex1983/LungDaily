@@ -431,7 +431,8 @@
     "2026-12-20-gemcitabine-plus-ramucirumab-median-os-13-3-months-in-real-world-pleur": "ctscan/ctscan-14.jpg",
     "2026-12-20-chmp-recommends-moderna-s-mrna-influenza-vaccine-mflusiva-for-adults-a": "pharma/pharma-04.jpg",
     "2026-12-20-montelukast-linked-to-higher-risk-of-sleep-problems-in-young-children": "research/research-20.jpg",
-    "2026-12-21-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china": "globe/globe-01.jpg"
+    "2026-12-21-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china": "globe/globe-01.jpg",
+    "2026-12-21-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi": "asthma/asthma-16.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -504,7 +505,7 @@
     "tobacco/tobacco-10.jpg": 374,
     "globe/globe-16.jpg": 69,
     "events/events-03.jpg": 70,
-    "asthma/asthma-16.jpg": 280,
+    "asthma/asthma-16.jpg": 433,
     "events/events-09.jpg": 72,
     "pharma/pharma-19.jpg": 364,
     "ctscan/ctscan-16.jpg": 410,
@@ -662,5 +663,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 432
+  "counter": 433
 }
