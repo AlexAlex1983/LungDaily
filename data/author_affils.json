@@ -1,0 +1,641 @@
+{
+  "urn:li:person:yJBxje-1X8": {
+    "checked": true
+  },
+  "urn:li:person:xhLT6ctTJw": {
+    "affils": [
+      "Université Paris-Saclay, UVSQ, Univ. Paris-Sud, Inserm, Équipe d'Épidémiologie respiratoire intégrative, CESP, Villejuif, France"
+    ]
+  },
+  "urn:li:person:Pj1mzuebbC": {
+    "affils": [
+      "Université Paris Cité, Université Paris-Saclay, UVSQ, Inserm, Epidemiological Population Cohorts Unit (UMS 011), France"
+    ]
+  },
+  "urn:li:person:iSv5nZcFRs": {
+    "affils": [
+      "Université Paris Cité, Université Paris-Saclay, UVSQ, Inserm, Epidemiological Population Cohorts Unit (UMS 011), France"
+    ]
+  },
+  "urn:li:person:7Xloo-Y2Ex": {
+    "affils": [
+      "Université Paris-Saclay, UVSQ, Univ. Paris-Sud, Inserm, Équipe d'Épidémiologie respiratoire intégrative, CESP, Villejuif, France; Respiratory Medicine, APHP Centre, Cochin Hospital, Université Paris Cité, Institut Cochin"
+    ]
+  },
+  "urn:li:person:d-jQUaVCq0": {
+    "affils": [
+      "Université Paris-Saclay, UVSQ, Univ. Paris-Sud, Inserm, Équipe d'Épidémiologie respiratoire intégrative, CESP, Villejuif, France"
+    ]
+  },
+  "urn:li:person:bsGLivYxQO": {
+    "affils": [
+      "Université Paris-Saclay, UVSQ, Univ. Paris-Sud, Inserm, Équipe d'Épidémiologie respiratoire intégrative, CESP, Villejuif, France"
+    ]
+  },
+  "urn:li:person:kySpM7xE2E": {
+    "checked": true
+  },
+  "urn:li:person:9oyMSsa7GV": {
+    "checked": true
+  },
+  "urn:li:person:Erfgx-cQql": {
+    "checked": true
+  },
+  "urn:li:person:qNv1XiIS1G": {
+    "checked": true
+  },
+  "urn:li:person:BCNgUmkRRe": {
+    "checked": true
+  },
+  "urn:li:person:DQmKEKZ0DU": {
+    "checked": true
+  },
+  "urn:li:person:tAjOYN34xx": {
+    "affils": [
+      "Data Science Institution, Imperial College London, London, UK"
+    ]
+  },
+  "urn:li:person:H9xwHJ1UXC": {
+    "affils": [
+      "Department of Respiratory Medicine and Allergy, Karolinska University Hospital, and Department of Medicine (MedH), Karolinska Institutet, Stockholm, Sweden"
+    ]
+  },
+  "urn:li:person:wgz65LdKdh": {
+    "affils": [
+      "National Heart and Lung Institute, Imperial College London, London, UK"
+    ]
+  },
+  "urn:li:person:fX1G6wv9Uo": {
+    "affils": [
+      "Respiratory Medicine Unit and Oxford Respiratory NIHR BRC, Nuffield Department of Medicine, University of Oxford, Oxford, UK"
+    ]
+  },
+  "urn:li:person:-QCXNmM8KS": {
+    "checked": true
+  },
+  "urn:li:person:PknJgHvwWC": {
+    "affils": [
+      "Pulmonary Hypertension Unit, Pulmonology Department, Hospital del Mar, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:75c4DdEXFQ": {
+    "affils": [
+      "Respiratory Department, Hospital Universitari Vall d'Hebron, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:ev-AWydfRK": {
+    "affils": [
+      "Respiratory Department, Hospital Universitari Vall d'Hebron, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:9Q7CEl8c0p": {
+    "affils": [
+      "Lung Transplant Unit, Department of Respiratory Medicine, Hospital Universitario 12 de Octubre, Madrid, Spain"
+    ]
+  },
+  "urn:li:person:kj7pb_tLRe": {
+    "affils": [
+      "ERN-LUNG (European Reference Network on Rare Respiratory Diseases), Frankfurt, Spain"
+    ]
+  },
+  "urn:li:person:t4oc-qO-bS": {
+    "affils": [
+      "Unidad Vascular Pulmonar, Neumología, Hospital Universitario de Gran Canaria Dr Negrín, FIISSC Canarias, Las Palmas de Gran Canaria, Spain"
+    ]
+  },
+  "urn:li:person:hhUNWgr3mc": {
+    "affils": [
+      "Perioperative Medicine Research Group, Hospital del Mar Research Institute, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:KaC4QZ_UmR": {
+    "affils": [
+      "ERN-LUNG (European Reference Network on Rare Respiratory Diseases), Frankfurt, Spain"
+    ]
+  },
+  "urn:li:person:QEqopX-Doh": {
+    "affils": [
+      "Pulmonary Hypertension Unit, Respiratory Department, Hospital Universitari i Politècnic La Fe, Valencia, Spain"
+    ]
+  },
+  "urn:li:person:6TzO48Lg6K": {
+    "affils": [
+      "Servicio de Neumología, Hospital Universitario Miguel Servet, Zaragoza, Spain"
+    ]
+  },
+  "urn:li:person:l4XGH-axoz": {
+    "affils": [
+      "Respiratory Department, Doctor Peset University Hospital, Valencia, Spain"
+    ]
+  },
+  "urn:li:person:L7b1R_sUB2": {
+    "affils": [
+      "Centro de Investigación Biomédica en Red en Enfermedades Respiratorias, Instituto de Salud Carlos III (ISCIII), Madrid, Spain"
+    ]
+  },
+  "urn:li:person:mF7ze3NtsU": {
+    "checked": true
+  },
+  "urn:li:person:_hT4KtoEZB": {
+    "checked": true
+  },
+  "urn:li:person:SFJVS89HE2": {
+    "affils": [
+      "Pulmonary Hypertension Unit, Pulmonology Department, Hospital del Mar, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:JJ0Gdz3jZ4": {
+    "affils": [
+      "IRCCS Humanitas Research Hospital, Respiratory Unit, Rozzano, Milan, Italy"
+    ]
+  },
+  "urn:li:person:MFTp5n9HiW": {
+    "affils": [
+      "IRCCS Humanitas Research Hospital, Respiratory Unit, Rozzano, Milan, Italy"
+    ]
+  },
+  "urn:li:person:PK16K_xue_": {
+    "affils": [
+      "IRCCS Humanitas Research Hospital, Respiratory Unit, Rozzano, Milan, Italy"
+    ]
+  },
+  "urn:li:person:mFMd6Bpoaa": {
+    "affils": [
+      "IRCCS Humanitas Research Hospital, Respiratory Unit, Rozzano, Milan, Italy"
+    ]
+  },
+  "urn:li:person:4SGpyFBCNm": {
+    "affils": [
+      "School of Medicine and Surgery, University of Milano-Bicocca, Milan, Italy"
+    ]
+  },
+  "urn:li:person:OMqZzL5z6m": {
+    "affils": [
+      "Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialities (ProMISE), Division of Respiratory Medicine, \"Paolo Giaccone\" University Hospital, University of Palermo, Pa"
+    ]
+  },
+  "urn:li:person:2vEgzL_pdJ": {
+    "affils": [
+      "Department of Biomedical Sciences and Public Health, Polytechnic University of Marche, Ancona, Italy"
+    ]
+  },
+  "urn:li:person:swTMNhnAV5": {
+    "checked": true
+  },
+  "urn:li:person:rzLMpGEpey": {
+    "affils": [
+      "Respiratory Diseases Section, Department of Translational Biomedicine and Neuroscience (DiBraiN), University of Bari, Policlinico di Bari, Bari, Italy"
+    ]
+  },
+  "urn:li:person:DC6PLyU2Ly": {
+    "affils": [
+      "Respiratory Diseases Section, Department of Translational Biomedicine and Neuroscience (DiBraiN), University of Bari, Policlinico di Bari, Bari, Italy"
+    ]
+  },
+  "urn:li:person:-gpxNfSBIz": {
+    "affils": [
+      "Unit of Respiratory and Critical Care Unit, IRCCS University Hospital of Bologna, Bologna, Italy"
+    ]
+  },
+  "urn:li:person:2mLYhnMBXe": {
+    "affils": [
+      "Department of Biomedical Sciences and Public Health, Polytechnic University of Marche, Ancona, Italy"
+    ]
+  },
+  "urn:li:person:tkuTD5xQl5": {
+    "affils": [
+      "Department of Biomedical Sciences and Public Health, Polytechnic University of Marche, Ancona, Italy"
+    ]
+  },
+  "urn:li:person:5u50uY5k7A": {
+    "affils": [
+      "School of Medicine and Surgery, University of Milano-Bicocca, Milan, Italy"
+    ]
+  },
+  "urn:li:person:PCeBWA1k_Z": {
+    "affils": [
+      "Department of Medical and Surgical Sciences, University of Foggia, Foggia, Italy"
+    ]
+  },
+  "urn:li:person:ruUfIooFW0": {
+    "affils": [
+      "Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialities (ProMISE), Division of Respiratory Medicine, \"Paolo Giaccone\" University Hospital, University of Palermo, Pa"
+    ]
+  },
+  "urn:li:person:F2eTi5GZv5": {
+    "checked": true
+  },
+  "urn:li:person:xDlSjO1ANO": {
+    "checked": true
+  },
+  "urn:li:person:nbF5kw32Ke": {
+    "checked": true
+  },
+  "urn:li:person:rEljQcMsfn": {
+    "checked": true
+  },
+  "urn:li:person:xCdHzjEf5K": {
+    "affils": [
+      "Department of Public Health and Infectious Diseases, Sapienza University of Rome, Rome, Italy"
+    ]
+  },
+  "urn:li:person:F329JOxn70": {
+    "checked": true
+  },
+  "urn:li:person:wftRihFuAU": {
+    "checked": true
+  },
+  "urn:li:person:e_mrx82Et2": {
+    "checked": true
+  },
+  "urn:li:person:JlO4_gdp_v": {
+    "affils": [
+      "IRCCS Humanitas Research Hospital, Respiratory Unit, Rozzano, Milan, Italy"
+    ]
+  },
+  "urn:li:person:i6nCZkOP9J": {
+    "affils": [
+      "University of Barcelona and CIBERES, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:bN_WAU9__6": {
+    "affils": [
+      "Institute of Pulmonary Medicine, Tel-Aviv Sourasky Medical Center, Gray Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel"
+    ]
+  },
+  "urn:li:person:O82yaP-rn4": {
+    "affils": [
+      "Australian Institute of Health Innovation, Macquarie University, Sydney, NSW, Australia"
+    ]
+  },
+  "urn:li:person:qCp7vIhrMV": {
+    "affils": [
+      "Center for Lung Analytics and Imaging Research, Division of Pulmonary, Allergy and Critical Care Medicine, University of Alabama at Birmingham, Birmingham, AL, USA"
+    ]
+  },
+  "urn:li:person:2f9PTAKpQi": {
+    "affils": [
+      "Department of Medicine, McGill University, Montreal, QC, Canada"
+    ]
+  },
+  "urn:li:person:jPUydr5Tpn": {
+    "affils": [
+      "Temple University School of Medicine, Philadelphia, PA, USA"
+    ]
+  },
+  "urn:li:person:j3yiU5YS0w": {
+    "affils": [
+      "University of Exeter Medical School, Exeter, UK"
+    ]
+  },
+  "urn:li:person:AN20XnhVF6": {
+    "affils": [
+      "University of Michigan, Ann Arbor, MI, USA"
+    ]
+  },
+  "urn:li:person:mMUIrdJSzM": {
+    "affils": [
+      "University of Lagos, Lagos, Nigeria"
+    ]
+  },
+  "urn:li:person:Ywb8HAgASV": {
+    "affils": [
+      "University of Ferrara, Ferrara, Italy"
+    ]
+  },
+  "urn:li:person:uYhNGlyHqJ": {
+    "affils": [
+      "Nuffield Department of Medicine, University of Oxford, Oxford, UK"
+    ]
+  },
+  "urn:li:person:E05ETSfOUk": {
+    "affils": [
+      "Pulmocare Research and Education Foundation and Symbiosis University Hospital and Research Centre, Pune, India"
+    ]
+  },
+  "urn:li:person:Je5SE9GzT-": {
+    "affils": [
+      "Pulmonary Rehabilitation and Respiratory Division, University Hospitals Leuven, Leuven, Belgium"
+    ]
+  },
+  "urn:li:person:G8pb3T2hc5": {
+    "checked": true
+  },
+  "urn:li:person:jaObX7DAZe": {
+    "checked": true
+  },
+  "urn:li:person:diQWIV1Pvw": {
+    "checked": true
+  },
+  "urn:li:person:hTOt6b-8f3": {
+    "affils": [
+      "European Forum for Research and Education in Allergy and Airway Diseases, Brussels, Belgium"
+    ]
+  },
+  "urn:li:person:V6GVtATgsc": {
+    "affils": [
+      "Department of Respiratory Medicine, Ghent University Hospital, Ghent, Belgium"
+    ]
+  },
+  "urn:li:person:GRWF1t7gBl": {
+    "affils": [
+      "Division of Allergy and Immunology, Department of Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA"
+    ]
+  },
+  "urn:li:person:KyQ3tmluWs": {
+    "affils": [
+      "Airway Research Center North (ARCN), LungenClinic Grosshansdorf and Christian-Albrechts University, Kiel, Germany"
+    ]
+  },
+  "urn:li:person:RijeSUNJTD": {
+    "affils": [
+      "Department of Allergy & Rhinology, Royal National ENT Hospital, London, UK"
+    ]
+  },
+  "urn:li:person:SPhE4ODWJn": {
+    "affils": [
+      "Asthma and Allergy Foundation of America, Arlington, VA, USA"
+    ]
+  },
+  "urn:li:person:F4say--irn": {
+    "affils": [
+      "Department of Respiratory Medicine, Cambridge University Hospitals NHS Foundation Trust, UK"
+    ]
+  },
+  "urn:li:person:lkOx54knGx": {
+    "affils": [
+      "Upper Respiratory Diseases Research Group, Ghent University, Belgium"
+    ]
+  },
+  "urn:li:person:-nKMqIz2PN": {
+    "affils": [
+      "McGovern Medical School Part of UTHealth, The University of Texas Health Science Center at Houston, USA"
+    ]
+  },
+  "urn:li:person:WwxsiKq95A": {
+    "affils": [
+      "International Primary Care Respiratory Group, Edinburgh, Scotland, UK"
+    ]
+  },
+  "urn:li:person:6U9F6r13Ou": {
+    "affils": [
+      "Global Allergy & Airways Patient Platform, Vienna, Austria"
+    ]
+  },
+  "urn:li:person:Ne8idn_4t0": {
+    "checked": true
+  },
+  "urn:li:person:JBQnhCku7U": {
+    "affils": [
+      "Imperial College London, UK"
+    ]
+  },
+  "urn:li:person:FqqTKzYkIn": {
+    "affils": [
+      "Otolaryngology-Head & Neck Surgery Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia"
+    ]
+  },
+  "urn:li:person:v-PHOeBA0D": {
+    "checked": true
+  },
+  "urn:li:person:HjDMXv1EqF": {
+    "checked": true
+  },
+  "urn:li:person:Lo5qUkF9Ui": {
+    "checked": true
+  },
+  "urn:li:person:qRpqdWwF4B": {
+    "checked": true
+  },
+  "urn:li:person:eceUnNXp3B": {
+    "checked": true
+  },
+  "urn:li:person:dyS9ju4sCH": {
+    "checked": true
+  },
+  "urn:li:person:93BFCmS1Da": {
+    "checked": true
+  },
+  "urn:li:person:WNN8a38xPr": {
+    "checked": true
+  },
+  "urn:li:person:dyo9LKGcpF": {
+    "checked": true
+  },
+  "urn:li:person:JjSdLcSIkf": {
+    "checked": true
+  },
+  "urn:li:person:BzfUxxLdvh": {
+    "checked": true
+  },
+  "urn:li:person:qAJjAfdcxK": {
+    "checked": true
+  },
+  "urn:li:person:gdlW5o-mF9": {
+    "checked": true
+  },
+  "urn:li:person:vGteU87amU": {
+    "affils": [
+      "Upper Respiratory Diseases Research Group, Ghent University, Belgium"
+    ]
+  },
+  "urn:li:person:iLZTMtMH2W": {
+    "affils": [
+      "Population Health Research Institute, Department of Medicine, McMaster University and Hamilton Health Sciences, Hamilton, Ontario, Canada"
+    ]
+  },
+  "urn:li:person:Q8wEaykheY": {
+    "affils": [
+      "Population Health Research Institute, Department of Medicine, McMaster University and Hamilton Health Sciences, Hamilton, Ontario, Canada"
+    ]
+  },
+  "urn:li:person:19A2C42orU": {
+    "affils": [
+      "St. John's Medical College & Research Institute, Bangalore, India"
+    ]
+  },
+  "urn:li:person:5QCy0cXFKa": {
+    "affils": [
+      "Department of Angiology and Internal Medicine, Wroclaw Medical University, Poland"
+    ]
+  },
+  "urn:li:person:nIKM2HUiJv": {
+    "affils": [
+      "Masira Research Institute, Medical School, Universidad de Santander (UDES), Bucaramanga, Colombia"
+    ]
+  },
+  "urn:li:person:_d_JHtZoWx": {
+    "affils": [
+      "Cardiometabolic Health Foundation, Kadikoy, Istanbul, Turkey"
+    ]
+  },
+  "urn:li:person:kvsg1QvFwj": {
+    "affils": [
+      "UP College of Medicine, University of the Philippines Manila, Philippines"
+    ]
+  },
+  "urn:li:person:lPvod-Dt86": {
+    "affils": [
+      "Faculty of Medicine and Health Sciences, Biomedical Sciences Department, University of Zimbabwe, Harare, Zimbabwe"
+    ]
+  },
+  "urn:li:person:O27sH5kEIb": {
+    "affils": [
+      "Sahlgrenska Academy, University of Gothenburg, Sweden"
+    ]
+  },
+  "urn:li:person:bb0h0xwzoN": {
+    "checked": true
+  },
+  "urn:li:person:RsrJy58EVu": {
+    "checked": true
+  },
+  "urn:li:person:vKm9h0dJxX": {
+    "checked": true
+  },
+  "urn:li:person:4HtGWZOb-A": {
+    "checked": true
+  },
+  "urn:li:person:X1Is87jppe": {
+    "checked": true
+  },
+  "urn:li:person:kL0F1cbu0T": {
+    "checked": true
+  },
+  "urn:li:person:_ERXojeiCH": {
+    "checked": true
+  },
+  "urn:li:person:ywKLh2KaS-": {
+    "checked": true
+  },
+  "urn:li:person:4xtL7Weidc": {
+    "affils": [
+      "Population Health Research Institute, Department of Medicine, McMaster University and Hamilton Health Sciences, Hamilton, Ontario, Canada"
+    ]
+  },
+  "urn:li:person:kN34e-wEmg": {
+    "checked": true
+  },
+  "urn:li:person:XoCZHcpuSD": {
+    "checked": true
+  },
+  "urn:li:person:1SfWR6_K5Z": {
+    "checked": true
+  },
+  "urn:li:person:Lt1Fv59ys0": {
+    "checked": true
+  },
+  "urn:li:person:A3YHJ8EQuL": {
+    "checked": true
+  },
+  "urn:li:person:9Nv2spnTXx": {
+    "checked": true
+  },
+  "urn:li:person:EXmdWcxdUi": {
+    "checked": true
+  },
+  "urn:li:person:kE5pm0makj": {
+    "checked": true
+  },
+  "urn:li:person:VnaJMI5wrD": {
+    "checked": true
+  },
+  "urn:li:person:e2CGR3l2a7": {
+    "checked": true
+  },
+  "urn:li:person:MRG7c_G8gC": {
+    "checked": true
+  },
+  "urn:li:person:shuupYtQzO": {
+    "checked": true
+  },
+  "urn:li:person:RnOos9e7dn": {
+    "checked": true
+  },
+  "urn:li:person:Nj4UTpgPW7": {
+    "checked": true
+  },
+  "urn:li:person:jlYDM8C1Tl": {
+    "checked": true
+  },
+  "urn:li:person:YhLidBUoup": {
+    "checked": true
+  },
+  "urn:li:person:AXH4gFPUdG": {
+    "checked": true
+  },
+  "urn:li:person:oWbu8jQ3e8": {
+    "checked": true
+  },
+  "urn:li:person:m7lfTiW1GT": {
+    "checked": true
+  },
+  "urn:li:person:cvVn9EDLCq": {
+    "checked": true
+  },
+  "urn:li:person:ustYqozoFS": {
+    "affils": [
+      "Generation R Study Group, Erasmus MC, University Medical Center Rotterdam, Rotterdam, The Netherlands"
+    ]
+  },
+  "urn:li:person:rF--2kzeJk": {
+    "affils": [
+      "Department of Public Health, University of Copenhagen, Copenhagen, Denmark"
+    ]
+  },
+  "urn:li:person:o_hjmEo5pV": {
+    "affils": [
+      "Department of Public Health, Erasmus MC, University Medical Center Rotterdam, Rotterdam, The Netherlands"
+    ]
+  },
+  "urn:li:person:U4SZF6L2T2": {
+    "affils": [
+      "Department of Epidemiology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands"
+    ]
+  },
+  "urn:li:person:Dxu1Rz8lSo": {
+    "affils": [
+      "Université Paris Cité and Université Sorbonne Paris Nord, Inserm, INRAE, Centre for Research in Epidemiology and StatisticS (CRESS), Paris, France"
+    ]
+  },
+  "urn:li:person:n_930wlUN_": {
+    "affils": [
+      "Wal-Yan Respiratory Research Centre, The Kids Research Institute Australia, Perth, Australia"
+    ]
+  },
+  "urn:li:person:ehFv-22Qq7": {
+    "affils": [
+      "ICREA, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:b9dmhUhHBv": {
+    "affils": [
+      "Nutrition and Health Innovation Research Institute, Edith Cowan University, Perth, Australia"
+    ]
+  },
+  "urn:li:person:RUUKHIutrY": {
+    "affils": [
+      "IS Global, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:TcIZYODh3W": {
+    "affils": [
+      "Department of Preventive Medicine and Public Health, Faculty of Medicine, University of the Basque Country (UPV/EHU), Leioa, Spain"
+    ]
+  },
+  "urn:li:person:99zK-fDWqF": {
+    "affils": [
+      "Department of Public Health, University of Copenhagen, Copenhagen, Denmark"
+    ]
+  },
+  "urn:li:person:7W_bLe63PQ": {
+    "affils": [
+      "Department of Public Health, University of Copenhagen, Copenhagen, Denmark"
+    ]
+  },
+  "urn:li:person:37BxS5gID8": {
+    "affils": [
+      "Department of Maternal and Child Health, USL Toscana Nordovest, Pisa, Italy"
+    ]
+  }
+}
