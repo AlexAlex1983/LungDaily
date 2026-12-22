@@ -132,7 +132,7 @@ def main(argv: list[str]) -> int:
         return 0 if author_tags.zernio_test() else 3
     elif cmd == "author-tags" and argv[1:2] == ["test-prepare"]:
         from . import author_tags
-        return 0 if author_tags.test_prepare() else 3
+        return 0 if author_tags.test_prepare(argv[2] if len(argv) > 2 else "") else 3
     elif cmd == "author-tags" and argv[1:2] == ["test-send"] and len(argv) > 3:
         from . import author_tags
         return 0 if author_tags.test_send(argv[2], argv[3]) else 3

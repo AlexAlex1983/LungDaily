@@ -17,7 +17,7 @@ on:
         options: [daily, zernio-test, test-prepare, test-send]
         default: daily
       slug:
-        description: "test-send: article slug"
+        description: "test-send, optional for test-prepare: article slug"
         required: false
       code:
         description: "test-send: approval code"
@@ -58,7 +58,8 @@ jobs:
           MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
         run: |
           case "$ACTION" in
-            zernio-test|test-prepare) python -m lungdaily.run author-tags "$ACTION"; exit $? ;;
+            zernio-test) python -m lungdaily.run author-tags "$ACTION"; exit $? ;;
+            test-prepare) python -m lungdaily.run author-tags "$ACTION" $SLUG; exit $? ;;
             test-send) python -m lungdaily.run author-tags test-send "$SLUG" "$CODE"; exit $? ;;
           esac
           F=""

@@ -306,7 +306,7 @@ _rp0, _rg0, _send0, _rdy0 = _at.requests.post, _at.requests.get, _ft.send, _ft.s
 _at.requests.post = lambda url, **k: (_calls.append(k["json"]), _Resp([_other, _row]))[1]
 _mail = []
 _ft.smtp_ready, _ft.send = (lambda c=None: True), (lambda to, subj, text, html, cfg, attachments=None: _mail.append((to, subj, text, html)) or True)
-_os.environ["APIFY_TOKEN"] = "t"
+_os.environ["APIFY_TOKEN"] = "t"; _at.apify_spent = lambda: 1.0
 _keep = {p: p.read_text() for p in POSTS.glob("*.json")}
 for _p in _keep: _p.unlink()
 (POSTS / "r5.json").write_text(json.dumps(_r5))
@@ -316,7 +316,7 @@ assert "another institution" in _mail[0][2]
 assert "Ada" not in _at.STATE.read_text() and "ada" not in _at.STATE.read_text(), "public repo: no unconfirmed people saved"
 assert not _at.run(), "each article is emailed once"
 _n = len(_calls)
-_st = json.loads(_at.STATE.read_text()); _st["searches"] = 180; _at.write_json(_at.STATE, _st)
+_st = json.loads(_at.STATE.read_text()); _st["searches"] = 800; _at.write_json(_at.STATE, _st)
 assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
 _st["searches"] = 0; _at.write_json(_at.STATE, _st)
 # Zernio: an article with a new, clearly matched person is posted there once; anything else goes to Make
@@ -337,6 +337,10 @@ _answer[0] = "published"
 assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "off by default"
 _sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) == "zernio"
+assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two", "Di Three"]
+_ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
+assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"
+_at.apify_spent = _ms; _at._spend.clear()
 assert "Featuring: @[Ada First](urn:li:person:Ada_9)" in _zposts[0]["content"] and "Js_1" not in _zposts[0]["content"], _zposts[0]
 assert "Ada_9" not in (DATA / "linkedin_people.json").read_text(), "Zernio's ids must never reach Make"
 assert _at.post_new_people(dict(_r5), *_args) is None and len(_zposts) == 1, "one try per person and article"

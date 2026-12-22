@@ -115,12 +115,14 @@ def paper_authors(rec: dict, fetch: bool = False) -> list[dict]:
     return []
 
 
-def involved(rec: dict, limit: int = 2, fetch: bool = False) -> list[dict]:
-    """People to look up: first and last author of a paper, else the people a story names.
+def involved(rec: dict, limit: int = 2, fetch: bool = False, everyone: bool = False) -> list[dict]:
+    """People to look up: first and last author of a paper (everyone=True: all authors), else the people a story names.
     [{name, affil, evidence}] — evidence is the text an institution must appear in."""
     authors = paper_authors(rec, fetch)
     if authors:
         picked = authors[:1] + (authors[-1:] if len(authors) > 1 else [])
+        if everyone:        # first and last author first, so they win if a limit is reached
+            picked += authors[1:-1]
         return [{"name": a["name"], "affil": a.get("affil", ""), "evidence": a.get("affil", "")} for a in picked][:limit]
     if (rec.get("source") or {}).get("source") == "pubmed":
         return []
@@ -179,9 +181,32 @@ def _budget(state: dict) -> int:
     return max(0, int(_cfg().get("max_searches_per_month", 180)) - int(state.get("searches", 0)) - others)
 
 
+_spend: list = []
+
+
+def apify_spent() -> float | None:
+    """US$ used on Apify in the current billing month (None if unknown)."""
+    try:
+        r = requests.get("https://api.apify.com/v2/users/me/limits", timeout=30,
+                         headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
+        r.raise_for_status()
+        return float(r.json()["data"]["current"]["monthlyUsageUsd"])
+    except (requests.RequestException, ValueError, KeyError, TypeError):
+        return None
+
+
+def _money_left() -> bool:
+    """False once the month's Apify spend reaches author_tags.stop_at_usd, so reading LinkedIn posts keeps working."""
+    if not _spend or len(_spend) % 5 == 0:
+        _spend.append(apify_spent())
+    else:
+        _spend.append(_spend[-1])
+    return _spend[-1] is None or _spend[-1] < float(_cfg().get("stop_at_usd", 4.0))
+
+
 def search(person: dict, state: dict) -> list[dict] | None:
     """Matching profiles, or None when no search was made (no token, no budget, error)."""
-    if not os.environ.get("APIFY_TOKEN") or _budget(state) <= 0:
+    if not os.environ.get("APIFY_TOKEN") or _budget(state) <= 0 or not _money_left():
         return None
     w = [x for x in person["name"].split(",")[0].split() if _fold(x).strip(".") not in _TITLES]
     if len(w) < 2:
@@ -336,43 +361,47 @@ def _key(rec: dict, name: str) -> str:
 
 def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> dict | None:
     """The post Zernio should publish because it can tag someone new, or None (then Make posts as usual).
-    Nobody Make would have tagged may be lost: if a known person has no profile link on file, Make posts."""
+    All authors are looked up. People Make already knows are looked up too, since Zernio needs its own id for
+    them; if Zernio could not tag more people than Make, Make posts."""
     from .linkedin_share import learned_voices, linkedin_mentions, plain_text
-    todo = [p for p in involved(rec, int(_cfg().get("people_per_article", 2)), fetch=True)
-            if not known(p["name"], p["affil"]) and not is_blocked(p["name"]) and _key(rec, p["name"]) not in state.get("tried", [])]
-    if not todo:
-        return None
-    already = linkedin_mentions(rec, limit)
-    links = {v["linkedin_person_urn"]: v.get("linkedin") for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
-             if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")}
-    if any(":person:" in m[1] and m[1] not in links for m in already):
+    people = [p for p in involved(rec, int(_cfg().get("zernio_people_per_article", 20)), fetch=True, everyone=True)
+              if not is_blocked(p["name"])]
+    fresh = [p for p in people if not known(p["name"], p["affil"])]
+    if not [p for p in fresh if _key(rec, p["name"]) not in state.get("tried", [])]:
         return None
     account = _account()
     if not account:
         return None
-    new = []
-    for p in todo:
-        found = search(p, state)
-        state["tried"] = (state.get("tried", []) + [_key(rec, p["name"])])[-400:]
-        if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
-            m = zernio_mention(account, found[0]["url"], found[0]["name"])
-            if m and not is_blocked(m[0]):
-                new.append((*m, found[0], p))
-    if not new:
-        return None
-    tags = [(n, u) for n, u, _, _ in new]
-    for name, urn, _ in already:
-        if ":person:" in urn:
-            m = zernio_mention(account, links[urn], name)
-            if not m:
-                return None
+    by_make = linkedin_mentions(rec, limit)
+    links = [(v, v["linkedin"]) for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
+             if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")]
+    new, tags, missed = [], [], []
+    for p in people:
+        is_new = p in fresh
+        link = next((u for v, u in links if not is_new and same_name(p["name"], v["name"]) and fits(v, p["affil"])), "")
+        prof = {"name": p["name"], "url": link, "headline": ""} if link else None
+        if not prof:
+            found = search(p, state)
+            state["tried"] = (state.get("tried", []) + [_key(rec, p["name"])])[-1000:]
+            if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
+                prof = found[0]
+        m = zernio_mention(account, prof["url"], prof["name"]) if prof else None
+        if m and not is_blocked(m[0]) and m[1] not in {u for _, u in tags}:
             tags.append(m)
+            if is_new:
+                new.append((*m, prof, p))
         else:
-            tags.append((name, urn))
+            missed.append(p["name"])
+    if not new or len(tags) <= sum(":person:" in m[1] for m in by_make):
+        return None
+    tags += [(n, u) for n, u, _ in by_make if ":organization:" in u]
     parts = plain_text(rec, url, hashtags).split("\n\n")
     at = next((i for i, x in enumerate(parts) if x.startswith("Read more: ")), len(parts))
     parts.insert(at, "Featuring: " + " ".join(f"@[{n}]({u})" for n, u in tags[:limit]))
-    return {"account": account, "text": "\n\n".join(parts)[:2900], "new": new}
+    text = "\n\n".join(parts)
+    if len(text) > 2900:        # never cut a tag in half
+        return None
+    return {"account": account, "text": text, "new": new, "missed": missed}
 
 
 def publish(pl: dict, image_url: str) -> str:
@@ -468,7 +497,7 @@ def _test_plan(rec: dict, cfg_all: dict) -> tuple[dict | None, str]:
     return pl, f"{base}/cards/{rec['slug']}.png"
 
 
-def test_prepare(tries: int = 8) -> bool:
+def test_prepare(slug: str = "", tries: int = 8) -> bool:
     """Find a paper that was never shared on LinkedIn and has a new author with one clear profile;
     email the exact post to the editor. Nothing is published. The log shows only its approval code."""
     from . import featured
@@ -477,18 +506,21 @@ def test_prepare(tries: int = 8) -> bool:
             and "linkedin" not in (r.get("shared") or {}) and (r.get("source") or {}).get("source") == "pubmed"
             and (parse_date(r.get("published_at")) or now()) < now() - dt.timedelta(hours=40)]
     recs.sort(key=lambda r: r.get("published_at", ""), reverse=True)
-    log.info("Zernio test post: %d papers never shared on LinkedIn", len(recs))
+    log.info("Zernio test post: %d papers never shared on LinkedIn, Apify spend this month $%s", len(recs), apify_spent())
+    if slug:
+        recs = [r for r in recs if r["slug"] == slug]
     for rec in recs[:tries]:
         pl, image = _test_plan(rec, cfg_all)
         if not pl:
             continue
         code = _digest(rec["slug"], pl["text"])
         who = "\n".join(f"- {p['name']} ({p['affil']}) -> {c['name']} | {c['headline']} | {c['url']}" for _, _, c, p in pl["new"])
-        body = f"TEST POST FOR APPROVAL. Nothing has been published.\n\nArticle: {rec['slug']}\nCode: {code}\nPicture: {image}\n\nNew people:\n{who}\n\n===== POST =====\n{pl['text']}\n===== END ====="
+        body = f"TEST POST FOR APPROVAL. Nothing has been published.\n\nArticle: {rec['slug']}\nCode: {code}\nPicture: {image}\n\nNew people:\n{who}\n\nNo single sure profile:\n{chr(10).join('- ' + n for n in pl['missed']) or '- none'}\n\n===== POST =====\n{pl['text']}\n===== END ====="
         fe = {**(cfg_all.get("featured_email") or {}), "bcc": ""}
         ok = featured.smtp_ready(fe) and featured.send(fe.get("from_address", "editor@lungdaily.org"), "LungDaily: LinkedIn test post for approval",
                                                       body, "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
-        log.info("Zernio test post: %s, code %s, email sent: %s", rec["slug"], code, ok)
+        log.info("Zernio test post: %s, %d new tag(s), %d without a sure profile, code %s, email sent: %s", rec["slug"], len(pl["new"]), len(pl["missed"]), code, ok)
+        log.info("Zernio test post: Apify spend this month now $%s", apify_spent())
         return bool(ok)
     log.info("Zernio test post: no suitable article found")
     return False

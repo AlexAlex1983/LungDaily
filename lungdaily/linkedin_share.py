@@ -267,8 +267,11 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
                 ranked.append((0, ok[0], v))
         elif in_text or any(same_name(p["name"], n) for p in named for n in names(v)):
             ranked.append((0, 99, v))
-    for _, _, v in sorted(ranked, key=lambda r: r[:2]):
-        add(v)
+    orgs = 0
+    for is_org, _, v in sorted(ranked, key=lambda r: r[:2]):
+        orgs += is_org
+        if not is_org or orgs <= 3:     # every author, but at most 3 organisations
+            add(v)
     return out[:limit]
 
 

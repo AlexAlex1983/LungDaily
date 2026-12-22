@@ -155,7 +155,7 @@ amplify:
   linkedin_org_id: "146950505"    # LungDaily LinkedIn page (linkedin.com/company/146950505)
   linkedin_reshare_source: true   # LinkedIn-sourced articles: repost the original (shows author photo + their visual)
   linkedin_hashtags: 3            # topic hashtags per LinkedIn post (clickable)
-  linkedin_max_mentions: 5        # people first, then organisations; pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
+  linkedin_max_mentions: 20        # people first, then organisations; pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
   linkedin_tag_people: true       # true = also tag people (voices.yaml linkedin_person_urn + exact linkedin_name)
   linkedin_learn_tags: true       # learn people's LinkedIn ids from anyone the editor tags in page posts (Make reader "LungDaily tag reader (posts)": MAKE_LINKEDIN_READ_WEBHOOK) -> data/linkedin_people.json
   linkedin_learn_marker: ""       # "" = learn everyone tagged in a page post (Alex, 7 Dec 2026); a word here = only posts containing it
@@ -258,7 +258,9 @@ author_tags:
   enabled: true
   people_per_article: 2           # first and last author of a paper; for news, the first people named
   max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
-  max_searches_per_month: 180     # keeps the cost inside Apify's free $5 credit, shared with reading LinkedIn posts
+  max_searches_per_month: 800     # upper limit; stop_at_usd usually comes first
+  stop_at_usd: 4.0                # no more searches once Apify's monthly spend reaches this (free credit is $5, also used to read LinkedIn posts)
+  zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
   profiles_per_search: 5
   to: ""                          # "" = editor@lungdaily.org
   zernio_posts: false             # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make
