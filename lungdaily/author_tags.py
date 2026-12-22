@@ -33,6 +33,7 @@ from .util import DATA, POSTS, load_yaml, log, now, parse_date, read_json, setti
 # (a git conflict could lose the pipeline's "already posted" state).
 STATE = DATA / "author_tags.json"            # daily job
 AFFILS = DATA / "author_affils.json"         # daily job: {urn: {"affils": [...]}} or {"checked": true}
+ZPEOPLE = DATA / "zernio_people.json"       # pipeline: people already tagged through Zernio (ids valid only there)
 AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
 ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
 ZERNIO = "https://zernio.com/api/v1"
@@ -359,6 +360,26 @@ def _key(rec: dict, name: str) -> str:
     return hashlib.sha256(f"{rec['slug']}|{_fold(name)}".encode()).hexdigest()[:16]
 
 
+def _missed(p: dict) -> str:
+    """Anonymous mark for 'searched, no sure profile' (this repository is public)."""
+    return hashlib.sha256(f"{_fold(p['name'])}|{' '.join(sorted(place_words(p['affil'])))}".encode()).hexdigest()[:16]
+
+
+def _missed_lately(p: dict, state: dict) -> bool:
+    d = parse_date((state.get("missed") or {}).get(_missed(p)))
+    return bool(d and now() - d < dt.timedelta(days=float(_cfg().get("search_again_days", 90))))
+
+
+def remember_zernio(pl: dict) -> None:
+    """After the post is out: keep Zernio's ids of the people tagged in it, so they are not searched again."""
+    store = read_json(ZPEOPLE, {})
+    for name, urn, affil in pl["people"]:
+        e = store.setdefault(urn, {"linkedin_name": name, "affils": []})
+        if affil and affil not in e["affils"]:
+            e["affils"] = (e["affils"] + [affil])[-5:]
+    write_json(ZPEOPLE, store)
+
+
 def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> dict | None:
     """The post Zernio should publish because it can tag someone new, or None (then Make posts as usual).
     All authors are looked up. People Make already knows are looked up too, since Zernio needs its own id for
@@ -367,7 +388,7 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
     people = [p for p in involved(rec, int(_cfg().get("zernio_people_per_article", 20)), fetch=True, everyone=True)
               if not is_blocked(p["name"])]
     fresh = [p for p in people if not known(p["name"], p["affil"])]
-    if not [p for p in fresh if _key(rec, p["name"]) not in state.get("tried", [])]:
+    if not [p for p in fresh if _key(rec, p["name"]) not in state.get("tried", []) and not _missed_lately(p, state)]:
         return None
     account = _account()
     if not account:
@@ -375,19 +396,27 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
     by_make = linkedin_mentions(rec, limit)
     links = [(v, v["linkedin"]) for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
              if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")]
-    new, tags, missed = [], [], []
+    had = read_json(ZPEOPLE, {})
+    new, tags, missed, tagged = [], [], [], []
     for p in people:
         is_new = p in fresh
         link = next((u for v, u in links if not is_new and same_name(p["name"], v["name"]) and fits(v, p["affil"])), "")
         prof = {"name": p["name"], "url": link, "headline": ""} if link else None
-        if not prof:
+        m = next(((e["linkedin_name"], u) for u, e in had.items() if same_name(p["name"], e["linkedin_name"]) and fits(e, p["affil"])), None)
+        if m:
+            prof = {"name": m[0], "url": "", "headline": "tagged before"}
+        elif not prof and not _missed_lately(p, state):
             found = search(p, state)
             state["tried"] = (state.get("tried", []) + [_key(rec, p["name"])])[-1000:]
             if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
                 prof = found[0]
-        m = zernio_mention(account, prof["url"], prof["name"]) if prof else None
+            elif found is not None:
+                state["missed"] = dict(list({**(state.get("missed") or {}), _missed(p): now().isoformat(timespec="seconds")}.items())[-3000:])
+        if prof and not m:
+            m = zernio_mention(account, prof["url"], prof["name"])
         if m and not is_blocked(m[0]) and m[1] not in {u for _, u in tags}:
             tags.append(m)
+            tagged.append((*m, p["affil"]))
             if is_new:
                 new.append((*m, prof, p))
         else:
@@ -401,7 +430,7 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
     text = "\n\n".join(parts)
     if len(text) > 2900:        # never cut a tag in half
         return None
-    return {"account": account, "text": text, "new": new, "missed": missed}
+    return {"account": account, "text": text, "new": new, "missed": missed, "people": tagged}
 
 
 def publish(pl: dict, image_url: str) -> str:
@@ -468,6 +497,8 @@ def post_new_people(rec: dict, url: str, image_url: str, hashtags: list[str], li
             return None
         res = publish(pl, image_url)
         log.info("Author tags: Zernio post with %d new person tag(s): %s", len(pl["new"]), res)
+        if res == "sent":
+            remember_zernio(pl)
         if res == "unclear":
             import time
             time.sleep(60)
@@ -553,6 +584,7 @@ def test_send(slug: str, code: str) -> bool:
         return False
     rec.setdefault("shared", {}).update({"linkedin": "zernio", "linkedin_at": now().isoformat(timespec="seconds")})
     write_json(path, rec)
+    remember_zernio(pl)
     learn_tags(force=True)
     people = read_json(DATA / "linkedin_people.json", {})
     got = [n for n, _, _, _ in pl["new"] if any(same_name(n, p.get("linkedin_name", "")) for u, p in people.items() if u not in before)]

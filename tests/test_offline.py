@@ -337,6 +337,13 @@ _answer[0] = "published"
 assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "off by default"
 _sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) == "zernio"
+_n = len(_calls); _seen = []
+_rs = _at.search; _at.search = lambda p, s: (_seen.append(p["name"]), _rs(p, s))[1]
+_p2 = _at.plan(dict(_r5, slug="r5b"), *_args[:1], _args[2], 5, {**json.loads(_at.AUTO.read_text())})
+assert "Ada First" not in _seen and not _seen, _seen     # tagged before, or searched without a sure match: no new search
+_at.search = _rs
+assert "Ada" not in _at.AUTO.read_text(), "missed people are kept only as anonymous marks"
+_at.ZPEOPLE.unlink()
 assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two", "Di Three"]
 _ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
 assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"

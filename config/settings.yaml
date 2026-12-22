@@ -260,6 +260,7 @@ author_tags:
   max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
   max_searches_per_month: 800     # upper limit; stop_at_usd usually comes first
   stop_at_usd: 4.0                # no more searches once Apify's monthly spend reaches this (free credit is $5, also used to read LinkedIn posts)
+  search_again_days: 90           # an author without a sure profile is not searched again for this long
   zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
   profiles_per_search: 5
   to: ""                          # "" = editor@lungdaily.org
