@@ -1550,5 +1550,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-22T13:00:27+00:00"
+  },
+  "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": {
+    "kind": "approval",
+    "body": "South African Health Products Regulatory Authority (SAHPRA)",
+    "subject": "RSM01",
+    "condition": "respiratory syncytial virus (RSV)",
+    "country": "South Africa",
+    "outcome": "approved",
+    "date": "2026-12-22",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-22T16:47:46+00:00"
   }
 }

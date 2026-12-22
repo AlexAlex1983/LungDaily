@@ -442,7 +442,8 @@
     "2026-12-22-sentinel-asthma-programme-linked-to-fewer-saba-prescriptions-and-exace": "asthma/asthma-03.jpg",
     "2026-12-22-french-national-study-finds-ild-associated-pulmonary-hypertension-rare": "cells/cells-05.jpg",
     "2026-12-22-ct-based-fibrosis-score-predicts-transplant-free-survival-better-than": "cells/cells-06.jpg",
-    "2026-12-22-mohsen-sadatsafavi-ubc-s-amin-adibi-wins-ml4h-2026-best-paper-award": "data/data-02.jpg"
+    "2026-12-22-mohsen-sadatsafavi-ubc-s-amin-adibi-wins-ml4h-2026-best-paper-award": "data/data-02.jpg",
+    "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": "pharma/pharma-17.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -594,7 +595,7 @@
     "pharma/pharma-18.jpg": 439,
     "xray/xray-11.jpg": 149,
     "tobacco/tobacco-04.jpg": 150,
-    "pharma/pharma-17.jpg": 286,
+    "pharma/pharma-17.jpg": 444,
     "tobacco/tobacco-05.jpg": 152,
     "pollution/pollution-06.jpg": 303,
     "research/research-02.jpg": 323,
@@ -673,5 +674,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 443
+  "counter": 444
 }
