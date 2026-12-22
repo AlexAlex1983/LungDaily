@@ -320,6 +320,14 @@ _st = json.loads(_at.STATE.read_text()); _st["searches"] = 800; _at.write_json(_
 assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
 _st["searches"] = 0; _at.write_json(_at.STATE, _st)
 # Zernio: an article with a new, clearly matched person is posted there once; anything else goes to Make
+# people the sister site can tag are used here without a new search
+def _sget(url, **k):
+    d = {"linkedin_people": {"urn:li:person:Bo_1": {"linkedin_name": "Bo Mid, PhD"}}, "author_affils": {}, "zernio_people": {"urn:li:person:Bo_z": {"linkedin_name": "Bo Mid", "affils": []}}}
+    r = _Resp(d[url.split("/")[-1][:-5]]); r.status_code = 200; return r
+_at.requests.get = _sget
+assert _at.sister_sync() == 1
+assert ("Bo Mid, PhD", "urn:li:person:Bo_1", False) in linkedin_share.linkedin_mentions(_r5, 9), linkedin_share.linkedin_mentions(_r5, 9)
+_at.requests.get = _rg0; _at.SISTER.unlink()
 _os.environ["ZERNIO_API_KEY"] = _os.environ["ZERNIO_POST_KEY"] = "z"
 _args = ("https://lungdaily.org/news/r5/", "https://lungdaily.org/cards/r5.png", ["COPD"], 5)
 _at.requests.get = lambda url, params=None, **k: _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]} if url.endswith("/accounts")

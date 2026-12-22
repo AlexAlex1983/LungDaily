@@ -34,6 +34,7 @@ from .util import DATA, POSTS, load_yaml, log, now, parse_date, read_json, setti
 STATE = DATA / "author_tags.json"            # daily job
 AFFILS = DATA / "author_affils.json"         # daily job: {urn: {"affils": [...]}} or {"checked": true}
 ZPEOPLE = DATA / "zernio_people.json"       # pipeline: people already tagged through Zernio (ids valid only there)
+SISTER = DATA / "author_sister.json"        # daily job: people the sister site can already tag
 AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
 ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
 ZERNIO = "https://zernio.com/api/v1"
@@ -180,6 +181,28 @@ def _budget(state: dict) -> int:
     others = sum(int(s.get("searches", 0)) for s in (read_json(STATE, {}), read_json(AUTO, {}))
                  if s.get("month") == month and s.get("role") != state.get("role"))
     return max(0, int(_cfg().get("max_searches_per_month", 180)) - int(state.get("searches", 0)) - others)
+
+
+def sister_sync() -> int:
+    """Copy the people the sister site (author_tags.sister_repo) can tag. Both sites post through the same Make and
+    Zernio connections, so the ids work on both and nobody has to be looked up twice."""
+    repo = str(_cfg().get("sister_repo") or "")
+    if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo):
+        return 0
+    got = {}
+    for name in ("linkedin_people", "author_affils", "zernio_people"):
+        try:
+            r = requests.get(f"https://raw.githubusercontent.com/{repo}/main/data/{name}.json", timeout=30)
+            got[name] = r.json() if r.status_code == 200 else {}
+        except (requests.RequestException, ValueError):
+            got[name] = {}
+    if not isinstance(got["linkedin_people"], dict) or not got["linkedin_people"]:
+        return 0        # not reachable: keep the last copy
+    people = {u: {"linkedin_name": p["linkedin_name"], "aliases": p.get("aliases") or [],
+                  "affils": (p.get("affils") or []) + ((got["author_affils"].get(u) or {}).get("affils") or [])}
+              for u, p in got["linkedin_people"].items() if str(u).startswith("urn:li:person:") and p.get("linkedin_name")}
+    write_json(SISTER, {"people": people, "zernio": got["zernio_people"]})
+    return len(people)
 
 
 _spend: list = []
@@ -405,7 +428,7 @@ def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> d
     by_make = linkedin_mentions(rec, limit)
     links = [(v, v["linkedin"]) for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
              if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")]
-    had = read_json(ZPEOPLE, {})
+    had = {**(read_json(SISTER, {}).get("zernio") or {}), **read_json(ZPEOPLE, {})}
     new, tags, missed, tagged = [], [], [], []
     for p in people:
         is_new = p in fresh
@@ -616,6 +639,7 @@ def run(force: bool = False) -> bool:
         return False
     state = {**read_json(STATE, {}), "role": "daily"}
     recs = [r for r in (read_json(p, {}) for p in POSTS.glob("*.json")) if r.get("status") == "published"]
+    log.info("Author tags: %d people from the sister site", sister_sync())
     log.info("Author tags: affiliation added for %d known people", add_affils(recs))
     since = max(parse_date(state.get("last_at")) or now() - dt.timedelta(hours=26), now() - dt.timedelta(hours=72))
     if force:

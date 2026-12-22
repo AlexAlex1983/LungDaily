@@ -544,11 +544,12 @@ _TITLES = re.compile(r"^(?:(?:dr|prof|professor|mr|mrs|ms|mx|sir|dame)\.?\s+)+",
 def learned_voices() -> list[dict]:
     """People learned from tagged comments, in voices.yaml shape (name for matching articles,
     linkedin_name exactly as LinkedIn showed it in the tag)."""
-    from .author_tags import AFFILS
+    from .author_tags import AFFILS, SISTER
     from .util import DATA, read_json
     extra = read_json(AFFILS, {})
     out = []
-    for urn, p in sorted(read_json(DATA / PEOPLE_FILE, {}).items()):
+    both = {**(read_json(SISTER, {}).get("people") or {}), **read_json(DATA / PEOPLE_FILE, {})}
+    for urn, p in sorted(both.items()):
         full = p.get("linkedin_name") or ""
         out.append({"name": match_name(full), "linkedin_name": full, "linkedin_person_urn": urn,
                     "aliases": [a for a in p.get("aliases") or [] if a],
