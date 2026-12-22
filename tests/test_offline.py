@@ -319,20 +319,54 @@ _n = len(_calls)
 _st = json.loads(_at.STATE.read_text()); _st["searches"] = 180; _at.write_json(_at.STATE, _st)
 assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
 _st["searches"] = 0; _at.write_json(_at.STATE, _st)
-# Zernio: used only when the control person's id agrees, then the person is tagged in the same run
-_os.environ["ZERNIO_API_KEY"] = "z"
-_ctrl = next(v for v in _y.safe_load(_vp.read_text())["voices"] if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or ""))
-_wrong = [True]
-def _zget(url, params=None, **k):
-    if url.endswith("/accounts"): return _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]})
-    if params["url"] == _ctrl["linkedin"]: return _Resp({"urn": "urn:li:person:other" if _wrong[0] else _ctrl["linkedin_person_urn"], "displayName": _ctrl["name"]})
-    return _Resp({"urn": "urn:li:person:Ada_9", "displayName": "Ada First"})
-_at.requests.get = _zget
-_at.before_post(_r5)
-assert "Ada First" not in [m[0] for m in linkedin_share.linkedin_mentions(_r5)], "ids from another app are not used"
-_wrong[0] = False
-_at.before_post(_r5)
-assert linkedin_share.linkedin_mentions(_r5)[0][:2] == ("Ada First", "urn:li:person:Ada_9"), linkedin_share.linkedin_mentions(_r5)
+# Zernio: an article with a new, clearly matched person is posted there once; anything else goes to Make
+_os.environ["ZERNIO_API_KEY"] = _os.environ["ZERNIO_POST_KEY"] = "z"
+_args = ("https://lungdaily.org/news/r5/", "https://lungdaily.org/cards/r5.png", ["COPD"], 5)
+_at.requests.get = lambda url, params=None, **k: _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]} if url.endswith("/accounts")
+                                                       else {"urn": "urn:li:person:Ada_9", "displayName": "Ada First"})
+_zposts, _answer = [], [None]
+def _zpost(url, **k):
+    if "apify" in url: return _Resp([_other, _row])
+    _zposts.append(k["json"])
+    if isinstance(_answer[0], Exception): raise _answer[0]
+    r = _Resp({"post": {"platforms": [{"status": _answer[0]}]}, "code": "x"}); r.status_code = 422 if _answer[0] == "no" else 201; r.ok = r.status_code < 400
+    return r
+_at.requests.post = _zpost
+import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
+_answer[0] = "published"
+assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "off by default"
+_sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
+assert _at.post_new_people(dict(_r5), *_args) == "zernio"
+assert "Featuring: @[Ada First](urn:li:person:Ada_9)" in _zposts[0]["content"] and "Js_1" not in _zposts[0]["content"], _zposts[0]
+assert "Ada_9" not in (DATA / "linkedin_people.json").read_text(), "Zernio's ids must never reach Make"
+assert _at.post_new_people(dict(_r5), *_args) is None and len(_zposts) == 1, "one try per person and article"
+_page = [""]
+linkedin_share.page_posts = lambda: _page[0]
+def _again(ans, page):
+    _at.AUTO.unlink(missing_ok=True); _answer[0], _page[0] = ans, page
+    r = dict(_r5); return _at.post_new_people(r, *_args), r
+assert _again("no", "")[0] is None, "a clear refusal: Make posts"
+_to = _at.requests.ReadTimeout()
+assert _again(_to, '{"commentary":"Asthma study\\n\\nx"}')[0] == "zernio", "time-out but it is on the page"
+assert _again(_to, '{"commentary":"Something else"}')[0] is None, "time-out and not on the page: Make posts"
+_w, _wr = _again(_to, "")
+assert _w == "wait" and _wr["zernio_unclear"] == 1, "page unreadable: never risk a second post"
+_n = len(_zposts); _page[0] = '{"commentary":"Asthma study"}'
+assert _at.post_new_people(_wr, *_args) == "zernio" and len(_zposts) == _n and "zernio_unclear" not in _wr
+# the supervised test post: only the approved wording goes out
+_old = dict(_r5, slug="r6", published_at="2026-11-01T10:00:00+00:00", shared={})
+(POSTS / "r6.json").write_text(json.dumps(_old)); _mail.clear(); _n = len(_zposts)
+assert _at.test_prepare() and len(_zposts) == _n and "TEST POST" in _mail[0][2]
+import re as _re
+_code = _re.search(r"Code: (\w+)", _mail[0][2]).group(1)
+assert not _at.test_send("r6", "0" * 20) and len(_zposts) == _n, "wrong approval code"
+linkedin_share.image_ready = lambda *a, **k: True
+_answer[0] = "published"
+assert _at.test_send("r6", _code) and len(_zposts) == _n + 1 and _zposts[-1]["content"] in _mail[0][2]
+assert not _at.test_send("r6", _code), "never twice"
+(POSTS / "r6.json").unlink(); _tm.sleep = _slp
+_sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
+_os.environ.pop("ZERNIO_POST_KEY")
 _at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready = _rp0, _rg0, _send0, _rdy0
 _os.environ.pop("ZERNIO_API_KEY"); _os.environ.pop("APIFY_TOKEN")
 (POSTS / "r5.json").unlink()

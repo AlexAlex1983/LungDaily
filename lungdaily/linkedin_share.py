@@ -409,12 +409,13 @@ def run_pending() -> int:
                 # not sent, not counted as a failed attempt: the same post goes out at the next run
                 log.warning("LinkedIn: card image for %s is not live yet, waiting for the next run", rec["slug"])
                 break
-            try:    # authors' LinkedIn ids, when an automatic lookup is set up
-                from . import author_tags
-                author_tags.before_post(rec)
-            except Exception as e:
-                log.error("Author tags: %s", type(e).__name__)
-            res = post_via_make(rec, url, image_url, tags, int(acfg.get("linkedin_max_mentions", 3)))
+            from . import author_tags
+            most = int(acfg.get("linkedin_max_mentions", 3))
+            res = author_tags.post_new_people(rec, url, image_url, tags, most)   # None = the usual way, Make
+            if res == "wait":       # may already be on the page: do not post again, look at the next run
+                write_json(p, rec)
+                continue
+            res = res or post_via_make(rec, url, image_url, tags, most)
         else:
             res = post(rec, url, acfg, tags)
         shared = rec.setdefault("shared", {})
@@ -659,7 +660,21 @@ def remember_tags(tags: list[tuple[str, str]]) -> int:
     return new
 
 
-def learn_tags(source: str | None = None) -> int:
+def page_posts() -> str:
+    """The page's recent posts as Make's reader returns them ("" when they cannot be read)."""
+    from .util import settings
+    hook = _env("MAKE_LINKEDIN_READ_WEBHOOK")
+    if not hook:
+        return ""
+    try:
+        r = requests.post(hook, json={"org_urn": f"urn:li:organization:{org_id()}",
+                                      "posts": int((settings().get("amplify") or {}).get("linkedin_learn_posts", 20))}, timeout=120)
+        return r.text if r.ok else ""
+    except requests.RequestException:
+        return ""
+
+
+def learn_tags(source: str | None = None, force: bool = False) -> int:
     """Ask the Make reader scenario for recent comments (or read a saved JSON/text file) and remember
     the people tagged in page posts. Returns the number of new people."""
     from .util import settings
@@ -678,7 +693,7 @@ def learn_tags(source: str | None = None) -> int:
     from .util import DATA, now, parse_date, read_json, write_json
     state_path = DATA / "linkedin_learn.json"
     last = parse_date(read_json(state_path, {}).get("last"))
-    if last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
+    if not force and last and now() - last < dt.timedelta(hours=float(acfg.get("linkedin_learn_every_hours", 6))):
         return 0
     write_json(state_path, {"last": now().isoformat(timespec="seconds")})
     try:

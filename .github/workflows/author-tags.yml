@@ -11,10 +11,17 @@ on:
         description: "Cover the last 26 hours again, even if already emailed"
         type: boolean
         default: false
-      zernio_test:
-        description: "Only check that the Zernio lookup works (sends no email)"
-        type: boolean
-        default: false
+      action:
+        description: "daily = the author email · zernio-test = check the lookup · test-prepare = email one test post for approval · test-send = publish the approved test post"
+        type: choice
+        options: [daily, zernio-test, test-prepare, test-send]
+        default: daily
+      slug:
+        description: "test-send: article slug"
+        required: false
+      code:
+        description: "test-send: approval code"
+        required: false
 
 permissions:
   contents: write
@@ -44,16 +51,24 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           FORCE: ${{ github.event.inputs.force }}
-          ZTEST: ${{ github.event.inputs.zernio_test }}
+          ACTION: ${{ github.event.inputs.action }}
+          SLUG: ${{ github.event.inputs.slug }}
+          CODE: ${{ github.event.inputs.code }}
+          ZERNIO_POST_KEY: ${{ secrets.ZERNIO_POST_KEY }}
+          MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
         run: |
-          if [ "$ZTEST" = "true" ]; then python -m lungdaily.run author-tags zernio-test; exit $?; fi
+          case "$ACTION" in
+            zernio-test|test-prepare) python -m lungdaily.run author-tags "$ACTION"; exit $? ;;
+            test-send) python -m lungdaily.run author-tags test-send "$SLUG" "$CODE"; exit $? ;;
+          esac
           F=""
           if [ "$FORCE" = "true" ]; then F="force"; fi
           python -m lungdaily.run author-tags $F
       - name: Save state
+        if: always()
         run: |
           git config user.name "lungdaily-bot"
           git config user.email "lungdaily-bot@users.noreply.github.com"
-          git add data
+          git add data content
           git diff --cached --quiet || git commit -m "author-tags: $(date -u +%Y-%m-%d)"
           git pull --rebase -q origin main && git push

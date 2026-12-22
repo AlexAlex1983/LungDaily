@@ -7,9 +7,10 @@ may not look ids up (403 on /rest/vanityUrl, tested 22 Dec 2026), so there are t
   last author (or the people named in a news story) on LinkedIn via Apify, keep only profiles whose
   name AND institution fit, and email them to the editor, who tags each person once in the post.
   linkedin_share.learn_tags() then remembers them for good.
-* Zernio (optional, off until ZERNIO_API_KEY exists): turns a confident profile match into the id
-  automatically before the post goes out. It is used only after it returns the id we already know
-  for a control person, because LinkedIn ids can differ from one connected app to another.
+* Zernio (optional, author_tags.zernio_posts): can turn a profile link into an id, but LinkedIn ids
+  are specific to each connected app (tested 22 Dec 2026), so its ids work only in posts Zernio sends.
+  An article with a new, clearly matched person is therefore posted once through Zernio; the tag
+  reader then learns the id that works in Make, and Make tags the person from then on.
 
 This repository and its run logs are public: names, profile links and unconfirmed matches are never
 logged or saved. Only confirmed people go to data/linkedin_people.json, with their affiliation.
@@ -32,7 +33,7 @@ from .util import DATA, POSTS, load_yaml, log, now, parse_date, read_json, setti
 # (a git conflict could lose the pipeline's "already posted" state).
 STATE = DATA / "author_tags.json"            # daily job
 AFFILS = DATA / "author_affils.json"         # daily job: {urn: {"affils": [...]}} or {"checked": true}
-AUTO = DATA / "author_tags_auto.json"        # pipeline, before_post()
+AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
 ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
 ZERNIO = "https://zernio.com/api/v1"
 
@@ -271,34 +272,13 @@ def add_affils(recs: list[dict], limit: int = 25) -> int:
     return done
 
 
-# --- optional automatic ids via Zernio --------------------------------------------------------------
+# --- optional: first post about a new person via Zernio --------------------------------------------------------------
 
 def _zernio(path: str, **params) -> dict:
     r = requests.get(f"{ZERNIO}{path}", params=params, timeout=60,
                      headers={"Authorization": f"Bearer {os.environ['ZERNIO_API_KEY'].strip()}"})
     r.raise_for_status()
     return r.json()
-
-
-def zernio_account() -> str | None:
-    """The connected LinkedIn account, if Zernio returns the id we already have for a control person."""
-    if not (os.environ.get("ZERNIO_API_KEY") or "").strip():
-        return None
-    control = next((v for v in load_yaml("voices.yaml").get("voices", [])
-                    if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")), None)
-    if not control:
-        return None
-    try:
-        acc = _zernio("/accounts")
-        rows = acc.get("accounts") or acc.get("data") or [] if isinstance(acc, dict) else acc
-        ids = [a.get("_id") or a.get("id") for a in rows if str(a.get("platform", "")).lower() == "linkedin"]
-        for i in filter(None, ids):
-            if _zernio(f"/accounts/{i}/linkedin-mentions", url=control["linkedin"]).get("urn") == control["linkedin_person_urn"]:
-                return i
-        log.warning("Author tags: Zernio gives other ids than Make for the control person — not used")
-    except (requests.RequestException, ValueError, AttributeError) as e:
-        log.warning("Author tags: Zernio check failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
-    return None
 
 
 def zernio_test() -> bool:
@@ -328,50 +308,224 @@ def zernio_test() -> bool:
                 except ValueError:
                     pass
                 log.info("Zernio test: known person: lookup failed (%s %s)", getattr(r, "status_code", type(e).__name__), code)
-    ok = bool(zernio_account())
-    log.info("Zernio test: automatic tags %s", "ON" if ok else "OFF")
-    return ok
-
-
-def resolve(account: str, prof: dict, affil: str) -> bool:
-    """Profile -> member id -> data/linkedin_people.json. True when the person can now be tagged."""
-    from .linkedin_share import PEOPLE_FILE, remember_tags
-    try:
-        d = _zernio(f"/accounts/{account}/linkedin-mentions", url=prof["url"])
-    except (requests.RequestException, ValueError):
-        return False
-    urn, name = str(d.get("urn") or ""), str(d.get("displayName") or "")
-    if not urn.startswith("urn:li:person:") or d.get("warning") or not same_name(name, prof["name"]):
-        return False
-    remember_tags([(name, urn)])
-    people = read_json(DATA / PEOPLE_FILE, {})
-    if urn not in people:       # opted out
-        return False
-    if affil and affil not in people[urn].get("affils", []):
-        people[urn].setdefault("affils", []).append(affil)
-        write_json(DATA / PEOPLE_FILE, people)
     return True
+
+
+def _account() -> str | None:
+    """Zernio's id for the connected LungDaily LinkedIn page."""
+    acc = _zernio("/accounts")
+    rows = acc.get("accounts") or acc.get("data") or [] if isinstance(acc, dict) else acc
+    return next((a.get("_id") or a.get("id") for a in rows if str(a.get("platform", "")).lower() == "linkedin"), None)
+
+
+def zernio_mention(account: str, url: str, expect: str) -> tuple[str, str] | None:
+    """(exact LinkedIn name, Zernio's id) for a profile, or None. Only valid in posts sent by Zernio."""
+    try:
+        d = _zernio(f"/accounts/{account}/linkedin-mentions", url=url)
+    except (requests.RequestException, ValueError):
+        return None
+    urn, name = str(d.get("urn") or ""), str(d.get("displayName") or "")
+    if not urn.startswith("urn:li:person:") or d.get("warning") or not same_name(name, expect):
+        return None
+    return name, urn
 
 
 def _key(rec: dict, name: str) -> str:
     return hashlib.sha256(f"{rec['slug']}|{_fold(name)}".encode()).hexdigest()[:16]
 
 
-def before_post(rec: dict) -> None:
-    """Just before an article goes to LinkedIn: try to get ids for its people (Zernio only)."""
-    if not _cfg().get("enabled") or not (os.environ.get("ZERNIO_API_KEY") or "").strip():
-        return
-    state = {**read_json(AUTO, {}), "role": "auto"}
+def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> dict | None:
+    """The post Zernio should publish because it can tag someone new, or None (then Make posts as usual).
+    Nobody Make would have tagged may be lost: if a known person has no profile link on file, Make posts."""
+    from .linkedin_share import learned_voices, linkedin_mentions, plain_text
     todo = [p for p in involved(rec, int(_cfg().get("people_per_article", 2)), fetch=True)
             if not known(p["name"], p["affil"]) and not is_blocked(p["name"]) and _key(rec, p["name"]) not in state.get("tried", [])]
-    account = zernio_account() if todo else None
-    for p in todo if account else []:
+    if not todo:
+        return None
+    already = linkedin_mentions(rec, limit)
+    links = {v["linkedin_person_urn"]: v.get("linkedin") for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
+             if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")}
+    if any(":person:" in m[1] and m[1] not in links for m in already):
+        return None
+    account = _account()
+    if not account:
+        return None
+    new = []
+    for p in todo:
         found = search(p, state)
         state["tried"] = (state.get("tried", []) + [_key(rec, p["name"])])[-400:]
         if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
-            log.info("Author tags: automatic tag %s", "ready" if resolve(account, found[0], p["affil"]) else "not possible")
-    if todo:
+            m = zernio_mention(account, found[0]["url"], found[0]["name"])
+            if m and not is_blocked(m[0]):
+                new.append((*m, found[0], p))
+    if not new:
+        return None
+    tags = [(n, u) for n, u, _, _ in new]
+    for name, urn, _ in already:
+        if ":person:" in urn:
+            m = zernio_mention(account, links[urn], name)
+            if not m:
+                return None
+            tags.append(m)
+        else:
+            tags.append((name, urn))
+    parts = plain_text(rec, url, hashtags).split("\n\n")
+    at = next((i for i, x in enumerate(parts) if x.startswith("Read more: ")), len(parts))
+    parts.insert(at, "Featuring: " + " ".join(f"@[{n}]({u})" for n, u in tags[:limit]))
+    return {"account": account, "text": "\n\n".join(parts)[:2900], "new": new}
+
+
+def publish(pl: dict, image_url: str) -> str:
+    """'sent' | 'refused' (certainly not on LinkedIn) | 'unclear' (time-out, still processing)."""
+    org = str((settings().get("amplify") or {}).get("linkedin_org_id") or "")
+    try:
+        r = requests.post(f"{ZERNIO}/posts", timeout=120, headers={"Authorization": f"Bearer {os.environ['ZERNIO_POST_KEY'].strip()}"},
+                          json={"content": pl["text"], "publishNow": True, "mediaItems": [{"type": "image", "url": image_url}],
+                                "platforms": [{"platform": "linkedin", "accountId": pl["account"],
+                                               "platformSpecificData": {"organizationUrn": f"urn:li:organization:{org}"}}]})
+    except requests.ConnectTimeout:
+        return "refused"
+    except requests.RequestException:
+        return "unclear"
+    if 400 <= r.status_code < 500 and r.status_code not in (408, 409):
+        code = ""
+        try:
+            code = str(r.json().get("code") or "")[:60]
+        except (ValueError, AttributeError):
+            pass
+        log.warning("Zernio refused the post (%s %s)", r.status_code, code)
+        return "refused"
+    try:
+        d = r.json()
+        one = ((d.get("post") or d).get("platforms") or [{}])[0]
+        status = str(one.get("status") or "").lower()
+        if r.ok and status == "published":
+            return "sent"
+        if r.ok and status == "failed":
+            log.warning("Zernio: LinkedIn did not accept the post")
+            return "refused"
+    except (ValueError, AttributeError, IndexError, TypeError):
+        pass
+    return "unclear"
+
+
+def on_page(rec: dict) -> bool | None:
+    """Is this article among the page's latest posts? None when the page could not be read."""
+    from .linkedin_share import page_posts
+    raw = page_posts()
+    if not raw or "commentary" not in raw:
+        return None
+    flat = lambda t: re.sub(r"[^a-z0-9]+", "", _fold(t.replace("\\u2019", "").replace("\\n", " ")))
+    return flat(rec["headline"])[:60] in flat(raw)
+
+
+def post_new_people(rec: dict, url: str, image_url: str, hashtags: list[str], limit: int) -> str | None:
+    """'zernio' = posted there; 'wait' = unclear, look again next run; None = Make should post.
+    One post per person is enough: the tag reader then learns the id Make can use."""
+    if not (_cfg().get("enabled") and _cfg().get("zernio_posts") and (os.environ.get("ZERNIO_API_KEY") or "").strip()
+            and (os.environ.get("ZERNIO_POST_KEY") or "").strip()):
+        return None
+    if rec.get("zernio_unclear"):
+        res = "unclear"
+    else:
+        state = {**read_json(AUTO, {}), "role": "auto"}
+        try:
+            pl = plan(rec, url, hashtags, limit, state)
+        except Exception as e:      # nothing sent yet, so Make can safely post
+            log.warning("Author tags: no Zernio post (%s)", type(e).__name__)
+            pl = None
         write_json(AUTO, state)
+        if not pl:
+            return None
+        res = publish(pl, image_url)
+        log.info("Author tags: Zernio post with %d new person tag(s): %s", len(pl["new"]), res)
+        if res == "unclear":
+            import time
+            time.sleep(60)
+    if res == "unclear":
+        seen = on_page(rec)
+        rec["zernio_unclear"] = rec.get("zernio_unclear", 0) + 1
+        # the page could not be read: never risk a second post, give up after a few runs
+        res = "sent" if seen or (seen is None and rec["zernio_unclear"] >= 4) else "wait" if seen is None else "refused"
+        if res != "wait":
+            rec.pop("zernio_unclear")
+    return {"sent": "zernio", "wait": "wait"}.get(res)
+
+
+# --- one supervised test post ---------------------------------------------------------------------------
+
+def _digest(slug: str, text: str) -> str:
+    return hashlib.sha256(f"{slug}|{text}".encode()).hexdigest()[:20]
+
+
+def _test_plan(rec: dict, cfg_all: dict) -> tuple[dict | None, str]:
+    from .amplify import HASHTAGS
+    base, acfg = cfg_all["site"]["base_url"].rstrip("/"), cfg_all["amplify"]
+    tags = [HASHTAGS[t][1:] for t in rec.get("tags") or [] if t in HASHTAGS][: int(acfg.get("linkedin_hashtags", 3))]
+    state = {**read_json(AUTO, {}), "role": "auto", "tried": []}
+    pl = plan(rec, f"{base}/news/{rec['slug']}/", tags, int(acfg.get("linkedin_max_mentions", 5)), state)
+    write_json(AUTO, {**state, "tried": (read_json(AUTO, {}).get("tried") or [])})
+    return pl, f"{base}/cards/{rec['slug']}.png"
+
+
+def test_prepare(tries: int = 8) -> bool:
+    """Find a paper that was never shared on LinkedIn and has a new author with one clear profile;
+    email the exact post to the editor. Nothing is published. The log shows only its approval code."""
+    from . import featured
+    cfg_all = settings()
+    recs = [r for r in (read_json(p, {}) for p in POSTS.glob("*.json")) if r.get("status") == "published"
+            and "linkedin" not in (r.get("shared") or {}) and (r.get("source") or {}).get("source") == "pubmed"
+            and (parse_date(r.get("published_at")) or now()) < now() - dt.timedelta(hours=40)]
+    recs.sort(key=lambda r: r.get("published_at", ""), reverse=True)
+    log.info("Zernio test post: %d papers never shared on LinkedIn", len(recs))
+    for rec in recs[:tries]:
+        pl, image = _test_plan(rec, cfg_all)
+        if not pl:
+            continue
+        code = _digest(rec["slug"], pl["text"])
+        who = "\n".join(f"- {p['name']} ({p['affil']}) -> {c['name']} | {c['headline']} | {c['url']}" for _, _, c, p in pl["new"])
+        body = f"TEST POST FOR APPROVAL. Nothing has been published.\n\nArticle: {rec['slug']}\nCode: {code}\nPicture: {image}\n\nNew people:\n{who}\n\n===== POST =====\n{pl['text']}\n===== END ====="
+        fe = {**(cfg_all.get("featured_email") or {}), "bcc": ""}
+        ok = featured.smtp_ready(fe) and featured.send(fe.get("from_address", "editor@lungdaily.org"), "LungDaily: LinkedIn test post for approval",
+                                                      body, "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
+        log.info("Zernio test post: %s, code %s, email sent: %s", rec["slug"], code, ok)
+        return bool(ok)
+    log.info("Zernio test post: no suitable article found")
+    return False
+
+
+def test_send(slug: str, code: str) -> bool:
+    """Publish the approved test post, only if it is still word for word what was approved."""
+    import time
+    from .linkedin_share import image_ready, learn_tags
+    path = POSTS / f"{slug}.json"
+    rec = read_json(path, {}) if re.fullmatch(r"[0-9a-z-]+", slug) else {}
+    if not rec or "linkedin" in (rec.get("shared") or {}):
+        log.warning("Zernio test post: article not found or already shared")
+        return False
+    if not (os.environ.get("ZERNIO_POST_KEY") or "").strip():
+        log.warning("Zernio test post: secret ZERNIO_POST_KEY is not set")
+        return False
+    pl, image = _test_plan(rec, settings())
+    if not pl or _digest(slug, pl["text"]) != code:
+        log.warning("Zernio test post: the text is not the approved one any more, not sent")
+        return False
+    if not image_ready(image):
+        return False
+    before = {u for u in read_json(DATA / "linkedin_people.json", {})}
+    res = publish(pl, image)
+    time.sleep(60)
+    seen = on_page(rec)
+    log.info("Zernio test post: %s, seen on the page: %s", res, seen)
+    if res == "refused":
+        return False
+    rec.setdefault("shared", {}).update({"linkedin": "zernio", "linkedin_at": now().isoformat(timespec="seconds")})
+    write_json(path, rec)
+    learn_tags(force=True)
+    people = read_json(DATA / "linkedin_people.json", {})
+    got = [n for n, _, _, _ in pl["new"] if any(same_name(n, p.get("linkedin_name", "")) for u, p in people.items() if u not in before)]
+    log.info("Zernio test post: Make learned %d of %d new people", len(got), len(pl["new"]))
+    return True
 
 
 # --- the daily email --------------------------------------------------------------------------------
