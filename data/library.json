@@ -434,7 +434,8 @@
     "2026-12-21-who-reports-three-mers-cov-cases-including-one-death-in-urumqi-china": "globe/globe-01.jpg",
     "2026-12-21-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi": "asthma/asthma-16.jpg",
     "2026-12-21-allergic-airway-inflammation-moves-colonic-iga-plasma-cells-to-the-lun": "cells/cells-08.jpg",
-    "2026-12-21-meta-analysis-links-pm2-5-air-pollution-to-higher-incidence-exacerbati": "cells/cells-07.jpg"
+    "2026-12-21-meta-analysis-links-pm2-5-air-pollution-to-higher-incidence-exacerbati": "cells/cells-07.jpg",
+    "2026-12-22-cutting-inhaled-steroid-dose-raised-copd-exacerbations-only-in-patient": "research/research-19.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -559,7 +560,7 @@
     "research/research-20.jpg": 431,
     "pollution/pollution-14.jpg": 285,
     "asthma/asthma-12.jpg": 343,
-    "research/research-19.jpg": 291,
+    "research/research-19.jpg": 436,
     "research/research-13.jpg": 305,
     "asthma/asthma-17.jpg": 354,
     "pharma/pharma-06.jpg": 413,
@@ -665,5 +666,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 435
+  "counter": 436
 }
