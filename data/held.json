@@ -6613,5 +6613,61 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-22-higher-dll3-expression-linked-to-longer-tarlatamab-treatment-time-in-s",
+    "headline": "Higher DLL3 expression linked to longer tarlatamab treatment time in small cell lung cancer",
+    "dek": "Data presented at NACLC 2026 suggest DLL3 measured by immunohistochemistry may predict response to tarlatamab, with longer time on treatment in patients with higher expression.",
+    "body": "Higher DLL3 levels measured by immunohistochemistry (IHC) may predict response to tarlatamab and longer-term outcomes in patients with small cell lung cancer (SCLC), according to data presented by Bingnan Zhang, MD, MBA, at the 2026 IASLC | ASCO North American Conference on Lung Cancer in Scottsdale, Arizona. Dr Zhang is an Assistant Professor of Thoracic/Head and Neck Medical Oncology at the University of Texas MD Anderson Cancer Center.\n\nAccording to the report from the International Lung Cancer News (ILCN), tarlatamab, a DLL3-targeting T-cell engager approved in 2024, has shown efficacy in SCLC, but more than half of patients do not respond or develop resistance. No predictive biomarkers currently exist to identify those most likely to benefit.\n\nDr Zhang and colleagues assembled a cohort of 138 patients with DLL3 expression data. Among 54 treated with tarlatamab, the median DLL3 percentage was 75%, median follow-up was 9.9 months and median time on treatment was 5.8 months. Median time on treatment was 10.1 months for patients with DLL3 expression above 75%, versus 2.9 months for those below 75%. Median overall survival was not reached in the higher-expression group, compared with 9.5 months in the lower-expression group, a favourable trend.\n\nDr Zhang said the team used time on treatment as a surrogate for real-world progression-free survival because it better reflects real-world clinical benefit. She also noted that DLL3 expression is heterogeneous in SCLC and differs across molecular subtypes, and cited other work, including a study of circulating tumour cells in 20 patients and data on the DLL3 T-cell engager obrixtamig in extrapulmonary neuroendocrine carcinomas, as supporting the predictive value of DLL3 expression.",
+    "key_quote": "Since the advancement and approval of tarlatamab there has been a question of whether DLL3 expression predicts response to tarlatamab",
+    "tags": [
+      "lung-cancer",
+      "therapeutics",
+      "diagnostics",
+      "trial"
+    ],
+    "people": [
+      "Bingnan Zhang"
+    ],
+    "for_patients": "A study presented at a lung cancer conference found that people with small cell lung cancer whose tumours had higher levels of a protein called DLL3 stayed on the drug tarlatamab longer. The findings are early and may help predict who responds.",
+    "category": "research",
+    "score": 6.0,
+    "created_at": "2026-12-22T14:30:01+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article expands ILCN as \"International Lung Cancer News\", but the source never spells out the acronym. The expansion is unsupported and appears to be wrong, since the publication is IASLC's own news outlet. The attribution should say ILCN, or name the publication as the source states it."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2135328294669000876",
+      "url": "https://x.com/IASLC/status/2135328294669000876"
+    },
+    "mentions": [
+      "BZhangMD"
+    ],
+    "source": {
+      "id": "x:2135328294669000876",
+      "source": "x",
+      "url": "https://x.com/IASLC/status/2135328294669000876",
+      "title": "",
+      "author_name": "IASLC",
+      "author_handle": "IASLC",
+      "author_url": "https://x.com/IASLC",
+      "published_at": "2026-12-22T10:55:12+00:00",
+      "extra": {
+        "tweet_id": "2135328294669000876",
+        "query_kind": "voices",
+        "links": [
+          "https://bit.ly/4DdzSZo"
+        ],
+        "author_followers": 21357,
+        "author_id": "61241883",
+        "page_fetched": true,
+        "linked_url": "https://www.ilcn.org/findings-suggest-dll3-as-a-potential-predictive-biomarker-for-tarlatamab-in-sclc/?utm_source=twitter&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-twitter-share&utm_content=link-share"
+      }
+    },
+    "status": "held"
   }
 ]

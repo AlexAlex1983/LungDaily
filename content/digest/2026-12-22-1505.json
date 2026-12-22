@@ -1,0 +1,69 @@
+{
+  "edition": "Health news digest – Tuesday, 22 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Top 10 Pulmonology Videos of 2026: COPD, Asthma, IPF, PH",
+      "url": "https://www.hcplive.com/view/top-10-pulmonology-videos-2026",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-18",
+      "topic": "copd",
+      "summary": "Year-end round-up highlighting phase 3 OBERON and TITANIA data in which tozorakimab reduced moderate-to-severe COPD exacerbations across all blood eosinophil counts. It also notes the updated GOLD report now places patients with one moderate exacerbation in the past year in the high-risk group."
+    },
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "Review of 2026 in COPD biologics: a second approved biologic, payer-set eligibility thresholds and a wave of non-type-2 agents are moving COPD toward precision medicine."
+    },
+    {
+      "title": "Asthma deaths fall among young people but stark inequalities remain, new study reveals",
+      "url": "https://le.ac.uk/news/2026/december/asthma-health-children-inequalities-deprivation",
+      "publisher": "University of Leicester",
+      "published_date": "2026-12-17",
+      "topic": "asthma",
+      "summary": "A Thorax study found UK asthma deaths among young people fell by about three-quarters over 20 years, from 0.27 to 0.07 per 100,000 per year. Young people from poorer areas and some ethnic minority backgrounds remain at greatest risk, and the UK still has among the highest asthma mortality in 10-24-year-olds of high-income countries."
+    },
+    {
+      "title": "Childhood asthma and allergy risk established during first year of life",
+      "url": "https://www.med.wisc.edu/news/asthma-allergy-risk-established-in-infancy/",
+      "publisher": "University of Wisconsin School of Medicine and Public Health",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study following more than 400 infants in the CANOE cohort used nasal swabs to track airway immune development and identified early signals predicting which babies are more likely to develop asthma and allergies."
+    },
+    {
+      "title": "Chronic Respiratory Disease and Air Pollution in WHO Member States with Different Economies",
+      "url": "https://www.mdpi.com/2673-3986/7/6/177",
+      "publisher": "Epidemiologia (MDPI)",
+      "published_date": "2026-12-17",
+      "topic": "air_pollution",
+      "summary": "Open-access study analysing chronic respiratory disease mortality attributable to air pollution globally, comparing WHO Member States by economic level."
+    },
+    {
+      "title": "Chemical constituents of fine particulate matter and gaseous air pollutants are associated with pediatric respiratory hospitalizations in Lanzhou, China: a time-series study",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2032639/full",
+      "publisher": "Frontiers in Public Health",
+      "published_date": "2026-12-16",
+      "topic": "air_pollution",
+      "summary": "Time-series study linking PM2.5 chemical constituents and gaseous pollutants to daily paediatric respiratory hospital admissions in Lanzhou, China, with pneumonia and bronchitis as secondary outcomes."
+    },
+    {
+      "title": "ALKOVE-1 Investigators on Neladalkib's Promise, Next Steps in NSCLC",
+      "url": "https://www.ajmc.com/view/alkove-1-investigators-on-neladalkib-s-promise-next-steps-in-nsclc",
+      "publisher": "AJMC",
+      "published_date": "2026-12-21",
+      "topic": "lung_cancer",
+      "summary": "Interview with ALKOVE-1 investigators after the FDA granted accelerated approval to neladalkib for previously treated ALK-positive non-small cell lung cancer, based on durable responses in the phase 1/2 single-arm trial; open questions on its place in treatment are discussed."
+    },
+    {
+      "title": "MHRA approves new treatment for adults with advanced lung cancer",
+      "url": "https://www.openaccessgovernment.org/mhra-approves-new-treatment-for-adults-with-advanced-lung-cancer/217345/",
+      "publisher": "Open Access Government",
+      "published_date": "2026-12-11",
+      "topic": "lung_cancer",
+      "summary": "The UK MHRA approved taletrectinib (Taldroz) for adults with advanced ROS1-positive NSCLC, announced 10 December 2026. In two studies of 270 patients, tumours shrank or disappeared in about 90% of ROS1-TKI-naive patients and in 52-62% of previously treated patients."
+    }
+  ]
+}

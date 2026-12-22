@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an",
+  "headline": "SK bioscience wins South African approval for Phase 1b trial of RSV antibody RSM01 in infants",
+  "dek": "SAHPRA has approved the clinical trial application for RSM01, a long-acting RSV preventive antibody candidate, with first dosing expected in early 2027.",
+  "body": "SK bioscience announced on 21 December that the South African Health Products Regulatory Authority (SAHPRA) has approved its clinical trial application for a Phase 1b study of RSM01, its respiratory syncytial virus (RSV) preventive antibody candidate, in infants.\n\nAccording to the company, the trial will be conducted in South Africa and is expected to enrol 76 healthy late-preterm and full-term infants aged 14 to 224 days. Groups receiving low, medium and high doses of RSM01 will be compared with a group receiving an approved RSV preventive antibody. The study will assess safety, tolerability, pharmacokinetics and immune responses, with participants followed for up to 366 days after administration. SK bioscience said it plans to use the data to determine the optimal dose for later development. It expects to give the first dose in early 2027, with interim results expected in 2028.\n\nSK bioscience licensed RSM01 from the Gates Medical Research Institute, a nonprofit medical research organisation, in February 2026. The candidate is being developed with research funding from the RIGHT Foundation. The company describes RSM01 as a long-acting monoclonal antibody that targets a viral surface protein involved in RSV entry into human cells and is designed to block infection. Engineered for an extended half-life, it is being developed to provide about five months of protection from a single injection, potentially covering an entire RSV season.\n\nThe company cited World Health Organization estimates that RSV causes approximately 3.6 million hospitalisations and more than 100,000 deaths a year among children under five worldwide, with a substantial share in low- and middle-income countries. It also cited Korea Disease Control and Prevention Agency sentinel data showing RSV-related hospitalisations in South Korea more than doubled over the two weeks to epidemiological week 47 of 2026.\n\nCEO Jaeyong Ahn said the approval is \"an important milestone\" in developing the candidate, and that the company will continue to expand its portfolio beyond vaccines to include antibody-based preventive biologics.",
+  "key_quote": "With this clinical trial approval, we have reached an important milestone in advancing the development of our RSV preventive antibody candidate licensed from the Gates MRI.",
+  "tags": [
+    "trial",
+    "paediatrics",
+    "therapeutics",
+    "global-health"
+  ],
+  "people": [
+    "Jaeyong Ahn"
+  ],
+  "for_patients": "A early-stage trial in South Africa has been approved to test RSM01, an antibody designed to protect infants from RSV with a single injection. It will first look at safety and dosing in 76 healthy infants.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-22T14:29:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.prnewswire.com/news-releases/sk-bioscience-secures-approval-to-initiate-a-phase-1b-clinical-trial-for-rsv-preventive-antibody-302972993.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7fe271cf28da702f",
+    "source": "rss",
+    "url": "https://www.prnewswire.com/news-releases/sk-bioscience-secures-approval-to-initiate-a-phase-1b-clinical-trial-for-rsv-preventive-antibody-302972993.html",
+    "title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
+    "author_name": "PR Newswire",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T17:32:00+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
