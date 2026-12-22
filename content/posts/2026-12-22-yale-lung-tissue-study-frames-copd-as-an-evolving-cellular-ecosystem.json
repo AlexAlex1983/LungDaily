@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-21-yale-lung-tissue-study-frames-copd-as-an-evolving-cellular-ecosystem",
+  "slug": "2026-12-22-yale-lung-tissue-study-frames-copd-as-an-evolving-cellular-ecosystem",
   "headline": "Yale lung tissue study frames COPD as an evolving cellular ecosystem",
   "dek": "A Nature Genetics paper profiling lung tissue from 141 people suggests COPD is better understood through varying cell neighbourhoods than as a single disease, according to a WHO officer.",
   "body": "A study published in Nature Genetics in January 2026 profiled lung tissue from 141 people across stages of chronic obstructive pulmonary disease (COPD), according to a post on X by Dr Alexey Kulikov, a Technical Officer in the WHO Department of NCDs and Mental Health. Kulikov described it as one of the year's most important COPD papers.\n\nHe wrote that Yale researchers analysed more than 1.5 million cells, using single-cell sequencing combined with spatial and proteomic analyses. He described it as the largest study of its kind.\n\nAccording to Kulikov, the main finding is that COPD is better seen not as one disease with varying severity but as an evolving cellular ecosystem. He wrote that distinct cell \"neighbourhoods\" differ between patients and track lung function, severity and symptoms.\n\nKulikov said this helps explain why two people with the same diagnosis can follow very different paths. He added that the work also points to biomarkers and more personalised treatment for lung health.",
@@ -45,5 +45,7 @@
       "author_id": "737362108397060096"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-22T10:45:24+00:00",
+  "shared": {}
 }
