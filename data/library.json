@@ -435,7 +435,8 @@
     "2026-12-21-chest-critical-care-feature-proposes-revising-iso-approach-to-humidifi": "asthma/asthma-16.jpg",
     "2026-12-21-allergic-airway-inflammation-moves-colonic-iga-plasma-cells-to-the-lun": "cells/cells-08.jpg",
     "2026-12-21-meta-analysis-links-pm2-5-air-pollution-to-higher-incidence-exacerbati": "cells/cells-07.jpg",
-    "2026-12-22-cutting-inhaled-steroid-dose-raised-copd-exacerbations-only-in-patient": "research/research-19.jpg"
+    "2026-12-22-cutting-inhaled-steroid-dose-raised-copd-exacerbations-only-in-patient": "research/research-19.jpg",
+    "2026-12-22-proteomic-risk-score-outperforms-genomic-and-metabolomic-scores-across": "airways/airways-30.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -593,7 +594,7 @@
     "research/research-02.jpg": 323,
     "pharma/pharma-08.jpg": 293,
     "airways/airways-28.jpg": 425,
-    "airways/airways-30.jpg": 157,
+    "airways/airways-30.jpg": 437,
     "research/research-10.jpg": 324,
     "pharma/pharma-10.jpg": 296,
     "globe/globe-19.jpg": 160,
@@ -666,5 +667,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 436
+  "counter": 437
 }
