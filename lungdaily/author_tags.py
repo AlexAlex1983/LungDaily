@@ -246,6 +246,7 @@ def add_affils(recs: list[dict], limit: int = 25) -> int:
         learned = parse_date(p.get("learned_at"))
         if p.get("affils") or urn in store or not learned:
             continue
+        missing = False
         for rec in recs:
             pub = parse_date(rec.get("published_at"))
             if (rec.get("source") or {}).get("source") != "pubmed" or not pub or not (
@@ -256,13 +257,15 @@ def add_affils(recs: list[dict], limit: int = 25) -> int:
                     write_json(AFFILS, store)
                     return done
                 cache[rec["slug"]] = paper_authors(rec, fetch=True)
+            missing = missing or not cache[rec["slug"]]      # PubMed did not answer: try again tomorrow
             hit = next((a for a in cache[rec["slug"]] if a.get("affil") and same_name(a["name"], p.get("linkedin_name", ""))), None)
             if hit:
                 store[urn] = {"affils": [hit["affil"]]}
                 done += 1
                 break
         else:
-            store[urn] = {"checked": True}
+            if not missing:
+                store[urn] = {"checked": True}
     if store:
         write_json(AFFILS, store)
     return done

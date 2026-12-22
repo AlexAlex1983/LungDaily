@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import time
 import xml.etree.ElementTree as ET
 
 import requests
@@ -42,7 +43,11 @@ def fetch_one(pmid: str) -> dict | None:
     if os.environ.get("NCBI_API_KEY"):
         params["api_key"] = os.environ["NCBI_API_KEY"]
     try:
-        r = requests.get(f"{EUTILS}/efetch.fcgi", params=params, timeout=60)
+        for wait in (0.4, 3, 8):      # PubMed allows 3 requests a second and answers 429 above that
+            time.sleep(wait)
+            r = requests.get(f"{EUTILS}/efetch.fcgi", params=params, timeout=60)
+            if r.status_code != 429:
+                break
         r.raise_for_status()
         items = parse_efetch(r.text)
     except (requests.RequestException, ET.ParseError) as e:
