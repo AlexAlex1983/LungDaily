@@ -10,7 +10,7 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 98,
+    "seen": 100,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
     "followers": 47459
@@ -50,7 +50,7 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 57,
+    "seen": 58,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
     "followers": 42227
@@ -58,10 +58,10 @@
   "eurorespsoc": {
     "id": "121685027",
     "username": "EuroRespSoc",
-    "seen": 84,
+    "seen": 85,
     "name": "ERS",
     "bio": "The European Respiratory Society is dedicated to sharing scientific knowledge, fighting lung disease and promoting lung health.",
-    "followers": 31698
+    "followers": 31700
   },
   "theunion_tblh": {
     "id": "214814928",
@@ -146,10 +146,10 @@
   "pulmcrit": {
     "id": "873314053",
     "username": "PulmCrit",
-    "seen": 39,
+    "seen": 40,
     "name": "Josh Farkas MD 💊",
     "bio": "Author of the Internet Book of Critical Care (100% free, link below) 🖋️ Board certified in critical care, pulmonology, and neurocritical care 🤓 No COI💰",
-    "followers": 65625
+    "followers": 65623
   },
   "copddoc": {
     "id": "356203202",

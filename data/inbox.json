@@ -1,39 +1,66 @@
 [
   {
-    "id": "x:2135374842119549270",
+    "id": "x:2135413858839716080",
     "source": "x",
-    "url": "https://x.com/accpchest/status/2135374842119549270",
+    "url": "https://x.com/allnhealth_LC/status/2135413858839716080",
     "title": "",
-    "text": "Does supervised pulmonary rehabilitation modify functional capacity and multidimensional physical performance during first-line immunotherapy for advanced non-small cell lung cancer?\n\nRead the original research in the December issue of #Journal_CHESTPulm: https://t.co/Whua8Fxunr\n#MedEd #JournalCHEST #NSCLC #LungCancer #FOAM",
-    "author_name": "CHEST",
-    "author_handle": "accpchest",
-    "author_url": "https://x.com/accpchest",
-    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "published_at": "2026-12-22T14:00:10+00:00",
+    "text": "Protect Your Respiratory Health!\n\nCold air, damp weather, and indoor allergens can trigger asthma and other respiratory symptoms. Keep your prescribed medications handy, avoid known triggers, and pay attention to changes in your breathing.\n\nhttps://t.co/FXvF0gv46w\n#allnhealth https://t.co/dEhizohCTa",
+    "author_name": "allNhealth",
+    "author_handle": "allnhealth_LC",
+    "author_url": "https://x.com/allnhealth_LC",
+    "author_headline": "We’re helping to revolutionize the way patients receive care by offering our Direct Primary Care Solutions for individuals, families, employers and employees.",
+    "published_at": "2026-12-22T16:35:12+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "tweet_id": "2135374842119549270",
+      "tweet_id": "2135413858839716080",
+      "query_kind": "keywords",
+      "links": [
+        "https://allnhealth.org",
+        "https://x.com/allnhealth_LC/status/2135413858839716080/photo/1"
+      ],
+      "author_followers": 7,
+      "author_id": "1123938162173202438"
+    },
+    "collected_at": "2026-12-22T17:12:04+00:00"
+  },
+  {
+    "id": "x:2135397450504384906",
+    "source": "x",
+    "url": "https://x.com/accpchest/status/2135397450504384906",
+    "title": "",
+    "text": "Original research suggests that airflow limitation with preserved FEV1 in individuals with cigarette smoking history represents a clinically meaningful obstructive phenotype that warrants recognition in clinical practice.\n\nRead more in #Journal_CHESTPulm: https://t.co/80aMz6g6hr\n#MedEd #JournalCHEST #FOAM",
+    "author_name": "CHEST",
+    "author_handle": "accpchest",
+    "author_url": "https://x.com/accpchest",
+    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
+    "published_at": "2026-12-22T15:30:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 1,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2135397450504384906",
       "query_kind": "voices",
       "links": [
-        "https://hubs.la/Q04HCJTt0",
-        "https://x.com/accpchest/status/2135374842119549270/photo/1"
+        "https://hubs.la/Q04HDdwq0",
+        "https://x.com/accpchest/status/2135397450504384906/photo/1"
       ],
       "author_followers": 47459,
-      "author_id": "34827666",
-      "page_fetched": true
+      "author_id": "34827666"
     },
-    "collected_at": "2026-12-22T14:29:01+00:00",
+    "collected_at": "2026-12-22T17:12:04+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Journal CHEST study on pulmonary rehab during NSCLC immunotherapy",
-      "at": "2026-12-22T14:29:15+00:00"
+      "reason": "Journal post on preserved-FEV1 airflow limitation in smokers",
+      "at": "2026-12-22T17:12:11+00:00"
     }
   }
 ]
