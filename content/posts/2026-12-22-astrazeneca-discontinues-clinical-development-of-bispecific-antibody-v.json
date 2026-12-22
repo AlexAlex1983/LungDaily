@@ -50,5 +50,7 @@
       "linked_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-22T13:00:25+00:00",
+  "shared": {}
 }
