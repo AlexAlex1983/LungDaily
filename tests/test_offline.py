@@ -334,7 +334,8 @@ def _zpost(url, **k):
 _at.requests.post = _zpost
 import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
 _answer[0] = "published"
-assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "off by default"
+_sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
+assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "switched off: Make posts"
 _sd["author_tags"]["zernio_posts"] = True; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) == "zernio"
 _n = len(_calls); _seen = []

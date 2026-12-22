@@ -264,4 +264,4 @@ author_tags:
   zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
   profiles_per_search: 5
   to: ""                          # "" = editor@lungdaily.org
-  zernio_posts: false             # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make
+  zernio_posts: true              # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make
