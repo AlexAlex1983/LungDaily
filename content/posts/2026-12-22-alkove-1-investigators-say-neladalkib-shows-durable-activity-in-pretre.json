@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-21-alkove-1-investigators-say-neladalkib-shows-durable-activity-in-pretre",
+  "slug": "2026-12-22-alkove-1-investigators-say-neladalkib-shows-durable-activity-in-pretre",
   "headline": "ALKOVE-1 investigators say neladalkib shows durable activity in pretreated ALK-positive NSCLC",
   "dek": "Two trial investigators told AJMC the fourth-generation ALK inhibitor, recently granted FDA accelerated approval, shows lasting responses, while questions remain about resistance and combinations.",
   "body": "Neladalkib (Nelkarmi; Nuvalent/GSK), a fourth-generation ALK inhibitor, is showing durable activity in previously treated adults with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC), according to two investigators on the ALKOVE-1 trial (NCT05384626). The trial supported the FDA's accelerated approval of the drug on 17 November 2026.\n\nThe approval covers patients who previously received one ALK tyrosine kinase inhibitor (TKI), alectinib, or two or more prior ALK TKIs and platinum-based chemotherapy. ALKOVE-1 is a nonrandomised, phase 1/2, multicentre, single-arm, open-label, multicohort trial. Efficacy was evaluated in 67 patients who had received alectinib and 155 who had received two or more prior ALK TKIs and platinum-based chemotherapy.\n\nAlice Shaw, MD, PhD, of Dana-Farber Cancer Institute, told The American Journal of Managed Care that neladalkib was designed to address the limits of earlier TKIs. She said it is more potent than other ALK TKIs, retains activity against single and compound ALK resistance mutations, and is more selective for ALK over other kinases, particularly TRK, to improve safety and tolerability compared with lorlatinib.\n\nJoshua Reuss, MD, of Georgetown Lombardi Comprehensive Cancer Center, said the drug showed promising efficacy and durable responses in patients who had received multiple prior ALK-targeted therapies, with and without lorlatinib. He also cited activity against the G1202R resistance mutation and durable central nervous system responses, including after progression on lorlatinib. He cautioned that response rates of 40% to 50% in this setting should not be compared with the roughly 80% seen with first-line treatment. He called neladalkib a \"welcomed addition to our armamentarium\".\n\nShaw outlined unanswered questions. Most patients now receive first-line lorlatinib, but few ALKOVE-1 participants had done so. She said emerging CROWN biomarker data suggest resistance to first-line lorlatinib is driven almost entirely by ALK-independent mechanisms, which neladalkib is unlikely to overcome, so a combination will most likely be needed. She also said what drives resistance to neladalkib itself is unknown, and that she anticipates ALK-independent resistance.",
@@ -41,5 +41,7 @@
       "page_fetched": true
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-22T09:00:23+00:00",
+  "shared": {}
 }
