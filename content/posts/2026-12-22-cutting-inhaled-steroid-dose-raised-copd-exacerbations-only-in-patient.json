@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-22-cutting-inhaled-steroid-dose-raised-copd-exacerbations-only-in-patient",
+  "headline": "Cutting inhaled steroid dose raised COPD exacerbations only in patients with eosinophils of 300 or more, trial finds",
+  "dek": "In a 600-patient single-centre trial, budesonide dose reduction in triple therapy increased exacerbations at eosinophil counts of 300 cells/µL or above, but not below that level.",
+  "body": "A double-blind randomised controlled trial has found that blood eosinophil levels modify the effect of reducing the inhaled corticosteroid (ICS) dose in stable COPD patients on triple therapy. The study, by Zhou Zheng and Liu Chen, was published in the Pakistan Journal of Pharmaceutical Sciences.\n\nThe trial enrolled 600 stable COPD patients who had been on maintenance budesonide/glycopyrrolate/formoterol for at least 12 weeks and had at least one prior exacerbation. Patients were stratified by blood eosinophils (below 300 versus 300 cells/µL or above) and randomised 1:1 for 52 weeks to a reduced budesonide dose (80 µg) or maintenance dose (160 µg). The primary outcome was the annualised rate of moderate-to-severe exacerbations.\n\nIn the intention-to-treat population, the exacerbation rate was higher with dose reduction, but the difference was not significant (IRR=1.17, P=0.064). The authors reported a significant treatment-by-eosinophil interaction (P=0.006). Among patients with eosinophils of 300 cells/µL or above, dose reduction increased exacerbations (IRR=1.57, P=0.002) and shortened time to first exacerbation (HR=1.69, P=0.002). Below 300 cells/µL, no difference was observed (IRR=1.03).\n\nPneumonia (5.74% versus 10.40%, P=0.049) and local adverse events were less frequent with dose reduction. The authors concluded that dose reduction is not recommended when eosinophils are 300 cells/µL or above, and that cautious reduction may be considered below that level to reduce adverse events without increasing exacerbations. The trial was registered with the China Clinical Trial Registration Center (MR-51-22-003984).",
+  "key_quote": "Blood eosinophils significantly modify the effect of ICS dose reduction (P_interaction=0.006).",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Zhou Zheng",
+    "Liu Chen"
+  ],
+  "for_patients": "In a one-year trial of 600 people with COPD on triple inhaler therapy, lowering the steroid dose led to more flare-ups in those with higher blood eosinophil counts (a type of white blood cell), but not in those with lower counts.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T05:09:51+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219935/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43219935",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219935/",
+    "title": "Eosinophil-guided inhaled corticosteroid de-escalation and its impact on acute exacerbations in stable chronic obstructive pulmonary disease (COPD) patients receiving triple inhaled therapy: A single-center randomized controlled trial.",
+    "author_name": "Zhou Zheng, Liu Chen",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-03-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Pakistan journal of pharmaceutical sciences",
+      "doi": "10.36721/PJPS/2026.40.16412.1",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "first_author": "Zhou Zheng"
+    }
+  },
+  "status": "ready"
+}
