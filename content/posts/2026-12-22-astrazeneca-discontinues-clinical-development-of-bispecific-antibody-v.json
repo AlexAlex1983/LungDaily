@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-22-astrazeneca-discontinues-clinical-development-of-bispecific-antibody-v",
+  "headline": "AstraZeneca discontinues clinical development of bispecific antibody volrustomig",
+  "dek": "The company is closing the volrustomig programme, which included Phase III trials in head and neck cancer, cervical cancer and mesothelioma, citing pipeline prioritisation and a futility analysis.",
+  "body": "AstraZeneca is discontinuing the clinical development programme for volrustomig, a PD-1 and CTLA-4 dual checkpoint inhibitor bispecific antibody, according to a company press release. Thoracic oncologist Stephen V Liu, MD, flagged the news on X, writing that clinical development of the PD-1 x CTLA-4 bispecific had been discontinued.\n\nThe programme covered trials in several solid tumours. Its Phase III studies were eVOLVE-HNSCC, in patients with PD-L1 positive unresected locally advanced head and neck squamous cell carcinoma; eVOLVE-Cervical, in high-risk locally advanced cervical cancer; and eVOLVE-Meso, in newly diagnosed unresectable pleural mesothelioma.\n\nAstraZeneca said the decision allows it to prioritise other areas of its pipeline. Data from across the programme informed the decision, including a recent prespecified futility analysis of the eVOLVE-HNSCC Phase III trial.\n\nSusan Galbraith, Executive Vice President, Oncology Haematology R&D at AstraZeneca, said: \"While we have made the difficult decision to close the volrustomig programme, we will take the insights forward as we prioritise and advance our industry-leading pipeline to improve outcomes for patients with cancer.\"\n\nThe company said it will work with investigators to ensure continuity of care and appropriate follow-up for patients, and that data will be shared in due course. AstraZeneca describes volrustomig as designed to deliver coordinated and targeted PD-1 and CTLA-4 blockade on the same T cell.",
+  "key_quote": "we have made the difficult decision to close the volrustomig programme",
+  "tags": [
+    "trial",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Stephen V Liu",
+    "Susan Galbraith"
+  ],
+  "for_patients": "AstraZeneca has stopped developing volrustomig, an experimental cancer drug that was being tested in head and neck cancer, cervical cancer and pleural mesothelioma. The company says it will work with trial investigators on continuity of care and follow-up for patients.",
+  "category": "approvals",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:17:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2135285954256748873",
+    "url": "https://x.com/StephenVLiu/status/2135285954256748873"
+  },
+  "mentions": [
+    "AstraZeneca"
+  ],
+  "source": {
+    "id": "x:2135285954256748873",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2135285954256748873",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-22T08:06:57+00:00",
+    "extra": {
+      "tweet_id": "2135285954256748873",
+      "query_kind": "voices",
+      "links": [
+        "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+      ],
+      "author_followers": 30974,
+      "author_id": "377425889",
+      "page_fetched": true,
+      "linked_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+    }
+  },
+  "status": "ready"
+}

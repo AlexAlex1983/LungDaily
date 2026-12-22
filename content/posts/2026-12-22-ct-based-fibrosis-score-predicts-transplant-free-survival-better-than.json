@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-22-ct-based-fibrosis-score-predicts-transplant-free-survival-better-than",
+  "headline": "CT-based fibrosis score predicts transplant-free survival better than clinical factors in IPF and other ILDs",
+  "dek": "A data-driven textural analysis score from CT images outperformed traditional clinical risk factors for predicting 3-year transplant-free survival in fibrotic interstitial lung disease, in two cohorts.",
+  "body": "A quantitative CT measure of fibrosis improved prediction of 3-year transplant-free survival across subtypes of fibrotic interstitial lung disease (ILD), according to a study in ERJ Open Research by John S Kim, Ayodeji Adegunsoye, Shwu-Fan Ma and colleagues.\n\nThe researchers measured data-driven textural analysis (DTA) from CT images in the Pulmonary Fibrosis Foundation Patient Registry, which served as the discovery cohort, and in a University of Chicago ILD research cohort used for replication. The discovery cohort included 668 patients (435 with idiopathic pulmonary fibrosis, IPF, and 233 with non-IPF ILD). The replication cohort included 225 patients (102 IPF, 123 non-IPF). Cox regression models examined associations between the DTA-fibrosis score and transplant-free survival, and Harrell's C-index was used to compare its predictive performance with clinical risk factors.\n\nIn the discovery cohort, each 1% increase in DTA-fibrosis score was associated with a hazard ratio for transplant-free survival of 1.03 (95% CI 1.02-1.04) in IPF and 1.03 (95% CI 1.01-1.06) in non-IPF. The score predicted 3-year transplant-free survival better than traditional clinical risk factors in IPF (C-index 0.69 versus 0.62) and in non-IPF cases (0.80 versus 0.65). The findings were similarly replicated in the second cohort.\n\nThe authors concluded that higher DTA-fibrosis scores improved prognostication in IPF and non-IPF fibrotic ILDs, underscoring the importance of CT-based fibrosis extent in clinical risk assessment across various forms of ILD.",
+  "key_quote": "Higher DTA-fibrosis scores improved prognostication in IPF and non-IPF fibrotic ILDs",
+  "tags": [
+    "ild",
+    "diagnostics",
+    "ai"
+  ],
+  "people": [
+    "John S Kim",
+    "Ayodeji Adegunsoye",
+    "Shwu-Fan Ma"
+  ],
+  "for_patients": "A study of people with pulmonary fibrosis and other fibrotic lung diseases found that a computer-based measure of scarring on CT scans predicted survival without a transplant better than standard clinical factors did.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:18:32+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225787/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43225787",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225787/",
+    "title": "Quantitative computed tomography improves prediction of survival across interstitial lung disease subtypes.",
+    "author_name": "John S Kim, Ayodeji Adegunsoye, Shwu-Fan Ma et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-21T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00290-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "John S Kim"
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-22-french-national-study-finds-ild-associated-pulmonary-hypertension-rare",
+  "headline": "French national study finds ILD-associated pulmonary hypertension rare, with 52% three-year survival",
+  "dek": "A retrospective analysis of French national health data reports an ILD-PH incidence of 4.97 per million per year and substantial hospital and primary care costs.",
+  "body": "A retrospective French nationwide study has described the epidemiology and healthcare burden of pulmonary hypertension associated with interstitial lung disease (ILD-PH), according to a paper in ERJ Open Research by Vincent Cottin, Olivier Sitbon, Miriam Fernandez Delgado and colleagues.\n\nUsing the French National Health Data System (SNDS), the researchers identified Group 3 pulmonary hypertension (PH) and ILD-PH cases between 2017 and 2019 through a published algorithm. For incident ILD-PH patients, they assessed incidence, prevalence, survival, treatment patterns, healthcare resource utilisation and costs through 2022.\n\nAmong 2,615 patients with Group 3 PH, 1,119 had ILD-PH. The study identified 759 incident ILD-PH cases, of whom 551 underwent right heart catheterisation. Average annual incidence was 4.97 per million per year (95% CI 4.36-5.59) and prevalence was 7.35 per million (95% CI 6.60-8.09). Three-year overall survival was 52% (95% CI 48.5-55.8).\n\nNearly half of patients (48%) received PH-specific treatments and 63% received chronic lung disease-specific treatments. Per patient-year, patients had 2.61 inpatient hospitalisations and 16.77 general practitioner visits. Annual costs per patient-year reached EUR 12,908.43 for hospitalisations and EUR 10,540.44 for primary care. PH-specific treatments accounted for the largest share of drug expenditure.\n\nThe authors concluded that ILD-PH in France is rare but severe, with significant medical and economic burden. They said frequent use of right heart catheterisation reflects adherence to guideline-recommended diagnostic pathways, and that the findings can inform healthcare planning, while acknowledging the limitations of claims-based data.",
+  "key_quote": "ILD-PH in France is rare but severe, with significant medical and economic burden.",
+  "tags": [
+    "ild",
+    "diagnostics",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Vincent Cottin",
+    "Olivier Sitbon",
+    "Miriam Fernandez Delgado"
+  ],
+  "for_patients": "A French national study of health records found pulmonary hypertension linked to interstitial lung disease is rare but serious, with about half of patients alive after three years. It also found substantial healthcare use and costs.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:18:19+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225793/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43225793",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225793/",
+    "title": "Pulmonary hypertension in chronic interstitial lung disease: a French nationwide study.",
+    "author_name": "Vincent Cottin, Olivier Sitbon, Miriam Fernandez Delgado et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-21T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00633-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Vincent Cottin"
+    }
+  },
+  "status": "ready"
+}

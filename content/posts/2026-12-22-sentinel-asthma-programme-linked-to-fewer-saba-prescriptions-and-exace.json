@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-22-sentinel-asthma-programme-linked-to-fewer-saba-prescriptions-and-exace",
+  "headline": "SENTINEL asthma programme linked to fewer SABA prescriptions and exacerbations in English primary care",
+  "dek": "A quality improvement framework supporting ICS-formoterol maintenance and reliever therapy across six primary care networks was associated with lower SABA use, fewer exacerbations and reduced emissions.",
+  "body": "A quality improvement framework called SENTINEL was associated with reduced overuse of short-acting β2-agonists (SABA) in asthma across six primary care networks (PCNs) in England, according to a study in ERJ Open Research.\n\nSENTINEL was co-designed to address SABA overuse through supported implementation of inhaled corticosteroid-formoterol as single maintenance and reliever therapy (MART). The authors assessed outcomes from November 2018 to October 2023 using electronic medical record data from SystmOne and EMIS, comparing the periods before and after implementation. They examined the overall asthma population, a subpopulation prioritised for review because of SABA overuse, and a subpopulation newly prescribed MART during review.\n\nAdjusted mean change in SABA prescriptions per patient per year was -1.94 (95% CI -1.97 to -1.92) for the overall asthma population (n=14,202), -4.15 (-4.21 to -4.10) for the review subpopulation (n=3,208), and -6.34 (-6.48 to -6.19) in SystmOne and -6.52 (-6.67 to -6.38) in EMIS for the MART subpopulation (n=878), all p<0.01.\n\nExacerbation events per 100 patients per year fell in the overall population, by 7.6 in EMIS (-9.4 to -5.8) and 3.6 in SystmOne (-4.4 to -2.7), both p<0.01. Similar reductions were seen in both subpopulations. Greenhouse gas emissions, calculated from prescribed medication data, fell by 26.2%. Monthly asthma-related emergency department attendances per PCN changed by -2.02 (-2.54 to -1.50) and hospitalisations by -3.35 (-3.87 to -2.83), both p<0.01.\n\nThe authors concluded that SENTINEL supported implementation of MART guidance, significantly reduced SABA overuse and delivered clinical and environmental benefits. Prescription patterns, exacerbations, emergency visits and emissions were reported descriptively, with multilevel generalised linear mixed models used to evaluate pre/post changes.",
+  "key_quote": "SENTINEL supported MART guideline implementation, significantly reducing SABA overuse and delivering clinical and environmental benefits aligned with health system and societal goals.",
+  "tags": [
+    "asthma",
+    "primary-care",
+    "guidelines",
+    "therapeutics"
+  ],
+  "people": [
+    "Michael G Crooks",
+    "Lucia Crowther",
+    "Helena Cummings"
+  ],
+  "for_patients": "A programme in six English primary care networks helped practices move people with asthma onto a single inhaler for maintenance and relief. Afterwards, reliever inhaler prescriptions, flare-ups and hospital visits fell, though the study compared before and after rather than against a control group.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T11:18:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225794/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43225794",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225794/",
+    "title": "Impact of the SENTINEL programme on asthma care across six primary care networks in England.",
+    "author_name": "Michael G Crooks, Lucia Crowther, Helena Cummings et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-21T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00370-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Michael G Crooks"
+    }
+  },
+  "status": "ready"
+}
