@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-22-emergency-care-use-2-lower-after-poor-air-quality-forecasts-korean-stu",
+  "headline": "Emergency care use 2% lower after poor air-quality forecasts, Korean study finds",
+  "dek": "A study of adults aged 40 and over in South Korea found fewer emergency care visits on days after high fine dust levels were forecast, with a larger gap among Medical Aid beneficiaries.",
+  "body": "Emergency care use was lower on days when high fine dust levels had been forecast the day before than on days without such a forecast, according to a study published on 19 December in JAMA Health Forum. The Korea National Institute of Health, part of the Korea Disease Control and Prevention Agency, announced the findings on 21 December.\n\nThe team, led by Professor Jo Ju-Hui of Samsung Medical Center, analysed 237,956 instances of emergency care use among adults aged 40 and older nationwide from 2015 to 2019. To account for forecasts not always matching measured pollution, the researchers matched days in the same region, year and month whose average daily PM2.5 concentrations differed by no more than 5 µg/m³. Each pair had one day with a high-level forecast the day before and one without. In all, 19,698 pairs were compared.\n\nWhen the 5 p.m. forecast the previous day rated fine dust or PM2.5 as \"poor\" or \"very poor\", emergency care use the following day was 2% lower than when neither was forecast to reach those levels. Limiting the comparison to days with measured PM2.5 of at least 36 µg/m³, the difference widened to 3%. Based on the reduction, the team estimated that forecasts could save about $73.77 million (around 100 billion won) in emergency care costs each year.\n\nThe difference was larger among Medical Aid beneficiaries, whose emergency care use was 12% lower on days with a high-level forecast. Their estimated annual savings came to $44.51 million, or 60.3% of the total. The researchers said that advance knowledge of rising fine dust levels gives people time to take precautions, which could help protect vulnerable groups and narrow health disparities.",
+  "key_quote": "",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "equity"
+  ],
+  "people": [
+    "Jo Ju-Hui",
+    "Kim Won-Ho"
+  ],
+  "for_patients": "A South Korean study of adults aged 40 and over found about 2% fewer emergency care visits on days after poor air quality had been forecast. The gap was larger, at 12%, among Medical Aid beneficiaries.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T08:14:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.khan.co.kr/en/article/202612211153017/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:651e44028a2698d8",
+    "source": "rss",
+    "url": "https://www.khan.co.kr/en/article/202612211153017/",
+    "title": "Emergency care use was 2% lower on days forecast to have poor air quality due to fine dust",
+    "author_name": "The Kyunghyang Shinmun",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A Samsung Medical Center team analysed 237,956 emergency care visits among adults aged 40+ in Korea from 2015 to 2019. Emergency care use was about 2% lower on days when poor fine-dust levels were forecast the day before; the study was published in JAMA Health Forum.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

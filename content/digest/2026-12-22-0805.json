@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Tuesday, 22 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Laughter therapy could be a low-cost way to manage COPD breathlessness",
+      "url": "https://theweek.in/news/health/2026/12/21/laughter-therapy-could-be-a-low-cost-way-to-manage-copd-breathlessness.html",
+      "publisher": "The Week",
+      "published_date": "2026-12-21",
+      "topic": "copd",
+      "summary": "A randomised study of 63 patients with COPD in Turkey, presented at the European Respiratory Society Congress, compared laughter therapy, pursed-lip breathing and no exercises. Laughter therapy, practised 30 minutes three times a week for eight weeks, eased breathlessness about as well as pursed-lip breathing."
+    },
+    {
+      "title": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+      "url": "https://nature.com/articles/s41598-026-67072-1",
+      "publisher": "Scientific Reports (Nature)",
+      "published_date": "2026-12-21",
+      "topic": "copd",
+      "summary": "A large prospective multi-omics multistate analysis found that combined COPD and lung cancer was associated with worse prognosis than either disease alone. Inflammation-related signals, including elevated GlycA, appeared across transitions, with plasma proteomics contributing most."
+    },
+    {
+      "title": "ICYMI: Highlights From CHEST 2026",
+      "url": "https://www.ajmc.com/view/icymi-highlights-from-chest-2026",
+      "publisher": "AJMC",
+      "published_date": "2026-12-21",
+      "topic": "copd",
+      "summary": "A recap of CHEST 2026 highlights, including a panel noting that about one in three patients with asthma or COPD report cost-related nonadherence to inhalers, driven by patents, rebates and patchy policy."
+    },
+    {
+      "title": "Emergency care use was 2% lower on days forecast to have poor air quality due to fine dust",
+      "url": "https://www.khan.co.kr/en/article/202612211153017/",
+      "publisher": "The Kyunghyang Shinmun",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "A Samsung Medical Center team analysed 237,956 emergency care visits among adults aged 40+ in Korea from 2015 to 2019. Emergency care use was about 2% lower on days when poor fine-dust levels were forecast the day before; the study was published in JAMA Health Forum."
+    },
+    {
+      "title": "Air pollution linked to faster biological aging in women",
+      "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "publisher": "Phys.org",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "A small study by Swedish and Indian researchers, published in Communications Earth & Environment, associated combustion-derived particulate matter with inflammation and accelerated biological aging in women. The authors note the study could not establish causation."
+    },
+    {
+      "title": "Higher comorbidity burden linked to worse outcomes after lung cancer screening, study finds",
+      "url": "https://cancer.ufl.edu/2026/12/21/higher-comorbidity-burden-linked-to-worse-outcomes-after-lung-cancer-screening-study-finds/",
+      "publisher": "UF Health Cancer Institute",
+      "published_date": "2026-12-21",
+      "topic": "lung_cancer",
+      "summary": "In the PLuS cohort of 31,795 people screened with low-dose CT between 2016 and 2022, those with more comorbidities had higher lung cancer risk, fewer surgeries and higher five-year mortality. The findings, published in Annals of the American Thoracic Society, support adding comorbidity and frailty assessment to screening decisions."
+    }
+  ]
+}

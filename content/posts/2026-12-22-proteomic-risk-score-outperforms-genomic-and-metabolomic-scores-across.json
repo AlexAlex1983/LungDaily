@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-22-proteomic-risk-score-outperforms-genomic-and-metabolomic-scores-across",
+  "headline": "Proteomic risk score outperforms genomic and metabolomic scores across COPD and lung cancer transitions",
+  "dek": "A UK Biobank analysis of 483,728 participants found plasma proteomics carried the most incremental prognostic information along the pathway linking COPD and lung cancer.",
+  "body": "A study in Scientific Reports used multi-omics data to characterise the disease trajectory linking chronic obstructive pulmonary disease (COPD) and lung cancer (LC). The authors drew on 483,728 UK Biobank participants without COPD or LC at baseline.\n\nThey built a four-state, nine-transition multistate model covering health, single COPD, single LC, COPD–LC and LC–COPD multimorbidity, and death. Three baseline omics layers were integrated: genomics (polygenic risk scores), nuclear magnetic resonance metabolomics (251 markers) and Olink Explore plasma proteomics (2,922 proteins, in 52,916 participants).\n\nOver a median follow-up of 14 years, 21,573 participants developed COPD, 3,880 developed LC and 1,428 progressed to multimorbidity. Participants with COPD–LC had the worst prognosis, with a restricted mean survival of 3.0 years.\n\nAccording to the study, metabolomics carried a higher proportion of overlapping signal across transitions, while proteomics carried a higher proportion of transition-specific signal. Pathway analyses converged on cytokine–cytokine receptor interaction, PI3K–Akt, NF-κB and MAPK signalling.\n\nA LASSO-derived proteomic risk score (Prot-Score) outperformed genomic and metabolomic scores across all nine transitions. It improved the C-statistic by 0.06–0.35 over a covariate-only base model, with 10-year AUCs of 0.68–0.96 in the combined cohort (N = 22,789). Smoking-stratified analyses and marker-by-smoking interaction tests indicated that the main associations and the score's predictive advantage were not driven by residual confounding from tobacco exposure.\n\nIn an exploratory experiment on human bronchial epithelial cells, exposure to cigarette smoke extract and the nitrosamine NNK was used to model COPD, LC and both comorbidity sequences. Four proteins (ALPP, MMP12, CEACAM5 and GDF15) were up-regulated versus untreated controls and were most strongly expressed in the COPD–LC model. The authors described this as consistent with, but not establishing, the cohort findings. They stated that external validation in independent cohorts is required before any clinical application can be considered.",
+  "key_quote": "external validation in independent cohorts is required before any clinical application can be considered",
+  "tags": [
+    "copd",
+    "lung-cancer",
+    "diagnostics",
+    "tobacco"
+  ],
+  "people": [],
+  "for_patients": "A large study of UK Biobank participants found that blood protein measurements gave the best prediction of progression between COPD and lung cancer. The authors say the findings need confirming in other groups before any clinical use.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-22T08:14:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s41598-026-67072-1"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d416271943bd5f6a",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s41598-026-67072-1",
+    "title": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+    "author_name": "Scientific Reports (Nature)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "copd",
+      "scout_summary": "A large prospective multi-omics multistate analysis found that combined COPD and lung cancer was associated with worse prognosis than either disease alone. Inflammation-related signals, including elevated GlycA, appeared across transitions, with plasma proteomics contributing most.",
+      "page_fetched": true
+    }
+  },
+  "figure": {
+    "file": "2026-12-22-proteomic-risk-score-outperforms-genomic-and-metabolomic-scores-across.jpg",
+    "caption": "Fig. 1",
+    "credit": "Scientific Reports (Nature)",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s41598-026-67072-1"
+  },
+  "status": "ready"
+}
