@@ -441,7 +441,8 @@
     "2026-12-22-astrazeneca-discontinues-clinical-development-of-bispecific-antibody-v": "pharma/pharma-18.jpg",
     "2026-12-22-sentinel-asthma-programme-linked-to-fewer-saba-prescriptions-and-exace": "asthma/asthma-03.jpg",
     "2026-12-22-french-national-study-finds-ild-associated-pulmonary-hypertension-rare": "cells/cells-05.jpg",
-    "2026-12-22-ct-based-fibrosis-score-predicts-transplant-free-survival-better-than": "cells/cells-06.jpg"
+    "2026-12-22-ct-based-fibrosis-score-predicts-transplant-free-survival-better-than": "cells/cells-06.jpg",
+    "2026-12-22-mohsen-sadatsafavi-ubc-s-amin-adibi-wins-ml4h-2026-best-paper-award": "data/data-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -540,7 +541,7 @@
     "pollution/pollution-07.jpg": 395,
     "airways/airways-27.jpg": 321,
     "pollution/pollution-16.jpg": 400,
-    "data/data-02.jpg": 97,
+    "data/data-02.jpg": 443,
     "pollution/pollution-10.jpg": 401,
     "asthma/asthma-14.jpg": 311,
     "tobacco/tobacco-14.jpg": 388,
@@ -672,5 +673,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 442
+  "counter": 443
 }
