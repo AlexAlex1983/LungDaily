@@ -1,66 +1,110 @@
 [
   {
-    "id": "x:2135413858839716080",
+    "id": "x:2135435298762850602",
     "source": "x",
-    "url": "https://x.com/allnhealth_LC/status/2135413858839716080",
+    "url": "https://x.com/ERSpublications/status/2135435298762850602",
     "title": "",
-    "text": "Protect Your Respiratory Health!\n\nCold air, damp weather, and indoor allergens can trigger asthma and other respiratory symptoms. Keep your prescribed medications handy, avoid known triggers, and pay attention to changes in your breathing.\n\nhttps://t.co/FXvF0gv46w\n#allnhealth https://t.co/dEhizohCTa",
-    "author_name": "allNhealth",
-    "author_handle": "allnhealth_LC",
-    "author_url": "https://x.com/allnhealth_LC",
-    "author_headline": "We’re helping to revolutionize the way patients receive care by offering our Direct Primary Care Solutions for individuals, families, employers and employees.",
-    "published_at": "2026-12-22T16:35:12+00:00",
+    "text": "Breathe: Artificial intelligence is transforming the landscape of ILD care by enhancing diagnostic accuracy across chest imaging, lung histopathology, and pulmonary function testing, while accelerating basic and translational research and drug discovery https://t.co/qtYkjCh6We https://t.co/FdSjm8IqEc",
+    "author_name": "ERS publications",
+    "author_handle": "ERSpublications",
+    "author_url": "https://x.com/ERSpublications",
+    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
+    "published_at": "2026-12-22T18:00:24+00:00",
+    "metrics": {
+      "likes": 2,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2135435298762850602",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4zjl49u",
+        "https://x.com/ERSpublications/status/2135435298762850602/photo/1"
+      ],
+      "author_followers": 33601,
+      "author_id": "424241621"
+    },
+    "collected_at": "2026-12-22T20:13:02+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "ERS Breathe review on AI in ILD care, no new data",
+      "at": "2026-12-22T20:13:13+00:00"
+    }
+  },
+  {
+    "id": "x:2135450353076195464",
+    "source": "x",
+    "url": "https://x.com/accpchest/status/2135450353076195464",
+    "title": "",
+    "text": "A CHEST How I Do It provides clinicians with a structured approach for using thoracic ultrasound in the assessment and management of pleural effusions.\n\nRead the article in the December issue of the journal CHEST®: https://t.co/YjTHRSfjxw\n#MedEd #JournalCHEST https://t.co/6dNQJn8guI",
+    "author_name": "CHEST",
+    "author_handle": "accpchest",
+    "author_url": "https://x.com/accpchest",
+    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
+    "published_at": "2026-12-22T19:00:13+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "tweet_id": "2135413858839716080",
-      "query_kind": "keywords",
-      "links": [
-        "https://allnhealth.org",
-        "https://x.com/allnhealth_LC/status/2135413858839716080/photo/1"
-      ],
-      "author_followers": 7,
-      "author_id": "1123938162173202438"
-    },
-    "collected_at": "2026-12-22T17:12:04+00:00"
-  },
-  {
-    "id": "x:2135397450504384906",
-    "source": "x",
-    "url": "https://x.com/accpchest/status/2135397450504384906",
-    "title": "",
-    "text": "Original research suggests that airflow limitation with preserved FEV1 in individuals with cigarette smoking history represents a clinically meaningful obstructive phenotype that warrants recognition in clinical practice.\n\nRead more in #Journal_CHESTPulm: https://t.co/80aMz6g6hr\n#MedEd #JournalCHEST #FOAM",
-    "author_name": "CHEST",
-    "author_handle": "accpchest",
-    "author_url": "https://x.com/accpchest",
-    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "published_at": "2026-12-22T15:30:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 1,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2135397450504384906",
+      "tweet_id": "2135450353076195464",
       "query_kind": "voices",
       "links": [
-        "https://hubs.la/Q04HDdwq0",
-        "https://x.com/accpchest/status/2135397450504384906/photo/1"
+        "https://hubs.la/Q04JwMZ70",
+        "https://x.com/accpchest/status/2135450353076195464/video/1"
       ],
-      "author_followers": 47459,
+      "author_followers": 47461,
       "author_id": "34827666"
     },
-    "collected_at": "2026-12-22T17:12:04+00:00",
+    "collected_at": "2026-12-22T20:13:02+00:00",
     "triage": {
       "score": 6.0,
       "category": "research",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "Journal post on preserved-FEV1 airflow limitation in smokers",
-      "at": "2026-12-22T17:12:11+00:00"
+      "reason": "CHEST educational article on thoracic ultrasound for pleural effusions",
+      "at": "2026-12-22T20:13:13+00:00"
+    }
+  },
+  {
+    "id": "x:2135427657948950835",
+    "source": "x",
+    "url": "https://x.com/accpchest/status/2135427657948950835",
+    "title": "",
+    "text": "To inform financial compensation for future studies, a #Journal_CHESTCritCare research letter characterized financial compensation expectations for participation in hypothetical research studies among caregivers of children who are critically ill.\n\nRead the article: https://t.co/U887G198AX\n#MedEd #JournalCHEST #CriticalCare #CritCare #FOAM",
+    "author_name": "CHEST",
+    "author_handle": "accpchest",
+    "author_url": "https://x.com/accpchest",
+    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
+    "published_at": "2026-12-22T17:30:02+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "tweet_id": "2135427657948950835",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/accpchest/status/2135427657948950835/photo/1",
+        "https://x.com/accpchest/status/2135427657948950835/photo/2"
+      ],
+      "author_followers": 47461,
+      "author_id": "34827666"
+    },
+    "collected_at": "2026-12-22T20:13:02+00:00",
+    "triage": {
+      "score": 6.0,
+      "category": "research",
+      "author_type": "organisation",
+      "duplicate": false,
+      "reason": "CHEST critical care research letter on caregiver research compensation",
+      "at": "2026-12-22T20:13:13+00:00"
     }
   }
 ]

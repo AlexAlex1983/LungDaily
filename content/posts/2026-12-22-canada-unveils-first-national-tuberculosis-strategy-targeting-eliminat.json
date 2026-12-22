@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-22-canada-unveils-first-national-tuberculosis-strategy-targeting-eliminat",
+  "headline": "Canada unveils first national tuberculosis strategy, targeting elimination nationwide by 2050",
+  "dek": "The federal strategy aims to eliminate TB in northern Inuit regions by 2030, though it acknowledges Canada is not currently on track to meet either target.",
+  "body": "The Canadian government unveiled the country's first national tuberculosis strategy on 18 December. It aims to eliminate the disease in northern Inuit regions by 2030 and nationwide by 2050.\n\nIn 2025, 2,558 people were diagnosed with tuberculosis in Canada, or 6.1 cases per 100,000 people. The disease most heavily affects Indigenous peoples, specifically Inuit and First Nations communities, and people born outside Canada. According to Indigenous Services Canada data, the rate among the Inuit in 2023 was 37 times that of the rest of the population, while the rate in First Nations communities was three times that of the general population. In 2024, about 31 per cent of diagnosed Inuit patients were aged between 15 and 24.\n\nHealth Minister Marjorie Michel said tuberculosis is preventable and treatable, and that the strategy sets out a clear path to reducing its burden. Minister of Indigenous Services Mandy Gull Masty said that eliminating the disease requires addressing overcrowded housing, barriers to healthcare access and challenges in remote northern communities. The government also notes that housing, food security, income and access to healthcare play a significant role in the spread of TB. The announcement did not include a specific budget figure.\n\nThe strategy states that Canada is not currently on track to meet either the 2030 or the 2050 target, and the report calls for greater coordination and faster action. The government and the Inuit organisation ITK jointly announced the 2030 target in 2018. ITK had also called for active cases to be cut in half by 2025.\n\nSeparately, Health Canada approved rifapentine tablets for TB prevention in February 2026. The medication is among the first-line options in Canadian tuberculosis standards and World Health Organization recommendations.",
+  "key_quote": "The strategy notes that Canada is currently not on track to meet either the 2030 or the 2050 targets.",
+  "tags": [
+    "tb",
+    "policy",
+    "equity",
+    "global-health"
+  ],
+  "people": [
+    "Marjorie Michel",
+    "Mandy Gull Masty"
+  ],
+  "for_patients": "Canada has published its first national plan on tuberculosis, aiming to eliminate the disease in northern Inuit regions by 2030 and across the country by 2050. Inuit and First Nations communities and people born outside Canada are most affected.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-22T20:13:40+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://turkville.ca/en/news/canada-unveiled-its-first-national-tuberculosis-strategy-aiming-to-eliminate-the-disease-nationwide-by-2050"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:90015f0a0df71b21",
+    "source": "rss",
+    "url": "https://turkville.ca/en/news/canada-unveiled-its-first-national-tuberculosis-strategy-aiming-to-eliminate-the-disease-nationwide-by-2050",
+    "title": "Canada unveiled its first national tuberculosis strategy, aiming to eliminate the disease nationwide by 2050.",
+    "author_name": "Turkville",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T15:51:51+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

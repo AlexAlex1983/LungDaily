@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-08T20:11:22+00:00",
-    "id": "x:2130361921148776898",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: Glasmacinal, a macrolide with negligible antimicrobial activity, enhances rhinovirus-induced IFN-β, MDA5 and RIG-I gene expression while redu",
-    "url": "https://x.com/ERSpublications/status/2130361921148776898",
-    "why": "writer: Single-sentence post; too little detail for a full article"
-  },
-  {
     "at": "2026-12-09T14:30:18+00:00",
     "id": "x:2130663958457561279",
     "kind": "writer",
@@ -768,5 +757,27 @@
     "title": "In patients with nodular bronchiectasis or upper lobe fibrocavitary emphysema, what is the clinical impact of single vs multiple sputum isolates of Mycobacteriu",
     "url": "https://x.com/accpchest/status/2135412550430842973",
     "why": "writer: Post only poses a research question; no findings or data stated."
+  },
+  {
+    "at": "2026-12-22T20:13:43+00:00",
+    "id": "x:2135436513961787520",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Review: FENO measured during or shortly after bronchial provocation, or other states of acute airway reactivity, may not fully reflect unde",
+    "url": "https://x.com/ERSpublications/status/2135436513961787520",
+    "why": "writer: Single-sentence teaser with no study details; too thin for an article."
+  },
+  {
+    "at": "2026-12-22T20:13:46+00:00",
+    "id": "x:2135397450504384906",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "Original research suggests that airflow limitation with preserved FEV1 in individuals with cigarette smoking history represents a clinically meaningful obstruct",
+    "url": "https://x.com/accpchest/status/2135397450504384906",
+    "why": "writer: Single-sentence teaser with no study details, data or authors"
   }
 ]
