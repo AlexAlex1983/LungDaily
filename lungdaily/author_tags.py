@@ -578,8 +578,15 @@ def test_send(slug: str, code: str) -> bool:
     if not (os.environ.get("ZERNIO_POST_KEY") or "").strip():
         log.warning("Zernio test post: secret ZERNIO_POST_KEY is not set")
         return False
-    pl, image = _test_plan(rec, settings())
-    if not pl or _digest(slug, pl["text"]) != code:
+    # A repeated search can return other profiles, so the approved post itself is used when it is on file.
+    ok = read_json(DATA / "zernio_approved.json", {})
+    if ok.get("slug") == slug and _digest(slug, ok.get("text", "")) == code:
+        base = settings()["site"]["base_url"].rstrip("/")
+        pl = {"account": _account(), "text": ok["text"], "people": ok["people"], "new": [(n, "", {}, {}) for n in ok["new"]]}
+        image = f"{base}/cards/{slug}.png"
+    else:
+        pl, image = _test_plan(rec, settings())
+    if not pl or not pl["account"] or _digest(slug, pl["text"]) != code:
         log.warning("Zernio test post: the text is not the approved one any more, not sent")
         return False
     if not image_ready(image):
