@@ -3,8 +3,7 @@ name: Author tags
 # Once a day: who wrote the papers shared on LinkedIn, and which LinkedIn profiles fit? Emailed to
 # editor@lungdaily.org so each person can be tagged once by hand; later posts then tag them.
 on:
-  schedule:
-    - cron: "17 17 * * *"
+  # started daily by the Slot clock (author_tags.email_time); GitHub's own cron is unreliable
   workflow_dispatch:
     inputs:
       force:

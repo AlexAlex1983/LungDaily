@@ -1009,6 +1009,10 @@ def check_workflows() -> None:
     assert sc.wait_for_free_slot("publish-slot", max_wait=60, poll=30, count=lambda: 1, sleep=lambda s: None) is False
     assert sc.wait_for_free_slot("write", max_wait=60, poll=30, count=lambda: 1, sleep=lambda s: None) is True
     assert sc.wait_for_free_slot("publish-slot", count=lambda: -1, sleep=lambda s: None) is True
+    import datetime as _d
+    _tz = sc.ZoneInfo("Europe/Berlin"); _s = _d.datetime(2026, 12, 22, 16, 46, tzinfo=_d.timezone.utc)
+    assert [a for _, a in sc.daily_events(_tz, _s, _s + _d.timedelta(hours=5))] == ["author-tags"]
+    assert sc.daily_events(_tz, _s + _d.timedelta(hours=5), _s + _d.timedelta(hours=10)) == []
     print("ok: slot clock waits instead of replacing a waiting Pipeline run")
 
 

@@ -61,6 +61,14 @@ def events(tz, slots, writes, start, end):
     return sorted(out, key=lambda e: (e[0], e[1] != "write"))
 
 
+def daily_events(tz, start, end):
+    """The author-tags email (author_tags.email_time), which GitHub's cron did not start on 22 Dec 2026."""
+    at = (yaml.safe_load((ROOT / "config/settings.yaml").read_text()).get("author_tags") or {})
+    if not at.get("enabled") or not at.get("email_time"):
+        return []
+    return [(t, "author-tags") for t, _ in events(tz, [str(at["email_time"])], [], start, end)]
+
+
 def recent_write_due(tz, writes, now) -> bool:
     for hhmm in writes:
         h, m = map(int, hhmm.split(":"))
@@ -127,14 +135,17 @@ def main():
         dispatch("pipeline.yml", "write")
     dispatch("pipeline.yml", "publish-slot")    # no-op unless a slot is due and unused
 
-    plan = events(tz, slots, writes, start, end)
+    plan = sorted(events(tz, slots, writes, start, end) + daily_events(tz, start, end), key=lambda e: e[0])
     for t, action in plan:
         print(f"  planned {t:%H:%M %Z} {action}", flush=True)
     for t, action in plan:
         wait = (t - dt.datetime.now(dt.timezone.utc)).total_seconds()
         if wait > 0:
             time.sleep(wait)
-        dispatch("pipeline.yml", action)
+        if action == "author-tags":
+            dispatch("author-tags.yml", "daily")
+        else:
+            dispatch("pipeline.yml", action)
 
     wait = (end - dt.datetime.now(dt.timezone.utc)).total_seconds()
     if wait > 0:

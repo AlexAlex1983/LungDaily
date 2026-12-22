@@ -256,6 +256,7 @@ follow:
 # Tagging the people behind each article on LinkedIn (lungdaily/author_tags.py, author-tags.yml).
 author_tags:
   enabled: true
+  email_time: "18:40"             # daily email, local time, started by the Slot clock
   people_per_article: 2           # first and last author of a paper; for news, the first people named
   max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
   max_searches_per_month: 800     # upper limit; stop_at_usd usually comes first
