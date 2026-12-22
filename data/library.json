@@ -443,7 +443,8 @@
     "2026-12-22-french-national-study-finds-ild-associated-pulmonary-hypertension-rare": "cells/cells-05.jpg",
     "2026-12-22-ct-based-fibrosis-score-predicts-transplant-free-survival-better-than": "cells/cells-06.jpg",
     "2026-12-22-mohsen-sadatsafavi-ubc-s-amin-adibi-wins-ml4h-2026-best-paper-award": "data/data-02.jpg",
-    "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": "pharma/pharma-17.jpg"
+    "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": "pharma/pharma-17.jpg",
+    "2026-12-22-canada-unveils-first-national-tuberculosis-strategy-targeting-eliminat": "globe/globe-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -497,7 +498,7 @@
     "globe/globe-01.jpg": 432,
     "research/research-09.jpg": 372,
     "airways/airways-13.jpg": 276,
-    "globe/globe-14.jpg": 52,
+    "globe/globe-14.jpg": 445,
     "events/events-07.jpg": 53,
     "pharma/pharma-02.jpg": 347,
     "pharma/pharma-16.jpg": 352,
@@ -674,5 +675,5 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421
   },
-  "counter": 444
+  "counter": 445
 }
