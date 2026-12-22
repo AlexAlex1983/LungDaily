@@ -312,6 +312,15 @@ def zernio_test() -> bool:
     if not (os.environ.get("ZERNIO_API_KEY") or "").strip():
         log.warning("Zernio test: secret ZERNIO_API_KEY is not set")
         return False
+    post_key = (os.environ.get("ZERNIO_POST_KEY") or "").strip()
+    if post_key:        # a read only: nothing is posted
+        try:
+            r = requests.get(f"{ZERNIO}/accounts", timeout=60, headers={"Authorization": f"Bearer {post_key}"})
+            log.info("Zernio test: posting key accepted: %s (%s)", r.ok, r.status_code)
+        except requests.RequestException as e:
+            log.warning("Zernio test: posting key check failed (%s)", type(e).__name__)
+    else:
+        log.info("Zernio test: secret ZERNIO_POST_KEY is not set")
     try:
         acc = _zernio("/accounts")
     except (requests.RequestException, ValueError) as e:
