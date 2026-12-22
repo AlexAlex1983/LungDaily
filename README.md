@@ -68,6 +68,8 @@ Setup: Make scenario = **Webhooks › Custom webhook** → **HTTP › Download a
 
    Make reader: **Webhooks › Custom webhook** → **LinkedIn › Make an API call** `GET /rest/posts?q=author&author=urn%3Ali%3Aorganization%3A146950505&count=30` → **JSON › Transform to JSON** (`2.body`) → **Webhooks › Webhook response** (200, body = `3.json`). About 4 credits per read. Manual: `python -m lungdaily.run linkedin-learn file.json`.
 
+**Finding the authors to tag** (`lungdaily/author_tags.py`, settings `author_tags`): the **Author tags** workflow runs daily (~18:17 CET, 19:17 in summer). For articles shared on LinkedIn since the last email it looks up the first and last author (for news, the people named) through Apify, keeps profiles whose name and institution both fit, and emails them to editor@ to tag once by hand. A known person is not tagged when the paper's affiliation has nothing in common with the one on file (likely namesake). Unconfirmed names and profiles are never logged or saved, because this repository is public. Optional: with the secret `ZERNIO_API_KEY` (Zernio account with the LungDaily page's admin connected), single confident matches get their id automatically before posting, but only if Zernio returns the id already known for a control person.
+
 ### Posting via our own LinkedIn app (alternative; needs LinkedIn approval of a registered business)
 
 Each new article is shared on the LungDaily company page (headline, summary, source credit, up to 3 hashtags, and a link card with the branded image). It stays switched off until the secrets exist. Setup:

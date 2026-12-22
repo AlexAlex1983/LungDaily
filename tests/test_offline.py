@@ -270,6 +270,75 @@ _sp.write_text(_y.safe_dump(_sd))
 _m4 = linkedin_share.linkedin_mentions(_r4)
 assert _m4 == [("Kim Park, MD", "urn:li:person:KP_5", True), ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)], _m4
 assert "Featuring: @[Prof. John Smith, PhD](urn:li:person:Js\\_1)" in linkedin_share.little_text(_r4, "u", [], _m4)
+
+# author tags: names, institutions, namesakes, the daily email and the optional Zernio route
+from lungdaily import author_tags as _at, featured as _ft
+for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Celedón", "Juan Carlos Celedon, MD, DrPH", True),
+                      ("Manuel López-Meseguer", "Manuel López Meseguer, MD, PhD", True), ("Philip W Stone", "Philip John Stone", False),
+                      ("J Smith", "John Smith", False), ("Wei Wang", "Wei Zhang", False)]:
+    assert _at.same_name(_a, _b) is _want, (_a, _b)
+assert _at.same_place("University of Leeds", "School of Medicine, University of Leeds, Leeds, UK.")
+assert not _at.same_place("University of Leeds", "University of Oxford, UK")
+assert not _at.same_place("University Hospital", "University Hospital, Ghent, Belgium"), "generic words prove nothing"
+assert _at.clean_affil("Dept, Leeds, UK. Electronic address: a.b@leeds.ac.uk.") == "Dept, Leeds, UK"
+_xml = pubmed.parse_efetch("<S><PubmedArticle><PMID>9</PMID><Article><ArticleTitle>T</ArticleTitle><Abstract><AbstractText>x</AbstractText></Abstract><AuthorList>"
+    + "".join(f"<Author><LastName>{l}</LastName><ForeName>{f}</ForeName><AffiliationInfo><Affiliation>{a}</Affiliation></AffiliationInfo></Author>"
+              for f, l, a in [("Ada", "First", "University of Leeds, UK. a@b.uk"), ("Bo", "Mid", "X"), ("Cy", "Two", "X"), ("Di", "Three", "X"), ("John Q", "Smith", "Ghent University, Belgium")])
+    + "</AuthorList></Article></PubmedArticle></S>")[0]
+assert [a["name"] for a in _xml["extra"]["authors"]][::4] == ["Ada First", "John Q Smith"]
+assert _xml["extra"]["authors"][0]["affil"] == "University of Leeds, UK"
+_r5 = {"slug": "r5", "headline": "Asthma study", "dek": "", "body": "", "people": ["Ada First"], "source": _xml, "status": "published", "score": 8,
+       "published_at": _at.now().isoformat(), "shared": {"linkedin": "make", "linkedin_at": _at.now().isoformat()}}
+_js = ("Prof. John Smith, PhD", "urn:li:person:Js_1", False)
+assert _js in linkedin_share.linkedin_mentions(_r5), "senior author tagged although the text does not name him"
+_at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["University of Oxford, UK"]}})
+assert _js not in linkedin_share.linkedin_mentions(_r5), "namesake at another institution"
+assert _at.known("John Q Smith", "Ghent University, Belgium") == "elsewhere"
+_row = {"firstName": "Ada", "lastName": "First", "linkedinUrl": "https://www.linkedin.com/in/ada-first?x=1", "headline": "Pulmonologist",
+        "experience": [{"companyName": "University of Leeds"}]}
+_other = dict(_row, linkedinUrl="https://www.linkedin.com/in/ada-first-2", experience=[{"companyName": "Acme Bank"}])
+_calls = []
+class _Resp:
+    def __init__(s, d): s.d = d
+    def raise_for_status(s): pass
+    def json(s): return s.d
+_rp0, _rg0, _send0, _rdy0 = _at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready
+_at.requests.post = lambda url, **k: (_calls.append(k["json"]), _Resp([_other, _row]))[1]
+_mail = []
+_ft.smtp_ready, _ft.send = (lambda c=None: True), (lambda to, subj, text, html, cfg, attachments=None: _mail.append((to, subj, text, html)) or True)
+_os.environ["APIFY_TOKEN"] = "t"
+_keep = {p: p.read_text() for p in POSTS.glob("*.json")}
+for _p in _keep: _p.unlink()
+(POSTS / "r5.json").write_text(json.dumps(_r5))
+assert _at.run() and len(_mail) == 1, _mail
+assert _mail[0][0] == "editor@lungdaily.org" and "in/ada-first " not in _mail[0][2] and "in/ada-first\n" in _mail[0][2] and "ada-first-2" not in _mail[0][2], _mail[0][2]
+assert "another institution" in _mail[0][2]
+assert "Ada" not in _at.STATE.read_text() and "ada" not in _at.STATE.read_text(), "public repo: no unconfirmed people saved"
+assert not _at.run(), "each article is emailed once"
+_n = len(_calls)
+_st = json.loads(_at.STATE.read_text()); _st["searches"] = 180; _at.write_json(_at.STATE, _st)
+assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
+_st["searches"] = 0; _at.write_json(_at.STATE, _st)
+# Zernio: used only when the control person's id agrees, then the person is tagged in the same run
+_os.environ["ZERNIO_API_KEY"] = "z"
+_ctrl = next(v for v in _y.safe_load(_vp.read_text())["voices"] if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or ""))
+_wrong = [True]
+def _zget(url, params=None, **k):
+    if url.endswith("/accounts"): return _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]})
+    if params["url"] == _ctrl["linkedin"]: return _Resp({"urn": "urn:li:person:other" if _wrong[0] else _ctrl["linkedin_person_urn"], "displayName": _ctrl["name"]})
+    return _Resp({"urn": "urn:li:person:Ada_9", "displayName": "Ada First"})
+_at.requests.get = _zget
+_at.before_post(_r5)
+assert "Ada First" not in [m[0] for m in linkedin_share.linkedin_mentions(_r5)], "ids from another app are not used"
+_wrong[0] = False
+_at.before_post(_r5)
+assert linkedin_share.linkedin_mentions(_r5)[0][:2] == ("Ada First", "urn:li:person:Ada_9"), linkedin_share.linkedin_mentions(_r5)
+_at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready = _rp0, _rg0, _send0, _rdy0
+_os.environ.pop("ZERNIO_API_KEY"); _os.environ.pop("APIFY_TOKEN")
+(POSTS / "r5.json").unlink()
+for _p, _tx in _keep.items(): _p.write_text(_tx)
+for _p in (_at.STATE, _at.AFFILS, _at.AUTO): _p.unlink(missing_ok=True)
+print("OK author tags")
 _sd["amplify"]["linkedin_tag_people"] = False
 _sp.write_text(_y.safe_dump(_sd))
 (DATA / "linkedin_people.json").unlink()
@@ -883,6 +952,8 @@ def check_workflows() -> None:
     assert t10["concurrency"]["group"] != "pipeline", "top10 must not queue behind Pipeline"
     wf = yaml.safe_load((PROJECT / ".github/workflows/newsletter.yml").read_text())
     assert wf["concurrency"]["group"] != "pipeline", "newsletter must not queue behind Pipeline"
+    at = yaml.safe_load((PROJECT / ".github/workflows/author-tags.yml").read_text())
+    assert at["concurrency"]["group"] != "pipeline", "author-tags must not queue behind Pipeline"
     print("ok: newsletter workflow has its own concurrency group")
     # slot clock must not start a Pipeline run while another one is waiting (it would cancel it)
     sys.path.insert(0, str(PROJECT / "scripts"))

@@ -22,6 +22,7 @@
   python -m lungdaily.run skipped          list items skipped as too thin (14 days) and the latest held articles
   python -m lungdaily.run reshares         check X for shares of LungDaily now and print the sharing-loop report
   python -m lungdaily.run tracker [N]      read up to N published Approvals/Policy articles into the open-data tracker
+  python -m lungdaily.run author-tags [force]  email the editor the likely LinkedIn profiles of new authors to tag
   python -m lungdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
   python -m lungdaily.run visits           save website visitor counts from GoatCounter to data/visits.json
   python -m lungdaily.run release <slug> publish a held article
@@ -126,6 +127,9 @@ def main(argv: list[str]) -> int:
         reshares.check_x(force=True)
         print("\n".join(reshares.summary_lines()))
         reshares.write_summary()
+    elif cmd == "author-tags":
+        from . import author_tags
+        author_tags.run(force=len(argv) > 1 and argv[1] == "force")
     elif cmd == "linkedin-digest":
         from . import linkedin_digest
         linkedin_digest.run(force=len(argv) > 1 and argv[1] == "force")

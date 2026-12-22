@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 from ..util import iso, load_yaml, log, parse_date, settings
+from ..author_tags import clean_affil
 from . import make_item
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -66,11 +67,12 @@ def parse_efetch(xml_text: str) -> list[dict]:
         if not abstract:
             continue
         journal = a.findtext("Journal/Title") or a.findtext("Journal/ISOAbbreviation") or ""
-        authors = []
+        authors, people = [], []
         for au in a.findall(".//Author"):
             last, fore = au.findtext("LastName"), au.findtext("ForeName")
             if last:
                 authors.append(f"{fore} {last}" if fore else last)
+                people.append({"name": authors[-1], "affil": clean_affil(au.findtext("AffiliationInfo/Affiliation") or "")})
         y = art.findtext(".//PubDate/Year") or art.findtext(".//ArticleDate/Year")
         m = art.findtext(".//PubDate/Month") or art.findtext(".//ArticleDate/Month") or "Jan"
         d = art.findtext(".//PubDate/Day") or art.findtext(".//ArticleDate/Day") or "1"
@@ -86,7 +88,9 @@ def parse_efetch(xml_text: str) -> list[dict]:
             text=abstract,
             author_name=", ".join(authors[:3]) + (" et al." if len(authors) > 3 else ""),
             published_at=iso(date),
-            extra={"journal": journal, "doi": doi, "pub_types": pubtypes, "first_author": authors[0] if authors else ""},
+            extra={"journal": journal, "doi": doi, "pub_types": pubtypes, "first_author": authors[0] if authors else "",
+                   # first 20 and the last (senior) author, for LinkedIn tags
+                   "authors": people if len(people) <= 21 else people[:20] + people[-1:]},
         ))
     log.info("PubMed: %d papers", len(items))
     return items

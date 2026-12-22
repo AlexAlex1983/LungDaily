@@ -155,7 +155,7 @@ amplify:
   linkedin_org_id: "146950505"    # LungDaily LinkedIn page (linkedin.com/company/146950505)
   linkedin_reshare_source: true   # LinkedIn-sourced articles: repost the original (shows author photo + their visual)
   linkedin_hashtags: 3            # topic hashtags per LinkedIn post (clickable)
-  linkedin_max_mentions: 3        # pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
+  linkedin_max_mentions: 5        # people first, then organisations; pages/people tagged per LinkedIn post (voices.yaml linkedin_id / linkedin_person_urn)
   linkedin_tag_people: true       # true = also tag people (voices.yaml linkedin_person_urn + exact linkedin_name)
   linkedin_learn_tags: true       # learn people's LinkedIn ids from anyone the editor tags in page posts (Make reader "LungDaily tag reader (posts)": MAKE_LINKEDIN_READ_WEBHOOK) -> data/linkedin_people.json
   linkedin_learn_marker: ""       # "" = learn everyone tagged in a page post (Alex, 7 Dec 2026); a word here = only posts containing it
@@ -252,3 +252,12 @@ follow:
   min_followers: 300              # ignore very small accounts
   exclude: ["KulikovUNIATF"]      # never follow these
   unfollow: ["KulikovUNIATF", "imdat_eroglu", "DPedropaulo", "TKato_Thoracic"]   # one-off clean-up (done once)
+
+# Tagging the people behind each article on LinkedIn (lungdaily/author_tags.py, author-tags.yml).
+author_tags:
+  enabled: true
+  people_per_article: 2           # first and last author of a paper; for news, the first people named
+  max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
+  max_searches_per_month: 180     # keeps the cost inside Apify's free $5 credit, shared with reading LinkedIn posts
+  profiles_per_search: 5
+  to: ""                          # "" = editor@lungdaily.org

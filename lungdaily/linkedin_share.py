@@ -246,9 +246,29 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
                 or (a_url and a_url == (v.get("linkedin") or "").lower().rstrip("/"))):
             add(v, is_source=True)
     text = " ".join([rec.get("headline", ""), rec.get("body", ""), " ".join(rec.get("people") or [])])
+    # People first (authors in paper order: first, last, then the rest), then organisations.
+    # A person at a different institution from the paper's author of that name is a namesake: no tag.
+    from .author_tags import fits, paper_authors, same_name
+    authors = paper_authors(rec)
+    order = authors[:1] + (authors[-1:] if len(authors) > 1 else []) + authors[1:-1]
+    named = [{"name": p} for p in rec.get("people") or []]
+    ranked = []
     for v in voices:
-        if any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v)):
-            add(v)
+        person = not v.get("linkedin_id")
+        in_text = any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v))
+        if not person:
+            if in_text:
+                ranked.append((1, 0, v))
+            continue
+        hits = [i for i, a in enumerate(order) if any(same_name(a["name"], n) for n in names(v))]
+        if hits:
+            ok = [i for i in hits if fits(v, order[i].get("affil", ""))]
+            if ok:
+                ranked.append((0, ok[0], v))
+        elif in_text or any(same_name(p["name"], n) for p in named for n in names(v)):
+            ranked.append((0, 99, v))
+    for _, _, v in sorted(ranked, key=lambda r: r[:2]):
+        add(v)
     return out[:limit]
 
 
@@ -389,6 +409,11 @@ def run_pending() -> int:
                 # not sent, not counted as a failed attempt: the same post goes out at the next run
                 log.warning("LinkedIn: card image for %s is not live yet, waiting for the next run", rec["slug"])
                 break
+            try:    # authors' LinkedIn ids, when an automatic lookup is set up
+                from . import author_tags
+                author_tags.before_post(rec)
+            except Exception as e:
+                log.error("Author tags: %s", type(e).__name__)
             res = post_via_make(rec, url, image_url, tags, int(acfg.get("linkedin_max_mentions", 3)))
         else:
             res = post(rec, url, acfg, tags)
@@ -515,12 +540,15 @@ _TITLES = re.compile(r"^(?:(?:dr|prof|professor|mr|mrs|ms|mx|sir|dame)\.?\s+)+",
 def learned_voices() -> list[dict]:
     """People learned from tagged comments, in voices.yaml shape (name for matching articles,
     linkedin_name exactly as LinkedIn showed it in the tag)."""
+    from .author_tags import AFFILS
     from .util import DATA, read_json
+    extra = read_json(AFFILS, {})
     out = []
     for urn, p in sorted(read_json(DATA / PEOPLE_FILE, {}).items()):
         full = p.get("linkedin_name") or ""
         out.append({"name": match_name(full), "linkedin_name": full, "linkedin_person_urn": urn,
-                    "aliases": [a for a in p.get("aliases") or [] if a]})
+                    "aliases": [a for a in p.get("aliases") or [] if a],
+                    "affils": (p.get("affils") or []) + ((extra.get(urn) or {}).get("affils") or [])})
     return out
 
 
