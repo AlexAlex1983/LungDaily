@@ -11,6 +11,10 @@ on:
         description: "Cover the last 26 hours again, even if already emailed"
         type: boolean
         default: false
+      zernio_test:
+        description: "Only check that the Zernio lookup works (sends no email)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,8 +42,11 @@ jobs:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           FORCE: ${{ github.event.inputs.force }}
+          ZTEST: ${{ github.event.inputs.zernio_test }}
         run: |
+          if [ "$ZTEST" = "true" ]; then python -m lungdaily.run author-tags zernio-test; exit $?; fi
           F=""
           if [ "$FORCE" = "true" ]; then F="force"; fi
           python -m lungdaily.run author-tags $F

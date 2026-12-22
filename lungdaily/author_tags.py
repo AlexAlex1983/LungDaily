@@ -301,6 +301,38 @@ def zernio_account() -> str | None:
     return None
 
 
+def zernio_test() -> bool:
+    """Log whether the automatic route is usable (no names, ids or profile links in the log)."""
+    if not (os.environ.get("ZERNIO_API_KEY") or "").strip():
+        log.warning("Zernio test: secret ZERNIO_API_KEY is not set")
+        return False
+    try:
+        acc = _zernio("/accounts")
+    except (requests.RequestException, ValueError) as e:
+        log.warning("Zernio test: account list failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
+        return False
+    rows = acc.get("accounts") or acc.get("data") or [] if isinstance(acc, dict) else acc
+    log.info("Zernio test: %d account(s), platforms %s, fields %s", len(rows), sorted({str(a.get("platform")) for a in rows}),
+             sorted({k for a in rows for k in a})[:40])
+    for v in [v for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")]:
+        for a in [a for a in rows if str(a.get("platform", "")).lower() == "linkedin"]:
+            try:
+                d = _zernio(f"/accounts/{a.get('_id') or a.get('id')}/linkedin-mentions", url=v["linkedin"])
+                log.info("Zernio test: known person: id matches %s, name matches %s, warning %s", d.get("urn") == v["linkedin_person_urn"],
+                         d.get("displayName") == v.get("linkedin_name"), bool(d.get("warning")))
+            except (requests.RequestException, ValueError) as e:
+                r = getattr(e, "response", None)
+                code = ""
+                try:
+                    code = str(r.json().get("code") or "")[:60] if r is not None else ""
+                except ValueError:
+                    pass
+                log.info("Zernio test: known person: lookup failed (%s %s)", getattr(r, "status_code", type(e).__name__), code)
+    ok = bool(zernio_account())
+    log.info("Zernio test: automatic tags %s", "ON" if ok else "OFF")
+    return ok
+
+
 def resolve(account: str, prof: dict, affil: str) -> bool:
     """Profile -> member id -> data/linkedin_people.json. True when the person can now be tagged."""
     from .linkedin_share import PEOPLE_FILE, remember_tags

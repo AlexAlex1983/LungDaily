@@ -127,6 +127,9 @@ def main(argv: list[str]) -> int:
         reshares.check_x(force=True)
         print("\n".join(reshares.summary_lines()))
         reshares.write_summary()
+    elif cmd == "author-tags" and argv[1:2] == ["zernio-test"]:
+        from . import author_tags
+        return 0 if author_tags.zernio_test() else 3
     elif cmd == "author-tags":
         from . import author_tags
         author_tags.run(force=len(argv) > 1 and argv[1] == "force")
