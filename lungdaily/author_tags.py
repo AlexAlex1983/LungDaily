@@ -344,6 +344,8 @@ def zernio_test() -> bool:
             log.warning("Zernio test: posting key check failed (%s)", type(e).__name__)
     else:
         log.info("Zernio test: secret ZERNIO_POST_KEY is not set")
+    if os.environ.get("APIFY_TOKEN"):
+        log.info("Zernio test: Apify spend this month $%s", apify_spent())
     try:
         acc = _zernio("/accounts")
     except (requests.RequestException, ValueError) as e:
