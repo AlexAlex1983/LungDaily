@@ -113,5 +113,41 @@
     "affils": [
       "Biostatistics, GSK, Bengaluru, Karnataka, India"
     ]
+  },
+  "urn:li:person:OU1dVs-WSi": {
+    "linkedin_name": "Jessica de Voest",
+    "affils": [
+      "George Washington University Biostatistics Center, Washington, DC"
+    ]
+  },
+  "urn:li:person:TLV5Pvqg-a": {
+    "linkedin_name": "Alan Tita",
+    "affils": [
+      "University of Alabama at Birmingham, Birmingham, AL"
+    ]
+  },
+  "urn:li:person:l1_SF9ZOg1": {
+    "linkedin_name": "Sabine Bousleiman",
+    "affils": [
+      "Columbia University, New York, NY"
+    ]
+  },
+  "urn:li:person:8YUNA7Os0a": {
+    "linkedin_name": "Maged Costantine",
+    "affils": [
+      "Ohio State University, Columbus, OH"
+    ]
+  },
+  "urn:li:person:QDgrgEAgfP": {
+    "linkedin_name": "Geeta Swamy",
+    "affils": [
+      "Duke University, Durham, NC"
+    ]
+  },
+  "urn:li:person:Tm2Qi2LT7H": {
+    "linkedin_name": "William Grobman",
+    "affils": [
+      "Northwestern University, Chicago, IL"
+    ]
   }
 }
