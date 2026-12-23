@@ -17,7 +17,9 @@
   },
   "urn:li:person:eaPzexYlPV": {
     "linkedin_name": "Alberto Papi",
-    "affils": []
+    "affils": [
+      "Department of Translational Medicine, Respiratory Medicine, University of Ferrara, Ferrara, Italy"
+    ]
   },
   "urn:li:person:119H4bnKeJ": {
     "linkedin_name": "Shyamali Dharmage",
@@ -28,7 +30,8 @@
   "urn:li:person:n3Dsr6-TDY": {
     "linkedin_name": "Mona Bafadhel",
     "affils": [
-      "King's College London, London, UK"
+      "King's College London, London, UK",
+      "King's Centre for Lung Health, School of Immunology and Microbial Sciences, Faculty of Life Sciences and Medicine, King's College London, London, UK"
     ]
   },
   "urn:li:person:AiIj6uy7tu": {
@@ -62,5 +65,53 @@
   "urn:li:person:DH1wudWLRF": {
     "linkedin_name": "Madhukar Pai, MD, PhD",
     "affils": []
+  },
+  "urn:li:person:Smvw6sZuK5": {
+    "linkedin_name": "Claus Vogelmeier",
+    "affils": [
+      "Department of Medicine, Pulmonary and Critical Care Medicine, University Medical Centre Giessen and Marburg, Philipps-University Marburg, German Center for Lung Research (DZL), Marburg, Germany"
+    ]
+  },
+  "urn:li:person:F8XevqOuRX": {
+    "linkedin_name": "MeiLan Han",
+    "affils": [
+      "Department of Pulmonary and Critical Care, University of Michigan Health System, Ann Arbor, MI, USA"
+    ]
+  },
+  "urn:li:person:3hb-EP2aCj": {
+    "linkedin_name": "Frank Sciurba",
+    "affils": [
+      "Division of Pulmonary, Allergy, Critical Care, and Sleep Medicine, University of Pittsburgh, Pittsburgh, PA, USA"
+    ]
+  },
+  "urn:li:person:9_D55hJUpl": {
+    "linkedin_name": "Monica Kraft",
+    "affils": [
+      "Samuel Bronfman Department of Medicine, Icahn School of Medicine, Mount Sinai Medical Center, New York, NY, USA"
+    ]
+  },
+  "urn:li:person:jNK4cpgVkj": {
+    "linkedin_name": "Emmeline Burrows, PharmD",
+    "affils": [
+      "US Medical Affairs, R&D Global Medical, GSK, Durham, NC, USA"
+    ]
+  },
+  "urn:li:person:ejp3S2f4st": {
+    "linkedin_name": "Steven Gould",
+    "affils": [
+      "Global Medical Affairs, Specialty Care, GSK, London, UK"
+    ]
+  },
+  "urn:li:person:IgxR-Ydrjs": {
+    "linkedin_name": "Joel Schamroth",
+    "affils": [
+      "Respiratory & Immunology Research Unit, Global Clinical Sciences, GSK, London, UK"
+    ]
+  },
+  "urn:li:person:LA2BDo-LUF": {
+    "linkedin_name": "Arunangshu Biswas",
+    "affils": [
+      "Biostatistics, GSK, Bengaluru, Karnataka, India"
+    ]
   }
 }
