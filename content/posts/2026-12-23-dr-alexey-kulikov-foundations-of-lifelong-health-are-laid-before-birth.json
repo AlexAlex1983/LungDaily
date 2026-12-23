@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth",
+  "headline": "Dr Alexey Kulikov: Foundations of lifelong health are laid before birth and in early childhood",
+  "dek": "The WHO technical officer wrote on X that 2026 studies point to prenatal and early-life exposures, including tobacco smoke and air pollution, as shaping later health.",
+  "body": "Dr Alexey Kulikov, a Technical Officer in the WHO Department of NCDs and Mental Health, wrote on X that the evidence from 2026 was \"hard to ignore\": the foundations of lifelong health are laid before birth and in the first years of life.\n\nHe cited a November study in Science Advances that followed 586 mother-child pairs from the European HELIX cohort, from pregnancy to adolescence. Examining nearly 200 exposures, the study found 6 in pregnancy and 42 in childhood that were associated with several areas of health at once. According to Kulikov, tobacco smoke, indoor air pollution, diet quality and the built environment stood out.\n\nHe also pointed to research from the University of Copenhagen involving 846 mother-child pairs in Denmark. In that work, a 2 µg/m³ increase in fine particles during pregnancy was associated with nearly 2% lower lung capacity at age six. Slower lung development was also seen into adolescence, he wrote.\n\nKulikov noted that many of these exposures can be changed. Smoke-free homes, cleaner air and healthy food for every child, he said, are among the earliest forms of prevention of noncommunicable diseases.",
+  "key_quote": "Smoke-free homes, cleaner air and healthy food for every child are among the earliest forms of #NCDs noncommunicable diseases prevention.",
+  "tags": [
+    "air-pollution",
+    "tobacco",
+    "ncds",
+    "paediatrics",
+    "who"
+  ],
+  "people": [
+    "Alexey Kulikov"
+  ],
+  "for_patients": "Studies cited by a WHO officer link exposures during pregnancy and childhood, such as tobacco smoke and air pollution, with children's health, including lung capacity at age six. He noted that many of these exposures can be changed.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-23T11:09:24+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2135666181054878195",
+    "url": "https://x.com/KulikovUNIATF/status/2135666181054878195"
+  },
+  "mentions": [
+    "ScienceAdvances"
+  ],
+  "source": {
+    "id": "x:2135666181054878195",
+    "source": "x",
+    "url": "https://x.com/KulikovUNIATF/status/2135666181054878195",
+    "title": "",
+    "author_name": "Dr Alexey Kulikov",
+    "author_handle": "KulikovUNIATF",
+    "author_url": "https://x.com/KulikovUNIATF",
+    "published_at": "2026-12-23T09:17:50+00:00",
+    "extra": {
+      "tweet_id": "2135666181054878195",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/KulikovUNIATF/status/2135666181054878195/photo/1"
+      ],
+      "author_followers": 63349,
+      "author_id": "737362108397060096"
+    }
+  },
+  "status": "ready"
+}

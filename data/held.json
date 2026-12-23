@@ -6669,5 +6669,276 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-23-sana-raoof-lung-cancer-screening-lags-because-it-is-not-a-hedis-qualit",
+    "headline": "Sana Raoof: Lung cancer screening lags because it is not a HEDIS quality measure",
+    "dek": "Writing in STAT, the Brown University Health radiation oncologist argues that missing quality-measure status, rather than patients or the test, explains low US uptake.",
+    "body": "Sana Raoof, a radiation oncologist at Brown University Health, wrote in an article for STAT that national lung cancer screening rates remain \"unacceptably low\". Raoof is also an assistant professor of biostatistics at the Brown School of Public Health and serves on the American Cancer Society's Cancer Screening Guideline Development Group.\n\nShe noted that the National Lung Screening Trial showed low-dose chest CT reduces lung cancer deaths, and that the USPSTF issued a grade B recommendation two years later. Despite this, she wrote, only 18% of eligible adults get screened for lung cancer, compared with 80% for breast, 75% for cervical and 67% for colorectal screening.\n\nRaoof rejected two common explanations. She said that even if smokers face more socioeconomic barriers, it is physicians' responsibility to \"give it our best shot\". She also described low-dose CT as a painless, fast test with no anaesthesia, contrast injection, stool sample or blood draw.\n\nInstead, she pointed to what she called a never-discussed issue: lung cancer screening is not a HEDIS measure, unlike the other USPSTF grade A/B cancer screens. HEDIS measures are issued by the National Committee for Quality Assurance and, she wrote, are used by over 90% of US health plans covering more than 235 million enrollees. She said primary care compensation in most hospitals depends on meeting HEDIS thresholds, and that large health systems hire patient navigators for screens that are measured this way.",
+    "key_quote": "Unlike the other USPSTF grade A/B recommended cancer screens, lung cancer screening is not a HEDIS (Healthcare Effectiveness Data and Information Set) measure.",
+    "tags": [
+      "lung-cancer",
+      "screening",
+      "policy",
+      "equity"
+    ],
+    "people": [
+      "Sana Raoof"
+    ],
+    "for_patients": "A US radiation oncologist argues that only 18% of eligible adults get lung cancer screening, and says this is partly because health plans do not track it as a quality measure, as they do for other cancer screens.",
+    "category": "voices",
+    "score": 7.0,
+    "created_at": "2026-12-23T11:09:14+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body says large health systems hire patient navigators \"for screens that are measured this way\". The source only says that with other cancer screens most large health systems hire navigators. The excerpt never ties navigators to HEDIS measurement, so the article adds that link.",
+        "The headline \"Lung cancer screening lags because it is not a HEDIS quality measure\" states the author's causal opinion as fact. The attribution prefix only partly softens it, and the source argues this as one overlooked factor.",
+        "for_patients: it says the low uptake is \"partly because\" health plans do not track the screen. The source does not say \"partly\", so this misstates the author's argument.",
+        "The body names the \"National Committee for Quality Assurance\", but the source says \"National Committee on Quality Assurance\". The article's wording is not what the source gives."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:083b949266f3d13f",
+      "source": "rss",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/",
+      "title": "Smokers barely get lung cancer screening — and it's not their fault",
+      "author_name": "STAT",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "extra": {
+        "feed": "Editor digest",
+        "web_search": true,
+        "topic": "lung_cancer",
+        "scout_summary": "An opinion piece by Sana Raoof argues that low uptake of lung cancer screening is partly because, unlike other USPSTF grade A/B cancer screens, it is not a HEDIS quality measure. The author says adding it would incentivise health systems and could deliver large reductions in lung cancer mortality.",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-23-brazilian-primary-care-patients-with-uncontrolled-asthma-mostly-treate",
+    "headline": "Brazilian primary care patients with uncontrolled asthma mostly treated with SABA alone, trial baseline data show",
+    "dek": "Baseline data from the CuidAR trial in 340 patients show high symptom burden, frequent exacerbations and emergency visits, with SABA monotherapy the most common regimen.",
+    "body": "Among patients with uncontrolled, spirometry-confirmed asthma in Brazilian primary care, symptom burden, exacerbations and acute care use were high, and short-acting beta₂-agonist (SABA) monotherapy was the most frequent treatment. The findings come from baseline data of the CuidAR cluster-randomised controlled trial, published in NPJ Primary Care Respiratory Medicine.\n\nThe cross-sectional analysis covered 340 participants enrolled between May 2023 and October 2025 at 40 primary health care centres across Brazil's five macroregions. Eligible patients were aged 6-65 years, with an Asthma Control Test or Childhood ACT score below 20, at least two exacerbations in the previous 12 months and spirometric evidence of airflow limitation with a positive bronchodilator response. Mean age was 30.8 years, 65.6% were female and 34.4% were younger than 18. Some 63.8% had at least one comorbidity, most often allergic rhinitis (39.7%).\n\nThe mean ACT/C-ACT score was 12.5. Of those with available data, 66.3% reported three or more exacerbations in the previous year and 67.9% at least one emergency department visit; 10.3% of those who sought acute care (n = 146) were hospitalised. Asthma-related absenteeism from work or school was reported by 61.7%, including 84.5% of participants younger than 18 and 49.8% of adults.\n\nSABA monotherapy was the most common regimen, used by 49.8% of the whole sample. Among 198 participants on continuous medication whose regimen could be classified, 51.5% used SABA with or without oral corticosteroids. Mean pre-bronchodilator FEV₁ was 61.4% of predicted in those under 18 and 55.6% in adults, rising to 86.5% and 73.4% after bronchodilator. Post-bronchodilator FEV₁ stayed below 80% of predicted in 61.9% of adults and 32.5% of younger participants (p < 0.001).\n\nThe authors note that SABA monotherapy is discordant with current guideline recommendations. They stress that participants were selected for uncontrolled asthma and recent exacerbations, so the results describe a high-need subgroup rather than the overall burden of asthma in primary care. The lower post-bronchodilator FEV₁ in adults is hypothesis-generating and warrants longitudinal evaluation, they write. They say the data support education and system-level interventions to improve early diagnosis and access to ICS-containing therapy in primary care in low- and middle-income countries.",
+    "key_quote": "SABA monotherapy, which is discordant with current guideline recommendations, was the most frequent treatment regimen.",
+    "tags": [
+      "asthma",
+      "primary-care",
+      "trial",
+      "global-health",
+      "therapeutics"
+    ],
+    "people": [
+      "Ana Paula Tussi Leite",
+      "Frederico Friedrich",
+      "Tássia Rolim Camargo"
+    ],
+    "for_patients": "A study of 340 people with uncontrolled asthma at Brazilian primary care centres found frequent flare-ups and emergency visits, and that about half relied on reliever inhalers alone. The results apply to people whose asthma was poorly controlled.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-23T11:09:50+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "body length 388 words outside limits",
+        "Headline overstates the source: it says patients were \"mostly treated with SABA alone\". SABA monotherapy was the most frequent regimen at 49.8% of the whole sample, which is less than half, so it was not the majority. The body's wording, \"most common regimen\", is accurate, and the headline should match it."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228761/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43228761",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228761/",
+      "title": "Disease burden, lung function, and treatment patterns among patients with uncontrolled asthma in Brazilian primary care: baseline data from the CuidAR cluster-randomized trial.",
+      "author_name": "Ana Paula Tussi Leite, Frederico Friedrich, Tássia Rolim Camargo et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "extra": {
+        "journal": "NPJ primary care respiratory medicine",
+        "doi": "10.1038/s41533-026-00595-2",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "first_author": "Ana Paula Tussi Leite",
+        "authors": [
+          {
+            "name": "Ana Paula Tussi Leite",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Frederico Friedrich",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Tássia Rolim Camargo",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Géssica Luana Antunes",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Leonardo Duarte Santos",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Mariana Severo da Costa",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Lauren Sezera Costa",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Ingrid Rodrigues Fernandes",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Bruna Silveira da Rosa",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          },
+          {
+            "name": "Mariah Prata Soldi P Taube",
+            "affil": "Division of Pulmonology, Heart Institute (InCor), Hospital das Clínicas, University of São Paulo Medical School (HCFMUSP), São Paulo, SP, Brazil"
+          },
+          {
+            "name": "Marcus H Jones",
+            "affil": "School of Medicine, Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS), Porto Alegre, Brazil"
+          },
+          {
+            "name": "Álvaro A Cruz",
+            "affil": "ProAR Foundation and Federal University of Bahia, Salvador, Bahia, Brazil"
+          },
+          {
+            "name": "Paulo M Pitrez",
+            "affil": "Research Projects Office, Hospital Moinhos de Vento (HMV), Rua Ramiro Barcelos, 910, Porto Alegre, RS, 90035-001, Brazil"
+          }
+        ]
+      }
+    },
+    "status": "held"
+  },
+  {
+    "slug": "2026-12-23-meta-analysis-finds-no-significant-link-between-montelukast-type-drugs",
+    "headline": "Meta-analysis finds no significant link between montelukast-type drugs and psychiatric diagnoses in children, but a safety signal remains",
+    "dek": "An EAACI task force review of 70 studies found no statistically significant pooled association with composite neuropsychiatric events, though sleep and behavioural symptoms were repeatedly reported and evidence certainty is very low.",
+    "body": "A systematic review and meta-analysis by an EAACI task force has examined neuropsychiatric adverse events (NPAEs) in children treated with leukotriene receptor antagonists (LTRA), including montelukast. The findings were published in Pediatric Allergy and Immunology. The authors note that these drugs are widely used in children with asthma and allergic rhinitis, and that concerns about NPAEs have emerged while the evidence remains inconsistent.\n\nThe review included 70 studies of children and adolescents aged 0-19 years: 25 observational studies, 3 pooled analyses of 169 randomised controlled trials, 28 pharmacovigilance studies and 14 case reports or series. Meta-analyses used hazard ratios from longitudinal studies, while other designs were synthesised narratively.\n\nPooled analyses showed no statistically significant associations with composite NPAEs (HR 0.96, 95% CI 0.87-1.07), ADHD (HR 1.08, 95% CI 0.98-1.19), affective disorders (HR 1.25, 95% CI 0.89-1.78), psychotic symptoms (HR 1.35, 95% CI 0.70-2.58) or suicide/suicide attempts (HR 1.27, 95% CI 0.65-2.49). The authors noted that point estimates for affective disorders, psychotic symptoms and suicide/suicide attempts exceeded 1.0, with wide confidence intervals. A pooled estimate below 1.0 was seen for anxiety-related outcomes (HR 0.87, 95% CI 0.76-0.99), with very low certainty of evidence.\n\nProspective studies, pharmacovigilance data and case-control studies repeatedly reported symptom-level events, mainly sleep-related and behavioural. Pooled analyses of ICD-coded cohort studies showed no increased risk of severe psychiatric diagnoses, but few studies contributed and estimates for affective, psychotic and suicide outcomes were imprecise.\n\nThe authors concluded that the findings indicate a neuropsychiatric safety signal for montelukast and other LTRA in children, the magnitude and causality of which remain uncertain. Overall certainty of evidence is very low, and they said the absence of increased risk in ICD-coded analyses should not be interpreted as absence of harm.",
+    "key_quote": "the absence of increased risk in ICD-coded analyses should not be interpreted as absence of harm",
+    "tags": [
+      "asthma",
+      "paediatrics",
+      "therapeutics",
+      "guidelines"
+    ],
+    "people": [
+      "Katarzyna Moliszewska",
+      "Karolina Dumycz",
+      "Katarzyna Karwowska"
+    ],
+    "for_patients": "A review of 70 studies found no clear link between montelukast-type asthma and allergy medicines and serious psychiatric diagnoses in children. Sleep and behaviour problems were reported repeatedly, and the authors say the evidence is very uncertain.",
+    "category": "research",
+    "score": 8.0,
+    "created_at": "2026-12-23T11:10:05+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "headline missing or too long"
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229762/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "pubmed:43229762",
+      "source": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229762/",
+      "title": "A systematic review and meta-analysis on neuropsychiatric adverse events with leukotriene receptor antagonists in children: An EAACI task force report.",
+      "author_name": "Katarzyna Moliszewska, Karolina Dumycz, Katarzyna Karwowska et al.",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "extra": {
+        "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+        "doi": "10.1111/pai.70603",
+        "pub_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "first_author": "Katarzyna Moliszewska",
+        "authors": [
+          {
+            "name": "Katarzyna Moliszewska",
+            "affil": "Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland"
+          },
+          {
+            "name": "Karolina Dumycz",
+            "affil": "Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland"
+          },
+          {
+            "name": "Katarzyna Karwowska",
+            "affil": "Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland"
+          },
+          {
+            "name": "Dominika Ambrożej",
+            "affil": "Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland"
+          },
+          {
+            "name": "Leonard B Bacharier",
+            "affil": "Monroe Carell Jr Children's Hospital at Vanderbilt, Nashville, Tennessee, USA"
+          },
+          {
+            "name": "Paweł Majak",
+            "affil": "Department of Pediatric Pulmonology, Medical University of Lodz, Lodz, Poland"
+          },
+          {
+            "name": "Guy Hazan",
+            "affil": "The Faculty of Health Sciences, Ben-Gurion University, Beer-Sheva, Israel"
+          },
+          {
+            "name": "Amelia Licari",
+            "affil": "Pediatric Unit, Department of Clinical, Surgical, Diagnostic and Pediatric Sciences, University of Pavia, Pavia, Italy"
+          },
+          {
+            "name": "Eckard Hamelmann",
+            "affil": "Department of Paediatrics, Children's Center Bethel, University Hospital OWL University Bielefeld, Bielefeld, Germany"
+          },
+          {
+            "name": "Andre Moreira",
+            "affil": "EPIUnit-Institute of Public Health, University of Porto, Porto, Portugal"
+          },
+          {
+            "name": "Sophia Tsabouri",
+            "affil": "Department of Paediatrics, Child Health Department, School of Medicine, University of Ioannina, Ioannina, Greece"
+          },
+          {
+            "name": "Avraham Beigleman",
+            "affil": "The Kipper Institute of Allergy and Immunology, Schneider Children's Medical Center of Israel, Petach-Tikva, Israel"
+          },
+          {
+            "name": "Wojciech Feleszko",
+            "affil": "Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland"
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]

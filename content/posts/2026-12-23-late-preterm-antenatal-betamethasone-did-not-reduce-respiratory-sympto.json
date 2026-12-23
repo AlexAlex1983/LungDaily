@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto",
+  "headline": "Late preterm antenatal betamethasone did not reduce respiratory symptoms in school-age children",
+  "dek": "A follow-up of the ALPS trial found no difference in respiratory symptoms at age 6 or older, though exploratory analyses suggested fewer healthcare visits after betamethasone exposure.",
+  "body": "Antenatal betamethasone given in the late preterm period did not reduce respiratory symptoms in school-age children, according to a study in the Annals of the American Thoracic Society.\n\nThe ALPS Pulmonary Follow-up Study (ALPS FSP) prospectively enrolled participants from the Antenatal Late Preterm Steroids (ALPS) trial and their offspring. Researchers used caregiver text messaging to compare respiratory symptoms and healthcare use over one year in children aged 6 years or older who had been exposed to betamethasone or placebo before birth. Symptoms were assessed at six time points. The primary outcome was any respiratory symptoms during follow-up.\n\nOf 1,218 enrolled children, 587 (48.2%) completed all six assessments and were included in the primary analysis. The primary outcome did not differ between the betamethasone and placebo groups.\n\nIn exploratory secondary analyses, betamethasone exposure was associated with a lower proportion of doctor, urgent care or emergency department visits than placebo (20.5% vs 29.3%; adjusted risk ratio 0.73; 95% CI 0.54-0.97). Sensitivity analyses, which used inverse probability weighting to include all enrolled participants, gave similar results. They also showed lower respiratory medication prescribing in the betamethasone group (22.1% vs 29.4%; aRR 0.73, 95% CI 0.53-0.99). Other secondary outcomes were missed school days and hospitalisation.\n\nChildren with missing assessments were older and more likely to self-report as Black, to have secondhand smoke exposure, public insurance and a higher body mass index, and to have no history of breastfeeding.\n\nThe authors concluded that antenatal betamethasone did not improve the primary respiratory symptom outcome, and that the association with fewer healthcare visits as a secondary outcome warrants further confirmation.",
+  "key_quote": "Antenatal betamethasone did not improve the primary respiratory symptom outcome.",
+  "tags": [
+    "paediatrics",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Sharon McGrath-Morrow",
+    "Jessica A de Voest",
+    "Robert A Wise"
+  ],
+  "for_patients": "A follow-up of children whose mothers received a steroid (betamethasone) before late preterm birth found no difference in breathing symptoms at age 6 or older. Fewer healthcare visits were seen in the steroid group, but this needs confirming.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T11:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228882/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43228882",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228882/",
+    "title": "Late Preterm Antenatal Steroid Exposure and Respiratory Symptomatology in School-age Children.",
+    "author_name": "Sharon McGrath-Morrow, Jessica A de Voest, Robert A Wise et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "Annals of the American Thoracic Society",
+      "doi": "10.1093/annalsats/aaoag395",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Sharon McGrath-Morrow",
+      "authors": [
+        {
+          "name": "Sharon McGrath-Morrow",
+          "affil": "University of Pennsylvania and Division of Pulmonary and Sleep, Children's Hospital of Philadelphia, Philadelphia, PA"
+        },
+        {
+          "name": "Jessica A de Voest",
+          "affil": "George Washington University Biostatistics Center, Washington, DC"
+        },
+        {
+          "name": "Robert A Wise",
+          "affil": "Johns Hopkins University, Baltimore, MD"
+        },
+        {
+          "name": "Alan T N Tita",
+          "affil": "University of Alabama at Birmingham, Birmingham, AL"
+        },
+        {
+          "name": "Rebecca G Clifton",
+          "affil": "George Washington University Biostatistics Center, Washington, DC"
+        },
+        {
+          "name": "Elizabeth C Matsui",
+          "affil": "University of Texas at Austin, Austin, TX"
+        },
+        {
+          "name": "Sean C Blackwell",
+          "affil": "University of Texas Health Science Center at Houston-Children's Memorial Hermann Hospital, Houston, TX"
+        },
+        {
+          "name": "Monica Longo",
+          "affil": "Eunice Kennedy Shriver National Institute of Child Health and Human Development, Bethesda, MD"
+        },
+        {
+          "name": "Sabine Z Bousleiman",
+          "affil": "Columbia University, New York, NY"
+        },
+        {
+          "name": "Felecia Ortiz",
+          "affil": "University of Texas at Austin, Austin, TX"
+        },
+        {
+          "name": "Dwight J Rouse",
+          "affil": "Women and Infants Hospital of Rhode Island, Providence, RI"
+        },
+        {
+          "name": "Torri D Metz",
+          "affil": "University of Utah Health Sciences Center, Salt Lake City, UT"
+        },
+        {
+          "name": "George R Saade",
+          "affil": "University of Texas Medical Branch, Galveston, TX"
+        },
+        {
+          "name": "Maged M Costantine",
+          "affil": "Ohio State University, Columbus, OH"
+        },
+        {
+          "name": "Kent D Heyborne",
+          "affil": "University of Colorado School of Medicine, Anschutz Medical Campus, Aurora, CO"
+        },
+        {
+          "name": "John M Thorp",
+          "affil": "University of North Carolina at Chapel Hill, Chapel Hill, NC"
+        },
+        {
+          "name": "Kelly S Gibson",
+          "affil": "Case Western Reserve University, Cleveland, OH"
+        },
+        {
+          "name": "Geeta K Swamy",
+          "affil": "Duke University, Durham, NC"
+        },
+        {
+          "name": "William A Grobman",
+          "affil": "Northwestern University, Chicago, IL"
+        },
+        {
+          "name": "Yasser Y El-Sayed",
+          "affil": "Stanford University, Stanford, CA"
+        },
+        {
+          "name": "Cynthia Gyamfi-Bannerman",
+          "affil": "Columbia University, New York, NY"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
