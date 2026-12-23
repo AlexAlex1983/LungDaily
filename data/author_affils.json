@@ -690,5 +690,71 @@
   },
   "urn:li:person:kbf1lhXBd-": {
     "checked": true
+  },
+  "urn:li:person:kVVX9tAEQt": {
+    "checked": true
+  },
+  "urn:li:person:yr27ZV77Oa": {
+    "affils": [
+      "Division of Pulmonary, Allergy, Critical Care, and Sleep Medicine, University of Pittsburgh, Pittsburgh, PA, USA"
+    ]
+  },
+  "urn:li:person:xfsm0SWku9": {
+    "affils": [
+      "Samuel Bronfman Department of Medicine, Icahn School of Medicine, Mount Sinai Medical Center, New York, NY, USA"
+    ]
+  },
+  "urn:li:person:5mSRjCVfPG": {
+    "affils": [
+      "US Medical Affairs, R&D Global Medical, GSK, Durham, NC, USA"
+    ]
+  },
+  "urn:li:person:sLgq6AyprU": {
+    "affils": [
+      "Global Medical Affairs, Specialty Care, GSK, London, UK"
+    ]
+  },
+  "urn:li:person:qC_VtNojQZ": {
+    "affils": [
+      "Respiratory & Immunology Research Unit, Global Clinical Sciences, GSK, London, UK"
+    ]
+  },
+  "urn:li:person:wy8cdsKFPN": {
+    "affils": [
+      "Biostatistics, GSK, Bengaluru, Karnataka, India"
+    ]
+  },
+  "urn:li:person:f376s26u-W": {
+    "checked": true
+  },
+  "urn:li:person:tAWo4_xw1V": {
+    "affils": [
+      "George Washington University Biostatistics Center, Washington, DC"
+    ]
+  },
+  "urn:li:person:4g4A7uX6-B": {
+    "affils": [
+      "University of Alabama at Birmingham, Birmingham, AL"
+    ]
+  },
+  "urn:li:person:XSGo1G5VrC": {
+    "affils": [
+      "Columbia University, New York, NY"
+    ]
+  },
+  "urn:li:person:Mu-IRwBh6x": {
+    "affils": [
+      "Ohio State University, Columbus, OH"
+    ]
+  },
+  "urn:li:person:Dxk66hdvyF": {
+    "affils": [
+      "Duke University, Durham, NC"
+    ]
+  },
+  "urn:li:person:DdBHk4KBFL": {
+    "affils": [
+      "Northwestern University, Chicago, IL"
+    ]
   }
 }
