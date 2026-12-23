@@ -450,7 +450,8 @@
     "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg",
     "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg",
     "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": "globe/globe-02.jpg",
-    "2026-12-23-meta-analysis-finds-no-significant-link-between-montelukast-type-drugs": "pharma/pharma-10.jpg"
+    "2026-12-23-meta-analysis-finds-no-significant-link-between-montelukast-type-drugs": "pharma/pharma-10.jpg",
+    "2026-12-23-systematic-review-maps-lung-microbiota-differences-across-stable-and-e": "airways/airways-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -620,7 +621,7 @@
     "pharma/pharma-22.jpg": 302,
     "pollution/pollution-13.jpg": 318,
     "xray/xray-08.jpg": 169,
-    "airways/airways-01.jpg": 170,
+    "airways/airways-01.jpg": 452,
     "airways/airways-32.jpg": 171,
     "pharma/pharma-07.jpg": 313,
     "airways/airways-17.jpg": 173,
@@ -682,5 +683,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 451
+  "counter": 452
 }
