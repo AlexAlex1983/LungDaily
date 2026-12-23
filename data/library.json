@@ -449,7 +449,8 @@
     "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg",
     "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg",
     "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg",
-    "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": "globe/globe-02.jpg"
+    "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": "globe/globe-02.jpg",
+    "2026-12-23-meta-analysis-finds-no-significant-link-between-montelukast-type-drugs": "pharma/pharma-10.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -609,7 +610,7 @@
     "airways/airways-28.jpg": 425,
     "airways/airways-30.jpg": 437,
     "research/research-10.jpg": 324,
-    "pharma/pharma-10.jpg": 296,
+    "pharma/pharma-10.jpg": 451,
     "globe/globe-19.jpg": 160,
     "asthma/asthma-01.jpg": 361,
     "asthma/asthma-18.jpg": 363,
@@ -681,5 +682,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 450
+  "counter": 451
 }
