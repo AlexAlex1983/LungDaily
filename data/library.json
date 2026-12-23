@@ -448,7 +448,8 @@
     "2026-12-23-madhukar-pai-indian-tb-diagnostics-innovators-should-look-beyond-india": "xray/xray-07.jpg",
     "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg",
     "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg",
-    "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg"
+    "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg",
+    "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": "globe/globe-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -510,7 +511,7 @@
     "cells/cells-06.jpg": 442,
     "ctscan/ctscan-03.jpg": 402,
     "asthma/asthma-11.jpg": 419,
-    "globe/globe-02.jpg": 60,
+    "globe/globe-02.jpg": 450,
     "pharma/pharma-12.jpg": 353,
     "events/events-02.jpg": 62,
     "airways/airways-03.jpg": 281,
@@ -680,5 +681,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 449
+  "counter": 450
 }

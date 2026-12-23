@@ -1579,5 +1579,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-23T09:30:31+00:00"
+  },
+  "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": {
+    "kind": "policy",
+    "body": "government",
+    "subject": "",
+    "condition": "lung conditions",
+    "country": "",
+    "outcome": "proposed / consultation",
+    "date": "2026-12-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-23T14:37:33+00:00"
   }
 }
