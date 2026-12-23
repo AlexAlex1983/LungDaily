@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-23-systematic-review-maps-lung-microbiota-differences-across-stable-and-e",
+  "headline": "Systematic review maps lung microbiota differences across stable and exacerbated asthma and COPD",
+  "dek": "A review of 23 human observational studies describes distinct microbial patterns in asthma and COPD, though the authors say causal roles remain to be established.",
+  "body": "A systematic review published in the Canadian respiratory journal has examined how the lung microbiota changes between health, stable disease and exacerbations in asthma and chronic obstructive pulmonary disease (COPD). The authors, led by Dahbia Ines Dahmani, Mahmoud Rouabhia and John De Vos, said the ecological mechanisms behind the shift from eubiosis to dysbiosis remain poorly understood.\n\nThe team searched PubMed, EMBASE, Web of Science and the Cochrane Library for studies published between 2015 and 2025. Of 1366 records identified, 23 human observational studies were included. These used samples such as sputum, bronchoalveolar lavage, bronchial brushings or biopsies, and nasal and oropharyngeal swabs. Some studies exploring the gut-lung axis also used salivary, buccal or faecal samples. Microbial characterisation mainly relied on 16S rRNA gene sequencing, shotgun metagenomics or multiomics approaches.\n\nAccording to the results, samples from patients with stable asthma were frequently enriched in Haemophilus spp., particularly H. parainfluenzae, whereas Pseudomonas aeruginosa was more characteristic of advanced COPD and recurrent exacerbation. The comparison suggested greater taxonomic continuity between stable and exacerbated COPD, and more pronounced differences in community composition between stable and exacerbated asthma. The authors noted that the available data do not establish patient-level bacterial expansion or replacement.\n\nMoraxella catarrhalis was detected in both asthma and COPD exacerbations, which the authors said suggests potentially shared stress-associated microbial signatures. They cautioned that differences in sampling sites and taxonomic resolution limit direct comparisons.\n\nThe authors concluded that the findings support a model of disease-associated ecological transitions in the respiratory microbiota. These patterns may contribute to local inflammation and susceptibility to exacerbations, but their causal role remains to be established. They called for further longitudinal and functional studies to clarify host-microbe interactions and assess potential as biomarkers or therapeutic targets.",
+  "key_quote": "These microbial patterns may contribute to local inflammation and susceptibility to exacerbations, although their causal role remains to be established.",
+  "tags": [
+    "asthma",
+    "copd",
+    "diagnostics"
+  ],
+  "people": [
+    "Dahbia Ines Dahmani",
+    "Mahmoud Rouabhia",
+    "John De Vos"
+  ],
+  "for_patients": "A review of 23 studies found that the mix of bacteria in the lungs differs between asthma and COPD, and between stable disease and flare-ups. Researchers say it is not yet known whether these differences cause flare-ups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T17:13:26+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230798/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43230798",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230798/",
+    "title": "Systematic Review From Eubiosis to Inflammatory Dysbiosis: A Systematic Review of Lung Microbiota Transitions in Asthma and Chronic Obstructive Pulmonary Disease.",
+    "author_name": "Dahbia Ines Dahmani, Mahmoud Rouabhia, John De Vos et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-01-01T00:00:00+00:00",
+    "extra": {
+      "journal": "Canadian respiratory journal",
+      "doi": "10.1155/carj/2645518",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "first_author": "Dahbia Ines Dahmani",
+      "authors": [
+        {
+          "name": "Dahbia Ines Dahmani",
+          "affil": "Laboratory of Cell and Molecular Biology, University of Constantine 1 - Frères Mentouri, Constantine, 25000, Algeria, umc.edu.dz"
+        },
+        {
+          "name": "Mahmoud Rouabhia",
+          "affil": "Groupe de Recherche en Écologie Buccale (GREB), Faculty of Dentistry, Université Laval, Quebec City, Quebec, G1V 0A6, Canada, ulaval.ca"
+        },
+        {
+          "name": "John De Vos",
+          "affil": "Institute for Regenerative Medicine and Biotherapy (IRMB), University of Montpellier, INSERM, CHU Montpellier, Montpellier, 34295, Cedex 5, France, umontpellier.fr"
+        },
+        {
+          "name": "Arnaud Bourdin",
+          "affil": "Department of Respiratory Diseases, PhyMedExp, Montpellier University Hospital, INSERM U1046, CNRS UMR 9214, Montpellier, 34000, Cedex 5, France, chu-montpellier.fr"
+        },
+        {
+          "name": "Said Assou",
+          "affil": "Institute for Regenerative Medicine and Biotherapy (IRMB), University of Montpellier, INSERM, CHU Montpellier, Montpellier, 34295, Cedex 5, France, umontpellier.fr"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

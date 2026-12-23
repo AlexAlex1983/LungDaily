@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-23-combined-air-pollutant-exposure-linked-to-reduced-lung-function-in-mid",
+  "headline": "Combined air pollutant exposure linked to reduced lung function in middle-aged and older adults",
+  "dek": "A study of 21,339 Canadians aged 45 to 85 found that certain pollutant combinations were associated with lower lung function measures, in some cases at relatively low levels.",
+  "body": "Exposure to combined air pollutants is associated with reduced lung function in middle-aged and older adults, according to a study published online on 9 December in PLOS Global Public Health.\n\nUgochukwu Odimba, from Memorial University of Newfoundland in St John's, Canada, and colleagues examined the association between combined air pollutant exposure and lung function. The analysis included data from 21,339 people aged 45 to 85 who were participating in the Canadian Longitudinal Study on Aging.\n\nThe reference group had low nitrogen dioxide (NO2) and ozone (O3) exposure. Compared with this group, forced expiratory volume in 1 second (FEV1) was significantly lower among those with low NO2 and high O3 and particulate matter of 2.5 μm or less in aerodynamic diameter (PM2.5), and among those with high NO2. Forced vital capacity (FVC) was significantly lower in people exposed to low O3 and high NO2, high O3 and low PM2.5, or high O3 and PM2.5.\n\nThe FEV1/FVC ratio was significantly lower in groups with high exposure to all three pollutants, low O3 with high NO2 and PM2.5, and high NO2 but low PM2.5. For FEV1 and FVC, greater reductions in lung function were seen in males than in females.\n\n\"One of the most interesting findings was that reduced lung function was observed even at relatively low pollutant levels within the mixtures, often at or below current air quality standards,\" Odimba said in a statement. He added that this suggests relatively low levels of air pollution may have important implications for respiratory health when multiple pollutants are considered together rather than individually.",
+  "key_quote": "reduced lung function was observed even at relatively low pollutant levels within the mixtures",
+  "tags": [
+    "air-pollution",
+    "diagnostics"
+  ],
+  "people": [
+    "Ugochukwu Odimba"
+  ],
+  "for_patients": "A Canadian study of more than 21,000 middle-aged and older adults found that breathing a mix of air pollutants was linked to lower lung function, in some cases even at lower pollution levels.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T17:13:17+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.pulmonologyadvisor.com/news/combinations-of-air-pollutants-linked-to-reduced-lung-function/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3fa35abe8fde408d",
+    "source": "rss",
+    "url": "https://www.pulmonologyadvisor.com/news/combinations-of-air-pollutants-linked-to-reduced-lung-function/",
+    "title": "Combinations of Air Pollutants Linked to Reduced Lung Function",
+    "author_name": "Pulmonology Advisor",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "In about 21,000 adults aged 45-85 in the Canadian Longitudinal Study on Aging, combined exposure to ozone, nitrogen dioxide and PM2.5 was associated with lower FEV1 and FVC. The underlying study was published in PLOS Global Public Health on 9 December 2026.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
