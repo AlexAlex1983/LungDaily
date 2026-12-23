@@ -447,7 +447,8 @@
     "2026-12-22-canada-unveils-first-national-tuberculosis-strategy-targeting-eliminat": "globe/globe-14.jpg",
     "2026-12-23-madhukar-pai-indian-tb-diagnostics-innovators-should-look-beyond-india": "xray/xray-07.jpg",
     "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg",
-    "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg"
+    "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg",
+    "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -602,7 +603,7 @@
     "pharma/pharma-17.jpg": 444,
     "tobacco/tobacco-05.jpg": 152,
     "pollution/pollution-06.jpg": 303,
-    "research/research-02.jpg": 323,
+    "research/research-02.jpg": 449,
     "pharma/pharma-08.jpg": 447,
     "airways/airways-28.jpg": 425,
     "airways/airways-30.jpg": 437,
@@ -679,5 +680,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 448
+  "counter": 449
 }
