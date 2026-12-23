@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-23-taiwan-health-groups-urge-localised-air-quality-health-index-and-more",
+  "headline": "Taiwan health groups urge localised air quality health index and more traffic monitoring stations",
+  "dek": "Medical and public health groups asked the Ministry of Environment to introduce a localised AQHI by the end of next year and expand traffic air quality monitoring nationwide.",
+  "body": "Medical and public health groups called on Taiwan's Ministry of Environment to introduce a localised air quality health index (AQHI) by the end of next year and to set up traffic air quality monitoring stations nationwide. The Taiwan Association of Obstetrics and Gynecology, Taiwan Society of Perinatology, Air Clean Taiwan and Changhua Medical Alliance made the call at a news conference at the Legislative Yuan.\n\nThe groups want the AQHI to replace the current air quality index (AQI), which they said should be gradually phased out. Air Clean Taiwan founding chairman Yeh Guang-perng said the AQI is based solely on the highest index value among individual pollutants, whereas the AQHI integrates the health risks of several pollutants, including PM2.5, ozone and nitrogen dioxide. He noted that the government began promoting a localised AQHI in 2014 and that the National Health Research Institutes published a study on it in 2023.\n\nYeh said only eight of the ministry's 80 monitoring stations track traffic-related pollution, all of them in the six special municipalities. He urged stations in every county and city, and real-time sensors near hospitals, schools and long-term care facilities.\n\nTaiwan Association of Obstetrics and Gynecology secretary-general Huang Chien-pei said switching to the AQHI would help people understand how air pollution affects their health. KMT Legislator Chen Ching-hui, citing a US study, said pregnant women repeatedly exposed to high ozone and PM2.5 concentrations between the ninth and 14th weeks of pregnancy were 2.81 times more likely to give birth prematurely. She asked the environment and health ministries to announce a pilot timeline.\n\nKMT Legislator Lo Ting-wei called for a review of gaps in the traffic monitoring network. Liu Chien-kuo, Yunlin County commissioner-elect, said he would seek to make Yunlin a pilot county. TPP Legislator Chiu Hui-ju called for subsidised micro-sensors in long-term care facilities.",
+  "key_quote": "AQHI integrates the health risks posed by multiple pollutants, including fine particulate matter (PM2.5), ozone and nitrogen dioxide",
+  "tags": [
+    "air-pollution",
+    "policy"
+  ],
+  "people": [
+    "Yeh Guang-perng",
+    "Huang Chien-pei",
+    "Chen Ching-hui",
+    "Lo Ting-wei",
+    "Liu Chien-kuo",
+    "Chiu Hui-ju"
+  ],
+  "for_patients": "Health groups in Taiwan are asking the government to adopt an air quality index that reflects the combined health risks of several pollutants, and to add more monitoring near traffic, hospitals, schools and care homes.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-23T08:15:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869978"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:3ca529ce45ba0bf6",
+    "source": "rss",
+    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869978",
+    "title": "Health groups call for better air pollution monitoring",
+    "author_name": "Taipei Times",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Taiwanese obstetric, perinatal and clean-air groups urged the Ministry of Environment to replace the current AQI with a localized Air Quality Health Index by the end of next year and to set up traffic air quality monitoring stations nationwide. They noted only 8 of the ministry's 80 monitoring stations track traffic pollution and highlighted exposure risks in early pregnancy.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

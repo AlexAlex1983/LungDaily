@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Wednesday, 23 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Latin America and the Caribbean Launch Plan to Halve Air Pollution Deaths by 2040",
+      "url": "https://healthpolicy-watch.news/latin-america-and-caribbean-launch-plan-to-halve-air-pollution-deaths-by-2040/",
+      "publisher": "Health Policy Watch",
+      "published_date": "2026-12-22",
+      "topic": "air_pollution",
+      "summary": "PAHO's Roadmap on Air Quality and Health for Latin America and the Caribbean (2026-2031) is the first WHO regional plan built on the 2025 World Health Assembly goal of halving the share of deaths from human-made air pollution by 2040 versus 2015. It includes a target to train 6,000 health professionals in air quality by 2031 and to phase out polluting household cooking fuels in 14 priority countries. Air pollution kills more than 300,000 people a year in the region."
+    },
+    {
+      "title": "Health groups call for better air pollution monitoring",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869978",
+      "publisher": "Taipei Times",
+      "published_date": "2026-12-23",
+      "topic": "air_pollution",
+      "summary": "Taiwanese obstetric, perinatal and clean-air groups urged the Ministry of Environment to replace the current AQI with a localized Air Quality Health Index by the end of next year and to set up traffic air quality monitoring stations nationwide. They noted only 8 of the ministry's 80 monitoring stations track traffic pollution and highlighted exposure risks in early pregnancy."
+    },
+    {
+      "title": "Smokers barely get lung cancer screening — and it's not their fault",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/",
+      "publisher": "STAT",
+      "published_date": "2026-12-22",
+      "topic": "lung_cancer",
+      "summary": "An opinion piece by Sana Raoof argues that low uptake of lung cancer screening is partly because, unlike other USPSTF grade A/B cancer screens, it is not a HEDIS quality measure. The author says adding it would incentivise health systems and could deliver large reductions in lung cancer mortality."
+    }
+  ]
+}
