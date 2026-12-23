@@ -1591,5 +1591,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-23T14:37:33+00:00"
+  },
+  "2026-12-23-chmp-backs-taletrectinib-for-advanced-ros1-positive-non-small-cell-lun": {
+    "kind": "approval",
+    "body": "European Medicines Agency's Committee for Medicinal Products for Human Use (CHMP)",
+    "subject": "taletrectinib",
+    "condition": "advanced ROS1-positive non-small cell lung cancer",
+    "country": "European Union",
+    "outcome": "recommended for approval",
+    "date": "2026-12-23",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-23T21:10:00+00:00"
   }
 }
