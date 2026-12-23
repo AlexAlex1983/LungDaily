@@ -812,5 +812,27 @@
     "title": "[Comment] Expanding the treatment options for COPD",
     "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00366-8/fulltext?rss=yes",
     "why": "writer: Only the opening paragraph of a comment piece; too thin for article"
+  },
+  {
+    "at": "2026-12-23T14:29:20+00:00",
+    "id": "x:2135734235411706051",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "Stephen V Liu, MD",
+    "title": "Review in @ClinicalLung on amivantamab- and lazertinib- based regimens for CNS metastases in EGFR mutant NSCLC. Both agents have some CNS efficacy and growing d",
+    "url": "https://x.com/StephenVLiu/status/2135734235411706051",
+    "why": "writer: Brief teaser post with one-line conclusion; too thin for a full article"
+  },
+  {
+    "at": "2026-12-23T14:29:22+00:00",
+    "id": "x:2135737340085584326",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "Breathe: Lung growth and repair continue beyond early childhood. Recognising this extended window has important implications for clinical practice and public he",
+    "url": "https://x.com/ERSpublications/status/2135737340085584326",
+    "why": "writer: Teaser post with one general claim and a link, no study details"
   }
 ]

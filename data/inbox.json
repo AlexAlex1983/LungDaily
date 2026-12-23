@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "rss:3fa35abe8fde408d",
+    "source": "rss",
+    "url": "https://www.pulmonologyadvisor.com/news/combinations-of-air-pollutants-linked-to-reduced-lung-function/",
+    "title": "Combinations of Air Pollutants Linked to Reduced Lung Function",
+    "text": "ARTICLE PAGE TEXT:\nHealthDay News — Exposure to combined air pollutants is associated with reduced lung function in middle-aged and older adults, according to a study published online Dec. 9 in PLOS Global Public Health .\nUgochukwu Odimba, from the Memorial University of Newfoundland in St. John’s, Canada, and colleagues examined the association between exposure to combined air pollutants and lung function. Analysis included data from 21,339 people (aged 45 to 85) participating in the Canadian Longitudinal Study on Aging.\nThe researchers found compared with the reference group (low nitrogen dioxide [NO 2 ] and ozone [O 3 ] exposure), forced expiratory volume in 1 second (FEV 1 ) was significantly lower among those with low NO 2 and high O 3 and particulate matter ≤2.5 μm in aerodynamic diameter (PM 2.5 ), as well as among those with high NO 2 . Forced vital capacity (FVC) was significantly lower in people exposed to low O 3 and high NO 2 , high O 3 and low PM 2.5 , or high O 3 and PM 2.5 . In groups with high exposure to all three pollutants, low O 3 with high NO 2 and PM 2.5 , and high NO 2 but low PM 2.5 , FEV 1 /FVC was significantly lower. For FEV 1 and FVC, greater reductions in lung function were seen in males than in females.\n“One of the most interesting findings was that reduced lung function was observed even at relatively low pollutant levels within the mixtures, often at or below current air quality standards,” Odimba said in a statement. “This suggests that relatively low levels of air pollution may have important implications for respiratory health when multiple air pollutants are considered together rather than individually.”",
+    "author_name": "Pulmonology Advisor",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "In about 21,000 adults aged 45-85 in the Canadian Longitudinal Study on Aging, combined exposure to ozone, nitrogen dioxide and PM2.5 was associated with lower FEV1 and FVC. The underlying study was published in PLOS Global Public Health on 9 December 2026.",
+      "page_fetched": true
+    },
+    "collected_at": "2026-12-23T14:28:42+00:00"
+  }
+]

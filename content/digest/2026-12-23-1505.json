@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Wednesday, 23 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Biologics Win as Add-On Against Asthma Exacerbations",
+      "url": "https://www.medscape.com/viewarticle/biologics-win-add-against-asthma-exacerbations-2026a1001ds4",
+      "publisher": "Medscape",
+      "published_date": "2026-12-23",
+      "topic": "asthma",
+      "summary": "Data presented at the ACAAI 2026 Annual Meeting showed biologics gave the largest relative reduction in asthma exacerbations when added after ICS/LABA, compared with adding a LAMA or azithromycin. The authors suggest considering a biologic for patients with persistent exacerbations after inhaler therapy is optimised."
+    },
+    {
+      "title": "Air pollution and interstitial lung disease outcomes: A systematic review and meta-analysis",
+      "url": "https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag390/9263172",
+      "publisher": "Annals of the American Thoracic Society",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "A systematic review and meta-analysis found that air pollution, especially PM2.5, is consistently associated with higher incidence of fibrotic interstitial lung disease and worse outcomes, including lung function decline, exacerbations, hospitalisations and mortality. The authors describe air pollution as a potentially modifiable risk factor."
+    },
+    {
+      "title": "Combinations of Air Pollutants Linked to Reduced Lung Function",
+      "url": "https://www.pulmonologyadvisor.com/news/combinations-of-air-pollutants-linked-to-reduced-lung-function/",
+      "publisher": "Pulmonology Advisor",
+      "published_date": "2026-12-22",
+      "topic": "air_pollution",
+      "summary": "In about 21,000 adults aged 45-85 in the Canadian Longitudinal Study on Aging, combined exposure to ozone, nitrogen dioxide and PM2.5 was associated with lower FEV1 and FVC. The underlying study was published in PLOS Global Public Health on 9 December 2026."
+    },
+    {
+      "title": "Smokers barely get lung cancer screening - and it's not their fault",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/",
+      "publisher": "STAT",
+      "published_date": "2026-12-22",
+      "topic": "lung_cancer",
+      "summary": "An opinion piece argues that low uptake of lung cancer screening in the US is driven partly by policy, because lung screening, unlike other USPSTF-recommended cancer screens, is not a HEDIS quality measure. The author argues that raising screening rates to those of other cancer screens could substantially cut lung cancer deaths."
+    }
+  ]
+}
