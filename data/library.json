@@ -445,7 +445,8 @@
     "2026-12-22-mohsen-sadatsafavi-ubc-s-amin-adibi-wins-ml4h-2026-best-paper-award": "data/data-02.jpg",
     "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": "pharma/pharma-17.jpg",
     "2026-12-22-canada-unveils-first-national-tuberculosis-strategy-targeting-eliminat": "globe/globe-14.jpg",
-    "2026-12-23-madhukar-pai-indian-tb-diagnostics-innovators-should-look-beyond-india": "xray/xray-07.jpg"
+    "2026-12-23-madhukar-pai-indian-tb-diagnostics-innovators-should-look-beyond-india": "xray/xray-07.jpg",
+    "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -601,7 +602,7 @@
     "tobacco/tobacco-05.jpg": 152,
     "pollution/pollution-06.jpg": 303,
     "research/research-02.jpg": 323,
-    "pharma/pharma-08.jpg": 293,
+    "pharma/pharma-08.jpg": 447,
     "airways/airways-28.jpg": 425,
     "airways/airways-30.jpg": 437,
     "research/research-10.jpg": 324,
@@ -677,5 +678,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 446
+  "counter": 447
 }
