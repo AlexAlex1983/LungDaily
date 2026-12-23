@@ -456,9 +456,11 @@ def enrich(item: dict) -> None:
     """News-feed items are often just a headline, and many posts only announce a report with a link
     (e.g. "The GOLD 2027 Report is out: <link>"): add the linked page's own text before writing."""
     ex = item.get("extra", {})
-    if ex.get("page_fetched") or len(item.get("text") or "") >= 400:
+    long_text = len(item.get("text") or "") >= 400
+    if ex.get("page_fetched") or (long_text and item["source"] != "rss"):
         return
-    from .sources.page import fetch_text
+    from .author_tags import cap_authors
+    from .sources.page import citation_authors, extract_text, fetch_page, fetch_text
     if item["source"] in ("x", "linkedin"):
         links = [u for u in ex.get("links") or re.findall(r"https?://[^\s)\]>\"']+", item.get("text") or "")
                  if not any(h in u.lower() for h in SOCIAL_HOSTS)]
@@ -473,8 +475,16 @@ def enrich(item: dict) -> None:
         return
     if item["source"] != "rss":
         return
-    url, text = fetch_text(item.get("url", ""))
+    url, page_html = fetch_page(item.get("url", ""))
     item.setdefault("extra", {})["page_fetched"] = True
+    authors = citation_authors(page_html)
+    if authors:         # a journal article: news feeds leave its author list out (used for LinkedIn tags)
+        item["extra"]["authors"] = cap_authors(authors)
+        log.info("Page authors found (%d, %d with an institution): %s", len(authors),
+                 sum(bool(a["affil"]) for a in authors), item.get("title", "")[:80])
+    if long_text:       # the feed's own text is enough
+        return
+    text = extract_text(page_html) if page_html else ""
     if url and url != item.get("url") and any(h in (item.get("url") or "") for h in ("bing.com", "news.google.")):
         item["url"] = url          # link the original article, not the aggregator redirect
     if word_count(text) >= 60:
