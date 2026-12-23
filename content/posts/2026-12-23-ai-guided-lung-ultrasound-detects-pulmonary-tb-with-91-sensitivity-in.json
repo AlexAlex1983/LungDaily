@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-23-ai-guided-lung-ultrasound-detects-pulmonary-tb-with-91-sensitivity-in",
+  "headline": "AI-guided lung ultrasound detects pulmonary TB with 91% sensitivity in Benin study",
+  "dek": "A cross-sectional study of adults with presumptive TB in Benin reports that a deep learning suite applied to lung ultrasound images reached a sensitivity of 0.91 and a specificity of 0.85.",
+  "body": "Researchers have evaluated point-of-care lung ultrasound (LUS) as a sputum-free screening tool for pulmonary tuberculosis (TB), using both expert and artificial intelligence (AI) interpretation. The work is reported in a study published on nature.com.\n\nThe cross-sectional study included adults with presumptive TB at a tertiary centre in urban Benin. A trained healthcare worker performed a standardised 14-point sliding scan LUS protocol. Two blinded, independent readers reviewed the images. A same-day single sputum Xpert MTB/RIF Ultra test served as the microbiological reference standard.\n\nThe team introduced ULTR-AI (ultrasound-led TB recognition using AI), a suite of three deep learning models. ULTR-AI predicts TB directly from images. ULTR-AI[signs] first integrates human-recognisable pathological signs and then predicts TB risk using a simpler machine learning model. ULTR-AI[max] takes the higher TB risk score from the other two.\n\nOf 760 people screened, 504 were analysed, and 192 (38%) had bacteriologically confirmed TB. ULTR-AI[max] reached a sensitivity of 0.91 (95% CI, 0.90–0.96) and a specificity of 0.85 (95% CI, 0.74–0.88), with an AUROC of 0.93 (95% CI 0.92–0.95).\n\nThe authors describe the findings as proof of concept for point-of-care testing with minimal infrastructure in this specific high-burden population, and state that external validation in diverse populations is crucial to confirm clinical utility.",
+  "key_quote": "This study provides proof-of-concept of AI-guided lung ultrasound, enabling point-of-care testing with minimal infrastructure for sputum-free TB screening in this specific high-burden population.",
+  "tags": [
+    "tb",
+    "ai",
+    "diagnostics",
+    "screening",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "In a study in Benin, lung ultrasound scans read with artificial intelligence identified most people with confirmed TB without needing a sputum sample. The authors say the results must be confirmed in other populations.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T20:10:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.nature.com/articles/s44528-026-00053-y"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:608051be06b1ba69",
+    "source": "rss",
+    "url": "https://www.nature.com/articles/s44528-026-00053-y",
+    "title": "Lung ultrasound for the detection of pulmonary tuberculosis using expert and AI-guided interpretation",
+    "author_name": "Nature",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T06:08:46+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true,
+      "authors": [
+        {
+          "name": "Veronique Suttels",
+          "affil": "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        },
+        {
+          "name": "Trevor James Brokowski",
+          "affil": "Yale School of Medicine, Department of Biomedical Informatics & Data Science, New Haven, USA"
+        },
+        {
+          "name": "Ablo Prudence Wachinou",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Julia Wolleb",
+          "affil": "Yale School of Medicine, Department of Biomedical Informatics & Data Science, New Haven, USA"
+        },
+        {
+          "name": "Aboudou Rasisou Hada",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Jacques Daniel Du Toit",
+          "affil": "MRC Wits Rural Public Health and Health Transitions Research Unit (Agincourt), Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa"
+        },
+        {
+          "name": "Arnauld Attannon Fiogbe",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Brice Guendehou",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Frederic Alovokpinhou",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Fadyl Sefou",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Ginette Makpemikpa",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Cécile Bessat",
+          "affil": "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        },
+        {
+          "name": "Alexia Roux",
+          "affil": "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        },
+        {
+          "name": "Elena Garcia",
+          "affil": "Emergency department, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        },
+        {
+          "name": "Thomas Brahier",
+          "affil": "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        },
+        {
+          "name": "Onya Opota",
+          "affil": "Institute of Microbiology University of Lausanne and University Hospital Centre, Lausanne, Switzerland"
+        },
+        {
+          "name": "Jonathan Doenz",
+          "affil": "Intelligent Global Health Research Group, Swiss Institute of Technology (EPFL), Lausanne, Switzerland"
+        },
+        {
+          "name": "Julien Vignoud",
+          "affil": "Intelligent Global Health Research Group, Swiss Institute of Technology (EPFL), Lausanne, Switzerland"
+        },
+        {
+          "name": "Gildas Agodokpessi",
+          "affil": "National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin"
+        },
+        {
+          "name": "Dissou Affolabi",
+          "affil": "National Reference Laboratory for Mycobacteriology, Cotonou, Benin"
+        },
+        {
+          "name": "Mary-Anne Hartley",
+          "affil": "Intelligent Global Health Research Group, Swiss Institute of Technology (EPFL), Lausanne, Switzerland"
+        },
+        {
+          "name": "Noemie Boillat-Blanco",
+          "affil": "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland"
+        }
+      ]
+    }
+  },
+  "figure": {
+    "file": "2026-12-23-ai-guided-lung-ultrasound-detects-pulmonary-tb-with-91-sensitivity-in.jpg",
+    "caption": "Fig. 1 : Summary of LUS acquisition and human interpretation.",
+    "credit": "Nature",
+    "licence": "CC BY 4.0",
+    "source_url": "https://www.nature.com/articles/s44528-026-00053-y"
+  },
+  "status": "ready"
+}
