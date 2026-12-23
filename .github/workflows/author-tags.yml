@@ -44,7 +44,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Look up authors and email the list
         env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}

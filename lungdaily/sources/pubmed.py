@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 from ..util import iso, load_yaml, log, parse_date, settings
-from ..author_tags import clean_affil
+from ..author_tags import cap_authors, clean_affil
 from . import make_item
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -94,8 +94,7 @@ def parse_efetch(xml_text: str) -> list[dict]:
             author_name=", ".join(authors[:3]) + (" et al." if len(authors) > 3 else ""),
             published_at=iso(date),
             extra={"journal": journal, "doi": doi, "pub_types": pubtypes, "first_author": authors[0] if authors else "",
-                   # first 20 and the last (senior) author, for LinkedIn tags
-                   "authors": people if len(people) <= 21 else people[:20] + people[-1:]},
+                   "authors": cap_authors(people)},      # for LinkedIn tags
         ))
     log.info("PubMed: %d papers", len(items))
     return items

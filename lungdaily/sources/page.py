@@ -114,8 +114,8 @@ def extract_text(page_html: str) -> str:
     return out[:MAX_CHARS].rsplit(" ", 1)[0] if len(out) > MAX_CHARS else out
 
 
-def fetch_text(url: str) -> tuple[str, str]:
-    """Returns (final_url, text). Empty text when the page can't be read."""
+def fetch_page(url: str) -> tuple[str, str]:
+    """Returns (final_url, html). Empty html when the page can't be read."""
     url = real_url(url)
     if not url.startswith("http"):
         return url, ""
@@ -130,4 +130,33 @@ def fetch_text(url: str) -> tuple[str, str]:
         return url, ""
     if "html" not in r.headers.get("content-type", "html"):
         return final, ""
-    return final, extract_text(r.text)
+    return final, r.text
+
+
+def fetch_text(url: str) -> tuple[str, str]:
+    """Returns (final_url, text). Empty text when the page can't be read."""
+    final, page_html = fetch_page(url)
+    return final, extract_text(page_html) if page_html else ""
+
+
+_META = re.compile(r"(?is)<meta\s+[^>]*>")
+_ATTR = re.compile(r"""(?is)\b(name|property|content)\s*=\s*(?:"([^"]*)"|'([^']*)')""")
+
+
+def citation_authors(page_html: str) -> list[dict]:
+    """Authors of a journal article from its Google Scholar meta tags (citation_author, each followed by its
+    citation_author_institution tags), as [{name, affil}] in paper order. News pages don't have these tags."""
+    from ..author_tags import clean_affil
+    out: list[dict] = []
+    for m in _META.finditer(page_html or ""):
+        attrs = {a.group(1).lower(): html.unescape(a.group(2) if a.group(2) is not None else a.group(3))
+                 for a in _ATTR.finditer(m.group(0))}
+        name, content = (attrs.get("name") or attrs.get("property") or "").lower(), attrs.get("content", "").strip()
+        if not content:
+            continue
+        if name == "citation_author":
+            last, _, first = content.partition(",")          # "Rossi, Anna" -> "Anna Rossi"
+            out.append({"name": " ".join(f"{first} {last}".split()), "affil": ""})
+        elif name == "citation_author_institution" and out and not out[-1]["affil"]:
+            out[-1]["affil"] = clean_affil(content)
+    return out

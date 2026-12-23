@@ -248,24 +248,23 @@ def linkedin_mentions(rec: dict, limit: int = 3) -> list[tuple[str, str, bool]]:
     text = " ".join([rec.get("headline", ""), rec.get("body", ""), " ".join(rec.get("people") or [])])
     # People first (authors in paper order: first, last, then the rest), then organisations.
     # A person at a different institution from the paper's author of that name is a namesake: no tag.
-    from .author_tags import fits, paper_authors, same_name
+    from .author_tags import match_saved, paper_authors, same_name
     authors = paper_authors(rec)
     order = authors[:1] + (authors[-1:] if len(authors) > 1 else []) + authors[1:-1]
-    named = [{"name": p} for p in rec.get("people") or []]
-    ranked = []
-    for v in voices:
-        person = not v.get("linkedin_id")
-        in_text = any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v))
-        if not person:
-            if in_text:
-                ranked.append((1, 0, v))
+    persons = [v for v in voices if not v.get("linkedin_id")]
+    ranked = [(1, 0, v) for v in voices if v.get("linkedin_id")
+              and any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v))]
+    for i, a in enumerate(order):
+        v = match_saved(a["name"], a.get("affil", ""), persons)
+        if v:
+            ranked.append((0, i, v))
+    for v in persons:       # named in the text, and not one of the authors handled above
+        if any(same_name(a["name"], n) for a in order for n in names(v)):
             continue
-        hits = [i for i, a in enumerate(order) if any(same_name(a["name"], n) for n in names(v))]
-        if hits:
-            ok = [i for i in hits if fits(v, order[i].get("affil", ""))]
-            if ok:
-                ranked.append((0, ok[0], v))
-        elif in_text or any(same_name(p["name"], n) for p in named for n in names(v)):
+        if any(o is not v and o.get("linkedin_person_urn") != v.get("linkedin_person_urn") and same_name(o["name"], v["name"]) for o in persons):
+            continue        # two saved people with this name: not sure which one
+        if (any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in names(v))
+                or any(same_name(p, n) for p in rec.get("people") or [] for n in names(v))):
             ranked.append((0, 99, v))
     orgs = 0
     for is_org, _, v in sorted(ranked, key=lambda r: r[:2]):
@@ -333,6 +332,7 @@ def post_via_make(rec: dict, url: str, image_url: str, hashtags: list[str], max_
     if r.status_code >= 400:
         log.warning("LinkedIn via Make failed: %s %s", r.status_code, " ".join(r.text.split())[:300])
         return None
+    log.info("LinkedIn via Make: %d person tag(s)", sum(":person:" in m[1] for m in mentions))
     return "make"
 
 

@@ -277,13 +277,66 @@ for _a, _b, _want in [("Guy G Brusselle", "Guy Brusselle", True), ("Juan C. Cele
                       ("Manuel López-Meseguer", "Manuel López Meseguer, MD, PhD", True), ("Philip W Stone", "Philip John Stone", False),
                       ("J Smith", "John Smith", False), ("Wei Wang", "Wei Zhang", False)]:
     assert _at.same_name(_a, _b) is _want, (_a, _b)
-assert _at.same_place("University of Leeds", "School of Medicine, University of Leeds, Leeds, UK.")
-assert not _at.same_place("University of Leeds", "University of Oxford, UK")
-assert not _at.same_place("University Hospital", "University Hospital, Ghent, Belgium"), "generic words prove nothing"
+assert _at.initial_name("M Kerr", "Mark Kerr") and _at.initial_name("M. J. Kerr", "Mary Kerr") and not _at.initial_name("M Kerr", "Paul Kerr")
+assert not _at.initial_name("Mark Kerr", "Mark Kerr") and not _at.initial_name("M Kerr", "Mark Kerrigan")
+for _a, _b, _want in [
+        ("School of Medicine, University of Leeds, Leeds, UK", "Professor at Leeds University", True),
+        ("Universität Zürich, Zürich, Switzerland", "Experience: University of Zurich · Location: Zurich", True),
+        ("King's College London, London, UK", "Reader - King\u2019s College London", True),
+        ("Johns Hopkins University School of Medicine, Baltimore, MD", "Johns Hopkins University", True),
+        ("AstraZeneca, Gothenburg, Sweden", "Director - AstraZeneca | LinkedIn", True),
+        ("University College London, London, UK", "Imperial College London", False),
+        ("Massachusetts General Hospital, Boston, Massachusetts", "Acme Bank · Location: Boston, Massachusetts", False),
+        ("Boston University, Boston, MA", "Boston Children's Hospital", False),
+        ("University of Hong Kong, China", "Chinese University of Hong Kong", False),
+        ("University of York, UK", "New York University", False),
+        ("Hong Kong University, China", "Hong Kong University of Science and Technology", False),
+        ("University of California, San Francisco, CA", "University of California, San Diego", False),
+        ("University of California, San Francisco, CA", "University of California, San Francisco", True),
+        ("Medical Affairs, GSK, Durham, NC, USA", "Senior Director - GSK | LinkedIn", True),
+        ("Medical Affairs, GSK, Durham, NC, USA", "Director, Acme, Durham, NC, USA", False),
+        ("Cape Town, South Africa", "Engineer in Cape Town", False),
+        ("Institute of General Practice, University of Leeds, UK", "Institute of General Practice, Ghent University", False),
+        ("University of Leeds, UK", "Engineer · Location: Leeds", False),
+        ("Department of Respiratory Medicine, London, UK", "Department of Respiratory Medicine, London", False)]:
+    assert _at.has_institution(_a, _b) is _want, (_a, _b, _at.institutions(_a))
+_bv = [{"title": "Mark Kerr - Consultant - Leeds Teaching Hospitals | LinkedIn", "url": "https://uk.linkedin.com/in/mark-kerr-1?trk=x",
+        "description": "Experience: <strong>University of Leeds</strong> · Location: Leeds"},
+       {"title": "Mike Kerr - Engineer | LinkedIn", "url": "https://www.linkedin.com/in/mike-kerr", "description": "Acme Ltd · Location: Leeds"},
+       {"title": "Mark Kerr | Leeds", "url": "https://example.com/mark", "description": "University of Leeds"}]
+_pk = {"name": "M Kerr", "affil": "School of Medicine, University of Leeds, Leeds, UK"}
+assert [c["url"] for c in _at.judge(_pk, _bv)] == ["https://www.linkedin.com/in/mark-kerr-1/"], _at.judge(_pk, _bv)
+assert _at.brave_query(_pk) == '"kerr" university leeds site:linkedin.com/in', _at.brave_query(_pk)
+assert _at.judge({"name": "Mark Kerr", "affil": "", "evidence": "Said Mark Kerr of Leeds Teaching Hospitals."}, _bv)
+assert not _at.judge({"name": "Mike Kerr", "affil": "", "evidence": "The engineer from Leeds, Mike Kerr, said"}, _bv), "a job title is no institution"
+assert _at._named_in("AstraZeneca", "Ada First of AstraZeneca said") and not _at._named_in("Senior Teller", "Ada First of Leeds said")
+# saved people: exactly one must fit
+_sv = lambda u, n, *a: {"name": n, "linkedin_name": n, "linkedin_person_urn": u, "affils": list(a)}
+_l1, _l2 = _sv("1", "Mark Kerr", "Leeds Institute of Medical Research, University of Leeds"), _sv("2", "Mary Kerr", "University of Leeds")
+assert _at.match_saved("M Kerr", _pk["affil"], [_l1]) is _l1 and _at.match_saved("M Kerr", _pk["affil"], [_l1, _l2]) is None
+assert _at.match_saved("M Kerr", "University of Oxford", [_l1]) is None and _at.match_saved("Mark Kerr", "University of Oxford", [_l1]) is None
+assert _at.match_saved("Mark Kerr", "", [_l1]) is None and _at.match_saved("Mark Kerr", "", [_l1], paper=False) is _l1
+assert _at.match_saved("Mark Kerr", "University of Oxford", [_sv("3", "Mark Kerr")]), "no institution on file: full name"
+# journal pages: the author list from the citation_author tags
+from lungdaily.sources import page as _pg
+from lungdaily import process as _pr
+_html = ('<meta name="citation_title" content="X"><meta name="citation_author" content="Rossi, Anna">'
+         '<meta name="citation_author_institution" content="University Hospital Zurich, Zurich, Switzerland">'
+         '<meta name="citation_author_institution" content="Second place">'
+         "<meta content='Michele Serra' name='citation_author'>")
+assert _pg.citation_authors(_html) == [{"name": "Anna Rossi", "affil": "University Hospital Zurich, Zurich, Switzerland"}, {"name": "Michele Serra", "affil": ""}]
+assert _pg.citation_authors("<p>no meta</p>") == []
+_fp = _pg.fetch_page; _pg.fetch_page = lambda u: (u, _html + "<p>" + "word " * 80 + "</p>")
+for _len in (500, 50):
+    _it = {"source": "rss", "url": "https://journal.example/a", "title": "T", "text": "x" * _len, "author_name": "Journal", "extra": {"feed": "Journal"}}
+    _pr.enrich(_it)
+    assert len(_it["extra"]["authors"]) == 2 and _it["author_name"] == "Journal" and ("ARTICLE PAGE TEXT" in _it["text"]) is (_len == 50), _it
+_pg.fetch_page = _fp
+assert len(_at.cap_authors([{"name": str(i)} for i in range(80)])) == 50
 assert _at.clean_affil("Dept, Leeds, UK. Electronic address: a.b@leeds.ac.uk.") == "Dept, Leeds, UK"
 _xml = pubmed.parse_efetch("<S><PubmedArticle><PMID>9</PMID><Article><ArticleTitle>T</ArticleTitle><Abstract><AbstractText>x</AbstractText></Abstract><AuthorList>"
     + "".join(f"<Author><LastName>{l}</LastName><ForeName>{f}</ForeName><AffiliationInfo><Affiliation>{a}</Affiliation></AffiliationInfo></Author>"
-              for f, l, a in [("Ada", "First", "University of Leeds, UK. a@b.uk"), ("Bo", "Mid", "X"), ("Cy", "Two", "X"), ("Di", "Three", "X"), ("John Q", "Smith", "Ghent University, Belgium")])
+              for f, l, a in [("Ada", "First", "University of Leeds, UK. a@b.uk"), ("Bo", "Mid", "University of Oxford"), ("Cy", "Two", "University of Oxford"), ("Di", "Three", ""), ("John Q", "Smith", "Ghent University, Belgium")])
     + "</AuthorList></Article></PubmedArticle></S>")[0]
 assert [a["name"] for a in _xml["extra"]["authors"]][::4] == ["Ada First", "John Q Smith"]
 assert _xml["extra"]["authors"][0]["affil"] == "University of Leeds, UK"
@@ -294,31 +347,53 @@ assert _js in linkedin_share.linkedin_mentions(_r5), "senior author tagged altho
 _at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["University of Oxford, UK"]}})
 assert _js not in linkedin_share.linkedin_mentions(_r5), "namesake at another institution"
 assert _at.known("John Q Smith", "Ghent University, Belgium") == "elsewhere"
-_row = {"firstName": "Ada", "lastName": "First", "linkedinUrl": "https://www.linkedin.com/in/ada-first?x=1", "headline": "Pulmonologist",
-        "experience": [{"companyName": "University of Leeds"}]}
-_other = dict(_row, linkedinUrl="https://www.linkedin.com/in/ada-first-2", experience=[{"companyName": "Acme Bank"}])
+_row = {"title": "Ada First - Pulmonologist - University of Leeds | LinkedIn", "url": "https://www.linkedin.com/in/ada-first?x=1", "description": "Leeds"}
+_other = {"title": "Ada First - Teller - Acme Bank | LinkedIn", "url": "https://www.linkedin.com/in/ada-first-2", "description": "Location: Leeds"}
 _calls = []
 class _Resp:
-    def __init__(s, d): s.d = d
-    def raise_for_status(s): pass
+    def __init__(s, d, code=200, text=""): s.d, s.status_code, s.ok, s.text = d, code, code < 400, text
+    def raise_for_status(s):
+        if s.status_code >= 400: raise _at.requests.HTTPError(response=s)
     def json(s): return s.d
 _rp0, _rg0, _send0, _rdy0 = _at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready
-_at.requests.post = lambda url, **k: (_calls.append(k["json"]), _Resp([_other, _row]))[1]
+_brave = [lambda: _Resp({"web": {"results": [_other, _row]}})]
+def _bget(url, params=None, **k):
+    if "brave" not in url: return _Resp({}, 404)
+    _calls.append(params["q"]); return _brave[0]()
+_at.requests.get = _bget
+import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
 _mail = []
 _ft.smtp_ready, _ft.send = (lambda c=None: True), (lambda to, subj, text, html, cfg, attachments=None: _mail.append((to, subj, text, html)) or True)
-_os.environ["APIFY_TOKEN"] = "t"; _at.apify_spent = lambda: 1.0
+_pa = {"name": "Ada First", "affil": "University of Leeds, UK", "evidence": "", "lead": True}
+assert _at.search(_pa, {}) is None and not _calls, "no key: no search"
+_os.environ["BRAVE_API_KEY"] = "t"
 _keep = {p: p.read_text() for p in POSTS.glob("*.json")}
 for _p in _keep: _p.unlink()
 (POSTS / "r5.json").write_text(json.dumps(_r5))
 assert _at.run() and len(_mail) == 1, _mail
-assert _mail[0][0] == "editor@lungdaily.org" and "in/ada-first " not in _mail[0][2] and "in/ada-first\n" in _mail[0][2] and "ada-first-2" not in _mail[0][2], _mail[0][2]
+assert _mail[0][0] == "editor@lungdaily.org" and "in/ada-first/\n" in _mail[0][2] and "ada-first-2" not in _mail[0][2], _mail[0][2]
 assert "another institution" in _mail[0][2]
 assert "Ada" not in _at.STATE.read_text() and "ada" not in _at.STATE.read_text(), "public repo: no unconfirmed people saved"
 assert not _at.run(), "each article is emailed once"
 _n = len(_calls)
-_st = json.loads(_at.STATE.read_text()); _st["searches"] = 800; _at.write_json(_at.STATE, _st)
-assert _at.search({"name": "Ada First", "evidence": "x"}, dict(_st)) is None and len(_calls) == _n, "monthly limit"
-_st["searches"] = 0; _at.write_json(_at.STATE, _st)
+_mon, _cap = _at.now().strftime("%Y-%m"), _sd["author_tags"]["brave_max_per_month"]
+_used = lambda n: {"role": "auto", "brave_month": _mon, "brave": n}
+assert _at.search(_pa, _used(_cap)) is None and len(_calls) == _n, "monthly cap"
+_mp = _at._month_part; _at._month_part = lambda: 0.5
+assert _at.search(dict(_pa, lead=False), _used(_cap - 20)) is None and len(_calls) == _n, "other authors wait when the month is ahead of pace"
+_at._month_part = _mp
+assert len(_at.search(_pa, _used(_cap - 20))) == 1 and len(_calls) == _n + 1, "first and last authors still searched"
+_brave[0] = lambda: _Resp({}, 429, '{"error":{"code":"QUOTA_LIMITED"}}'); _st = _used(1)
+assert _at.search(_pa, _st) is None and _st["brave_paused"] and len(_calls) == _n + 2, "free credit used up"
+_brave[0] = lambda: _Resp({}, 200)
+assert _at.search(_pa, _st) is None and len(_calls) == _n + 2, "paused for the month"
+_brave[0] = lambda: _Resp({}, 500); _st = _used(1)
+for _ in range(4): assert _at.search(_pa, _st) is None
+assert len(_calls) == _n + 4 and not _st.get("brave_paused"), "two failures: no more searches in this run"
+_at._failed = 0; _brave[0] = lambda: _Resp({}, 401)
+for _ in range(2): assert _at.search(_pa, _st) is None
+assert len(_calls) == _n + 5 and not _st.get("brave_paused"), "wrong key: stop this run, not the month"
+_at._failed = 0; _brave[0] = lambda: _Resp({"web": {"results": [_other, _row]}})
 # Zernio: an article with a new, clearly matched person is posted there once; anything else goes to Make
 # people the sister site can tag are used here without a new search
 def _sget(url, **k):
@@ -330,17 +405,15 @@ assert ("Bo Mid, PhD", "urn:li:person:Bo_1", False) in linkedin_share.linkedin_m
 _at.requests.get = _rg0; _at.SISTER.unlink()
 _os.environ["ZERNIO_API_KEY"] = _os.environ["ZERNIO_POST_KEY"] = "z"
 _args = ("https://lungdaily.org/news/r5/", "https://lungdaily.org/cards/r5.png", ["COPD"], 5)
-_at.requests.get = lambda url, params=None, **k: _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]} if url.endswith("/accounts")
+_at.requests.get = lambda url, params=None, **k: _bget(url, params) if "brave" in url else _Resp({"accounts": [{"_id": "a1", "platform": "linkedin"}]} if url.endswith("/accounts")
                                                        else {"urn": "urn:li:person:Ada_9", "displayName": "Ada First"})
 _zposts, _answer = [], [None]
 def _zpost(url, **k):
-    if "apify" in url: return _Resp([_other, _row])
     _zposts.append(k["json"])
     if isinstance(_answer[0], Exception): raise _answer[0]
     r = _Resp({"post": {"platforms": [{"status": _answer[0]}]}, "code": "x"}); r.status_code = 422 if _answer[0] == "no" else 201; r.ok = r.status_code < 400
     return r
 _at.requests.post = _zpost
-import time as _tm; _slp = _tm.sleep; _tm.sleep = lambda s: None
 _answer[0] = "published"
 _sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
 assert _at.post_new_people(dict(_r5), *_args) is None and not _zposts, "switched off: Make posts"
@@ -351,12 +424,22 @@ _rs = _at.search; _at.search = lambda p, s: (_seen.append(p["name"]), _rs(p, s))
 _p2 = _at.plan(dict(_r5, slug="r5b"), *_args[:1], _args[2], 5, {**json.loads(_at.AUTO.read_text())})
 assert "Ada First" not in _seen and not _seen, _seen     # tagged before, or searched without a sure match: no new search
 _at.search = _rs
+# saved for Make but without a Zernio id: searched only with search_saved_people
+_at.write_json(_at.ZPEOPLE, {}); _at.AUTO.unlink(missing_ok=True); _seen.clear(); _at.search = lambda p, s: (_seen.append(p["name"]), _rs(p, s))[1]
+_at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["Ghent University, Belgium"]}})
+_at.plan(dict(_r5, slug="r5c"), *_args[:1], _args[2], 5, {"role": "auto"})
+assert "John Q Smith" not in _seen and "Ada First" in _seen, _seen
+assert "Ada First" in _at.ZPEOPLE.read_text(), "found but Make can tag as many: kept, so never searched again"
+_sd["author_tags"]["search_saved_people"] = True; _sp.write_text(_y.safe_dump(_sd)); _at.write_json(_at.ZPEOPLE, {}); _seen.clear()
+_at.write_json(_at.STATE, {**json.loads(_at.STATE.read_text()), "missed": {}})
+_at.plan(dict(_r5, slug="r5c"), *_args[:1], _args[2], 5, {"role": "auto"})
+assert _seen[-1] == "John Q Smith", _seen
+_at.search = _rs; _at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["University of Oxford, UK"]}})
+_at.write_json(_at.AUTO, {"role": "auto", "tried": [_at._key(_r5, n) for n in ("Ada First", "Bo Mid", "Cy Two", "John Q Smith")]})
 assert "Ada" not in _at.AUTO.read_text(), "missed people are kept only as anonymous marks"
 _at.ZPEOPLE.unlink()
-assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two", "Di Three"]
-_ms = _at.apify_spent; _at.apify_spent = lambda: 4.2; _at._spend.clear()
-assert _at.search({"name": "Ada First", "evidence": "University of Leeds"}, {}) is None, "stops at the spending limit"
-_at.apify_spent = _ms; _at._spend.clear()
+assert [p["name"] for p in _at.involved(_r5, 20, everyone=True)] == ["Ada First", "John Q Smith", "Bo Mid", "Cy Two"], "no institution on the paper: left out"
+assert [p["lead"] for p in _at.involved(_r5, 20, everyone=True)] == [True, True, False, False]
 assert "Featuring: @[Ada First](urn:li:person:Ada_9)" in _zposts[0]["content"] and "Js_1" not in _zposts[0]["content"], _zposts[0]
 assert "Ada_9" not in (DATA / "linkedin_people.json").read_text(), "Zernio's ids must never reach Make"
 assert _at.post_new_people(dict(_r5), *_args) is None and len(_zposts) == 1, "one try per person and article"
@@ -388,7 +471,7 @@ assert not _at.test_send("r6", _code), "never twice"
 _sd["author_tags"]["zernio_posts"] = False; _sp.write_text(_y.safe_dump(_sd))
 _os.environ.pop("ZERNIO_POST_KEY")
 _at.requests.post, _at.requests.get, _ft.send, _ft.smtp_ready = _rp0, _rg0, _send0, _rdy0
-_os.environ.pop("ZERNIO_API_KEY"); _os.environ.pop("APIFY_TOKEN")
+_os.environ.pop("ZERNIO_API_KEY"); _os.environ.pop("BRAVE_API_KEY")
 (POSTS / "r5.json").unlink()
 for _p, _tx in _keep.items(): _p.write_text(_tx)
 for _p in (_at.STATE, _at.AFFILS, _at.AUTO): _p.unlink(missing_ok=True)

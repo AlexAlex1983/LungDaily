@@ -258,12 +258,11 @@ author_tags:
   enabled: true
   email_time: "18:40"             # daily email, local time, started by the Slot clock
   sister_repo: "AlexAlex1983/metabolicsdaily"   # people that site can already tag are used here too (same Make and Zernio connections)
-  people_per_article: 2           # first and last author of a paper; for news, the first people named
-  max_searches_per_day: 12        # LinkedIn name searches via Apify in the daily email run
-  max_searches_per_month: 800     # upper limit; stop_at_usd usually comes first
-  stop_at_usd: 4.0                # no more searches once Apify's monthly spend reaches this (free credit is $5, also used to read LinkedIn posts)
+  people_per_article: 2           # daily email: first and last author of a paper; for news, the first people named
+  max_searches_per_day: 12        # searches in the daily email run
+  brave_max_per_month: 500        # Brave Search API (secret BRAVE_API_KEY): searches a month by all jobs. The free credit is about 1,000 a month per ACCOUNT, so the caps of everything using that account must stay below 1,000 together. Authors other than the first and last, and people named in news, are searched only while the month is on pace (day / days in month x this)
   search_again_days: 90           # an author without a sure profile is not searched again for this long
-  zernio_people_per_article: 20   # Zernio posts: look up all authors of a paper, up to this many
-  profiles_per_search: 5
+  zernio_people_per_article: 50   # look up all authors of a paper, up to this many
+  search_saved_people: false      # true = people already saved are searched once too, because Zernio needs its own id to tag them next to a new author
   to: ""                          # "" = editor@lungdaily.org
   zernio_posts: true              # true = an article with a new, clearly matched person is posted once via Zernio (tagged); all others via Make

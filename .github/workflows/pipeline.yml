@@ -163,7 +163,7 @@ jobs:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           MAKE_LINKEDIN_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_WEBHOOK }}
           MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_POST_KEY: ${{ secrets.ZERNIO_POST_KEY }}

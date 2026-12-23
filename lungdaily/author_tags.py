@@ -4,13 +4,16 @@ LinkedIn needs a hidden member id (urn:li:person:...) for a person tag. Make's L
 may not look ids up (403 on /rest/vanityUrl, tested 22 Dec 2026), so there are two routes:
 
 * Daily email (always): for articles shared on the page since the last email, look up the first and
-  last author (or the people named in a news story) on LinkedIn via Apify, keep only profiles whose
-  name AND institution fit, and email them to the editor, who tags each person once in the post.
+  last author (or the people named in a news story), keep only profiles whose name AND institution fit,
+  and email them to the editor, who tags each person once in the post.
   linkedin_share.learn_tags() then remembers them for good.
 * Zernio (optional, author_tags.zernio_posts): can turn a profile link into an id, but LinkedIn ids
   are specific to each connected app (tested 22 Dec 2026), so its ids work only in posts Zernio sends.
-  An article with a new, clearly matched person is therefore posted once through Zernio; the tag
-  reader then learns the id that works in Make, and Make tags the person from then on.
+  All authors of the paper are looked up; an article with a new, clearly matched person is posted once
+  through Zernio; the tag reader then learns the id that works in Make, and Make tags them from then on.
+
+New names are looked up with the Brave Search API (secret BRAVE_API_KEY; public search results only). Without
+the key, at the monthly cap or when a search fails, posts simply go out without new tags.
 
 This repository and its run logs are public: names, profile links and unconfirmed matches are never
 logged or saved. Only confirmed people go to data/linkedin_people.json, with their affiliation.
@@ -36,7 +39,7 @@ AFFILS = DATA / "author_affils.json"         # daily job: {urn: {"affils": [...]
 ZPEOPLE = DATA / "zernio_people.json"       # pipeline: people already tagged through Zernio (ids valid only there)
 SISTER = DATA / "author_sister.json"        # daily job: people the sister site can already tag
 AUTO = DATA / "author_tags_auto.json"        # pipeline (Zernio posts)
-ACTOR = os.environ.get("APIFY_NAME_ACTOR", "harvestapi~linkedin-profile-search-by-name")
+BRAVE = "https://api.search.brave.com/res/v1/web/search"
 ZERNIO = "https://zernio.com/api/v1"
 
 _TITLES = {"dr", "prof", "professor", "mr", "mrs", "ms", "mx", "sir", "dame"}
@@ -54,9 +57,13 @@ netherlands sweden denmark norway switzerland austria korea south north east wes
 
 # --- names and institutions -------------------------------------------------------------------------
 
-def _fold(s: str) -> str:
+def _ascii(s: str) -> str:
     s = s.replace("ß", "ss").replace("ø", "o").replace("Ø", "O").replace("ł", "l").replace("Ł", "L")
-    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def _fold(s: str) -> str:
+    return _ascii(s).lower()
 
 
 def name_parts(full: str) -> list[str]:
@@ -84,14 +91,101 @@ def place_words(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z]+", _fold(s)) if len(w) > 2 and w not in _GENERIC}
 
 
-def same_place(org: str, evidence: str) -> bool:
-    """Every telling word of the organisation's name appears in the affiliation (or article) text."""
-    w = place_words(org)
-    return bool(w) and w <= place_words(evidence)
+def initials(full: str) -> str:
+    """'M Kerr', 'MJ Kerr' or 'M. J. Kerr' -> 'm'; '' when the first name is written out."""
+    w = [x for x in full.split(",")[0].replace(".", " ").split() if _fold(x) not in _TITLES]
+    if len(w) < 2 or not (w[0].isalpha() and w[0].isupper() and len(w[0]) <= 3):
+        return ""
+    return _fold(w[0])[0]
 
 
-def affil_overlap(a: str, b: str) -> bool:
-    return bool(place_words(a) & place_words(b))
+def initial_name(a: str, b: str) -> bool:
+    """'M Kerr' could be 'Mark Kerr' (same surname, the full first name starts with the initial).
+    Weak on its own: use only together with a matching institution."""
+    i, x, y = initials(a), name_parts(a), name_parts(b)
+    return bool(i) and len(x) >= 2 and len(y) >= 2 and x[-1] == y[-1] and len(y[0]) >= 2 and y[0][0] == i
+
+
+# An institution matches only by its whole name ("University of Leeds" = "Leeds University"): a shared city or
+# department is not enough, and "University of Hong Kong" is not "Chinese University of Hong Kong".
+_KINDS = [("univ", "university"), ("hospi", "hospital"), ("hopita", "hospital"), ("ospedal", "hospital"), ("klini", "clinic"),
+          ("clinic", "clinic"), ("cliniq", "clinic"), ("institu", "institute"), ("istitut", "institute"), ("cent", "center"),
+          ("zentrum", "center"), ("colleg", "college"), ("school", "school"), ("foundation", "foundation"), ("academ", "academy"),
+          ("akadem", "academy"), ("laborator", "laboratory"), ("agenc", "agency"), ("ministr", "ministry"), ("council", "council"),
+          ("societ", "society"), ("associat", "association"), ("organi", "organization")]
+_KIND_WORDS = {k for _, k in _KINDS} | {"mc", "umc", "trust", "nhs"}
+_SMALL = set("the of and for de la le du des di da do del der und fuer et at in on a an el los las".split())
+_TAIL = {"nhs", "trust", "foundation", "health", "healthcare", "system", "medicine", "medical", "inc", "ltd", "llc", "plc", "gmbh"}
+_UNIT = {"department", "dept", "departments", "division", "section", "unit", "service", "school", "faculty", "program", "programme"}
+_ROLES = set("""professor prof assistant associate senior chief lead head director deputy chair president ceo cmo founder physician
+doctor dr md phd consultant pulmonologist researcher scientist fellow lecturer student candidate manager officer editor
+journalist nurse specialist experience education clinical adjunct emeritus visiting former working works""".split())
+
+
+def _kind(w: str) -> str:
+    if w in ("central", "academic") or w.startswith(("centur", "clinical", "associate")):
+        return w
+    return next((k for start, k in _KINDS if w.startswith(start)), w)
+
+
+def _tokens(s: str) -> list[str]:
+    return [_kind(w) for w in re.findall(r"[a-z0-9]+", _fold(s.replace("'", "")))]
+
+
+def _institution(seg: str) -> list[str]:
+    """The institution's own name in one part of an affiliation: 'Johns Hopkins University School of Medicine'
+    -> [johns, hopkins, university]; [] for a department or a place."""
+    raw = _tokens(seg)
+    w = [x for x in raw if x not in _SMALL]
+    if not w or raw[0] in _UNIT:
+        return []
+    for i, x in enumerate(w):
+        if i and x in _UNIT and set(w[:i]) & _KIND_WORDS:
+            w = w[:i]
+            break
+    while len(w) > 2 and w[-1] in _TAIL and set(w[:-1]) & (_KIND_WORDS - _TAIL):
+        w.pop()
+    return w if set(w) & _KIND_WORDS and place_words(" ".join(w)) - _KIND_WORDS else []
+
+
+def institutions(affil: str) -> list[list[str]]:
+    # commas inside a name: "University of California, San Francisco" is one campus
+    affil = re.sub(r"(?i)(university of california)\s*,\s*", r"\1 ", re.sub(r"\([^)]*\)", " ", affil or ""))
+    segs = [x for x in re.split(r"[;,|]|\.\s|\s[-\u2013\u2014]\s", affil) if x.strip()]
+    found = [(i, x) for i, x in ((_institution(x), x) for x in segs) if i]
+    # 'Institute of General Practice' exists in many places: use it only when nothing better is given
+    topic = lambda x: re.match(r"(?i)\s*(institute|cent(er|re)|college|clinic)\s+(of|for)\b", x)
+    out = [i for i, x in found if not topic(x)] or [i for i, _ in found]
+    if not out:         # a company: 'Medical Affairs, GSK, London', 'AstraZeneca', 'Novartis Pharma AG'; never a bare place
+        firm = lambda x: (re.fullmatch(r"[A-Z]{3,6}|[A-Z][a-z]+[A-Z]\w+", x) and x not in ("USA", "UAE", "PRC", "ROC", "KSA")
+                          or re.search(r"(?i)\s(inc|ltd|llc|plc|gmbh|ag|pharma|pharmaceuticals)\.?$", x))
+        out = [w for x in segs if firm(x.strip()) for w in [[t for t in _tokens(x) if t not in _SMALL and t not in _TAIL]] if w]
+    return out
+
+
+def has_institution(affil: str, text: str) -> bool:
+    """Does the text name one of the affiliation's institutions in full? A profile's 'Location: ...' does not count."""
+    text = re.sub(r"(?i)\blocation:[^\u00b7|\n]*", " | ", text or "")
+    text = re.sub(r"(?i)(university of california)\s*,\s*", r"\1 ", text)
+    want = institutions(affil)
+    for seg in re.split(r"[;,|:()\u00b7\n]|\.\s|\s[-\u2013\u2014]\s", text):
+        raw = re.findall(r"[A-Za-z0-9]+", _ascii(seg.replace("'", "")))
+        words = [(n, x, _kind(x.lower())) for n, x in enumerate(raw) if x.lower() not in _SMALL]
+        for inst in want:
+            for i in range(len(words) - len(inst) + 1):
+                part = words[i:i + len(inst)]
+                if sorted(x[2] for x in part) != sorted(inst):
+                    continue
+                before = words[i - 1] if i else None      # 'New' York University, 'Chinese' University of ...
+                longer = before and before[0] >= part[0][0] - 1 and before[1][0].isupper() and before[2] not in _ROLES
+                after = raw[part[-1][0] + 1:part[-1][0] + 2]     # Hong Kong University 'of' Science
+                if not longer and not (after and after[0].lower() == "of" and part[-1][2] in _KIND_WORDS):
+                    return True
+    return False
+
+
+def same_institution(a: str, b: str) -> bool:
+    return _fold(a) == _fold(b) or has_institution(a, b) or has_institution(b, a)
 
 
 def clean_affil(s: str) -> str:
@@ -102,6 +196,11 @@ def clean_affil(s: str) -> str:
 
 
 # --- who is involved in an article ------------------------------------------------------------------
+
+def cap_authors(authors: list[dict], most: int = 50) -> list[dict]:
+    """All authors; of a very long list the first ones and the last (senior) one."""
+    return authors if len(authors) <= most else authors[:most - 1] + authors[-1:]
+
 
 def paper_authors(rec: dict, fetch: bool = False) -> list[dict]:
     """[{name, affil}] in paper order. Older articles have no list yet: fetch=True asks PubMed again."""
@@ -119,68 +218,24 @@ def paper_authors(rec: dict, fetch: bool = False) -> list[dict]:
 
 def involved(rec: dict, limit: int = 2, fetch: bool = False, everyone: bool = False) -> list[dict]:
     """People to look up: first and last author of a paper (everyone=True: all authors), else the people a story names.
-    [{name, affil, evidence}] — evidence is the text an institution must appear in."""
+    [{name, affil, evidence, lead}] — evidence is the text an institution must appear in; lead = first or last author.
+    Authors without an institution on the paper are left out: nobody could be matched surely."""
     authors = paper_authors(rec, fetch)
     if authors:
         picked = authors[:1] + (authors[-1:] if len(authors) > 1 else [])
         if everyone:        # first and last author first, so they win if a limit is reached
             picked += authors[1:-1]
-        return [{"name": a["name"], "affil": a.get("affil", ""), "evidence": a.get("affil", "")} for a in picked][:limit]
+        lead = {id(a) for a in picked[:2]}
+        return [{"name": a["name"], "affil": a["affil"], "evidence": a["affil"], "lead": id(a) in lead}
+                for a in picked if place_words(a.get("affil") or "")][:limit]
     if (rec.get("source") or {}).get("source") == "pubmed":
         return []
     body = " ".join([rec.get("headline", ""), rec.get("dek", ""), rec.get("body", "")])
-    return [{"name": p, "affil": "", "evidence": body} for p in rec.get("people") or [] if len(name_parts(p)) > 1][:limit]
-
-
-# --- LinkedIn search via Apify ----------------------------------------------------------------------
-
-def _s(v) -> str:
-    if isinstance(v, dict):
-        return str(v.get("name") or v.get("text") or v.get("linkedinText") or "")
-    return v if isinstance(v, str) else ""
-
-
-def _orgs(row: dict) -> list[str]:
-    out = []
-    for key in ("currentPosition", "currentPositions", "experience"):
-        v = row.get(key)
-        for e in v if isinstance(v, list) else [v] if isinstance(v, dict) else []:
-            if isinstance(e, dict):
-                out.append(_s(e.get("companyName")) or _s(e.get("company")))
-    return [o for o in dict.fromkeys(out) if o]
-
-
-def candidate(row: dict) -> dict | None:
-    name = " ".join(x for x in (_s(row.get("firstName")), _s(row.get("lastName"))) if x) or _s(row.get("name"))
-    url = _s(row.get("linkedinUrl")) or _s(row.get("profileUrl")) or _s(row.get("url"))
-    if not name or "linkedin.com/in/" not in url:
-        return None
-    return {"name": name, "url": url.split("?")[0], "headline": _s(row.get("headline")) or _s(row.get("position")),
-            "orgs": _orgs(row)}
-
-
-def judge(person: dict, rows: list[dict]) -> list[dict]:
-    """Profiles whose name and institution both fit the person."""
-    out = []
-    for c in filter(None, (candidate(r) for r in rows if isinstance(r, dict))):
-        if same_name(person["name"], c["name"]) and any(same_place(o, person["evidence"]) for o in c["orgs"]):
-            if c["url"].lower() not in {o["url"].lower() for o in out}:
-                out.append(c)
-    return out
+    return [{"name": p, "affil": "", "evidence": body, "lead": False} for p in rec.get("people") or [] if len(name_parts(p)) > 1][:limit]
 
 
 def _cfg() -> dict:
     return settings().get("author_tags") or {}
-
-
-def _budget(state: dict) -> int:
-    """Searches left this month (Apify's free credit is shared with reading LinkedIn posts)."""
-    month = now().strftime("%Y-%m")
-    if state.get("month") != month:
-        state["month"], state["searches"] = month, 0
-    others = sum(int(s.get("searches", 0)) for s in (read_json(STATE, {}), read_json(AUTO, {}))
-                 if s.get("month") == month and s.get("role") != state.get("role"))
-    return max(0, int(_cfg().get("max_searches_per_month", 180)) - int(state.get("searches", 0)) - others)
 
 
 def sister_sync() -> int:
@@ -205,51 +260,116 @@ def sister_sync() -> int:
     return len(people)
 
 
-_spend: list = []
+# --- finding a new author's public profile with the Brave Search API --------------------------------------
+
+_failed = 0         # searches that failed in this run
 
 
-def apify_spent() -> float | None:
-    """US$ used on Apify in the current billing month (None if unknown)."""
-    try:
-        r = requests.get("https://api.apify.com/v2/users/me/limits", timeout=30,
-                         headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
-        r.raise_for_status()
-        return float(r.json()["data"]["current"]["monthlyUsageUsd"])
-    except (requests.RequestException, ValueError, KeyError, TypeError):
+def _brave_used(state: dict) -> tuple[int, bool]:
+    """(searches made this month by both jobs, paused because the free credit ran out)."""
+    month = now().strftime("%Y-%m")
+    if state.get("brave_month") != month:
+        state.update(brave_month=month, brave=0, brave_paused=False)
+    others = [s for s in (read_json(STATE, {}), read_json(AUTO, {}))
+              if s.get("brave_month") == month and s.get("role") != state.get("role")]
+    return (int(state.get("brave", 0)) + sum(int(s.get("brave", 0)) for s in others),
+            bool(state.get("brave_paused")) or any(s.get("brave_paused") for s in others))
+
+
+def _month_part() -> float:
+    """Share of the month gone by (0-1), counted in days from the 1st."""
+    t = now()
+    nxt = (t.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+    return t.day / (nxt - dt.timedelta(days=1)).day
+
+
+def brave_query(person: dict) -> str:
+    w = name_parts(person["name"])
+    who = f'"{w[-1]}"' if initials(person["name"]) else f'"{w[0]} {w[-1]}"'
+    inst = institutions(person.get("affil") or "")
+    return " ".join(x for x in (who, " ".join(inst[-1]) if inst else "", "site:linkedin.com/in") if x)
+
+
+def candidate(row: dict) -> dict | None:
+    """A search result that is a profile: 'Jane Doe - Professor - University of Leeds | LinkedIn'."""
+    plain = lambda t: _html.unescape(re.sub(r"<[^>]+>", "", str(t or "")))
+    m = re.match(r"https?://(?:[a-z]{2,3}\.)?linkedin\.com/in/([^/?#]+)", str(row.get("url") or ""))
+    parts = [x.strip() for x in re.split(r"\s+[-\u2013\u2014|\u00b7]\s+", plain(row.get("title"))) if x.strip() and x.strip().lower() != "linkedin"]
+    if not m or not parts:
         return None
+    text = " | ".join([plain(row.get("title")), plain(row.get("description"))] + [plain(x) for x in row.get("extra_snippets") or []])
+    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{m.group(1)}/", "headline": " - ".join(parts[1:]),
+            "org": parts[-1] if len(parts) > 1 else "", "text": text}
 
 
-def _money_left() -> bool:
-    """False once the month's Apify spend reaches author_tags.stop_at_usd, so reading LinkedIn posts keeps working."""
-    if not _spend or len(_spend) % 5 == 0:
-        _spend.append(apify_spent())
-    else:
-        _spend.append(_spend[-1])
-    return _spend[-1] is None or _spend[-1] < float(_cfg().get("stop_at_usd", 4.0))
+def _named_in(org: str, story: str) -> bool:
+    """Does a news story name this organisation? 'Engineer' or 'Leeds' at the end of a profile title is none:
+    it must be an institution, or a name written exactly so with two words or inner capitals (AstraZeneca, GSK)."""
+    if _institution(org):
+        return has_institution(org, story)
+    return bool(place_words(org) - _ROLES and (" " in org or re.search(r"\w[A-Z]", org))
+                and re.search(rf"(?<!\w){re.escape(org)}(?!\w)", story))
+
+
+def judge(person: dict, rows: list[dict]) -> list[dict]:
+    """Profiles whose name fits and whose search result names the paper's institution (for a news story: the
+    organisation in the profile's title is one the article names). Initials count only for paper authors."""
+    out = []
+    for c in filter(None, (candidate(r) for r in rows if isinstance(r, dict))):
+        full = same_name(person["name"], c["name"])
+        if person.get("affil"):
+            ok = (full or initial_name(person["name"], c["name"])) and has_institution(person["affil"], c["text"])
+        else:
+            where = " ".join(re.findall(r"(?i)\blocation:([^\u00b7|\n]*)", c["text"])).lower()
+            ok = full and c["org"].lower() not in where and _named_in(c["org"], person["evidence"])
+        if ok and c["url"].lower() not in {o["url"].lower() for o in out}:
+            out.append(c)
+    return out
 
 
 def search(person: dict, state: dict) -> list[dict] | None:
-    """Matching profiles, or None when no search was made (no token, no budget, error)."""
-    if not os.environ.get("APIFY_TOKEN") or _budget(state) <= 0 or not _money_left():
+    """Matching profiles, or None when no search was made (no key, monthly cap, credit used up, error),
+    so posting simply goes on without new tags."""
+    global _failed
+    key = (os.environ.get("BRAVE_API_KEY") or "").strip()
+    if not key or _failed >= 2:
         return None
-    w = [x for x in person["name"].split(",")[0].split() if _fold(x).strip(".") not in _TITLES]
-    if len(w) < 2:
+    (used, paused), cap = _brave_used(state), int(_cfg().get("brave_max_per_month", 0))
+    if paused or used >= cap:
+        return None
+    if not person.get("lead", True) and used >= cap * _month_part():
+        return None     # others only while the month is on pace, so first and last authors never run short
+    if len(name_parts(person["name"])) < 2 or (person.get("affil") and not institutions(person["affil"])):
         return []
-    state["searches"] = state.get("searches", 0) + 1
+    if initials(person["name"]) and not person.get("affil"):
+        return []
+    import time
+    state["brave"] = int(state.get("brave", 0)) + 1
     try:
-        r = requests.post(f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items",
-                          headers={"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
-                          json={"profileScraperMode": "Full", "firstName": w[0], "lastName": w[-1], "strictSearch": True,
-                                "maxPages": 1, "maxItems": int(_cfg().get("profiles_per_search", 5))}, timeout=180)
+        for wait in (2, 0):
+            r = requests.get(BRAVE, params={"q": brave_query(person), "count": 10}, timeout=20,
+                             headers={"X-Subscription-Token": key, "Accept": "application/json"})
+            if r.status_code != 429 or not wait or _credit_gone(r):
+                break
+            time.sleep(wait)        # more than one search a second
+        if _credit_gone(r):
+            state["brave_paused"] = True
+            log.warning("Author tags: Brave's free credit is used up (%s), no more searches this month", r.status_code)
+            return None
+        if r.status_code in (401, 403):
+            _failed = 2
         r.raise_for_status()
-        rows = r.json()
-    except (requests.RequestException, ValueError) as e:
-        log.warning("Author tags: LinkedIn search failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
+        rows = ((r.json() or {}).get("web") or {}).get("results") or []
+    except (requests.RequestException, ValueError, AttributeError) as e:
+        _failed += 1        # after two failures no more searches in this run
+        log.warning("Author tags: Brave search failed (%s)", getattr(getattr(e, "response", None), "status_code", type(e).__name__))
         return None
-    rows = rows if isinstance(rows, list) else []
-    log.info("Author tags: search returned %d profile(s), %d with an institution", len(rows),
-             sum(bool(c and c["orgs"]) for c in (candidate(x) for x in rows if isinstance(x, dict))))
+    time.sleep(1.1)
     return judge(person, rows)
+
+
+def _credit_gone(r) -> bool:
+    return r.status_code == 402 or (r.status_code in (403, 429) and any(w in r.text.lower() for w in ("quota", "credit", "balance", "usage")))
 
 
 # --- people already known ---------------------------------------------------------------------------
@@ -267,22 +387,36 @@ def is_blocked(name: str, url: str = "") -> bool:
     return bool({name.lower(), match_name(name).lower(), url.lower().rstrip("/"), _tag_hash(name), _tag_hash(match_name(name))} & b)
 
 
+def match_saved(name: str, affil: str, voices: list[dict], paper: bool = True) -> dict | None:
+    """The one saved person who fits, or None (nobody, or more than one so it is not sure).
+    Same full name, and the institutions agree where both are known; or initials plus the same institution."""
+    names = lambda v: [n for n in [v.get("name", ""), v.get("linkedin_name", "")] + list(v.get("aliases") or []) if n]
+    sure, likely = {}, {}
+    for v in voices:
+        full = any(same_name(name, n) for n in names(v))
+        have = [a for a in v.get("affils") or [] if place_words(a)]
+        if any(same_institution(a, affil) for a in have) and (full or any(initial_name(name, n) for n in names(v))):
+            sure[v["linkedin_person_urn"]] = v
+        elif full and (not paper or not have and place_words(affil) or "affils" not in v):
+            likely[v["linkedin_person_urn"]] = v
+    best = sure or likely
+    return next(iter(best.values())) if len(best) == 1 else None
+
+
 def known(name: str, affil: str = "") -> str:
-    """'yes' = will be tagged; 'elsewhere' = same name on file but at another institution; '' = new."""
+    """'yes' = will be tagged; 'elsewhere' = same name on file but not surely this person; '' = new."""
     from .linkedin_share import learned_voices
-    res = ""
-    for v in [v for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_person_urn")] + learned_voices():
-        if any(same_name(name, n) for n in [v["name"], v.get("linkedin_name", "")] + list(v.get("aliases") or []) if n):
-            if fits(v, affil):
-                return "yes"
-            res = "elsewhere"
-    return res
+    voices = [v for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_person_urn")] + learned_voices()
+    if match_saved(name, affil, voices, bool(affil)):
+        return "yes"
+    return "elsewhere" if any(same_name(name, n) for v in voices for n in [v["name"], v.get("linkedin_name", "")] + list(v.get("aliases") or []) if n) else ""
 
 
-def fits(voice: dict, affil: str) -> bool:
-    """False only when both affiliations are known and have nothing in common (a likely namesake)."""
-    have = [a for a in voice.get("affils") or [] if place_words(a)]
-    return not have or not place_words(affil) or any(affil_overlap(a, affil) for a in have)
+def zernio_known(p: dict) -> tuple[str, str] | None:
+    """(LinkedIn name, Zernio's id) of a person tagged through Zernio before."""
+    had = {**(read_json(SISTER, {}).get("zernio") or {}), **read_json(ZPEOPLE, {})}
+    v = match_saved(p["name"], p["affil"], [{**e, "name": e["linkedin_name"], "linkedin_person_urn": u} for u, e in had.items()], bool(p["affil"]))
+    return (v["linkedin_name"], v["linkedin_person_urn"]) if v else None
 
 
 def add_affils(recs: list[dict], limit: int = 25) -> int:
@@ -344,8 +478,6 @@ def zernio_test() -> bool:
             log.warning("Zernio test: posting key check failed (%s)", type(e).__name__)
     else:
         log.info("Zernio test: secret ZERNIO_POST_KEY is not set")
-    if os.environ.get("APIFY_TOKEN"):
-        log.info("Zernio test: Apify spend this month $%s", apify_spent())
     try:
         acc = _zernio("/accounts")
     except (requests.RequestException, ValueError) as e:
@@ -378,15 +510,16 @@ def _account() -> str | None:
     return next((a.get("_id") or a.get("id") for a in rows if str(a.get("platform", "")).lower() == "linkedin"), None)
 
 
-def zernio_mention(account: str, url: str, expect: str) -> tuple[str, str] | None:
-    """(exact LinkedIn name, Zernio's id) for a profile, or None. Only valid in posts sent by Zernio."""
+def zernio_mention(account: str, url: str, expect: str) -> tuple | None:
+    """(exact LinkedIn name, Zernio's id) for a profile; () = no tag possible; None = no answer.
+    Only valid in posts sent by Zernio."""
     try:
         d = _zernio(f"/accounts/{account}/linkedin-mentions", url=url)
     except (requests.RequestException, ValueError):
         return None
     urn, name = str(d.get("urn") or ""), str(d.get("displayName") or "")
     if not urn.startswith("urn:li:person:") or d.get("warning") or not same_name(name, expect):
-        return None
+        return ()
     return name, urn
 
 
@@ -400,8 +533,13 @@ def _missed(p: dict) -> str:
 
 
 def _missed_lately(p: dict, state: dict) -> bool:
-    d = parse_date((state.get("missed") or {}).get(_missed(p)))
-    return bool(d and now() - d < dt.timedelta(days=float(_cfg().get("search_again_days", 90))))
+    """Searched lately without a sure profile, by this job or the other one (so no name is searched twice)."""
+    marks = [parse_date((s.get("missed") or {}).get(_missed(p))) for s in (state, read_json(STATE, {}), read_json(AUTO, {}))]
+    return any(d and now() - d < dt.timedelta(days=float(_cfg().get("search_again_days", 90))) for d in marks)
+
+
+def _mark_missed(p: dict, state: dict) -> None:
+    state["missed"] = dict(list({**(state.get("missed") or {}), _missed(p): now().isoformat(timespec="seconds")}.items())[-5000:])
 
 
 def remember_zernio(pl: dict) -> None:
@@ -416,46 +554,54 @@ def remember_zernio(pl: dict) -> None:
 
 def plan(rec: dict, url: str, hashtags: list[str], limit: int, state: dict) -> dict | None:
     """The post Zernio should publish because it can tag someone new, or None (then Make posts as usual).
-    All authors are looked up. People Make already knows are looked up too, since Zernio needs its own id for
-    them; if Zernio could not tag more people than Make, Make posts."""
+    All authors who are not saved are looked up. Zernio needs its own id even for people Make can tag; with
+    author_tags.search_saved_people they are looked up once for it, when the paper has someone new to tag.
+    If Zernio could not tag more people than Make, Make posts."""
     from .linkedin_share import learned_voices, linkedin_mentions, plain_text
-    people = [p for p in involved(rec, int(_cfg().get("zernio_people_per_article", 20)), fetch=True, everyone=True)
+    people = [p for p in involved(rec, int(_cfg().get("zernio_people_per_article", 50)), fetch=True, everyone=True)
               if not is_blocked(p["name"])]
-    fresh = [p for p in people if not known(p["name"], p["affil"])]
+    fresh = [p for p in people if known(p["name"], p["affil"]) != "yes"]
     if not [p for p in fresh if _key(rec, p["name"]) not in state.get("tried", []) and not _missed_lately(p, state)]:
         return None
     account = _account()
     if not account:
         return None
     by_make = linkedin_mentions(rec, limit)
-    links = [(v, v["linkedin"]) for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
+    links = [v for v in load_yaml("voices.yaml").get("voices", []) + learned_voices()
              if v.get("linkedin_person_urn") and "/in/" in (v.get("linkedin") or "")]
-    had = {**(read_json(SISTER, {}).get("zernio") or {}), **read_json(ZPEOPLE, {})}
-    new, tags, missed, tagged = [], [], [], []
-    for p in people:
+    new, missed, got = [], [], {}
+    n_search, n_found = int(state.get("brave", 0)), 0
+    for p in fresh + [p for p in people if p not in fresh]:
         is_new = p in fresh
-        link = next((u for v, u in links if not is_new and same_name(p["name"], v["name"]) and fits(v, p["affil"])), "")
-        prof = {"name": p["name"], "url": link, "headline": ""} if link else None
-        m = next(((e["linkedin_name"], u) for u, e in had.items() if same_name(p["name"], e["linkedin_name"]) and fits(e, p["affil"])), None)
+        v = None if is_new else match_saved(p["name"], p["affil"], links, bool(p["affil"]))
+        prof = {"name": p["name"], "url": v["linkedin"], "headline": ""} if v else None
+        m = zernio_known(p)
         if m:
             prof = {"name": m[0], "url": "", "headline": "tagged before"}
-        elif not prof and not _missed_lately(p, state):
+        elif not prof and not _missed_lately(p, state) and (is_new or new and _cfg().get("search_saved_people")):
             found = search(p, state)
             state["tried"] = (state.get("tried", []) + [_key(rec, p["name"])])[-1000:]
             if found and len(found) == 1 and not is_blocked(found[0]["name"], found[0]["url"]):
                 prof = found[0]
+                n_found += 1
             elif found is not None:
-                state["missed"] = dict(list({**(state.get("missed") or {}), _missed(p): now().isoformat(timespec="seconds")}.items())[-3000:])
+                _mark_missed(p, state)
         if prof and not m:
             m = zernio_mention(account, prof["url"], prof["name"])
-        if m and not is_blocked(m[0]) and m[1] not in {u for _, u in tags}:
-            tags.append(m)
-            tagged.append((*m, p["affil"]))
+            if m == () and is_new:        # LinkedIn gives no tag for this profile: do not search it again next time
+                _mark_missed(p, state)
+        if m and not is_blocked(m[0]) and m[1] not in {x[1] for x in got.values()}:
+            got[people.index(p)] = (*m, p["affil"])
             if is_new:
                 new.append((*m, prof, p))
         else:
             missed.append(p["name"])
+    tagged = [got[i] for i in sorted(got)][:limit]       # paper order: first and last author first
+    tags = [(n, u) for n, u, _ in tagged]
+    log.info("Author tags: %d people on this article, %d saved before, %d searches, %d sure profiles found, %d can be tagged via Zernio",
+             len(people), len(people) - len(fresh), max(0, int(state.get("brave", 0)) - n_search), n_found, len(tags))
     if not new or len(tags) <= sum(":person:" in m[1] for m in by_make):
+        remember_zernio({"people": tagged})     # surely matched, just not tagged this time: no second search
         return None
     tags += [(n, u) for n, u, _ in by_make if ":organization:" in u]
     parts = plain_text(rec, url, hashtags).split("\n\n")
@@ -530,7 +676,7 @@ def post_new_people(rec: dict, url: str, image_url: str, hashtags: list[str], li
         if not pl:
             return None
         res = publish(pl, image_url)
-        log.info("Author tags: Zernio post with %d new person tag(s): %s", len(pl["new"]), res)
+        log.info("Author tags: Zernio post with %d person tag(s), %d of them new: %s", len(pl["people"]), len(pl["new"]), res)
         if res == "sent":
             remember_zernio(pl)
         if res == "unclear":
@@ -571,7 +717,7 @@ def test_prepare(slug: str = "", tries: int = 8) -> bool:
             and "linkedin" not in (r.get("shared") or {}) and (r.get("source") or {}).get("source") == "pubmed"
             and (parse_date(r.get("published_at")) or now()) < now() - dt.timedelta(hours=40)]
     recs.sort(key=lambda r: r.get("published_at", ""), reverse=True)
-    log.info("Zernio test post: %d papers never shared on LinkedIn, Apify spend this month $%s", len(recs), apify_spent())
+    log.info("Zernio test post: %d papers never shared on LinkedIn", len(recs))
     if slug:
         recs = [r for r in recs if r["slug"] == slug]
     for rec in recs[:tries]:
@@ -585,7 +731,6 @@ def test_prepare(slug: str = "", tries: int = 8) -> bool:
         ok = featured.smtp_ready(fe) and featured.send(fe.get("from_address", "editor@lungdaily.org"), "LungDaily: LinkedIn test post for approval",
                                                       body, "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
         log.info("Zernio test post: %s, %d new tag(s), %d without a sure profile, code %s, email sent: %s", rec["slug"], len(pl["new"]), len(pl["missed"]), code, ok)
-        log.info("Zernio test post: Apify spend this month now $%s", apify_spent())
         return bool(ok)
     log.info("Zernio test post: no suitable article found")
     return False
@@ -648,19 +793,21 @@ def run(force: bool = False) -> bool:
         since = now() - dt.timedelta(hours=26)
     shared = [r for r in recs if (parse_date((r.get("shared") or {}).get("linkedin_at")) or since) > since]
     # papers first: their affiliations make the match reliable
-    shared.sort(key=lambda r: ((r.get("source") or {}).get("source") != "pubmed", -float(r.get("score") or 0)))
+    shared.sort(key=lambda r: (not paper_authors(r) and (r.get("source") or {}).get("source") != "pubmed", -float(r.get("score") or 0)))
     room = int(cfg.get("max_searches_per_day", 12))
     blocks, n_found, n_people = [], 0, 0
     for rec in shared:
         rows = []
         for p in involved(rec, int(cfg.get("people_per_article", 2)), fetch=True):
             k = known(p["name"], p["affil"])
-            if k == "yes" or is_blocked(p["name"]):
+            if k == "yes" or is_blocked(p["name"]) or _missed_lately(p, state) or zernio_known(p):
                 continue
             found = None
             if room > 0:
                 room -= 1
                 found = search(p, state)
+                if found is not None and len(found) != 1:
+                    _mark_missed(p, state)
             found = [c for c in found or [] if not is_blocked(c["name"], c["url"])]
             if not found and not p["affil"]:
                 continue        # a name from a news story with no fitting profile: nothing useful to say
@@ -670,7 +817,7 @@ def run(force: bool = False) -> bool:
         if rows:
             blocks.append((rec, rows))
     log.info("Author tags: %d article(s) shared, %d new people, %d with a fitting profile, %d searches this month",
-             len(shared), n_people, n_found, state.get("searches", 0))
+             len(shared), n_people, n_found, _brave_used(state)[0])
     sent = False
     if blocks:
         from . import featured
