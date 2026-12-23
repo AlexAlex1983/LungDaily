@@ -446,7 +446,8 @@
     "2026-12-22-sk-bioscience-wins-south-african-approval-for-phase-1b-trial-of-rsv-an": "pharma/pharma-17.jpg",
     "2026-12-22-canada-unveils-first-national-tuberculosis-strategy-targeting-eliminat": "globe/globe-14.jpg",
     "2026-12-23-madhukar-pai-indian-tb-diagnostics-innovators-should-look-beyond-india": "xray/xray-07.jpg",
-    "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg"
+    "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient": "pharma/pharma-08.jpg",
+    "2026-12-23-dr-alexey-kulikov-foundations-of-lifelong-health-are-laid-before-birth": "pollution/pollution-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -569,7 +570,7 @@
     "research/research-01.jpg": 409,
     "research/research-04.jpg": 412,
     "research/research-20.jpg": 431,
-    "pollution/pollution-14.jpg": 285,
+    "pollution/pollution-14.jpg": 448,
     "asthma/asthma-12.jpg": 343,
     "research/research-19.jpg": 436,
     "research/research-13.jpg": 438,
@@ -678,5 +679,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 447
+  "counter": 448
 }
