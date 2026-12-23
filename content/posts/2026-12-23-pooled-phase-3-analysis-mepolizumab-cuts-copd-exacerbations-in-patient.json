@@ -1,0 +1,115 @@
+{
+  "slug": "2026-12-23-pooled-phase-3-analysis-mepolizumab-cuts-copd-exacerbations-in-patient",
+  "headline": "Pooled phase 3 analysis: mepolizumab cuts COPD exacerbations in patients with raised blood eosinophils",
+  "dek": "A post-hoc pooled analysis of the METREX, METREO and MATINEE trials found fewer moderate or severe exacerbations with mepolizumab than placebo across three eosinophil-count subsets.",
+  "body": "Adding mepolizumab to inhaled triple therapy reduced exacerbations in people with chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype, according to a pooled analysis published in The Lancet Respiratory Medicine. The work was funded by GSK.\n\nThe researchers, led by Claus F Vogelmeier, MeiLan K Han and Mohit Bhutani, performed a post-hoc analysis of data from three randomised, double-blind, placebo-controlled phase 3 trials: METREX, METREO and MATINEE. All tested mepolizumab 100 mg once per month. Participants were aged 40 or older, had COPD for at least a year, had at least two moderate or at least one severe exacerbation in the previous year, and were receiving inhaled triple therapy. Of 2089 patients, 1713 had a blood eosinophil count (BEC) of ≥150 cells per μL at screening and/or ≥300 cells per μL in the previous year (857 on mepolizumab, 856 on placebo). A total of 1146 had a BEC of ≥300 cells per μL at screening, and 436 had ≥500 cells per μL.\n\nMepolizumab produced nominally significant reductions in the annualised rate of moderate or severe exacerbations compared with placebo in all subsets. Rate ratios were 0·81 (95% CI 0·72 to 0·91) for the broadest subset, 0·79 (0·68 to 0·91) for BEC ≥300 cells per μL, and 0·72 (0·56 to 0·93) for ≥500 cells per μL.\n\nExacerbations needing an emergency department visit and/or hospitalisation were also less frequent with mepolizumab in the first two subsets (rate ratios 0·77 and 0·71). In the ≥500 subset the rate ratio was 0·71, but the confidence interval (0·38 to 1·31) included 1 (p=0·27).\n\nFor patient-reported outcomes, the difference in St George's Respiratory Questionnaire score was nominally significant only in patients with BEC ≥300 cells per μL at screening (difference −2·2, 95% CI −4·1 to −0·2, p=0·028).\n\nThe authors concluded that mepolizumab added to triple therapy significantly improved exacerbation outcomes in patients with an eosinophilic phenotype, highlighting its potential across a wide range of clinical presentations among patients with COPD eligible for biologics.",
+  "key_quote": "Mepolizumab, added to triple therapy, significantly improved exacerbation outcomes, and also reduced SGRQ total scores",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Claus F Vogelmeier",
+    "MeiLan K Han",
+    "Mohit Bhutani"
+  ],
+  "for_patients": "A combined analysis of three large trials found that mepolizumab, added to usual inhaled treatment, reduced flare-ups in people with COPD who have higher blood eosinophil (a type of white blood cell) counts. Quality-of-life gains were seen only in some patients.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-23T05:09:41+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227953/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43227953",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227953/",
+    "title": "Clinical and patient-reported outcomes with mepolizumab in chronic obstructive pulmonary disease with an eosinophilic phenotype: pooled analysis of randomised, double-blind, placebo-controlled, phase 3 trials.",
+    "author_name": "Claus F Vogelmeier, MeiLan K Han, Mohit Bhutani et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "extra": {
+      "journal": "The Lancet. Respiratory medicine",
+      "doi": "10.1016/S2213-2600(26)00348-6",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Claus F Vogelmeier",
+      "authors": [
+        {
+          "name": "Claus F Vogelmeier",
+          "affil": "Department of Medicine, Pulmonary and Critical Care Medicine, University Medical Centre Giessen and Marburg, Philipps-University Marburg, German Center for Lung Research (DZL), Marburg, Germany"
+        },
+        {
+          "name": "MeiLan K Han",
+          "affil": "Department of Pulmonary and Critical Care, University of Michigan Health System, Ann Arbor, MI, USA"
+        },
+        {
+          "name": "Mohit Bhutani",
+          "affil": "Department of Medicine, Division of Pulmonary Medicine, University of Alberta, Edmonton, AB, Canada"
+        },
+        {
+          "name": "Frank C Sciurba",
+          "affil": "Division of Pulmonary, Allergy, Critical Care, and Sleep Medicine, University of Pittsburgh, Pittsburgh, PA, USA"
+        },
+        {
+          "name": "Mona Bafadhel",
+          "affil": "King's Centre for Lung Health, School of Immunology and Microbial Sciences, Faculty of Life Sciences and Medicine, King's College London, London, UK"
+        },
+        {
+          "name": "Antonio R Anzueto",
+          "affil": "Division of Pulmonary Diseases/Critical Care Medicine, University of Texas Health, San Antonio, TX, USA"
+        },
+        {
+          "name": "Monica Kraft",
+          "affil": "Samuel Bronfman Department of Medicine, Icahn School of Medicine, Mount Sinai Medical Center, New York, NY, USA"
+        },
+        {
+          "name": "Fernando J Martinez",
+          "affil": "Division of Pulmonary, Allergy, and Critical Care Medicine, UMass Memorial Health, University of Massachusetts Chan Medical School, Worcester, MA, USA"
+        },
+        {
+          "name": "Emmeline Burrows",
+          "affil": "US Medical Affairs, R&D Global Medical, GSK, Durham, NC, USA"
+        },
+        {
+          "name": "Steven Gould",
+          "affil": "Global Medical Affairs, Specialty Care, GSK, London, UK"
+        },
+        {
+          "name": "Joel Schamroth",
+          "affil": "Respiratory & Immunology Research Unit, Global Clinical Sciences, GSK, London, UK"
+        },
+        {
+          "name": "Bhabita Mayer",
+          "affil": "Biostatistics, GSK, London, UK"
+        },
+        {
+          "name": "Arunangshu Biswas",
+          "affil": "Biostatistics, GSK, Bengaluru, Karnataka, India"
+        },
+        {
+          "name": "Stefanie Kolterer",
+          "affil": "Global Medical Affairs, Specialty Care, GSK, London, UK"
+        },
+        {
+          "name": "Robert Chan",
+          "affil": "Clinical Sciences, GSK, Middlesex, UK"
+        },
+        {
+          "name": "Alberto Papi",
+          "affil": "Department of Translational Medicine, Respiratory Medicine, University of Ferrara, Ferrara, Italy"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

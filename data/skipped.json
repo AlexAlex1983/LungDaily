@@ -779,5 +779,27 @@
     "title": "Original research suggests that airflow limitation with preserved FEV1 in individuals with cigarette smoking history represents a clinically meaningful obstruct",
     "url": "https://x.com/accpchest/status/2135397450504384906",
     "why": "writer: Single-sentence teaser with no study details, data or authors"
+  },
+  {
+    "at": "2026-12-23T05:09:18+00:00",
+    "id": "rss:4d582f0fab1a01c1",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "The Lancet Respiratory Medicine (2026)",
+    "title": "[Articles] Clinical and patient-reported outcomes with mepolizumab in chronic obstructive pulmonary disease with an eosinophilic phenotype: pooled analysis of r",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00348-6/fulltext?rss=yes",
+    "why": "source too thin (53 words of text)"
+  },
+  {
+    "at": "2026-12-23T05:09:58+00:00",
+    "id": "x:2135435298762850602",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "Breathe: Artificial intelligence is transforming the landscape of ILD care by enhancing diagnostic accuracy across chest imaging, lung histopathology, and pulmo",
+    "url": "https://x.com/ERSpublications/status/2135435298762850602",
+    "why": "writer: Single-sentence teaser with no study details; too thin for an article"
   }
 ]

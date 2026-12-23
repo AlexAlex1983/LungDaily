@@ -1,110 +1,31 @@
 [
   {
-    "id": "x:2135435298762850602",
-    "source": "x",
-    "url": "https://x.com/ERSpublications/status/2135435298762850602",
-    "title": "",
-    "text": "Breathe: Artificial intelligence is transforming the landscape of ILD care by enhancing diagnostic accuracy across chest imaging, lung histopathology, and pulmonary function testing, while accelerating basic and translational research and drug discovery https://t.co/qtYkjCh6We https://t.co/FdSjm8IqEc",
-    "author_name": "ERS publications",
-    "author_handle": "ERSpublications",
-    "author_url": "https://x.com/ERSpublications",
-    "author_headline": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "published_at": "2026-12-22T18:00:24+00:00",
-    "metrics": {
-      "likes": 2,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2135435298762850602",
-      "query_kind": "voices",
-      "links": [
-        "https://bit.ly/4zjl49u",
-        "https://x.com/ERSpublications/status/2135435298762850602/photo/1"
-      ],
-      "author_followers": 33601,
-      "author_id": "424241621"
-    },
-    "collected_at": "2026-12-22T20:13:02+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "ERS Breathe review on AI in ILD care, no new data",
-      "at": "2026-12-22T20:13:13+00:00"
-    }
-  },
-  {
-    "id": "x:2135450353076195464",
-    "source": "x",
-    "url": "https://x.com/accpchest/status/2135450353076195464",
-    "title": "",
-    "text": "A CHEST How I Do It provides clinicians with a structured approach for using thoracic ultrasound in the assessment and management of pleural effusions.\n\nRead the article in the December issue of the journal CHEST®: https://t.co/YjTHRSfjxw\n#MedEd #JournalCHEST https://t.co/6dNQJn8guI",
-    "author_name": "CHEST",
-    "author_handle": "accpchest",
-    "author_url": "https://x.com/accpchest",
-    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "published_at": "2026-12-22T19:00:13+00:00",
+    "id": "rss:f55e61fce762fc67",
+    "source": "rss",
+    "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00366-8/fulltext?rss=yes",
+    "title": "[Comment] Expanding the treatment options for COPD",
+    "text": "The arrival of biologics for COPD heralds a long-awaited step-up in the therapeutic armamentarium for COPD. Apart from what is now known about management of comorbidities and the evidence to support the use of macrolides and phosphodiesterase-4 inhibitors, COPD treatment has seen limited innovation. Over the past 20 years, no radically different classes of medication have become available, a lamentable situation for a disease that is the third leading global cause of death and the sixth leading cause of disability-adjusted life-years.",
+    "author_name": "The Lancet Respiratory Medicine (2026)",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-22T23:30:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "tweet_id": "2135450353076195464",
-      "query_kind": "voices",
-      "links": [
-        "https://hubs.la/Q04JwMZ70",
-        "https://x.com/accpchest/status/2135450353076195464/video/1"
-      ],
-      "author_followers": 47461,
-      "author_id": "34827666"
+      "feed": "Lancet Respiratory Medicine"
     },
-    "collected_at": "2026-12-22T20:13:02+00:00",
+    "collected_at": "2026-12-23T05:08:38+00:00",
     "triage": {
-      "score": 6.0,
-      "category": "research",
+      "score": 7.0,
+      "category": "voices",
       "author_type": "organisation",
       "duplicate": false,
-      "reason": "CHEST educational article on thoracic ultrasound for pleural effusions",
-      "at": "2026-12-22T20:13:13+00:00"
-    }
-  },
-  {
-    "id": "x:2135427657948950835",
-    "source": "x",
-    "url": "https://x.com/accpchest/status/2135427657948950835",
-    "title": "",
-    "text": "To inform financial compensation for future studies, a #Journal_CHESTCritCare research letter characterized financial compensation expectations for participation in hypothetical research studies among caregivers of children who are critically ill.\n\nRead the article: https://t.co/U887G198AX\n#MedEd #JournalCHEST #CriticalCare #CritCare #FOAM",
-    "author_name": "CHEST",
-    "author_handle": "accpchest",
-    "author_url": "https://x.com/accpchest",
-    "author_headline": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
-    "published_at": "2026-12-22T17:30:02+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "tweet_id": "2135427657948950835",
-      "query_kind": "voices",
-      "links": [
-        "https://x.com/accpchest/status/2135427657948950835/photo/1",
-        "https://x.com/accpchest/status/2135427657948950835/photo/2"
-      ],
-      "author_followers": 47461,
-      "author_id": "34827666"
-    },
-    "collected_at": "2026-12-22T20:13:02+00:00",
-    "triage": {
-      "score": 6.0,
-      "category": "research",
-      "author_type": "organisation",
-      "duplicate": false,
-      "reason": "CHEST critical care research letter on caregiver research compensation",
-      "at": "2026-12-22T20:13:13+00:00"
+      "reason": "Journal comment on COPD biologics and treatment innovation",
+      "at": "2026-12-23T05:09:16+00:00"
     }
   }
 ]

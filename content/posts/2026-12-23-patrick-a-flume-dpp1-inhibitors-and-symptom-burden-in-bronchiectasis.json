@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-23-patrick-a-flume-dpp1-inhibitors-and-symptom-burden-in-bronchiectasis",
+  "headline": "Patrick A. Flume: DPP1 inhibitors and symptom burden in bronchiectasis",
+  "dek": "In an AJMC interview, the Medical University of South Carolina physician discussed the 'vicious vortex' model of bronchiectasis and how AIRTIVITY defines patients at high risk.",
+  "body": "Patrick A. Flume, MD, of the Medical University of South Carolina, discussed DPP1 inhibition in bronchiectasis in an interview with The American Journal of Managed Care. He is a coauthor of the design paper for the phase 3 AIRTIVITY study (NCT06872892) and of a review of the DPP1 inhibitor landscape.\n\nFlume said the \"vicious vortex\" model of neutrophilic inflammation, infection, impaired mucus clearance and lung damage does not require infection to drive disease. He gave a mucus plug causing local hypoxia as an example of something that might recruit neutrophils. Because the elements of the vortex can stimulate each other, he said, the process becomes self-propagating, which \"gives you an opportunity to approach different aspects and different targets\".\n\nAIRTIVITY admits people with one exacerbation in the past year if they have a high symptom burden, in line with European Respiratory Society guidelines. Earlier DPP1 inhibitor trials such as ASPEN (NCT04594369) required two or more. Flume said patients care about exacerbations, but \"what they really care about is the way they feel day to day\". He said a high symptom score is a major feature of risk, since the trial relies on reducing exacerbations as its clinical end point. He added that clinicians generally assess symptoms subjectively rather than calculating scores, though they might begin to use such tools.\n\nBrensocatib (Brinsupri; Insmed) became the first approved DPP1 inhibitor for bronchiectasis in 2025, according to the article. Verducatib (Boehringer Ingelheim) and florensocatib (Chiesi Farmaceutici) are in clinical development.",
+  "key_quote": "But what they really care about is the way they feel day to day.",
+  "tags": [
+    "bronchiectasis",
+    "trial",
+    "therapeutics",
+    "guidelines"
+  ],
+  "people": [
+    "Patrick A. Flume"
+  ],
+  "for_patients": "A bronchiectasis specialist said that how people feel day to day matters greatly to patients. The AIRTIVITY trial is testing a DPP1 inhibitor in people with one flare-up in the past year if their symptoms are heavy.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-23T05:09:56+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/dpp1-inhibitors-reshape-bronchiectasis-care-patrick-a-flume-md"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1dab26f0c7c30d92",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/dpp1-inhibitors-reshape-bronchiectasis-care-patrick-a-flume-md",
+    "title": "DPP1 Inhibitors Reshape Bronchiectasis Care: Patrick A. Flume, MD",
+    "author_name": "The American Journal of Managed Care",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-22T19:21:13+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
