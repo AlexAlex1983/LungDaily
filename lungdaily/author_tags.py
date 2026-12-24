@@ -26,7 +26,7 @@ import html as _html
 import os
 import re
 import unicodedata
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import requests
 
@@ -186,6 +186,11 @@ def institutions(affil: str) -> list[list[str]]:
         out += _ALIASES.get(frozenset(i), [])
         if len(i) in (3, 4) and i[-2:] == ["school", "medicine"] or len(i) == 3 and i[1:] == ["medical", "school"]:
             out.append(i[:i.index("school") if i[-1] == "medicine" else 1] + ["university"])      # Yale School of Medicine
+    # a research unit given with its full, telling name: 'MRC/Wits Rural Public Health and Health Transitions Research Unit'
+    for seg in re.split(r"[;,|]", re.sub(r"\([^)]*\)", " ", affil or "")):
+        w = [x for x in _tokens(seg) if x not in _SMALL]
+        if len(w) >= 4 and w[0] not in _UNIT and len(place_words(seg) - _KIND_WORDS) >= 3:
+            out.append(w)
     if out:     # 'Swiss Institute of Technology (EPFL)', 'National Teaching Hospital (CNHU-PPC)'
         for seg in re.split(r"[;,|]", affil or ""):
             if _institution(re.sub(r"\([^)]*\)", " ", seg)):
@@ -354,8 +359,10 @@ def candidate(row: dict) -> dict | None:
     if not m or not parts:
         return None
     text = " | ".join([plain(row.get("title")), plain(row.get("description"))] + [plain(x) for x in row.get("extra_snippets") or []])
-    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{m.group(1)}/", "headline": " - ".join(parts[1:]),
-            "org": parts[-1] if len(parts) > 1 else "", "text": text}
+    # only the profile's own title, experience and education count: the rest can be a post about someone else
+    own = [" - ".join(parts[1:])] + re.findall(r"(?i)\b(?:experience|education|exp\u00e9rience|formation|berufserfahrung|ausbildung):([^\u00b7|\n\u2026]*)", text)
+    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{unquote(m.group(1))}/", "headline": " - ".join(parts[1:]),
+            "org": parts[-1] if len(parts) > 1 else "", "text": text, "own": " | ".join(own)}
 
 
 def _named_in(org: str, story: str) -> bool:
@@ -374,8 +381,11 @@ def judge(person: dict, rows: list[dict]) -> list[dict]:
     _near.clear()
     for c in filter(None, (candidate(r) for r in rows if isinstance(r, dict))):
         full = same_name(person["name"], c["name"])
+        double = person["name"].split(",")[0].split()[-1:]       # Boillat-Blanco is not Blanco
+        if double and "-" in double[0] and not set(name_parts(double[0])) <= set(name_parts(c["name"])):
+            full = False
         if person.get("affil"):
-            ok = (full or initial_name(person["name"], c["name"])) and has_institution(person["affil"], c["text"])
+            ok = (full or initial_name(person["name"], c["name"])) and has_institution(person["affil"], c["own"])
         else:
             where = " ".join(re.findall(r"(?i)\blocation:([^\u00b7|\n]*)", c["text"])).lower()
             ok = full and c["org"].lower() not in where and _named_in(c["org"], person["evidence"])
@@ -849,6 +859,7 @@ def check(slug: str) -> bool:
         return False
     state = {**read_json(STATE, {}), "role": "daily"}
     before, rows, n = int(state.get("brave", 0)), [], {"sure": 0, "several": 0, "name only": 0, "nobody": 0, "saved": 0, "not searched": 0}
+    account, tags = _account(), 0
     for p in involved(rec, int(_cfg().get("zernio_people_per_article", 50)), fetch=True, everyone=True):
         if is_blocked(p["name"]):
             continue
@@ -859,11 +870,12 @@ def check(slug: str) -> bool:
         found = search(dict(p, lead=True), state)
         kind = ("not searched" if found is None else "sure" if len(found) == 1 else "several" if found else "name only" if _near else "nobody")
         n[kind] += 1
+        tags += bool(kind == "sure" and account and zernio_mention(account, found[0]["url"], found[0]["name"]))
         rows.append(f"[{kind}] {p['name']} ({p['affil']})\n" + "".join(
             f"    {mark} {c['name']} | {c['headline']} | {c['url']}\n        {c['text'][:300]}\n"
             for mark, cs in (("FITS", found or []), ("name fits, institution not confirmed:", _near)) for c in cs))
     write_json(STATE, state)
-    log.info("Author check: %s, %d searches", ", ".join(f"{k} {v}" for k, v in n.items()), int(state.get("brave", 0)) - before)
+    log.info("Author check: %s, %d can be tagged, %d searches", ", ".join(f"{k} {v}" for k, v in n.items()), tags, int(state.get("brave", 0)) - before)
     fe = {**(settings().get("featured_email") or {}), "bcc": ""}
     body = f"Author check: {rec['headline']}\nNothing was posted or tagged.\n\n" + "\n".join(rows)
     ok = featured.smtp_ready(fe) and featured.send(_cfg().get("to") or fe.get("from_address", "editor@lungdaily.org"), f"LinkedIn author check: {n['sure']} sure",
