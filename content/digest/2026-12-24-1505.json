@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Thursday, 24 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "New study maps global nitrogen dioxide exposure and its health impacts",
+      "url": "https://essic.umd.edu/new-study-maps-global-air-pollution-exposure-and-its-health-impacts/",
+      "publisher": "University of Maryland ESSIC",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "An international team publishing in Nature Geoscience built a global dataset on NO2 pollution and its health effects. It estimates more than 60% of the world population faces acute NO2 exposure risk, with 52% exposed to unhealthy levels for at least a week a year and 38% for at least a month; Bahrain exceeded the guideline on 97% of days."
+    },
+    {
+      "title": "Lung Cancer at the ESMO Congress 2026: Standout Data From Phase 1 to Phase 3",
+      "url": "https://www.cancernetwork.com/view/lung-cancer-at-the-esmo-congress-2026-standout-data-from-phase-1-to-phase-3",
+      "publisher": "CancerNetwork (ONCOLOGY)",
+      "published_date": "2026-12-23",
+      "topic": "lung_cancer",
+      "summary": "Review of key lung cancer data from ESMO 2026, including phase 1 BG-C477 in CEA-high pretreated NSCLC, phase 2 ROSETTA Lung-107 (pumitamig plus docetaxel, confirmed ORR 36.7%), and the phase 3 DeLLphi-305 trial of tarlatamab plus durvalumab maintenance in 563 patients with extensive-stage SCLC."
+    }
+  ]
+}

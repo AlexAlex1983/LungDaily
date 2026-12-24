@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-10T11:09:35+00:00",
-    "id": "x:2130972799489511619",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS",
-    "title": "ERS's Clinical Research Collaboration programme supports projects in multiple areas of respiratory medicine. SHARP has found evidence supporting the increased u",
-    "url": "https://x.com/EuroRespSoc/status/2130972799489511619",
-    "why": "writer: Teaser post with one claim, no data, methods or journal details"
-  },
-  {
-    "at": "2026-12-10T14:29:25+00:00",
-    "id": "rss:6ef812df02f5a274",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Business Wire",
-    "title": "AeroRx Therapeutics Doses First Patient in Phase 2b Study of Inhaled AERO-007, the First Potential Nebulized LABA+LAMA Fixed-Dose Combination in Clinical Develo",
-    "url": "https://www.businesswire.com/news/home/20261206055117/en/AeroRx-Therapeutics-Doses-First-Patient-in-Phase-2b-Study-of-Inhaled-AERO-007-the-First-Potential-Nebulized-LABALAMA-Fixed-Dose-Combination-in-Clinical-Development-for-COPD",
-    "why": "source too thin (29 words of text)"
-  },
-  {
     "at": "2026-12-10T20:13:49+00:00",
     "id": "rss:47a2150601b778ac",
     "kind": "thin",
@@ -834,5 +812,27 @@
     "title": "Comment on\" The ethics of tobacco control: ‘good people doing good things’. @FCTCofficial\n@AshOrg @AshOrgUK\nhttps://t.co/8KJdkJQjbi",
     "url": "https://x.com/COPDdoc/status/2136040102979608852",
     "why": "writer: Only a title and link; no stated facts or substance from the author."
+  },
+  {
+    "at": "2026-12-24T14:29:29+00:00",
+    "id": "rss:0ba43b054f11baf4",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "ITVX",
+    "title": "More than 20 areas across London found to have illegally high air pollution levels",
+    "url": "https://www.itv.com/watch/news/more-than-20-areas-across-london-found-to-have-illegally-high-air-pollution-levels/rwx3dgl",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-24T14:29:30+00:00",
+    "id": "rss:886787cc9d144cec",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Herald.co.zw",
+    "title": "Zimbabwe exits WHO’s 30 most burdened country with rifampicin resistant TB",
+    "url": "https://www.heraldonline.co.zw/zimbabwe-exits-whos-30-most-burdened-country-with-rifampicin-resistant-tb/",
+    "why": "source too thin (15 words of text)"
   }
 ]
