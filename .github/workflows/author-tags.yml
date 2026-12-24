@@ -11,12 +11,12 @@ on:
         type: boolean
         default: false
       action:
-        description: "daily = the author email · zernio-test = check the lookup · test-prepare = email one test post for approval · test-send = publish the approved test post"
+        description: "daily = the author email · check = look up all authors of one article again (slug) and email the result, nothing is posted · zernio-test = check the lookup · test-prepare = email one test post for approval · test-send = publish the approved test post"
         type: choice
-        options: [daily, zernio-test, test-prepare, test-send]
+        options: [daily, check, zernio-test, test-prepare, test-send]
         default: daily
       slug:
-        description: "test-send, optional for test-prepare: article slug"
+        description: "check, test-send, optional for test-prepare: article slug"
         required: false
       code:
         description: "test-send: approval code"
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -57,6 +57,7 @@ jobs:
           MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
         run: |
           case "$ACTION" in
+            check) python -m lungdaily.run author-tags check "$SLUG"; exit $? ;;
             zernio-test) python -m lungdaily.run author-tags "$ACTION"; exit $? ;;
             test-prepare) python -m lungdaily.run author-tags "$ACTION" $SLUG; exit $? ;;
             test-send) python -m lungdaily.run author-tags test-send "$SLUG" "$CODE"; exit $? ;;
@@ -65,7 +66,7 @@ jobs:
           if [ "$FORCE" = "true" ]; then F="force"; fi
           python -m lungdaily.run author-tags $F
       - name: Save state
-        if: always()
+        if: always() && github.ref == 'refs/heads/main'
         run: |
           git config user.name "lungdaily-bot"
           git config user.email "lungdaily-bot@users.noreply.github.com"
