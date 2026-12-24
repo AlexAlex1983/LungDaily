@@ -26,7 +26,7 @@ import html as _html
 import os
 import re
 import unicodedata
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import requests
 
@@ -76,10 +76,15 @@ def name_parts(full: str) -> list[str]:
     return w
 
 
+def _plain(parts: list[str]) -> list[str]:
+    """Doenz = Dönz: one spelling for names written with ae/oe/ue or an umlaut."""
+    return [re.sub(r"([aou])e", r"\1", p) if len(p) > 3 else p for p in parts]
+
+
 def same_name(a: str, b: str) -> bool:
     """Same first and last name; middle names may be missing or shortened, but must not disagree.
     A first name that is only an initial never matches."""
-    x, y = name_parts(a), name_parts(b)
+    x, y = _plain(name_parts(a)), _plain(name_parts(b))
     if len(x) < 2 or len(y) < 2 or x[0] != y[0] or x[-1] != y[-1] or len(x[0]) < 2:
         return False
     m, n = sorted((x[1:-1], y[1:-1]), key=len)
@@ -102,7 +107,7 @@ def initials(full: str) -> str:
 def initial_name(a: str, b: str) -> bool:
     """'M Kerr' could be 'Mark Kerr' (same surname, the full first name starts with the initial).
     Weak on its own: use only together with a matching institution."""
-    i, x, y = initials(a), name_parts(a), name_parts(b)
+    i, x, y = initials(a), _plain(name_parts(a)), _plain(name_parts(b))
     return bool(i) and len(x) >= 2 and len(y) >= 2 and x[-1] == y[-1] and len(y[0]) >= 2 and y[0][0] == i
 
 
@@ -143,15 +148,62 @@ def _institution(seg: str) -> list[str]:
         if i and x in _UNIT and set(w[:i]) & _KIND_WORDS:
             w = w[:i]
             break
-    while len(w) > 2 and w[-1] in _TAIL and set(w[:-1]) & (_KIND_WORDS - _TAIL):
+    while len(w) > 2 and w[-1] in _TAIL and w[-2] != "school" and set(w[:-1]) & (_KIND_WORDS - _TAIL):
         w.pop()
     return w if set(w) & _KIND_WORDS and place_words(" ".join(w)) - _KIND_WORDS else []
 
 
+# short names people use on their profiles instead of the full one
+_ALIASES = {frozenset(full.split()): [a.split() for a in short.split(",")] for full, short in {
+    "lausanne university hospital": "chuv,center hospital university vaudois", "university lausanne": "unil",
+    "geneva university hospital": "hug", "university hospital zurich": "usz", "university college london": "ucl",
+    "kings college london": "kcl", "london school hygiene tropical medicine": "lshtm", "university california san francisco": "ucsf",
+    "university california los angeles": "ucla", "university california san diego": "ucsd", "massachusetts general hospital": "mgh",
+    "massachusetts institute technology": "mit", "national institute health": "nih", "icahn school medicine mount sinai": "mount sinai",
+    "university north carolina chapel hill": "unc chapel hill"}.items()}
+_ACRONYM = re.compile(r"\(\s*([A-Z][A-Za-z]*[A-Z][A-Za-z]*(?:-[A-Z]+)?)\s*\)")
+
+
+def _split_affil(affil: str) -> list[str]:
+    """Parts of an affiliation. 'Lausanne University Hospital and University of Lausanne' are two institutions,
+    'Hospital for Tuberculosis and Pulmonary Diseases' is one."""
+    out = []
+    for seg in re.split(r"[;,|]|\.\s|\s[-\u2013\u2014]\s", affil):
+        both = re.split(r"(?i)\s+(?:and|&|et|und)\s+", seg)
+        out += both if len(both) > 1 and all(_institution(x) for x in both) else [seg]
+        # no comma: 'Institute of Microbiology University of Lausanne'
+        for x in both:
+            m = re.match(r"(?i)\s*(?:department|division|institute|school|faculty|cent(?:er|re))\s+(?:of|for)\s.*?\s(univ\w*\s+(?:of|de|di)\s.+)", x)
+            if m:
+                out.append(m.group(1))
+    return [x for x in out if x.strip()]
+
+
 def institutions(affil: str) -> list[list[str]]:
+    """Every name by which one of the affiliation's institutions may appear on a profile."""
+    out = _institutions(affil)
+    for i in list(out):
+        out += _ALIASES.get(frozenset(i), [])
+        if len(i) in (3, 4) and i[-2:] == ["school", "medicine"] or len(i) == 3 and i[1:] == ["medical", "school"]:
+            out.append(i[:i.index("school") if i[-1] == "medicine" else 1] + ["university"])      # Yale School of Medicine
+    # a research unit given with its full, telling name: 'MRC/Wits Rural Public Health and Health Transitions Research Unit'
+    for seg in re.split(r"[;,|]", re.sub(r"\([^)]*\)", " ", affil or "")):
+        w = [x for x in _tokens(seg) if x not in _SMALL]
+        if len(w) >= 4 and w[0] not in _UNIT and len(place_words(seg) - _KIND_WORDS) >= 3:
+            out.append(w)
+    if out:     # 'Swiss Institute of Technology (EPFL)', 'National Teaching Hospital (CNHU-PPC)'
+        for seg in re.split(r"[;,|]", affil or ""):
+            if _institution(re.sub(r"\([^)]*\)", " ", seg)):
+                for a in _ACRONYM.findall(seg):
+                    if len(a) > 2:
+                        out += [_tokens(a)] + ([[a.split("-")[0].lower()]] if "-" in a and len(a.split("-")[0]) > 2 else [])
+    return [i for n, i in enumerate(out) if i not in out[:n]]
+
+
+def _institutions(affil: str) -> list[list[str]]:
     # commas inside a name: "University of California, San Francisco" is one campus
     affil = re.sub(r"(?i)(university of california)\s*,\s*", r"\1 ", re.sub(r"\([^)]*\)", " ", affil or ""))
-    segs = [x for x in re.split(r"[;,|]|\.\s|\s[-\u2013\u2014]\s", affil) if x.strip()]
+    segs = _split_affil(affil)
     found = [(i, x) for i, x in ((_institution(x), x) for x in segs) if i]
     # 'Institute of General Practice' exists in many places: use it only when nothing better is given
     topic = lambda x: re.match(r"(?i)\s*(institute|cent(er|re)|college|clinic)\s+(of|for)\b", x)
@@ -176,8 +228,13 @@ def has_institution(affil: str, text: str) -> bool:
                 part = words[i:i + len(inst)]
                 if sorted(x[2] for x in part) != sorted(inst):
                     continue
+                if len(inst) == 1:       # an acronym: EPFL, GSK
+                    if part[0][1].islower() or len(inst[0]) < 4 and not part[0][1].isupper():
+                        continue
+                    return True
                 before = words[i - 1] if i else None      # 'New' York University, 'Chinese' University of ...
-                longer = before and before[0] >= part[0][0] - 1 and before[1][0].isupper() and before[2] not in _ROLES
+                turned = inst[0] in _KIND_WORDS or [x[2] for x in part] != inst      # 'Neurology Yale University' is fine
+                longer = turned and before and before[0] >= part[0][0] - 1 and before[1][0].isupper() and before[2] not in _ROLES
                 after = raw[part[-1][0] + 1:part[-1][0] + 2]     # Hong Kong University 'of' Science
                 if not longer and not (after and after[0].lower() == "of" and part[-1][2] in _KIND_WORDS):
                     return True
@@ -262,6 +319,7 @@ def sister_sync() -> int:
 
 # --- finding a new author's public profile with the Brave Search API --------------------------------------
 
+_near: list = []    # profiles of the last search with the right name but no sure institution
 _failed = 0         # searches that failed in this run
 
 
@@ -284,10 +342,13 @@ def _month_part() -> float:
 
 
 def brave_query(person: dict) -> str:
-    w = name_parts(person["name"])
-    who = f'"{w[-1]}"' if initials(person["name"]) else f'"{w[0]} {w[-1]}"'
-    inst = institutions(person.get("affil") or "")
-    return " ".join(x for x in (who, " ".join(inst[-1]) if inst else "", "site:linkedin.com/in") if x)
+    """Name and the shortest name of the institution, without quotes: a middle name or an accent on the profile
+    must not hide it. judge() checks the results strictly."""
+    w = [x for x in re.sub(r"[.\"]", " ", person["name"].split(",")[0]).split() if _fold(x) not in _TITLES | _DEGREES]
+    last = " ".join(w[-2:]) if len(w) > 2 and _fold(w[-2]) in _SMALL | {"van", "von", "ter", "al"} else w[-1]      # Du Toit
+    who = last if initials(person["name"]) else f"{w[0]} {last}"
+    inst = min(institutions(person.get("affil") or ""), key=len, default=[])
+    return " ".join(x for x in (who, " ".join(inst), "site:linkedin.com/in") if x)
 
 
 def candidate(row: dict) -> dict | None:
@@ -298,8 +359,10 @@ def candidate(row: dict) -> dict | None:
     if not m or not parts:
         return None
     text = " | ".join([plain(row.get("title")), plain(row.get("description"))] + [plain(x) for x in row.get("extra_snippets") or []])
-    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{m.group(1)}/", "headline": " - ".join(parts[1:]),
-            "org": parts[-1] if len(parts) > 1 else "", "text": text}
+    # only the profile's own title, experience and education count: the rest can be a post about someone else
+    own = [" - ".join(parts[1:])] + re.findall(r"(?i)\b(?:experience|education|exp\u00e9rience|formation|berufserfahrung|ausbildung):([^\u00b7|\n\u2026]*)", text)
+    return {"name": parts[0], "url": f"https://www.linkedin.com/in/{unquote(m.group(1))}/", "headline": " - ".join(parts[1:]),
+            "org": parts[-1] if len(parts) > 1 else "", "text": text, "own": " | ".join(own)}
 
 
 def _named_in(org: str, story: str) -> bool:
@@ -315,15 +378,21 @@ def judge(person: dict, rows: list[dict]) -> list[dict]:
     """Profiles whose name fits and whose search result names the paper's institution (for a news story: the
     organisation in the profile's title is one the article names). Initials count only for paper authors."""
     out = []
+    _near.clear()
     for c in filter(None, (candidate(r) for r in rows if isinstance(r, dict))):
         full = same_name(person["name"], c["name"])
+        double = person["name"].split(",")[0].split()[-1:]       # Boillat-Blanco is not Blanco
+        if double and "-" in double[0] and not set(name_parts(double[0])) <= set(name_parts(c["name"])):
+            full = False
         if person.get("affil"):
-            ok = (full or initial_name(person["name"], c["name"])) and has_institution(person["affil"], c["text"])
+            ok = (full or initial_name(person["name"], c["name"])) and has_institution(person["affil"], c["own"])
         else:
             where = " ".join(re.findall(r"(?i)\blocation:([^\u00b7|\n]*)", c["text"])).lower()
             ok = full and c["org"].lower() not in where and _named_in(c["org"], person["evidence"])
         if ok and c["url"].lower() not in {o["url"].lower() for o in out}:
             out.append(c)
+        elif full and not ok:
+            _near.append(c)
     return out
 
 
@@ -529,7 +598,7 @@ def _key(rec: dict, name: str) -> str:
 
 def _missed(p: dict) -> str:
     """Anonymous mark for 'searched, no sure profile' (this repository is public)."""
-    return hashlib.sha256(f"{_fold(p['name'])}|{' '.join(sorted(place_words(p['affil'])))}".encode()).hexdigest()[:16]
+    return hashlib.sha256(f"v2|{_fold(p['name'])}|{' '.join(sorted(place_words(p['affil'])))}".encode()).hexdigest()[:16]
 
 
 def _missed_lately(p: dict, state: dict) -> bool:
@@ -779,6 +848,41 @@ def test_send(slug: str, code: str) -> bool:
 
 
 # --- the daily email --------------------------------------------------------------------------------
+
+def check(slug: str) -> bool:
+    """Look up all authors of one article again and email the result to the editor. Nothing is posted; the log
+    shows counts only."""
+    from . import featured
+    rec = read_json(POSTS / f"{slug}.json", {}) if re.fullmatch(r"[0-9a-z-]+", slug or "") else {}
+    if not rec:
+        log.warning("Author check: article not found")
+        return False
+    state = {**read_json(STATE, {}), "role": "daily"}
+    before, rows, n = int(state.get("brave", 0)), [], {"sure": 0, "several": 0, "name only": 0, "nobody": 0, "saved": 0, "not searched": 0}
+    account, tags = _account(), 0
+    for p in involved(rec, int(_cfg().get("zernio_people_per_article", 50)), fetch=True, everyone=True):
+        if is_blocked(p["name"]):
+            continue
+        if known(p["name"], p["affil"]) == "yes" or zernio_known(p):
+            n["saved"] += 1
+            continue
+        _near.clear()
+        found = search(dict(p, lead=True), state)
+        kind = ("not searched" if found is None else "sure" if len(found) == 1 else "several" if found else "name only" if _near else "nobody")
+        n[kind] += 1
+        tags += bool(kind == "sure" and account and zernio_mention(account, found[0]["url"], found[0]["name"]))
+        rows.append(f"[{kind}] {p['name']} ({p['affil']})\n" + "".join(
+            f"    {mark} {c['name']} | {c['headline']} | {c['url']}\n        {c['text'][:300]}\n"
+            for mark, cs in (("FITS", found or []), ("name fits, institution not confirmed:", _near)) for c in cs))
+    write_json(STATE, state)
+    log.info("Author check: %s, %d can be tagged, %d searches", ", ".join(f"{k} {v}" for k, v in n.items()), tags, int(state.get("brave", 0)) - before)
+    fe = {**(settings().get("featured_email") or {}), "bcc": ""}
+    body = f"Author check: {rec['headline']}\nNothing was posted or tagged.\n\n" + "\n".join(rows)
+    ok = featured.smtp_ready(fe) and featured.send(_cfg().get("to") or fe.get("from_address", "editor@lungdaily.org"), f"LinkedIn author check: {n['sure']} sure",
+                                                  body, "<pre style='white-space:pre-wrap'>" + _html.escape(body) + "</pre>", fe)
+    log.info("Author check: email sent: %s", ok)
+    return bool(ok)
+
 
 def run(force: bool = False) -> bool:
     cfg_all, cfg = settings(), _cfg()

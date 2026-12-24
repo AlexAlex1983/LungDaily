@@ -295,6 +295,17 @@ for _a, _b, _want in [
         ("University of California, San Francisco, CA", "University of California, San Francisco", True),
         ("Medical Affairs, GSK, Durham, NC, USA", "Senior Director - GSK | LinkedIn", True),
         ("Medical Affairs, GSK, Durham, NC, USA", "Director, Acme, Durham, NC, USA", False),
+        (_LU := "Department of Medicine, Infectious diseases, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland", "Médecin - CHUV | LinkedIn", True),
+        (_LU, "Lausanne University Hospital", True), (_LU, "Université de Lausanne", True), (_LU, "Hug Mit Lausanne", False),
+        ("Research Group, Swiss Institute of Technology (EPFL), Lausanne, Switzerland", "PhD student at EPFL", True),
+        ("National Teaching Hospital for Tuberculosis and Pulmonary Diseases (CNHU-PPC), Cotonou, Benin", "Pneumologue, CNHU-PPC", True),
+        ("Institute of Microbiology University of Lausanne and University Hospital Centre, Lausanne", "University of Lausanne", True),
+        ("Yale School of Medicine, New Haven, USA", "Postdoctoral Associate - Yale School of Medicine", True),
+        ("Yale School of Medicine, New Haven, USA", "Neurology Yale University", True),
+        ("MRC Wits Rural Public Health and Health Transitions Research Unit (Agincourt), Faculty of Health Sciences, South Africa",
+         "Clinical Researcher at MRC/Wits Rural Public Health and Health Transitions Research Unit (Agincourt)", True),
+        ("Yale School of Medicine, New Haven, USA", "Harvard Medical School", False),
+        ("Harvard Medical School, Boston, MA", "Harvard University", True),
         ("Cape Town, South Africa", "Engineer in Cape Town", False),
         ("Institute of General Practice, University of Leeds, UK", "Institute of General Practice, Ghent University", False),
         ("University of Leeds, UK", "Engineer · Location: Leeds", False),
@@ -306,8 +317,15 @@ _bv = [{"title": "Mark Kerr - Consultant - Leeds Teaching Hospitals | LinkedIn",
        {"title": "Mark Kerr | Leeds", "url": "https://example.com/mark", "description": "University of Leeds"}]
 _pk = {"name": "M Kerr", "affil": "School of Medicine, University of Leeds, Leeds, UK"}
 assert [c["url"] for c in _at.judge(_pk, _bv)] == ["https://www.linkedin.com/in/mark-kerr-1/"], _at.judge(_pk, _bv)
-assert _at.brave_query(_pk) == '"kerr" university leeds site:linkedin.com/in', _at.brave_query(_pk)
+assert _at.brave_query(_pk) == "Kerr university leeds site:linkedin.com/in", _at.brave_query(_pk)
+assert _at.brave_query({"name": "Dr. Mary-Anne K. Hartley, PhD", "affil": "Swiss Institute of Technology (EPFL), Lausanne"}) == "Mary-Anne Hartley epfl site:linkedin.com/in"
+assert _at.same_name("Jonathan Doenz", "Jonathan Dönz") and _at.same_name("Noemie Boillat-Blanco", "Noémie Boillat Blanco")
 assert _at.judge({"name": "Mark Kerr", "affil": "", "evidence": "Said Mark Kerr of Leeds Teaching Hospitals."}, _bv)
+_nb = [{"title": "Noémie Boillat Blanco - University Hospital of lausanne | LinkedIn", "url": "https://ch.linkedin.com/in/no%C3%A9mie-bb", "description": ""},
+       {"title": "Noémie Blanco - CHUV | LinkedIn", "url": "https://www.linkedin.com/in/nb", "description": ""}]
+assert [c["url"] for c in _at.judge({"name": "Noemie Boillat-Blanco", "affil": "Lausanne University Hospital, Switzerland"}, _nb)] == ["https://www.linkedin.com/in/noémie-bb/"]
+_ab = [{"title": "Mark Kerr - Carer | LinkedIn", "url": "https://www.linkedin.com/in/mk", "description": "A talk by Ann Lee, University of Leeds · Education: Acme"}]
+assert not _at.judge(dict(_pk, name="Mark Kerr"), _ab), "a post about someone else is no proof"
 assert not _at.judge({"name": "Mike Kerr", "affil": "", "evidence": "The engineer from Leeds, Mike Kerr, said"}, _bv), "a job title is no institution"
 assert _at._named_in("AstraZeneca", "Ada First of AstraZeneca said") and not _at._named_in("Senior Teller", "Ada First of Leeds said")
 # saved people: exactly one must fit
