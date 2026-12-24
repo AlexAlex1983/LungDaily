@@ -1,5 +1,5 @@
 {
-  "slug": "2026-12-23-ai-guided-lung-ultrasound-detects-pulmonary-tb-with-91-sensitivity-in",
+  "slug": "2026-12-24-ai-guided-lung-ultrasound-detects-pulmonary-tb-with-91-sensitivity-in",
   "headline": "AI-guided lung ultrasound detects pulmonary TB with 91% sensitivity in Benin study",
   "dek": "A cross-sectional study of adults with presumptive TB in Benin reports that a deep learning suite applied to lung ultrasound images reached a sensitivity of 0.91 and a specificity of 0.85.",
   "body": "Researchers have evaluated point-of-care lung ultrasound (LUS) as a sputum-free screening tool for pulmonary tuberculosis (TB), using both expert and artificial intelligence (AI) interpretation. The work is reported in a study published on nature.com.\n\nThe cross-sectional study included adults with presumptive TB at a tertiary centre in urban Benin. A trained healthcare worker performed a standardised 14-point sliding scan LUS protocol. Two blinded, independent readers reviewed the images. A same-day single sputum Xpert MTB/RIF Ultra test served as the microbiological reference standard.\n\nThe team introduced ULTR-AI (ultrasound-led TB recognition using AI), a suite of three deep learning models. ULTR-AI predicts TB directly from images. ULTR-AI[signs] first integrates human-recognisable pathological signs and then predicts TB risk using a simpler machine learning model. ULTR-AI[max] takes the higher TB risk score from the other two.\n\nOf 760 people screened, 504 were analysed, and 192 (38%) had bacteriologically confirmed TB. ULTR-AI[max] reached a sensitivity of 0.91 (95% CI, 0.90–0.96) and a specificity of 0.85 (95% CI, 0.74–0.88), with an AUROC of 0.93 (95% CI 0.92–0.95).\n\nThe authors describe the findings as proof of concept for point-of-care testing with minimal infrastructure in this specific high-burden population, and state that external validation in diverse populations is crucial to confirm clinical utility.",
@@ -136,5 +136,7 @@
     "licence": "CC BY 4.0",
     "source_url": "https://www.nature.com/articles/s44528-026-00053-y"
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-24T06:00:22+00:00",
+  "shared": {}
 }
