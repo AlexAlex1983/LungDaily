@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-09T17:14:38+00:00",
-    "id": "rss:e417b9987e25504d",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "UK Parliament",
-    "title": "Shocking cancer and asthma danger from domestic gas use show need for electrification, says Committee Chair",
-    "url": "https://committees.parliament.uk/committee/664/energy-security-and-net-zero-committee/news/219658/shocking-cancer-and-asthma-danger-from-domestic-gas-use-show-need-for-electrification-says-committee-chair/",
-    "why": "source too thin (18 words of text)"
-  },
-  {
-    "at": "2026-12-09T17:15:09+00:00",
-    "id": "x:2130709599376593166",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "VIDA",
-    "title": "A highlight from #RSNA2026: Juan Domingo Gispert, Director of Clinical Imaging in Early Development, presenting favorable mucus plugging results from the OBERON",
-    "url": "https://x.com/vida_intel_ai/status/2130709599376593166",
-    "why": "writer: Conference teaser with no actual results, data or detail"
-  },
-  {
     "at": "2026-12-10T05:09:25+00:00",
     "id": "linkedin:7536550232805785603",
     "kind": "writer",
@@ -845,5 +823,16 @@
     "title": "This collective multidisciplinary review aims to give an account of sarcoidosis across the developmental course focusing on challenges, to understand and solve ",
     "url": "https://x.com/ERSpublications/status/2135767522351727031",
     "why": "writer: Teaser states only the review's aims; no findings, journal or data."
+  },
+  {
+    "at": "2026-12-24T05:09:07+00:00",
+    "id": "rss:4c5039c056b6e1b7",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "DD News",
+    "title": "India Records 38% Decline in TB Mortality, 94% Treatment Success Rate: WHO Report",
+    "url": "https://ddnews.gov.in/en/india-records-38-decline-in-tb-mortality-94-treatment-success-rate-who-report/",
+    "why": "source too thin (15 words of text)"
   }
 ]
