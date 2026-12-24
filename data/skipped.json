@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-10T05:09:25+00:00",
-    "id": "linkedin:7536550232805785603",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "linkedin",
-    "author": "Madhukar Pai, MD, PhD",
-    "title": "Non-invasive options for pediatric tuberculosis diagnosis: the search continues\n\nOur new editorial in CID\n\n\nhttps://lnkd.in/gKGcc9-Z",
-    "url": "https://www.linkedin.com/posts/madhukar-pai_cid-activity-7536550232805785603-W8yZ",
-    "why": "writer: Only an editorial title and a link; no substantive facts to report."
-  },
-  {
-    "at": "2026-12-10T05:09:37+00:00",
-    "id": "x:2130790923827093772",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "IASLC",
-    "title": "From HER2 and KRAS G12C-targeted therapies in NSCLC to the LAGOON trial and DLL3 expression in SCLC, the latest #LungCancerConsidered episode breaks down key re",
-    "url": "https://x.com/IASLC/status/2130790923827093772",
-    "why": "writer: Podcast promotion listing topics and guests, with no research findings."
-  },
-  {
     "at": "2026-12-10T11:09:35+00:00",
     "id": "x:2130972799489511619",
     "kind": "writer",
@@ -834,5 +812,16 @@
     "title": "India Records 38% Decline in TB Mortality, 94% Treatment Success Rate: WHO Report",
     "url": "https://ddnews.gov.in/en/india-records-38-decline-in-tb-mortality-94-treatment-success-rate-who-report/",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-24T08:14:24+00:00",
+    "id": "x:2135992670770135551",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "The Union",
+    "title": "Help shape the future of post-TB lung disease research. Our PTLD Working Group is inviting researchers and experts to contribute to an international Delphi proc",
+    "url": "https://x.com/TheUnion_TBLH/status/2135992670770135551",
+    "why": "writer: Single call for participation with no dates, details or link content."
   }
 ]

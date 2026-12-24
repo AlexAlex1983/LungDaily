@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Thursday, 24 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Combinations of Air Pollutants Linked to Reduced Lung Function",
+      "url": "https://www.pulmonologyadvisor.com/news/combinations-of-air-pollutants-linked-to-reduced-lung-function/",
+      "publisher": "Pulmonology Advisor",
+      "published_date": "2026-12-22",
+      "topic": "air_pollution",
+      "summary": "An analysis of 21,339 adults aged 45-85 in the Canadian Longitudinal Study on Aging found that certain mixtures of NO2, ozone and PM2.5 were associated with lower FEV1. Reduced lung function was seen even when individual pollutant levels were at or below current air quality standards. The study was published in PLOS Global Public Health."
+    },
+    {
+      "title": "New Study Maps Global Air Pollution Exposure and Its Health Impacts",
+      "url": "https://essic.umd.edu/new-study-maps-global-air-pollution-exposure-and-its-health-impacts/",
+      "publisher": "University of Maryland ESSIC",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "University of Maryland researchers developed an all-weather method to map daily nitrogen dioxide exposure, raising daily data coverage by more than 50%. They estimate that more than 60% of the global population faces acute NO2 exposure risks, a pollutant linked to childhood asthma, respiratory and cardiovascular disease and premature death."
+    },
+    {
+      "title": "Health groups call for better air pollution monitoring",
+      "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/23/2003869978",
+      "publisher": "Taipei Times",
+      "published_date": "2026-12-23",
+      "topic": "air_pollution",
+      "summary": "Taiwanese obstetric, perinatal and clean-air groups urged the Ministry of Environment to adopt a localized air quality health index (AQHI) by the end of 2027 and to build traffic air-quality monitoring stations nationwide. They cited risks to pregnant women and residents of long-term care facilities."
+    },
+    {
+      "title": "Lung Cancer at the ESMO Congress 2026: Standout Data From Phase 1 to Phase 3",
+      "url": "https://www.cancernetwork.com/view/lung-cancer-at-the-esmo-congress-2026-standout-data-from-phase-1-to-phase-3",
+      "publisher": "CancerNetwork",
+      "published_date": "2026-12-23",
+      "topic": "lung_cancer",
+      "summary": "A review of key lung cancer data presented at ESMO 2026, including the phase 3 DeLLphi-305 trial of tarlatamab added to durvalumab maintenance in extensive-stage small cell lung cancer (563 patients) and the phase 2 ROSETTA Lung-107 study of pumitamig plus docetaxel after chemoimmunotherapy, which reported a confirmed ORR of 36.7%."
+    }
+  ]
+}
