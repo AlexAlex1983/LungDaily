@@ -10,7 +10,7 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 104,
+    "seen": 105,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
     "followers": 47472
@@ -18,10 +18,10 @@
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 80,
+    "seen": 81,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33606
+    "followers": 33607
   },
   "iaslc": {
     "id": "61241883",
@@ -34,7 +34,7 @@
   "europeanlung": {
     "id": "121759520",
     "username": "EuropeanLung",
-    "seen": 53,
+    "seen": 54,
     "name": "European Lung Foundation",
     "bio": "ELF is dedicated to lung health throughout Europe, providing patient information and raising awareness about lung conditions. Instagram: @european_lung",
     "followers": 13822
@@ -50,10 +50,10 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 59,
+    "seen": 60,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42227
+    "followers": 42228
   },
   "eurorespsoc": {
     "id": "121685027",
@@ -146,15 +146,15 @@
   "pulmcrit": {
     "id": "873314053",
     "username": "PulmCrit",
-    "seen": 45,
+    "seen": 46,
     "name": "Josh Farkas MD 💊",
     "bio": "Author of the Internet Book of Critical Care (100% free, link below) 🖋️ Board certified in critical care, pulmonology, and neurocritical care 🤓 No COI💰",
-    "followers": 65661
+    "followers": 65663
   },
   "copddoc": {
     "id": "356203202",
     "username": "COPDdoc",
-    "seen": 22,
+    "seen": 23,
     "name": "Nick Hopkinson",
     "bio": "Professor of Respiratory Medicine FRCP #COPD Tobacco control, social justice, lung health 🫁 🚭 #NHS \nBorn at 323ppm.",
     "followers": 8673
@@ -258,10 +258,10 @@
   "atsblueeditor": {
     "id": "2905172883",
     "username": "ATSBlueEditor",
-    "seen": 3,
+    "seen": 4,
     "name": "ATS Blue Journal",
     "bio": "Posting content from the American Journal of Respiratory and Critical Care Medicine; follows do not indicate endorsement.\n#pulmCC #sleepmed #AJRCCM #RespEd #ATS",
-    "followers": 20561
+    "followers": 20575
   },
   "healiopulm": {
     "id": "3043251863",
@@ -1062,5 +1062,13 @@
     "name": "Harry Spoelstra",
     "bio": "CardioVascular and Thoracic Surgeon, Endovascular research, peer-reviewer, globetrotter, #covididiots/insults =instant block, proud KIWI/All Blacks",
     "followers": 18373
+  },
+  "jlockettauthor1": {
+    "id": "886650298151968768",
+    "username": "JLockettAuthor1",
+    "seen": 1,
+    "name": "Jake Lockett, MY LIFE AS AN ASTHMANAUT Out Now!",
+    "bio": "Picture book author of MY LIFE AS AN ASTHMANAUT, illustrated by #1 New York Times Bestselling Illustrator Adriana Predoi (@FreeSpiritBooks, 2026)",
+    "followers": 5495
   }
 }

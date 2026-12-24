@@ -834,5 +834,27 @@
     "title": "Zimbabwe exits WHO’s 30 most burdened country with rifampicin resistant TB",
     "url": "https://www.heraldonline.co.zw/zimbabwe-exits-whos-30-most-burdened-country-with-rifampicin-resistant-tb/",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-24T17:13:27+00:00",
+    "id": "x:2136116238812160217",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "Nick Hopkinson",
+    "title": "Statement of the European Respiratory Society on the tobacco endgame.\nhttps://t.co/rvNAk96mJM",
+    "url": "https://x.com/COPDdoc/status/2136116238812160217",
+    "why": "writer: Post only shares a link to an ERS statement, with no facts."
+  },
+  {
+    "at": "2026-12-24T17:13:29+00:00",
+    "id": "x:2136129895071727922",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERR: The pathobiology of portopulmonary hypertension (POPH) is multifactorial and incompletely understood. This review provides a comprehensive analysis of the ",
+    "url": "https://x.com/ERSpublications/status/2136129895071727922",
+    "why": "writer: Teaser post with no findings, data or detail beyond the review's scope."
   }
 ]
