@@ -1690,6 +1690,26 @@
       "linkedin_name": "Axel Haupt",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:R_l-ZSL4dT": {
+      "linkedin_name": "Mark Smits",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:9v_d5pboYr": {
+      "linkedin_name": "shlomit shalitin",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:YMh-SqIXdr": {
+      "linkedin_name": "Moshe Phillip",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Kxo-b0SLE2": {
+      "linkedin_name": "Scott Friedman",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -1721,6 +1741,30 @@
       "linkedin_name": "Mark Hartman",
       "affils": [
         "Eli Lilly and Company, Indianapolis, IN, USA"
+      ]
+    },
+    "urn:li:person:LHPLlXJ63P": {
+      "linkedin_name": "Mark Smits",
+      "affils": [
+        "Department of Internal Medicine, Radboud University Medical Center, Nijmegen, Netherlands"
+      ]
+    },
+    "urn:li:person:ynTL_4fi75": {
+      "linkedin_name": "Scott Friedman",
+      "affils": [
+        "Division of Liver Diseases, Icahn School of Medicine at Mount Sinai, United States"
+      ]
+    },
+    "urn:li:person:82XmGLTtY-": {
+      "linkedin_name": "shlomit shalitin",
+      "affils": [
+        "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
+      ]
+    },
+    "urn:li:person:KOxX6f9TIO": {
+      "linkedin_name": "Moshe Phillip",
+      "affils": [
+        "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
       ]
     }
   }
