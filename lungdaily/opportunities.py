@@ -22,6 +22,7 @@ import io
 import os
 import re
 import urllib.parse
+from itertools import zip_longest
 
 import requests
 
@@ -132,7 +133,7 @@ def listing_links(page_html: str, base_url: str, link_pattern: str, title_regex:
             continue
         url = urllib.parse.urljoin(base_url, href).split("#", 1)[0]
         text = _clean(m.group(3))
-        if not pat.search(url):
+        if not pat.search(url) or re.search(r"(?i)\.(jpe?g|png|gif|webp|svg|css|js)(\?|$)", url):
             continue
         if tre:
             # title filter: the link text must match (and on "any link" sources, skip the site's own nav)
@@ -259,7 +260,8 @@ def consider(st: dict, url: str, link_text: str, source: dict, cfg: dict, fake=N
         return None
     item = {
         "id": iid, "url": url, "title": info["title"].strip()[:200],
-        "org": (info.get("org") or source.get("org") or "").strip()[:120],
+        # a source's own organisation name (e.g. "The Union") wins: it matches voices.yaml for @tags
+        "org": (source.get("org") or info.get("org") or "").strip()[:120],
         "location": (info.get("location") or "").strip()[:120],
         "kind": info.get("kind") if info.get("kind") in KINDS else "job",
         "closes": _date(info.get("closes")).isoformat() if _date(info.get("closes")) else "",
@@ -322,7 +324,7 @@ def collect(st: dict, cfg: dict, fakes: dict | None = None) -> list[str]:
     """Read all sources; returns new item ids. fakes (tests): {listing url: html, 'extract': fn, 'scout': obj}."""
     fakes = fakes or {}
     new, budget = [], int(cfg.get("max_new_per_run", 25))
-    cands: list[tuple[str, str, dict]] = []
+    per_source: list[list[tuple[str, str, dict]]] = []
     for src in cfg.get("sources") or []:
         html_ = fakes.get(src["url"])
         if html_ is None:
@@ -332,8 +334,11 @@ def collect(st: dict, cfg: dict, fakes: dict | None = None) -> list[str]:
             continue
         links = listing_links(html_, src["url"], src["link_pattern"], src.get("title_regex", ""))
         log.info("Opportunities: %s — %d links", src["name"], len(links))
-        cands += [(u, t, src) for u, t in links]
-    cands += scout(st, cfg, fake=fakes.get("scout"))
+        per_source.append([(u, t, src) for u, t in links
+                           if item_id(u) not in st["items"] and u not in st["seen"]])
+    per_source.append(scout(st, cfg, fake=fakes.get("scout")))
+    # round-robin, so one big board (jobs.ac.uk) cannot use the whole run's budget
+    cands = [c for group in zip_longest(*per_source) for c in group if c]
     for url, text, src in cands:
         if len(new) >= budget:
             break

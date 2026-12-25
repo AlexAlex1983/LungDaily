@@ -1124,6 +1124,7 @@ assert op.listing_links('{"u":"https://jobs.unops.org/Pages/ViewVacancy/VADetail
                         r"VADetails\.aspx\?id=\d+")[0][0].endswith("id=29377")
 assert op.listing_links('<a href="VADetails.aspx?id=1">Finance Officer</a><a href="VADetails.aspx?id=2">TB Technical Adviser</a>',
                         "https://jobs.unops.org/Pages/ViewVacancy/VAListing.aspx", r"VADetails\.aspx\?id=\d+", r"(?i)\bTB\b")[0][1] == "TB Technical Adviser"
+assert op.listing_links('<a href="/wp-content/uploads/fellowship.jpg">x</a>', "https://www.ersnet.org/fellowships", r"ersnet\.org/[^"\s]*fellowship") == [], "images are not adverts"
 assert "Apply by" in op.page_text("<html><title>Job</title><body><ul><li>Apply by 31 January 2027</li></ul></body></html>")
 today = op._today()
 fake = {"relevant": True, "reason": "TB organisation post", "kind": "job", "title": "AI and Digital Innovation Lead",
