@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-10T20:13:49+00:00",
-    "id": "rss:47a2150601b778ac",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "HealthDay",
-    "title": "Few Patients With Lung Cancer Would Have Met 2021 USPSTF Lung Cancer Screening Criteria",
-    "url": "https://www.healthday.com/healthpro-news/cancer/few-patients-with-lung-cancer-would-have-met-2021-uspstf-lung-cancer-screening-criteria",
-    "why": "source too thin (15 words of text)"
-  },
-  {
     "at": "2026-12-11T05:10:15+00:00",
     "id": "rss:f71309e5412a127e",
     "kind": "thin",
@@ -856,5 +845,16 @@
     "title": "ERR: The pathobiology of portopulmonary hypertension (POPH) is multifactorial and incompletely understood. This review provides a comprehensive analysis of the ",
     "url": "https://x.com/ERSpublications/status/2136129895071727922",
     "why": "writer: Teaser post with no findings, data or detail beyond the review's scope."
+  },
+  {
+    "at": "2026-12-25T05:09:10+00:00",
+    "id": "rss:ba018f57e63114c5",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The Times of India",
+    "title": "Delhi logs 2.4 lakh respiratory illness cases in 3 years, Centre says direct link to air pollution remain",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-logs-2-4-lakh-respiratory-illness-cases-in-3-years-centre-says-direct-link-to-air-pollution-remains-unproven/articleshow/137024985.cms",
+    "why": "source too thin (23 words of text)"
   }
 ]
