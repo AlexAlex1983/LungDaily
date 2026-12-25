@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Friday, 25 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Lahore's winter smog has worsened by around 45% per decade, WWF-Pakistan report says",
+      "url": "https://dailytimes.com.pk/1600906/lahores-winter-smog-has-worsened-by-around-45pc-says-report/",
+      "publisher": "Daily Times (Pakistan)",
+      "published_date": "2026-12-24",
+      "topic": "air_pollution",
+      "summary": "A WWF-Pakistan report finds Lahore's smog days have risen about 45% per decade since 2003, with December deteriorating fastest. By 8 December the city had logged 24 smog days in 2026 versus a 14-day historical average, and Oct-Dec PM2.5 averaged about 222 µg/m³; the report attributes most of the recent excess haze to stagnant weather rather than higher emissions."
+    },
+    {
+      "title": "Frontline survival data and repeat biopsies steer treatment sequencing in lung cancer",
+      "url": "https://onclive.com/view/frontline-survival-data-and-repeat-biopsies-steer-treatment-sequencing-in-lung-cancer",
+      "publisher": "OncLive",
+      "published_date": "2026-12-23",
+      "topic": "lung_cancer",
+      "summary": "Expert Q&A on how recent data reshape lung cancer treatment sequencing, including five-year survival above 40% with osimertinib plus chemotherapy in EGFR-mutated advanced NSCLC, the place of neladalkib in ALK-positive disease, and options in extensive-stage SCLC."
+    }
+  ]
+}

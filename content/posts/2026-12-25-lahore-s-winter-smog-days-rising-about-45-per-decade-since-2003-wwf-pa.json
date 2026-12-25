@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-25-lahore-s-winter-smog-days-rising-about-45-per-decade-since-2003-wwf-pa",
+  "headline": "Lahore's winter smog days rising about 45% per decade since 2003, WWF-Pakistan report finds",
+  "dek": "A WWF-Pakistan analysis says crop fires alone do not explain Lahore's worsening winter smog, pointing to year-round emissions and dust that accumulate when weather limits dispersal.",
+  "body": "Lahore's winter smog has worsened by approximately 45 per cent every decade since 2003, according to a report released by WWF-Pakistan on Wednesday. The report, titled \"Lahore's Smog Season: What the Data Shows\", found that the trend could not be attributed to crop-residue burning alone. It also pointed to emissions from vehicles, industries, commercial buildings, brick kilns and households, as well as road and construction dust.\n\nThe preliminary analysis uses data up to 9 December 2026. It draws on 30 years of visibility records from Allama Iqbal International Airport, 24 years of satellite-based haze and fire detections, two decades of satellite-derived particulate matter data and historical weather records. Smog days at the airport rose by about 45 per cent per decade between 2003 and 2025, comparing 1 October to 8 December each year. Satellite-derived PM2.5 averages for October-December across Lahore district rose from about 91 to 116 micrograms per cubic metre between 2003-2007 and 2018-2022, around 16 per cent per decade.\n\nThe increase was sharpest in December (61 per cent per decade), compared with 43 per cent in November. October showed no statistically significant change. The report said December was worsening fastest despite having the fewest crop fires, and that smoke from late-November agricultural fires generally cleared within days.\n\nOn the 2026 episode, the report said the average ventilation index between 27 November and 8 December was 177 square metres per second, the lowest for that period in 24 years and 54 per cent below normal. By 8 December Lahore had recorded 24 smog days, against a 2003-2025 average of 14 for the same period. A machine-learning model suggested weather conditions could explain almost all of the excess haze, and satellite nitrogen dioxide measurements showed fuel-combustion pollution was not unusually high.\n\nGround-level monitoring showed average October-December PM2.5 of about 222 micrograms per cubic metre, against 64 for March-September. The report cautioned that four complete seasonal records from the US Consulate station were insufficient to establish a separate long-term trend.",
+  "key_quote": "Lahore’s winter smog has worsened by approximately 45 per cent every decade since 2003",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A WWF-Pakistan report says winter smog in Lahore has worsened over two decades, with pollution levels in October-December much higher than in the rest of the year. It concerns people living in and around the city.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-25T14:29:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://dailytimes.com.pk/1600906/lahores-winter-smog-has-worsened-by-around-45pc-says-report/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:7f5555fc3a641f56",
+    "source": "rss",
+    "url": "https://dailytimes.com.pk/1600906/lahores-winter-smog-has-worsened-by-around-45pc-says-report/",
+    "title": "Lahore's winter smog has worsened by around 45% per decade, WWF-Pakistan report says",
+    "author_name": "Daily Times (Pakistan)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A WWF-Pakistan report finds Lahore's smog days have risen about 45% per decade since 2003, with December deteriorating fastest. By 8 December the city had logged 24 smog days in 2026 versus a 14-day historical average, and Oct-Dec PM2.5 averaged about 222 µg/m³; the report attributes most of the recent excess haze to stagnant weather rather than higher emissions.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
