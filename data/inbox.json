@@ -27,11 +27,11 @@
     "collected_at": "2026-12-23T17:12:39+00:00",
     "triage": {
       "score": 7.0,
-      "category": "research",
+      "category": "voices",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares Lancet Planetary Health air pollution death study",
-      "at": "2026-12-25T17:11:27+00:00"
+      "reason": "WHO NCD official shares Lancet Planetary Health data on air pollution deaths.",
+      "at": "2026-12-25T20:11:27+00:00"
     }
   }
 ]
