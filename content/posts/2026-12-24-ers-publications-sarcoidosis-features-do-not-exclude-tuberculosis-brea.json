@@ -55,6 +55,13 @@
   "status": "published",
   "published_at": "2026-12-25T11:02:40+00:00",
   "shared": {
-    "x": "2136419439763419556"
+    "x": "2136419439763419556",
+    "linkedin": "make",
+    "linkedin_at": "2026-12-25T11:20:59+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5ii4gwm7c2q",
+    "featured_email": {
+      "to": "press@ersnet.org",
+      "at": "2026-12-25T11:21:02+00:00"
+    }
   }
 }
