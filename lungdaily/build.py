@@ -299,8 +299,17 @@ def build_portal(env, ctx, posts, site, base, days_by_slug) -> list[str]:
          counts=[{"label": tracker_data.KIND_LABELS[k], "n": sum(r["kind"] == k for r in trows)} for k in tracker_data.KIND_LABELS])
     page("trials", "trials.html", "Recruiting trials", 1, groups=groups, active="trackers",
          fetched=parse_date(trial_data["fetched_at"]) if trial_data.get("fetched_at") else None)
+    from . import opportunities
+    try:
+        opp_groups = opportunities.public_groups()
+    except Exception as e:
+        log.warning("Opportunities page failed: %s", e)
+        opp_groups = []
+    page("opportunities", "opportunities.html", "Opportunities in respiratory health", 1, groups=opp_groups,
+         active="trackers", n=sum(len(g["rows"]) for g in opp_groups),
+         reviewed=bool(opportunities.config().get("require_approval", True)))
     page("trackers", "trackers.html", "Trackers", 1, active="trackers", n_approvals=len(appr), n_guidelines=len(gl),
-         n_policy=len(pol), n_data=len(trows),
+         n_policy=len(pol), n_data=len(trows), n_opps=sum(len(g["rows"]) for g in opp_groups),
          n_trials=sum(len(g["rows"]) for g in groups))
 
     top, hours = portal.top_today(posts)

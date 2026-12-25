@@ -1,0 +1,96 @@
+# Opportunities in respiratory health: jobs, fellowships, grants, PhD and postdoc posts.
+# lungdaily/opportunities.py · .github/workflows/opportunities.yml (daily) · page /opportunities/
+#
+# Each day the listing pages below (and, twice a week, a web-search scout) are read. For every new link,
+# the original ad is fetched and Claude copies the facts from it (title, employer, place, closing date)
+# and decides whether it is a respiratory opportunity. LungDaily writes no description of its own: the
+# site and the posts show the ad's own facts and link to the employer's page.
+#
+# Posts: an individual post (X, Bluesky, LinkedIn) for headline roles, and a weekly round-up.
+# While require_approval is true, every draft is EMAILED to the editor first and nothing is posted or
+# listed until it is approved: Actions -> Opportunities -> Run workflow -> action "approve", id = the
+# draft id from the email (or "all"). "reject" with a draft id drops the draft; with an item id it
+# drops that one opening everywhere. (Alexey, 25 Dec 2026: approve the first drafts himself.)
+
+enabled: true
+require_approval: true          # false = drafts are approved automatically and posted in the same run
+
+individual:                     # one post per headline opportunity
+  max_per_day: 1
+  max_per_week: 3
+  # featured: openings from these organisations, any fellowship or grant call, and senior roles
+  # (director, head, lead, professor) are candidates for an individual post.
+  kinds: [fellowship, grant]
+  min_days_left: 7              # don't post an opening that closes within a week
+
+weekly:                         # round-up of the week's openings
+  day: mon                      # draft made on this day (Europe/Berlin)
+  max_items: 15                 # openings included (and listed on the site once approved)
+  min_items: 3                  # fewer new openings = no round-up that week
+
+x_include_link: false           # X charges ~13x more for posts with a link (see amplify.x_include_link)
+x_cta: "All current openings: link in profile"
+hashtags: ["#RespiratoryHealth", "#Careers"]
+expire_days_without_deadline: 45
+max_new_per_run: 25             # new links checked per run (one cheap Claude call each)
+
+# Listing pages. link_pattern = regex for the links of individual ads on that page.
+# title_regex (optional) = keep only links whose text matches (for pages with many unrelated ads).
+# featured: true = this organisation's openings can get an individual post.
+sources:
+  - name: "The Union careers"
+    url: "https://theunion.org/get-involved/careers"
+    link_pattern: 'theunion\.org/sites/default/files/.*Vacancy.*\.pdf'
+    org: "The Union"
+    featured: true
+  - name: "IASLC careers"
+    url: "https://recruiting.paylocity.com/Recruiting/Jobs/All/35df97f3-d8f4-4d34-87a6-3590d9b7b542/International-Association-for-the-Study-of-Lung-Ca"
+    link_pattern: 'recruiting\.paylocity\.com/Recruiting/Jobs/Details/\d+'
+    org: "International Association for the Study of Lung Cancer"
+    featured: true
+  - name: "ERS fellowships"
+    url: "https://www.ersnet.org/fellowships"
+    link_pattern: 'ersnet\.org/[^"\s]*fellowship'
+    org: "European Respiratory Society"
+    featured: true
+  - name: "ATS Career Center"
+    url: "https://careers.thoracic.org/jobs/"
+    link_pattern: 'careers\.thoracic\.org/jobs/\d+/'
+  - name: "jobs.ac.uk respiratory"
+    url: "https://www.jobs.ac.uk/search/?keywords=respiratory"
+    link_pattern: 'jobs\.ac\.uk/job/[A-Z]{3}\d{3}'
+  - name: "jobs.ac.uk lung"
+    url: "https://www.jobs.ac.uk/search/?keywords=lung"
+    link_pattern: 'jobs\.ac\.uk/job/[A-Z]{3}\d{3}'
+  - name: "EURAXESS respiratory"
+    url: "https://euraxess.ec.europa.eu/jobs/search?keywords=respiratory"
+    link_pattern: 'euraxess\.ec\.europa\.eu/jobs/\d+$'
+  - name: "UNOPS (Stop TB Partnership and others)"
+    url: "https://jobs.unops.org/Pages/ViewVacancy/VAListing.aspx"
+    link_pattern: 'VADetails\.aspx\?id=\d+'
+    title_regex: '(?i)\bTB\b|tubercul|stop tb|lung|respirat'
+    featured: true
+  - name: "German Center for Lung Research (DZL) jobs"
+    url: "https://dzl.de/en/jobs/"
+    link_pattern: '^https?://'
+    title_regex: '(?i)postdoc|professor|professur|phd|doctoral|scientist|fellow|researcher|mitarbeiter'
+
+# Web-search scout for organisations whose job pages can't be read directly (WHO, Global Fund...).
+# Every find is checked against the ad's own page like the rest.
+scout:
+  enabled: true
+  days: [mon, thu]
+  max_searches: 6
+  orgs:
+    - "World Health Organization (tuberculosis, tobacco control, air quality, chronic respiratory diseases)"
+    - "The Global Fund (tuberculosis)"
+    - "Stop TB Partnership"
+    - "European Respiratory Society and European Lung Foundation"
+    - "American Thoracic Society, ATS Foundation research grants"
+    - "CHEST Foundation grants"
+    - "FIND, the global alliance for diagnostics (tuberculosis)"
+    - "Médecins Sans Frontières (tuberculosis)"
+    - "IASLC Foundation grants and fellowships"
+    - "Forum of International Respiratory Societies, GARD, Global Allergy & Airways Patient Platform"
+    - "Asthma + Lung UK research grants"
+    - "Thoracic Society of Australia and New Zealand, Asian Pacific Society of Respirology"

@@ -25,6 +25,7 @@
   python -m lungdaily.run author-tags [force]  email the editor the likely LinkedIn profiles of new authors to tag
   python -m lungdaily.run qa-invite [force]  email this week's Q&A invitation drafts to the editor
   python -m lungdaily.run visits           save website visitor counts from GoatCounter to data/visits.json
+  python -m lungdaily.run opportunities [force|approve <id>|reject <id>|linkedin]  jobs & fellowships (config/opportunities.yaml)
   python -m lungdaily.run release <slug> publish a held article
   python -m lungdaily.run discard <slug> drop a held article
 """
@@ -194,6 +195,9 @@ def main(argv: list[str]) -> int:
         _tracker()
         build.build()
         amplify.run()
+    elif cmd == "opportunities":
+        from . import opportunities
+        return opportunities.run(argv[1:])
     elif cmd == "visits":
         from . import visits
         visits.safe_update()

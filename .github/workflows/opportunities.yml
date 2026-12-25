@@ -1,0 +1,85 @@
+name: Opportunities
+
+# Jobs, fellowships, grants, PhD and postdoc posts in respiratory health (lungdaily/opportunities.py,
+# config/opportunities.yaml). Daily: reads the listing pages (+ web-search scout Mon/Thu), makes drafts
+# (individual posts for headline roles, Monday weekly round-up) and EMAILS them to the editor.
+# Nothing is posted or listed until approved here: Run workflow -> action approve, id = draft id (or all).
+# reject + draft id drops a draft; reject + item id drops one opening everywhere.
+on:
+  schedule:
+    - cron: "41 6 * * *"          # ~07:41 CET
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "collect = read sources + email new drafts · approve = post the draft id (or all) · reject = drop a draft id or an item id · weekly = collect + make this week's round-up now"
+        type: choice
+        options: [collect, approve, reject, weekly]
+        default: collect
+      id:
+        description: "approve/reject: draft id from the email (e.g. w202653, s1a2b3c4d5e), item id, or all"
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: opportunities
+  cancel-in-progress: false
+
+jobs:
+  opportunities:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          IN_ID: ${{ github.event.inputs.id }}
+        run: |
+          A="${{ github.event.inputs.action }}"; [ -z "$A" ] && A=collect
+          case "$A" in
+            approve|reject) python -m lungdaily.run opportunities "$A" "$IN_ID" ;;
+            weekly) python -m lungdaily.run opportunities collect force ;;
+            *) python -m lungdaily.run opportunities collect ;;
+          esac
+      - name: Save
+        run: |
+          git config user.name "lungdaily-bot"
+          git config user.email "lungdaily-bot@users.noreply.github.com"
+          git add -A content data
+          git diff --cached --quiet || git commit -m "opportunities: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main && git push
+      - name: LinkedIn (after push, so the card is online)
+        env:
+          MAKE_LINKEDIN_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_WEBHOOK }}
+          MAKE_LINKEDIN_READ_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_READ_WEBHOOK }}
+          LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
+        run: |
+          python -m lungdaily.run opportunities linkedin
+          git add -A data
+          git diff --cached --quiet || git commit -m "opportunities: linkedin $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main && git push
+      - name: Rebuild the site (new listings)
+        if: github.event.inputs.action == 'approve' || github.event.inputs.action == 'reject'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pipeline.yml --ref main -f action=build || echo "Site updates at the next publish slot."

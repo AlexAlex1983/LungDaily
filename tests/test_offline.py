@@ -1099,6 +1099,80 @@ print("OK — articles built:", n, "| example:", slug)
 '''
 
 
+OPP_SCRIPT = r"""
+import re
+from pathlib import Path
+import yaml
+from lungdaily import opportunities as op, build
+from lungdaily.util import CONFIG
+
+# offline test config: only The Union page, no scout, round-up from 1 item
+cfg = yaml.safe_load((CONFIG / "opportunities.yaml").read_text())
+cfg["sources"] = [s for s in cfg["sources"] if s["name"] == "The Union careers"]
+cfg["scout"]["enabled"] = False
+cfg["weekly"]["min_items"] = 1
+(CONFIG / "opportunities.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False))
+src = cfg["sources"][0]
+page = ('<nav><a href="/get-involved/careers">Careers</a></nav>'
+        '<h3><a href="/sites/default/files/2026-12/Vacancy%20Announcement-AI%20and%20Digital%20Innovation%20Lead.pdf">AI and Digital Innovation Lead</a></h3>'
+        '<a href="/sites/default/files/2026-12/Vacancy%20Announcement-AI%20and%20Digital%20Innovation%20Lead.pdf">Read more</a>'
+        '<h3><a href="https://theunion.org/sites/default/files/2026-10/Vacancy%20Announcement%20OR_Fellow.pdf">Operational Research Fellow</a></h3>')
+links = op.listing_links(page, src["url"], src["link_pattern"])
+assert len(links) == 2 and links[0][1] == "AI and Digital Innovation Lead", links
+# bare URLs in embedded JSON are found too; title_regex filters link text
+assert op.listing_links('{"u":"https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=29377"}', "https://jobs.unops.org/x",
+                        r"VADetails\.aspx\?id=\d+")[0][0].endswith("id=29377")
+assert op.listing_links('<a href="VADetails.aspx?id=1">Finance Officer</a><a href="VADetails.aspx?id=2">TB Technical Adviser</a>',
+                        "https://jobs.unops.org/Pages/ViewVacancy/VAListing.aspx", r"VADetails\.aspx\?id=\d+", r"(?i)\bTB\b")[0][1] == "TB Technical Adviser"
+assert "Apply by" in op.page_text("<html><title>Job</title><body><ul><li>Apply by 31 January 2027</li></ul></body></html>")
+today = op._today()
+fake = {"relevant": True, "reason": "TB organisation post", "kind": "job", "title": "AI and Digital Innovation Lead",
+        "org": "The Union", "location": "Paris, France", "closes": "2027-01-31", "open": True, "senior": False}
+assert op.accept(fake, "", "AI and Digital Innovation Lead", today)[0]
+assert not op.accept(dict(fake, closes="2026-01-01"), "", "AI and Digital Innovation Lead", today)[0], "past deadline"
+assert not op.accept(dict(fake, relevant=False), "", "x", today)[0]
+assert not op.accept(dict(fake, open=False), "", "AI and Digital Innovation Lead", today)[0]
+# a title that is not in the advert (model paraphrase / wrong page) is refused
+assert not op.accept(fake, "", "Operational Research Fellow", today)[0]
+
+assert op.run(["collect"], fakes={src["url"]: page, "extract": fake}) == 0
+st = op.load()
+items = list(st["items"].values())
+assert len(items) == 1 and items[0]["org"] == "The Union" and items[0]["featured"], items
+kinds = sorted(d["type"] for d in st["drafts"].values())
+assert kinds == ["single", "weekly"], kinds
+assert all(d["status"] == "review" for d in st["drafts"].values())
+assert op.public_groups() == [], "nothing is listed before approval"
+single = next(d for d in st["drafts"].values() if d["type"] == "single")
+xt = op.x_text(single, st["items"], cfg)
+assert len(xt) <= 280 and "@TheUnion_TBLH" in xt and "Closes 31 Jan 2027" in xt and "http" not in xt, xt
+wk = next(d for d in st["drafts"].values() if d["type"] == "weekly")
+assert len(op.x_text(wk, st["items"], cfg)) <= 280 and len(op.bsky_text(wk, st["items"], cfg)) <= 300
+lt = (Path("content/linkedin") / f"opp-{single['id']}.txt").read_text()
+assert "AI and Digital Innovation Lead" in lt and "https://theunion.org/" in lt and "does not recruit" in lt, lt
+assert (Path("content/linkedin") / f"opp-{single['id']}.png").exists()
+subj, body = op.review_email(st, list(st["drafts"]), cfg)
+assert "approve" in body and single["id"] in body
+# a second run finds nothing new and makes no second single draft today
+op.run(["collect"], fakes={src["url"]: page, "extract": fake})
+assert len(op.load()["drafts"]) == 2
+# approval lists the opening (posting skipped here: no X/Bluesky credentials)
+assert op.run(["approve", "all"]) == 0
+st = op.load()
+assert all(d["status"] == "approved" for d in st["drafts"].values())
+g = op.public_groups()
+assert g and g[0]["rows"][0]["title"] == "AI and Digital Innovation Lead"
+build.build()
+html = Path("site/opportunities/index.html").read_text()
+assert "AI and Digital Innovation Lead" in html and "o-" + items[0]["id"] in html and "checked by an editor" in html
+assert "opportunities/" in Path("site/trackers/index.html").read_text()
+# reject an item: off the page
+op.run(["reject", items[0]["id"]])
+assert op.public_groups() == []
+print("ok: opportunities (links, checks, drafts wait for approval, page)")
+"""
+
+
 def check_workflows() -> None:
     """Low-frequency workflows must not share the busy "pipeline" concurrency group:
     GitHub keeps one pending run per group, so a queued Pipeline run cancels them."""
@@ -1170,9 +1244,11 @@ def main() -> int:
     opt = dst / "config" / "optout.yaml"
     opt.write_text("x_handles: [blockedperson]\nlinkedin_urls: []\nnames: []\ntakedown: []\n")
     env = {**os.environ, "LUNGDAILY_FAKE_LLM": "1", "LUNGDAILY_NOW": "2026-11-07T10:00:00+00:00", "PYTHONPATH": str(dst)}
-    for k in ("X_BEARER_TOKEN", "APIFY_TOKEN", "TELEGRAM_BOT_TOKEN", "X_API_KEY"):
+    for k in ("X_BEARER_TOKEN", "APIFY_TOKEN", "TELEGRAM_BOT_TOKEN", "X_API_KEY", "SMTP_USER", "BLUESKY_HANDLE"):
         env.pop(k, None)
     res = subprocess.run([sys.executable, "-c", SCRIPT], cwd=dst, env=env)
+    if res.returncode == 0:
+        res = subprocess.run([sys.executable, "-c", OPP_SCRIPT], cwd=dst, env={**env, "LUNGDAILY_NOW": "2026-12-28T08:00:00+00:00"})
     if res.returncode == 0:
         print("Built test site at:", dst / "site")
     return res.returncode
