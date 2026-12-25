@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-11T14:31:01+00:00",
-    "id": "rss:09040b0709e1ec18",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Medical Daily",
-    "title": "Anti-Inflammatory Drug Shrank High-Risk Lung Nodules in 10 of 15 Patients in Early MD Anderson Prevention Trial",
-    "url": "https://www.medicaldaily.com/canakinumab-lung-nodules-prevention-trial-md-anderson-482298",
-    "why": "writer: Only a headline and one-sentence teaser on the study; no methods or findings detail."
-  },
-  {
-    "at": "2026-12-11T17:11:55+00:00",
-    "id": "x:2131432166911308074",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "American Thoracic Society (ATS)",
-    "title": "Lawrence Nogee, MD, Johns Hopkins University School of Medicine, discusses the new ATS Clinical Practice Guideline for treating children with interstitial lung ",
-    "url": "https://x.com/atscommunity/status/2131432166911308074",
-    "why": "writer: Podcast teaser only; no findings or guideline content stated."
-  },
-  {
     "at": "2026-12-12T05:10:00+00:00",
     "id": "linkedin:7537198112646520833",
     "kind": "writer",
@@ -834,5 +812,16 @@
     "title": "Can a navigator-centered lung nodule program using natural language processing avoid losses to follow-up and lead to early lung cancer diagnoses?\n\nRead the orig",
     "url": "https://x.com/accpchest/status/2136462324202459432",
     "why": "writer: Only a question teaser and link; no findings or data stated."
+  },
+  {
+    "at": "2026-12-25T17:11:56+00:00",
+    "id": "x:2136477189205864554",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "How was the 2021 inhaler conversion implemented across Veterans Health Administration facilities, and how might clinician and veteran perspectives on the transi",
+    "url": "https://x.com/accpchest/status/2136477189205864554",
+    "why": "writer: Teaser post posing research questions only; no findings or facts reported."
   }
 ]

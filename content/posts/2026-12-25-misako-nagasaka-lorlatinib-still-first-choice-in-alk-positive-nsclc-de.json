@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-25-misako-nagasaka-lorlatinib-still-first-choice-in-alk-positive-nsclc-de",
+  "headline": "Misako Nagasaka: lorlatinib still first choice in ALK-positive NSCLC despite neladalkib approval",
+  "dek": "The UC Irvine oncologist told OncLive she would still start with lorlatinib, recommended repeat biopsy at progression, and expects tarlatamab maintenance to reshape ES-SCLC care.",
+  "body": "Misako Nagasaka, MD, PhD, an associate professor of medicine at the University of California, Irvine School of Medicine and a medical oncologist at UCI Health Chao Family Comprehensive Cancer Center, discussed lung cancer treatment sequencing in an interview with OncLive following a State of the Science Summit on the disease.\n\nOn ALK-positive NSCLC, Nagasaka said she would still start with lorlatinib (Lorbrena), even though neladalkib (Nelkarmi) received FDA accelerated approval on 17 November 2026 for patients previously treated with alectinib, or with at least two ALK TKIs and platinum-based chemotherapy. She cited the 7-year CROWN update, in which median progression-free survival was not reached with lorlatinib versus 9.1 months with crizotinib (HR, 0.19). In lorlatinib-naive patients in the phase 1/2 ALKOVE-1 trial, median PFS with neladalkib was 14.5 months. She said some patients cannot get or tolerate lorlatinib, and for them other options are welcome.\n\nNagasaka said she encourages patients to have at least a liquid biopsy, and ideally also a tissue biopsy, at progression. She said she has seen small cell or neuroendocrine transformation that could have driven progression.\n\nIn extensive-stage SCLC, the phase 3 DeLLphi-305 trial reported median overall survival of 21.1 months with first-line maintenance tarlatamab plus durvalumab versus 12.7 months with durvalumab alone (HR, 0.42). Nagasaka said that once this strategy is approved, \"the treatment landscape is going to dramatically change.\"",
+  "key_quote": "the treatment landscape is going to dramatically change",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "diagnostics"
+  ],
+  "people": [
+    "Misako Nagasaka"
+  ],
+  "for_patients": "",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-25T17:11:54+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.onclive.com/view/frontline-survival-data-and-repeat-biopsies-steer-treatment-sequencing-in-lung-cancer"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a7e5e2077d30e5fe",
+    "source": "rss",
+    "url": "https://www.onclive.com/view/frontline-survival-data-and-repeat-biopsies-steer-treatment-sequencing-in-lung-cancer",
+    "title": "Frontline survival data and repeat biopsies steer treatment sequencing in lung cancer",
+    "author_name": "OncLive",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "Expert Q&A on how recent data reshape lung cancer treatment sequencing, including five-year survival above 40% with osimertinib plus chemotherapy in EGFR-mutated advanced NSCLC, the place of neladalkib in ALK-positive disease, and options in extensive-stage SCLC.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,30 +1,5 @@
 [
   {
-    "id": "rss:a7e5e2077d30e5fe",
-    "source": "rss",
-    "url": "https://www.onclive.com/view/frontline-survival-data-and-repeat-biopsies-steer-treatment-sequencing-in-lung-cancer",
-    "title": "Frontline survival data and repeat biopsies steer treatment sequencing in lung cancer",
-    "text": "ARTICLE PAGE TEXT:\nMisako Nagasaka, MD, PhD, discusses first-line treatment choices in NSCLC, repeat biopsy at progression, and tarlatamab maintenance in ES-SCLC.\nPatients with ALK -positive non–small cell lung cancer (NSCLC) should be considered for lorlatinib (Lorbrena), those with HER2 -mutated NSCLC should receive an oral tyrosine kinase inhibitor (TKI) before an antibody-drug conjugate (ADC), and most patients with EGFR -mutated NSCLC should be considered for a combination regimen, according to Misako Nagasaka, MD, PhD, who highlighted the rapidly evolving treatment landscapes across lung cancer subtypes.\nIn the 7-year update of the phase 3 CROWN trial (NCT03052608), the median progression-free survival (PFS) was not reached (95% CI, 68.5 months-not reached) with lorlatinib (n = 149) vs 9.1 months (95% CI, 7.4-10.9) with crizotinib (Xalkori; n = 147; HR, 0.19; 95% CI, 0.13-0.26). 1 On November 17, 2026, the FDA granted accelerated approval to neladalkib (Nelkarmi) for adult patients with locally advanced or metastatic ALK -positive NSCLC. Eligible patients must have received alectinib (Alecensa), or at least 2 ALK TKIs and platinum-based chemotherapy, for unresectable locally advanced or metastatic disease. 2\nIn HER2 -mutated NSCLC, zongertinib (Hernexeos) and sevabertinib (Hyrnuo) both gained first-line accelerated approvals in 2026. In the phase 3 DESTINY-Lung04 trial (NCT05048797), first-line fam-trastuzumab deruxtecan-nxki (T-DXd; Enhertu; n = 227) improved the median PFS vs pembrolizumab (Keytruda) plus chemotherapy (n = 227), at 14.3 months (95% CI, 12.4-16.5) vs 8.3 months (95% CI, 7.0-9.9), respectively (HR, 0.63; 95% CI, 0.50-0.79; P < .0001). 3 However, overall survival (OS) did not favor T-DXd at the first interim analysis (HR, 1.15; 95% CI, 0.88-1.52).\nIn extensive-stage small cell lung cancer (ES-SCLC), first-line maintenance with tarlatamab-dlle (Imdelltra) plus durvalumab (Imfinzi) produced a median OS of 21.1 months (95% CI, 20.8-not estimable; n = 282) vs 12.7 months (95% CI, 11.2-14.8; n = 281) with durvalumab alone in the phase 3 DeLLphi-305 trial (NCT06211036; HR, 0.42; 95% CI, 0.32-0.54; P < .001). 4\n“[When the tarlatamab plus durvalumab maintenance strategy is approved], the treatment landscape is going to dramatically change,” Nagasaka said in an exclusive interview with OncLive ® following a State of the Science Summit™ on lung cancer.\nIn the interview, Nagasaka discussed first-line treatment selection and retesting at progression in ALK -, HER2 -, and EGFR -altered NSCLC; approaches for BRAF , KRAS , STK11 , and KEAP1 alterations; and how tarlatamab maintenance could affect later lines of therapy in ES-SCLC.\nNagasaka is an associate professor of medicine in the Division of Hematology and Oncology at the University of California, Irvine School of Medicine and a medical oncologist at UCI Health Chao Family Comprehensive Cancer Center in Orange, California.\nNagasaka : It’s great that there are multiple options for patients, and I was excited to see neladalkib get approved. That being said, the 7-year CROWN data are strong, with the median PFS not having been [reached]. 1 I still would start with lorlatinib, even though we have neladalkib after alectinib, because in [lorlatinib-naive patients in the phase 1/2 ALKOVE-1 trial (NCT05384626)], the median PFS [with neladalkib] was only 14.5 months [95% CI, 4.8-not estimable; n = 63]. 5 If you add up alectinib plus neladalkib, it’s not going to be anywhere close. There are some patients who cannot get or cannot tolerate lorlatinib, and in that situation, it’s good that we have other options available.\nI encourage patients to have at least a liquid biopsy, if not also a tissue biopsy, at the time of progression to see if anything has changed in the tumor. I’ve seen small cell or neuroendocrine transformation that could have led to the progression of disease.\nFor the first-line setting, zongertinib and sevabertinib are both efficacious drugs, but zongertinib has better",
-    "author_name": "OncLive",
-    "author_handle": "",
-    "author_url": "",
-    "author_headline": "",
-    "published_at": "2026-12-23T00:00:00+00:00",
-    "metrics": {
-      "likes": 0,
-      "reposts": 0,
-      "comments": 0
-    },
-    "extra": {
-      "feed": "Editor digest",
-      "web_search": true,
-      "topic": "lung_cancer",
-      "scout_summary": "Expert Q&A on how recent data reshape lung cancer treatment sequencing, including five-year survival above 40% with osimertinib plus chemotherapy in EGFR-mutated advanced NSCLC, the place of neladalkib in ALK-positive disease, and options in extensive-stage SCLC.",
-      "page_fetched": true
-    },
-    "collected_at": "2026-12-25T14:28:34+00:00"
-  },
-  {
     "id": "x:2135746093593792517",
     "source": "x",
     "url": "https://x.com/KulikovUNIATF/status/2135746093593792517",
@@ -52,11 +27,11 @@
     "collected_at": "2026-12-23T17:12:39+00:00",
     "triage": {
       "score": 7.0,
-      "category": "voices",
+      "category": "research",
       "author_type": "person",
       "duplicate": false,
-      "reason": "WHO official shares Lancet Planetary Health data on pollution deaths",
-      "at": "2026-12-24T08:32:56+00:00"
+      "reason": "WHO official shares Lancet Planetary Health air pollution death study",
+      "at": "2026-12-25T17:11:27+00:00"
     }
   }
 ]
