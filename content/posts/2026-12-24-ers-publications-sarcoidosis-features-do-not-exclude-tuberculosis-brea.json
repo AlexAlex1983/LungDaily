@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-24-ers-publications-sarcoidosis-features-do-not-exclude-tuberculosis-brea",
+  "headline": "ERS publications: Sarcoidosis features do not exclude tuberculosis, Breathe says",
+  "dek": "A post highlighting a Breathe article says the fairy ring sign and non-necrotising granulomas may strongly suggest sarcoidosis but do not rule out tuberculosis.",
+  "body": "ERS publications highlighted a message from *Breathe* on X about diagnosing granulomatous lung disease.\n\nAccording to the post, the fairy ring sign and non-necrotising granulomas may strongly suggest sarcoidosis, but they do not exclude tuberculosis.\n\nThe post said microbiology remains essential before diagnostic closure or immunosuppression in granulomatous lung disease.",
+  "key_quote": "Microbiology remains essential before diagnostic closure or immunosuppression in granulomatous lung disease.",
+  "tags": [
+    "ild",
+    "tb",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-24T08:14:22+00:00",
+  "checker": {
+    "pass": false,
+    "issues": [
+      "body length 69 words outside limits",
+      "Thin: the article only restates the two sentences of the short post, in the headline, dek, body and key quote. A reader learns nothing beyond the headline, such as what the fairy ring sign is or what the Breathe article found.",
+      "Unsupported: \"It linked to the full Breathe article.\" The source has only two t.co links, and nothing shows they lead to the full Breathe article.",
+      "for_patients: it says the findings \"may also occur in tuberculosis\". The source says only that they do not exclude tuberculosis, so this adds a factual claim the source does not make.",
+      "Minor: describing ERS publications as the account for the \"European Respiratory Society's journals and books\" expands the author bio beyond what the source states."
+    ],
+    "note": "released by editor; unsupported link/bio/patient-box claims removed"
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2136009054526832962",
+    "url": "https://x.com/ERSpublications/status/2136009054526832962"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2136009054526832962",
+    "source": "x",
+    "url": "https://x.com/ERSpublications/status/2136009054526832962",
+    "title": "",
+    "author_name": "ERS publications",
+    "author_handle": "ERSpublications",
+    "author_url": "https://x.com/ERSpublications",
+    "published_at": "2026-12-24T08:00:18+00:00",
+    "extra": {
+      "tweet_id": "2136009054526832962",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4zL6NTq",
+        "https://x.com/ERSpublications/status/2136009054526832962/photo/1"
+      ],
+      "author_followers": 33606,
+      "author_id": "424241621",
+      "page_fetched": true
+    }
+  },
+  "status": "published",
+  "published_at": "2026-12-25T11:02:40+00:00",
+  "shared": {
+    "x": "2136419439763419556"
+  }
+}

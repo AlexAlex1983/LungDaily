@@ -451,7 +451,8 @@
     "2026-12-23-late-preterm-antenatal-betamethasone-did-not-reduce-respiratory-sympto": "research/research-02.jpg",
     "2026-12-23-asthma-lung-uk-a-third-of-survey-respondents-report-damp-or-mould-at-h": "globe/globe-02.jpg",
     "2026-12-23-meta-analysis-finds-no-significant-link-between-montelukast-type-drugs": "pharma/pharma-10.jpg",
-    "2026-12-23-systematic-review-maps-lung-microbiota-differences-across-stable-and-e": "airways/airways-01.jpg"
+    "2026-12-23-systematic-review-maps-lung-microbiota-differences-across-stable-and-e": "airways/airways-01.jpg",
+    "2026-12-24-ers-publications-sarcoidosis-features-do-not-exclude-tuberculosis-brea": "cells/cells-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -541,7 +542,7 @@
     "pharma/pharma-11.jpg": 373,
     "ctscan/ctscan-14.jpg": 429,
     "pharma/pharma-24.jpg": 385,
-    "cells/cells-02.jpg": 88,
+    "cells/cells-02.jpg": 453,
     "events/events-05.jpg": 89,
     "asthma/asthma-20.jpg": 300,
     "ctscan/ctscan-01.jpg": 307,
@@ -683,5 +684,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 452
+  "counter": 453
 }
