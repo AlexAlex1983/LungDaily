@@ -466,14 +466,24 @@ _PAGE_TAG = re.compile(r"@\[([^\]]+)\]")
 
 def roundup_texts(raw: str) -> tuple[str, str]:
     """(plain text, LinkedIn little text) of a round-up file. @[Name] becomes a real page tag when
-    voices.yaml has a linkedin_id for that name; otherwise just the name."""
+    voices.yaml or linkedin_orgs.yaml has the page id for that name, and a person tag when exactly one
+    learned person (data/linkedin_people.json) has that LinkedIn name; otherwise just the name."""
     from .util import load_yaml
-    ids = {v["name"]: str(v["linkedin_id"]) for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_id")}
+    opt = load_yaml("optout.yaml")
+    blocked = {n.lower() for n in opt.get("names") or []}
+    people: dict[str, set[str]] = {}
+    for v in learned_voices():
+        people.setdefault(v["linkedin_name"], set()).add(v["linkedin_person_urn"])
+    urns = {n: next(iter(u)) for n, u in people.items() if len(u) == 1}
+    urns.update({n: f"urn:li:organization:{i}" for n, i in (load_yaml("linkedin_orgs.yaml") or {}).items()})
+    urns.update({v["name"]: f"urn:li:organization:{v['linkedin_id']}"
+                 for v in load_yaml("voices.yaml").get("voices", []) if v.get("linkedin_id")})
+    urns = {n: u for n, u in urns.items() if n.lower() not in blocked and match_name(n).lower() not in blocked}
     little, pos = "", 0
     for m in _PAGE_TAG.finditer(raw):
         name = m.group(1)
         little += escape(raw[pos:m.start()])
-        little += f"@[{escape(name)}](urn:li:organization:{ids[name]})" if name in ids else escape(name)
+        little += f"@[{escape(name)}]({escape(urns[name])})" if name in urns else escape(name)
         pos = m.end()
     return _PAGE_TAG.sub(r"\1", raw).strip(), (little + escape(raw[pos:])).strip()
 

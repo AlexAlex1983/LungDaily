@@ -1,0 +1,12 @@
+# LinkedIn pages that round-up posts (content/linkedin/*.txt) may tag with @[Name], besides voices.yaml.
+# Key = page name EXACTLY as on LinkedIn (a different name shows as plain text), value = page id.
+# Looked up through LinkedIn's organisation lookup, 25 Dec 2026. Used for tags only, never as news sources.
+"Bristol Myers Squibb": 1773
+"European Academy of Allergy and Clinical Immunology - EAACI": 2541482
+"European Commission": 1809
+"European Medicines Agency": 15230
+"FDA": 4652
+"Foundation Medicine": 1324997
+"GO2 for Lung Cancer": 1584124
+"Health Canada | Santé Canada": 1561
+"Inuit Tapiriit Kanatami": 480514
