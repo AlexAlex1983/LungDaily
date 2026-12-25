@@ -1710,6 +1710,106 @@
       "linkedin_name": "Scott Friedman",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:mxhD9c2ZeK": {
+      "linkedin_name": "Afshin Jamshidi, Ph.D.",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:XvitIV3ES5": {
+      "linkedin_name": "Kaavya Ashok",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Q94SraX40N": {
+      "linkedin_name": "Sridharan Raghavan",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:SwB1ThmCpI": {
+      "linkedin_name": "Stephen Rich",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:0An3Wea3LD": {
+      "linkedin_name": "Alexis Wood",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:aHyd0fEdtZ": {
+      "linkedin_name": "Honghuang Lin",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:CFhGFUGqFP": {
+      "linkedin_name": "François Aguet",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Nr53zbtHky": {
+      "linkedin_name": "James Meigs",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:n0Gx109YEk": {
+      "linkedin_name": "Kristian Lynch",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:3EI6l-5XWK": {
+      "linkedin_name": "Kendra Vehik",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:zOJdkqSlLY": {
+      "linkedin_name": "Jimin Yang",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:damI5fNxWv": {
+      "linkedin_name": "Richard McIndoe",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:bP2zORKUYp": {
+      "linkedin_name": "Heikki Hyöty",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:vgc8mpGK_X": {
+      "linkedin_name": "Marshall Fordyce, M.D.",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:wfwWJyMqs0": {
+      "linkedin_name": "Ponni Perumalswami, MD, MsCR",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:kz_K_5sFVF": {
+      "linkedin_name": "Tamar Taddei",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:nCUJt9bYVV": {
+      "linkedin_name": "Daniella Marchetti, PhD, DBSM",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:IAmyJGJowN": {
+      "linkedin_name": "Aleksander Krag",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:12JLfTc1E-": {
+      "linkedin_name": "Akshay Kapoor",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:fHciVHLPsX": {
+      "linkedin_name": "Kanhaiya Singh",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -1766,6 +1866,124 @@
       "affils": [
         "The Jesse Z. and Sara Lea Shafer Institute of Endocrinology and Diabetes, National Center for Childhood Diabetes, Schneider Children's Medical Center of Israel, Petah Tikva, Israel"
       ]
+    },
+    "urn:li:person:-p1Xv1Ehvn": {
+      "linkedin_name": "Kristian Lynch",
+      "affils": [
+        "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+      ]
+    },
+    "urn:li:person:lCWnuhRxLJ": {
+      "linkedin_name": "Kendra Vehik",
+      "affils": [
+        "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+      ]
+    },
+    "urn:li:person:rODyHlQzGF": {
+      "linkedin_name": "Jimin Yang",
+      "affils": [
+        "Health Informatics Institute, Morsani College of Medicine, University of South Florida, Tampa, FL"
+      ]
+    },
+    "urn:li:person:oDYoh7tbFd": {
+      "linkedin_name": "Richard McIndoe",
+      "affils": [
+        "Center for Biotechnology and Genomic Medicine, Medical College of Georgia, Augusta University, Augusta, GA"
+      ]
+    },
+    "urn:li:person:My3NEzRoQR": {
+      "linkedin_name": "Heikki Hyöty",
+      "affils": [
+        "Department of Virology, Faculty of Medicine and Health Technology, and Fimlab Laboratories, Tampere University and Tampere University Hospital, Tampere, Finland"
+      ]
+    },
+    "urn:li:person:PCWFx8dIy_": {
+      "linkedin_name": "Afshin Jamshidi, Ph.D.",
+      "affils": [
+        "Department of Epidemiology, Biostatistics and Occupational Health, McGill University, Montreal, Quebec, Canada"
+      ]
+    },
+    "urn:li:person:6OxmQ7PD1b": {
+      "linkedin_name": "Kaavya Ashok",
+      "affils": [
+        "Metabolism Program, Broad Institute of MIT and Harvard, Cambridge, MA"
+      ]
+    },
+    "urn:li:person:oZy7Ynlf3a": {
+      "linkedin_name": "Sridharan Raghavan",
+      "affils": [
+        "Department of Veterans Affairs Eastern Colorado Health Care System, Aurora, CO"
+      ]
+    },
+    "urn:li:person:1m3N3S5O2x": {
+      "linkedin_name": "Stephen Rich",
+      "affils": [
+        "Department of Genome Sciences, University of Virginia, Charlottesville, VA"
+      ]
+    },
+    "urn:li:person:0_Ow3s85jS": {
+      "linkedin_name": "Alexis Wood",
+      "affils": [
+        "USDA/ARS Children's Nutrition Research Center, Baylor College of Medicine, Houston, TX"
+      ]
+    },
+    "urn:li:person:_8H9Iono8X": {
+      "linkedin_name": "Honghuang Lin",
+      "affils": [
+        "Department of Medicine, University of Massachusetts Chan Medical School, Worcester, MA"
+      ]
+    },
+    "urn:li:person:k0qvbVnQPz": {
+      "linkedin_name": "François Aguet",
+      "affils": [
+        "Broad Institute of MIT and Harvard, Cambridge, MA"
+      ]
+    },
+    "urn:li:person:N-X9erw6gg": {
+      "linkedin_name": "James Meigs",
+      "affils": [
+        "Department of Medicine, Harvard Medical School, Boston, MA"
+      ]
+    },
+    "urn:li:person:W_VCPYQPuL": {
+      "linkedin_name": "Akshay Kapoor",
+      "affils": [
+        "All India Institute of Medical Sciences (AIIMS), Rishikesh, Rishikesh, India"
+      ]
+    },
+    "urn:li:person:nkYpIOhWAB": {
+      "linkedin_name": "Kanhaiya Singh",
+      "affils": [
+        "McGowan Institute for Regenerative Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania, USA"
+      ]
+    },
+    "urn:li:person:3E2mlXr8ib": {
+      "linkedin_name": "Ponni Perumalswami, MD, MsCR",
+      "affils": [
+        "Division of Gastroenterology and Hepatology, Department of Medicine, University of Michigan and Ann Arbor VA Medical center, Ann Arbor, MI"
+      ]
+    },
+    "urn:li:person:5MDHymJczX": {
+      "linkedin_name": "Tamar Taddei",
+      "affils": [
+        "Section of Digestive Diseases, Department of Medicine, Yale School of Medicine, New Haven, CT, and VA Connecticut Health Care System, West Haven, CT"
+      ]
+    },
+    "urn:li:person:r6rm-pxp38": {
+      "linkedin_name": "Daniella Marchetti, PhD, DBSM",
+      "affils": [
+        "Department of Psychology, Department of Mental Health and Behavioral Sciences, Miami VA Medical System, Miami, FL"
+      ]
+    },
+    "urn:li:person:kLYU3VQTHC": {
+      "linkedin_name": "Aleksander Krag",
+      "affils": [
+        "Department of Gastroenterology and Hepatology Odense University Hospital, Odense, Denmark"
+      ]
+    },
+    "urn:li:person:KJ3crJLfxj": {
+      "linkedin_name": "Marshall Fordyce, M.D.",
+      "affils": []
     }
   }
 }
