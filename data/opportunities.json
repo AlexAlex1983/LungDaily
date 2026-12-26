@@ -374,6 +374,51 @@
       "status": "new",
       "listed": false,
       "featured": false
+    },
+    "52c5107a29": {
+      "id": "52c5107a29",
+      "url": "https://dzl.de/en/academy-grants-awards/dzl-ers-fellowship-program/",
+      "title": "DZL/ERS Fellowship Program",
+      "org": "German Center for Lung Research (DZL)",
+      "location": "Germany",
+      "kind": "fellowship",
+      "closes": "",
+      "senior": false,
+      "source": "German Center for Lung Research (DZL) jobs",
+      "found_at": "2026-12-26T13:40:51+00:00",
+      "status": "new",
+      "listed": false,
+      "featured": true
+    },
+    "9fda7ace1e": {
+      "id": "9fda7ace1e",
+      "url": "https://www.uni-giessen.de/de/ueber-uns/karriere/stellenangebote/professuren/k-17-26",
+      "title": "W1 Professorship (with W2 tenure track) in Research Software Engineering for Pulmonary Phenotyping",
+      "org": "Justus-Liebig-Universität Gießen",
+      "location": "",
+      "kind": "faculty",
+      "closes": "",
+      "senior": true,
+      "source": "German Center for Lung Research (DZL) jobs",
+      "found_at": "2026-12-26T13:41:02+00:00",
+      "status": "new",
+      "listed": false,
+      "featured": true
+    },
+    "c9afc7b4c6": {
+      "id": "c9afc7b4c6",
+      "url": "https://www.uni-giessen.de/de/ueber-uns/karriere/stellenangebote/professuren/k-18-26",
+      "title": "W1 Professorship (with W2 tenure track) in Restoration of the Adult Lung Architecture and Function",
+      "org": "Justus-Liebig-Universität Gießen",
+      "location": "",
+      "kind": "faculty",
+      "closes": "",
+      "senior": true,
+      "source": "German Center for Lung Research (DZL) jobs",
+      "found_at": "2026-12-26T13:41:06+00:00",
+      "status": "new",
+      "listed": false,
+      "featured": true
     }
   },
   "drafts": {
@@ -418,6 +463,16 @@
       "status": "review",
       "created_at": "2026-12-25T21:34:47+00:00",
       "posted": {}
+    },
+    "sc9afc7b4c6": {
+      "id": "sc9afc7b4c6",
+      "type": "single",
+      "items": [
+        "c9afc7b4c6"
+      ],
+      "status": "review",
+      "created_at": "2026-12-26T13:41:22+00:00",
+      "posted": {}
     }
   },
   "seen": {
@@ -431,6 +486,19 @@
     "https://www.jobs.ac.uk/job/DTV142/research-assistant": "2026-12-25",
     "https://www.jobs.ac.uk/job/DTV090/research-associate-in-cardiac-electrophysiology": "2026-12-25",
     "https://www.jobs.ac.uk/job/DTX433/research-associate-cardiovascular-immunology-fixed-term": "2026-12-25",
-    "https://www.jobs.ac.uk/job/DTV735/postdoctoral-research-associate-in-epidemiology": "2026-12-25"
+    "https://www.jobs.ac.uk/job/DTV735/postdoctoral-research-associate-in-epidemiology": "2026-12-25",
+    "https://euraxess.ec.europa.eu/jobs/490470": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490471": "2026-12-26",
+    "https://mhh.jobs.hr.cloud.sap/default/job/Wissenschaftliche-Mitarbeiterin-%28Postdoc%29-%28wdm%29/1158-de_DE": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490440": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490449": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490450": "2026-12-26",
+    "https://dzl.de/wp-content/uploads/2026/07/W2_Prof-Atemwegsforschung_MHH_ITEM.pdf": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490451": "2026-12-26",
+    "https://dzl.de/en/dzl-academy": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490452": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490453": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490437": "2026-12-26",
+    "https://euraxess.ec.europa.eu/jobs/490438": "2026-12-26"
   }
 }
