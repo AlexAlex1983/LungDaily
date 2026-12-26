@@ -454,7 +454,8 @@
     "2026-12-23-systematic-review-maps-lung-microbiota-differences-across-stable-and-e": "airways/airways-01.jpg",
     "2026-12-24-ers-publications-sarcoidosis-features-do-not-exclude-tuberculosis-brea": "cells/cells-02.jpg",
     "2026-12-26-world-health-organization-flavours-should-not-mislead-people-about-e-c": "tobacco/tobacco-06.jpg",
-    "2026-12-26-fda-rejects-ivonescimab-application-in-egfr-mutant-nsclc-citing-lack-o": "pharma/pharma-22.jpg"
+    "2026-12-26-fda-rejects-ivonescimab-application-in-egfr-mutant-nsclc-citing-lack-o": "pharma/pharma-22.jpg",
+    "2026-12-26-toripalimab-plus-chemotherapy-extends-overall-survival-in-nasopharynge": "pharma/pharma-07.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -626,7 +627,7 @@
     "xray/xray-08.jpg": 169,
     "airways/airways-01.jpg": 452,
     "airways/airways-32.jpg": 171,
-    "pharma/pharma-07.jpg": 313,
+    "pharma/pharma-07.jpg": 456,
     "airways/airways-17.jpg": 173,
     "asthma/asthma-09.jpg": 369,
     "globe/globe-18.jpg": 178,
@@ -686,5 +687,5 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446
   },
-  "counter": 455
+  "counter": 456
 }
