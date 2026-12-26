@@ -1615,5 +1615,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-26T06:08:49+00:00"
+  },
+  "2026-12-26-china-s-nmpa-approves-kelun-biotech-s-lunbotinib-for-ret-fusion-positi": {
+    "kind": "approval",
+    "body": "National Medical Products Administration (NMPA)",
+    "subject": "lunbotinib",
+    "condition": "RET fusion-positive non-small cell lung cancer",
+    "country": "China",
+    "outcome": "approved",
+    "date": "2026-12-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-26T08:45:17+00:00"
   }
 }
