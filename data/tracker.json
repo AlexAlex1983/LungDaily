@@ -1603,5 +1603,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-23T21:10:00+00:00"
+  },
+  "2026-12-26-china-approves-subcutaneous-amivantamab-for-egfr-exon-20-insertion-nsc": {
+    "kind": "approval",
+    "body": "National Medical Products Administration (NMPA)",
+    "subject": "subcutaneous amivantamab",
+    "condition": "non-small cell lung cancer",
+    "country": "China",
+    "outcome": "approved",
+    "date": "2026-12-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-26T06:08:49+00:00"
   }
 }
