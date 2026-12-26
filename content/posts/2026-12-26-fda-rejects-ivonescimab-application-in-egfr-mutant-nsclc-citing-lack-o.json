@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-26-fda-rejects-ivonescimab-application-in-egfr-mutant-nsclc-citing-lack-o",
+  "headline": "FDA rejects ivonescimab application in EGFR-mutant NSCLC, citing lack of significant overall survival benefit",
+  "dek": "The US regulator issued a complete response letter for ivonescimab plus chemotherapy, saying the benefit-to-risk profile did not support approval, according to the IASLC's ILCN.",
+  "body": "The US Food and Drug Administration (FDA) has issued a complete response letter (CRL) rejecting a biologics license application for ivonescimab in combination with chemotherapy for EGFR-mutant, locally advanced or metastatic non-small cell lung cancer (NSCLC), the International Association for the Study of Lung Cancer (IASLC) said on LinkedIn, linking to a report in its ILCN news service.\n\nAccording to ILCN, the application was supported by the phase III HARMONi trial in patients previously treated with a third-generation EGFR TKI. Patients were randomly assigned 1:1 to ivonescimab plus chemotherapy or placebo plus chemotherapy. Median progression-free survival (PFS) was 6.8 months versus 4.4 months, a statistically significant difference. Median overall survival (OS) was 16.8 months versus 14 months, which the FDA did not consider statistically significant.\n\nIn the CRL, the agency said the primary PFS result showed only a modest improvement and that there was no statistically significant OS improvement or substantial difference in overall response rate. It said the modest PFS gain did not outweigh the risks of adding ivonescimab to chemotherapy, including serious immune-related adverse effects and toxicities related to VEGF inhibition.\n\nThe FDA also said the applicability of the prespecified PFS endpoint to a US population could not be established, as 93% of PFS events occurred in patients enrolled in China. It described the submitted post-hoc PFS and OS analyses, based on longer follow-up, as exploratory only. It added that the OS analyses were further limited by differing data cutoff dates across regions, which appeared to reflect earlier termination of follow-up for patients enrolled in China than for those in North America and Europe.",
+  "key_quote": "The agency stated that it could not approve the application in its present form, citing a lack of substantial evidence demonstrating a statistically significant OS benefit.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial",
+    "policy"
+  ],
+  "people": [],
+  "for_patients": "The US FDA has declined, for now, to approve ivonescimab plus chemotherapy for EGFR-mutant non-small cell lung cancer. It said the trial did not show a statistically significant survival benefit and that the benefit did not outweigh the risks.",
+  "category": "approvals",
+  "score": 9.0,
+  "created_at": "2026-12-26T14:28:57+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "linkedin",
+    "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7542544989558431744",
+    "url": "https://www.linkedin.com/posts/iaslc_fda-rejects-biologics-license-application-activity-7542544990321942528-YaFm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "linkedin:7542544990321942528",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/posts/iaslc_fda-rejects-biologics-license-application-activity-7542544990321942528-YaFm",
+    "title": "",
+    "author_name": "International Association for the Study of Lung Cancer",
+    "author_handle": "",
+    "author_url": "https://www.linkedin.com/company/iaslc/posts",
+    "published_at": "2026-12-26T11:00:59+00:00",
+    "extra": {
+      "urn": "urn:li:share:7542544989558431744",
+      "embed_url": "",
+      "via": "profiles",
+      "page_fetched": true,
+      "linked_url": "https://www.ilcn.org/fda-rejects-biologics-license-application-for-ivonescimab-in-egfr-mutant-nsclc/?utm_source=linkedin&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-linkedin-share&utm_content=link-share"
+    }
+  },
+  "status": "ready"
+}

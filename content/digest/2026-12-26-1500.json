@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Saturday, 26 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Delhi logged about 2.43 lakh acute respiratory illness cases in three years, health minister tells Rajya Sabha",
+      "url": "https://www.deccanherald.com/health/healthcare/delhi-recorded-243-lakh-cases-of-acute-respiratory-illness-in-last-three-years-j-p-nadda-4268050",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-26",
+      "topic": "air_pollution",
+      "summary": "India's Union Health Minister J P Nadda told the Rajya Sabha that Delhi recorded nearly 2.43 lakh cases of acute respiratory illness and influenza-like illness between October 2023 and December 2026, based on IDSP surveillance data. ICMR said the data do not establish a causal link with air pollution."
+    },
+    {
+      "title": "New study maps global nitrogen dioxide exposure and its health impacts",
+      "url": "https://essic.umd.edu/new-study-maps-global-air-pollution-exposure-and-its-health-impacts/",
+      "publisher": "University of Maryland ESSIC",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "University of Maryland-led researchers report that more than 60% of the global population faces acute nitrogen dioxide exposure risks. NO2, mainly from fossil-fuel combustion, is linked to childhood asthma, respiratory and cardiovascular disease, and premature death, and even short-term low-level exposure may be harmful."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-26-toripalimab-plus-chemotherapy-extends-overall-survival-in-nasopharynge",
+  "headline": "Toripalimab plus chemotherapy extends overall survival in nasopharyngeal carcinoma at six-year JUPITER-02 follow-up",
+  "dek": "Median overall survival was 64.8 months with toripalimab and 33.7 months with placebo, both given with gemcitabine and cisplatin, in recurrent or metastatic nasopharyngeal carcinoma.",
+  "body": "Patients with recurrent or metastatic nasopharyngeal carcinoma lived longer with toripalimab plus gemcitabine and cisplatin than with placebo plus the same chemotherapy, according to the six-year follow-up of the phase 3 JUPITER-02 trial. Junshi Biosciences reported that the analysis was published in the Journal of Clinical Oncology and had earlier been presented at ESMO Asia 2025.\n\nThe international, multicentre, double-blind trial randomised 289 patients to toripalimab or placebo, each given with gemcitabine and cisplatin for up to six cycles. Maintenance with the assigned toripalimab or placebo followed for up to two years. The primary end point was progression-free survival assessed by an independent review committee, and an earlier analysis found that adding toripalimab improved it. Overall survival was a key secondary end point and the focus of this update.\n\nSurvival was analysed through 24 June 2025, 68 months after the last patient enrolled. Median overall survival was 64.8 months with toripalimab and 33.7 months with placebo (hazard ratio 0.62; 95% confidence interval 0.45–0.85; nominal P = 0.0027). Five-year overall survival rates were 52.3% and 33.9%, respectively.\n\nIn an exploratory analysis, 57.9% of evaluable patients in the toripalimab group and 38.8% in the placebo group had cleared plasma Epstein-Barr virus DNA by cycle 3 and kept undetectable levels afterwards. Early and sustained clearance was associated with longer survival in both groups.\n\nEarlier reporting found immune-related adverse events more often with toripalimab than with placebo (54.1% vs 21.7%), as were adverse events leading to discontinuation (11.6% vs 4.9%). No new safety signals were identified since the interim report. The quality-of-life analyses were descriptive, and questionnaire completion declined over time. Overall quality of life was maintained with toripalimab compared with placebo. Clinically meaningful improvements were seen in head and neck cancer symptom domains, particularly swallowing, social eating and social contact, at cycles 6 and 12.",
+  "key_quote": "",
+  "tags": [
+    "trial",
+    "therapeutics"
+  ],
+  "people": [],
+  "for_patients": "In a trial of 289 people with recurrent or metastatic nasopharyngeal carcinoma, those given toripalimab with chemotherapy lived longer on average than those given placebo with chemotherapy. Immune-related side effects were more common with toripalimab.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-26T14:29:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.2minutemedicine.com/junshi-biosciences-toripalimab-plus-chemotherapy-prolonged-overall-survival-in-the-phase-3-jupiter-02-follow-up/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:6df1a460ff196be2",
+    "source": "rss",
+    "url": "https://www.2minutemedicine.com/junshi-biosciences-toripalimab-plus-chemotherapy-prolonged-overall-survival-in-the-phase-3-jupiter-02-follow-up/",
+    "title": "Junshi Biosciences’ toripalimab plus chemotherapy prolonged overall survival in the phase 3 JUPITER-02 follow-up",
+    "author_name": "2 Minute Medicine",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T10:11:33+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
