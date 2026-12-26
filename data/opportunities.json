@@ -86,8 +86,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:33:42+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": true
     },
     "60d680cc1b": {
@@ -379,14 +379,20 @@
   "drafts": {
     "sf5aacd3bbe": {
       "id": "sf5aacd3bbe",
-      "hashtags": ["#Careers"],
+      "hashtags": [
+        "#Careers"
+      ],
       "type": "single",
       "items": [
         "f5aacd3bbe"
       ],
-      "status": "review",
+      "status": "approved",
       "created_at": "2026-12-25T21:34:47+00:00",
-      "posted": {}
+      "posted": {
+        "x": "2136769677452083204",
+        "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5kvd7vnsm2t"
+      },
+      "approved_at": "2026-12-26T10:22:44+00:00"
     },
     "w202652": {
       "id": "w202652",
