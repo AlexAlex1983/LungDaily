@@ -6836,7 +6836,7 @@
     "slug": "2026-12-26-blessina-kumar-receives-first-union-community-champion-award-for-tb-el",
     "headline": "Blessina Kumar receives first Union Community Champion Award for TB, ELF says",
     "dek": "The European Lung Foundation said members of its UNITE4TB Community Advisory Group joined discussions at The Union conference in Rio de Janeiro on involving people affected by TB in research.",
-    "body": "The European Lung Foundation (ELF) said on LinkedIn that Blessina Kumar received the first-ever Union Community Champion Award for TB. According to ELF, the award recognises her work championing the voices of people affected by TB worldwide.\n\nELF also said that members of its Community Advisory Group for UNITE4TB took part in discussions at the International Union Against Tuberculosis and Lung Disease (The Union) in Rio de Janeiro. The foundation said the discussions highlighted why people affected by TB must have a say in research and in the development of new treatments.\n\nIn its post, ELF described it as \"fantastic to see people affected by tuberculosis (TB) helping to shape research on an international stage\". It congratulated Kumar and thanked Paul Sommerfeld, Yvan Jean, Patrick Agbassi and Kumar, as well as UNITE4TB and The Union's TB and lung health team.\n\nThe post carried the hashtags #UNITE4TB and #TheUnionConf2026.",
+    "body": "The European Lung Foundation (ELF) said on LinkedIn that Blessina Kumar received the first-ever Union Community Champion Award for TB. According to ELF, the award recognises her work championing the voices of people affected by TB worldwide.\n\nELF also said that members of its Community Advisory Group for UNITE4TB took part in discussions at The Union conference in Rio de Janeiro. The foundation said the discussions highlighted why people affected by TB must have a say in research and in the development of new treatments.\n\nIn its post, ELF described it as \"fantastic to see people affected by tuberculosis (TB) helping to shape research on an international stage\". It congratulated Kumar and thanked Paul Sommerfeld, Yvan Jean, Patrick Agbassi and Kumar, as well as UNITE4TB.",
     "key_quote": "Fantastic to see people affected by tuberculosis (TB) helping to shape research on an international stage!",
     "tags": [
       "tb",
@@ -6859,7 +6859,8 @@
       "issues": [
         "The article says ELF thanked \"The Union's TB and lung health team\". The source only has the handle \"@theunion-tblh\", so expanding it into a named team is an inference the source does not support.",
         "The sentence about the hashtags #UNITE4TB and #TheUnionConf2026 adds nothing for the reader and is padding. The article is thin overall, because the source gives few details beyond the award and the Rio discussions."
-      ]
+      ],
+      "note": "On-call release 2026-12-26 (low-activity day): removed 'The Union's TB and lung health team' (expanded handle), the expanded name 'International Union Against Tuberculosis and Lung Disease' (not in source), and the hashtag padding sentence."
     },
     "embed": {
       "type": "linkedin",
