@@ -1627,5 +1627,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-26T08:45:17+00:00"
+  },
+  "2026-12-26-fda-rejects-ivonescimab-application-in-egfr-mutant-nsclc-citing-lack-o": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "ivonescimab plus chemotherapy",
+    "condition": "",
+    "country": "US",
+    "outcome": "rejected",
+    "date": "2026-12-26",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-26T14:39:50+00:00"
   }
 }
