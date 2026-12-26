@@ -11,8 +11,8 @@
       "senior": true,
       "source": "The Union careers",
       "found_at": "2026-12-25T21:33:13+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": true
     },
     "d6a07bbdec": {
@@ -41,8 +41,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:33:34+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "618ab66aa8": {
@@ -56,8 +56,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:33:37+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "885f35ad3c": {
@@ -71,8 +71,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:33:39+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "f5aacd3bbe": {
@@ -116,8 +116,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:33:47+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "8fd2a27fae": {
@@ -206,8 +206,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:34:08+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "d9f6a5623a": {
@@ -236,8 +236,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:34:14+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "92edf0ce49": {
@@ -251,8 +251,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:34:16+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "82f7ec3307": {
@@ -311,8 +311,8 @@
       "senior": false,
       "source": "jobs.ac.uk respiratory",
       "found_at": "2026-12-25T21:34:32+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "417504e53b": {
@@ -326,8 +326,8 @@
       "senior": false,
       "source": "jobs.ac.uk lung",
       "found_at": "2026-12-25T21:34:34+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "47771426b3": {
@@ -341,8 +341,8 @@
       "senior": false,
       "source": "jobs.ac.uk lung",
       "found_at": "2026-12-25T21:34:37+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": false
     },
     "3122c447cf": {
