@@ -1810,6 +1810,51 @@
       "linkedin_name": "Kanhaiya Singh",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:s8NajJiGnT": {
+      "linkedin_name": "Joshua Wallach, MS, PhD",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:ESyuzjrfUj": {
+      "linkedin_name": "Yihong Deng",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:q7KruuAXeS": {
+      "linkedin_name": "Arnie Aldridge",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:NSY0HRrF3n": {
+      "linkedin_name": "Molly Jeffery",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Q34OlfYdnZ": {
+      "linkedin_name": "Ashley Naimi",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:gUJKMVogwQ": {
+      "linkedin_name": "Joseph Ross",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:hlCw2DGYP5": {
+      "linkedin_name": "Victoria Roul, Ph.D",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:JpJpuGkPi7": {
+      "linkedin_name": "Arik Dahan",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:QCzHZZ7pPy": {
+      "linkedin_name": "Marco Bardus",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -1984,6 +2029,42 @@
     "urn:li:person:KJ3crJLfxj": {
       "linkedin_name": "Marshall Fordyce, M.D.",
       "affils": []
+    },
+    "urn:li:person:W8PH7N_n-O": {
+      "linkedin_name": "Joshua Wallach, MS, PhD",
+      "affils": [
+        "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+      ]
+    },
+    "urn:li:person:q4WLxDaT6d": {
+      "linkedin_name": "Yihong Deng",
+      "affils": [
+        "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+      ]
+    },
+    "urn:li:person:SPzGJIAoz4": {
+      "linkedin_name": "Arnie Aldridge",
+      "affils": [
+        "Health Economics Program, RTI International, Durham, North Carolina"
+      ]
+    },
+    "urn:li:person:7i4D28RUup": {
+      "linkedin_name": "Molly Jeffery",
+      "affils": [
+        "Robert D. and Patricia E. Kern Center for the Science of Health Care Delivery, Mayo Clinic, Rochester, Minnesota"
+      ]
+    },
+    "urn:li:person:eJKWeZ2yMu": {
+      "linkedin_name": "Ashley Naimi",
+      "affils": [
+        "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+      ]
+    },
+    "urn:li:person:GHUfKoCeZG": {
+      "linkedin_name": "Joseph Ross",
+      "affils": [
+        "Yale Collaboration for Regulatory Rigor, Integrity, and Transparency, Yale School of Medicine, New Haven, Connecticut"
+      ]
     }
   }
 }
