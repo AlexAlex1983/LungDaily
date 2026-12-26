@@ -392,7 +392,7 @@ def page_url(it: dict | None = None) -> str:
 
 
 def x_text(d: dict, items: dict, cfg: dict) -> str:
-    tags = " ".join(cfg.get("hashtags") or [])
+    tags = " ".join(d.get("hashtags", cfg.get("hashtags")) or [])   # a draft can carry its own
     with_link = bool(cfg.get("x_include_link"))
     tail = page_url(None) if with_link else (cfg.get("x_cta") or "").strip()
     tail_len = 23 if with_link else len(tail)
@@ -427,7 +427,7 @@ def x_text(d: dict, items: dict, cfg: dict) -> str:
 
 
 def bsky_text(d: dict, items: dict, cfg: dict) -> str:
-    tags = " ".join(cfg.get("hashtags") or [])
+    tags = " ".join(d.get("hashtags", cfg.get("hashtags")) or [])   # a draft can carry its own
     if d["type"] == "single":
         it = items[d["items"][0]]
         title = it["title"]
@@ -449,7 +449,7 @@ def bsky_text(d: dict, items: dict, cfg: dict) -> str:
 
 
 def linkedin_text(d: dict, items: dict, cfg: dict) -> str:
-    tags = " ".join(cfg.get("hashtags") or [])
+    tags = " ".join(d.get("hashtags", cfg.get("hashtags")) or [])   # a draft can carry its own
 
     def org_txt(it):
         n = linkedin_name(it.get("org", ""))
