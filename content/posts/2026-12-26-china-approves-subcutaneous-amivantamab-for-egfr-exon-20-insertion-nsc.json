@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-26-china-approves-subcutaneous-amivantamab-for-egfr-exon-20-insertion-nsc",
+  "headline": "China approves subcutaneous amivantamab for EGFR exon 20 insertion NSCLC after platinum chemotherapy",
+  "dek": "Johnson & Johnson said China's NMPA has approved subcutaneous amivantamab monotherapy for adults with previously treated, EGFR exon 20 insertion-mutated non-small cell lung cancer.",
+  "body": "Johnson & Johnson announced that China's National Medical Products Administration (NMPA) has approved subcutaneous amivantamab as monotherapy for adults with locally advanced or metastatic non-small cell lung cancer (NSCLC) harbouring EGFR exon 20 insertion mutations. The approval covers patients whose disease progressed during or after platinum-based chemotherapy.\n\nAccording to the report, lung cancer remains the leading cancer in China for both incidence and mortality, and patients with EGFR exon 20 insertion mutations generally have poorer prognoses and shorter survival than those with classical EGFR mutations.\n\nThe approval was supported by clinical evidence from four studies: CHRYSALIS, PAPILLON, PALOMA-2 and PALOMA-3. The Phase I CHRYSALIS study evaluated intravenous amivantamab in 81 patients previously treated with platinum-based chemotherapy. Amivantamab is a fully human bispecific antibody targeting EGFR and MET. The Phase III PALOMA-3 study demonstrated pharmacokinetic noninferiority of subcutaneous versus intravenous amivantamab, both combined with lazertinib.\n\nCherry Huang, President of Johnson & Johnson China, said the new indication reflects the company's commitment to expanding access to precision medicine and improving the treatment experience for patients in China. She said these efforts aim to advance the management of cancer as a chronic disease and contribute to the broader objectives of China's \"Healthy China 2030\" initiative.\n\nThe report states that the approval extends dual-targeted therapy to previously treated patients with EGFR exon 20 insertion-mutated NSCLC, and that subcutaneous administration, requiring only minutes, offers greater treatment convenience.",
+  "key_quote": "Subcutaneous administration, requiring only minutes, offers greater treatment convenience.",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Cherry Huang"
+  ],
+  "for_patients": "China has approved an injection form of the drug amivantamab for adults with advanced lung cancer carrying an EGFR exon 20 insertion mutation, whose disease worsened during or after platinum-based chemotherapy.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-26T05:09:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://oncodaily.com/lung-oncology/amivantamab-china-660385"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:efd8d1baf8608c51",
+    "source": "rss",
+    "url": "https://oncodaily.com/lung-oncology/amivantamab-china-660385",
+    "title": "China Approves Amivantamab Injections for EGFR-Mutated Lung Cancer After Chemotherapy",
+    "author_name": "Oncodaily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-25T19:42:09+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
