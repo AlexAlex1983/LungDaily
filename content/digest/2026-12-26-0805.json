@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Saturday, 26 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Delhi recorded 2.43 lakh acute respiratory illness cases in three years, health minister tells Rajya Sabha",
+      "url": "https://www.deccanherald.com/health/healthcare/delhi-recorded-243-lakh-cases-of-acute-respiratory-illness-in-last-three-years-j-p-nadda-4268050",
+      "publisher": "Deccan Herald",
+      "published_date": "2026-12-26",
+      "topic": "air_pollution",
+      "summary": "India's Union Health Minister J P Nadda told the Rajya Sabha that Delhi logged nearly 243,000 cases of acute respiratory illness and influenza-like illness between October 2023 and December 2026. The surveillance data (IDSP/NCDC) did not establish a causal link with air pollution, according to ICMR."
+    },
+    {
+      "title": "EU Pharma Package enters into force: what it means for lung cancer patients' access to treatment",
+      "url": "https://oncodaily.com/health-policy/eu-pharma-lung-cancer-658977",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-23",
+      "topic": "lung_cancer",
+      "summary": "The EU pharmaceutical legislation package entered into force on 23 December 2026, with measures on access to innovative medicines, shortages and generic/biosimilar competition. A new supply-request mechanism for Member States becomes usable from December 2027 and the law is fully applicable from 24 December 2028."
+    },
+    {
+      "title": "MedStar Health receives $5 million to advance lung cancer research and clinical trials",
+      "url": "https://oncodaily.com/not-to-miss/medstar-health-lung-cancer-659682",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-24",
+      "topic": "lung_cancer",
+      "summary": "The Hillside Foundation committed $5 million to MedStar Health to expand lung cancer research and trial access at MedStar Georgetown University Hospital and MedStar Washington Hospital Center. The gift creates an endowed chair in thoracic clinical research, with Joshua Reuss as inaugural chair, and a dedicated research and trials fund."
+    }
+  ]
+}

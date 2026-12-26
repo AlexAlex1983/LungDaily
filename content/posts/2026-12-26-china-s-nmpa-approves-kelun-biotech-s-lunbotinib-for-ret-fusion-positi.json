@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-26-china-s-nmpa-approves-kelun-biotech-s-lunbotinib-for-ret-fusion-positi",
+  "headline": "China's NMPA approves Kelun-Biotech's lunbotinib for RET fusion-positive lung cancer",
+  "dek": "The approval rests on two cohorts of the KL400-I/II-01 registrational study, in which 50.2% of treatment-naive patients were progression-free at 30 months, according to The Clinical Trial Vanguard.",
+  "body": "China's National Medical Products Administration (NMPA) has approved Kelun-Biotech's lunbotinib for RET fusion-positive non-small cell lung cancer (NSCLC), The Clinical Trial Vanguard reported.\n\nThe approval is based on two cohorts of the KL400-I/II-01 registrational study, each given 90 mg orally once daily. In treatment-naive patients, an independent review committee put the confirmed objective response rate at 81.3%, and the 30-month overall survival rate was 65.1%. Median progression-free survival had not been reached at a median follow-up of 27.5 months, and 50.2% of these patients were progression-free at 30 months.\n\nIn patients who had received prior therapy but no prior selective RET inhibitor, the response rate was 87.1%, median progression-free survival was 27.6 months and the 30-month overall survival rate was 58.3%. Complete disappearance of brain lesions occurred in 35.3% of treatment-naive patients and 26.1% of previously treated patients. The outlet reported no new safety signals over the extended follow-up.\n\nThe outlet noted that RET fusions account for roughly 1.4% to 2.5% of NSCLC in Chinese patients. It said the 87.1% response rate will invite comparison with selpercatinib and pralsetinib, but that cross-trial differences in patient selection and follow-up make head-to-head readings unreliable.\n\nEllipses Pharma holds an exclusive licence for development outside Greater China and select Asian markets. An FDA-cleared Phase 2 trial (NCT05443126) is enrolling in the United States, United Kingdom and Europe.",
+  "key_quote": "complete disappearance of brain lesions occurred in 35.3% of treatment-naive patients and 26.1% of previously treated patients",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-26T08:12:33+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.clinicaltrialvanguard.com/news/lunbotinib-gains-nmpa-approval-for-ret-fusion-positive-lung-cancer/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:1f680bade34ae4cd",
+    "source": "rss",
+    "url": "https://www.clinicaltrialvanguard.com/news/lunbotinib-gains-nmpa-approval-for-ret-fusion-positive-lung-cancer/",
+    "title": "Lunbotinib Gains NMPA Approval for RET Fusion-Positive Lung Cancer",
+    "author_name": "The Clinical Trial Vanguard",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T07:36:22+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
