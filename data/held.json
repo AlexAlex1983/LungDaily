@@ -6831,5 +6831,50 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-27-hcplive-copd-moves-from-one-treatment-ladder-to-biologics-for-a-define",
+    "headline": "HCPLive: COPD moves from one treatment ladder to biologics for a defined phenotype",
+    "dek": "An HCPLive piece says COPD went from no approved biologics to two within roughly 18 months, with dupilumab and mepolizumab entering care for eosinophilic, exacerbation-prone patients.",
+    "body": "An HCPLive article published on 16 December argues that COPD care is moving away from a one-size-fits-all model.\n\nAccording to the piece, COPD was for most of its history \"the airway disease that targeted therapy forgot\". It says asthma care was remade over the past decade by biologics that quieted type 2 inflammation, while COPD remained managed with bronchodilators, inhaled corticosteroids and the counting of exacerbations, each of which, it says, accelerates decline.\n\nThe article describes the dominant paradigm as treating COPD as a single disease with a single ladder of therapy, climbed in the same order for nearly every patient. It states that this era is ending and that 2026 is the year the change became impossible to ignore.\n\nWithin roughly 18 months, the article says, COPD went from zero approved biologics to two. Dupilumab and mepolizumab each entered the treatment landscape for patients with an eosinophilic, exacerbation-prone phenotype.",
+    "key_quote": "That era is now ending, and 2026 is the year the change became impossible to ignore.",
+    "tags": [
+      "copd",
+      "therapeutics"
+    ],
+    "people": [],
+    "for_patients": "An HCPLive article says two biologic medicines, dupilumab and mepolizumab, have entered COPD treatment for people whose COPD involves frequent flare-ups and raised eosinophils, a type of white blood cell.",
+    "category": "voices",
+    "score": 9.5,
+    "created_at": "2026-12-27T11:50:31+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Thin: the body paraphrases the opening paragraph and the dek. It gives no approval details, trial data, guideline information or clinical specifics, so a reader learns almost nothing beyond the headline.",
+        "for_patients: it adds a fact the source lacks, defining eosinophils as \"a type of white blood cell\". It also says the drugs \"have entered COPD treatment\", which implies broader availability than the excerpted source supports.",
+        "The phrase \"each of which, it says, accelerates decline\" is ambiguous about what \"each\" refers to. The source says each exacerbation accelerates decline, not each treatment or item in the list."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:submitted-18e3064addd611b2",
+      "source": "rss",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "title": "The Year COPD Biologics Stopped Being Simple | HCPLive",
+      "author_name": "hcplive.com",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "extra": {
+        "feed": "Submitted",
+        "submitted": true,
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
