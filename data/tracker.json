@@ -1639,5 +1639,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-26T14:39:50+00:00"
+  },
+  "2026-12-27-fda-roundup-new-nsclc-companion-diagnostics-and-first-multi-cancer-blo": {
+    "kind": "approval",
+    "body": "FDA",
+    "subject": "FoundationOne CDx",
+    "condition": "non-small cell lung cancer",
+    "country": "",
+    "outcome": "approved",
+    "date": "2026-12-27",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-27T21:39:09+00:00"
   }
 }
