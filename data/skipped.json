@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-12T14:28:54+00:00",
-    "id": "rss:62f6dc4ec5c2f7ea",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "The Guardian",
-    "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-    "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-    "why": "source too thin (17 words of text)"
-  },
-  {
-    "at": "2026-12-12T17:08:48+00:00",
-    "id": "rss:c4074fc3e9dd53d3",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "ERS - European Respiratory Society",
-    "title": "Omalizumab add-on therapy reduces exacerbations among responders: A pooled NNT analysis from 5 phase 3 studies",
-    "url": "https://publications.ersnet.org/highwire_display/entity_view/node/517835/full",
-    "why": "source too thin (21 words of text)"
-  },
-  {
-    "at": "2026-12-13T05:08:52+00:00",
-    "id": "rss:28a3f778c7650a0e",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "FirstWord Pharma",
-    "title": "BMS scores pivotal trial win for lower dose of admilparant in IPF",
-    "url": "https://firstwordpharma.com/story/8204502",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-13T05:08:55+00:00",
-    "id": "x:2131962370339570154",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: Respiratory symptoms were associated with altered levels of proteins linked to inflammation, infection and metabolism, in people with and wit",
-    "url": "https://x.com/ERSpublications/status/2131962370339570154",
-    "why": "writer: Single-sentence teaser with no study details; too thin for an article"
-  },
-  {
     "at": "2026-12-14T14:29:33+00:00",
     "id": "rss:f0387c1b24d16b66",
     "kind": "writer",
@@ -823,5 +779,16 @@
     "title": "Breathe: Diffuse alveolar haemorrhage may occur without haemoptysis. In patients with unexplained anaemia, bilateral ground-glass opacities and urinary abnormal",
     "url": "https://x.com/ERSpublications/status/2136703604798984276",
     "why": "writer: Single teaser sentence from a post; too thin for an article"
+  },
+  {
+    "at": "2026-12-27T05:08:58+00:00",
+    "id": "x:2137035802316026107",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "European Respiratory Review: The priorities identified by SHARP National Leads form the foundation for a Severe Asthma Roadmap. https://t.co/dupwp112kB https://",
+    "url": "https://x.com/ERSpublications/status/2137035802316026107",
+    "why": "writer: Teaser post with one sentence and links; no findings or details."
   }
 ]

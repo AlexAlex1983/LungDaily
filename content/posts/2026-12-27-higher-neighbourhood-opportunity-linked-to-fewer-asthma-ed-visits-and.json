@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-27-higher-neighbourhood-opportunity-linked-to-fewer-asthma-ed-visits-and",
+  "headline": "Higher neighbourhood opportunity linked to fewer asthma ED visits and admissions in New York children",
+  "dek": "A statewide study of 57,100 children found higher Child Opportunity Index scores were associated with fewer asthma-related emergency visits and hospitalisations, with effects varying by subgroup and county.",
+  "body": "Children living in neighbourhoods with higher opportunity had fewer asthma-related emergency department (ED) visits and hospitalisations, according to a retrospective cohort study in the Annals of the American Thoracic Society.\n\nThe team, led by Jonathan M Gabbay and Melissa J Fazzari, used encounters from 1 January to 31 December 2023 in the New York State Inpatient and ED Databases. They included children aged 2-17 years identified with asthma. Neighbourhood opportunity was defined by the Child Opportunity Index (COI); the overall score and 14 subdomain scores were each dichotomised as low versus high opportunity. The researchers used causal forests to estimate doubly robust, risk-adjusted contrasts.\n\nOf 57,100 children, 33,877 (59.3%) lived in low-opportunity neighbourhoods. Higher overall neighbourhood opportunity was associated with 27.07 fewer ED visits per 1,000 children (95% CI: -38.79, -15.35) and 6.49 fewer hospitalisations per 1,000 children (95% CI: -12.50, -0.47).\n\nAssociations varied across subdomains, with the largest reductions seen for healthy environments, housing, educational resources and wealth. Non-Hispanic Black or Hispanic children had greater estimated reductions than non-Hispanic White children, and counties in major urban areas showed the largest reductions.\n\nThe authors concluded that disaggregating composite neighbourhood indices can identify the conditions, populations and places where targeted interventions may reduce paediatric asthma morbidity. They framed this within a precision social medicine approach, which aims to identify which contextual conditions are most addressable to improve health equity.",
+  "key_quote": "disaggregating composite neighborhood indices can identify the conditions, populations, and places where targeted interventions may effectively reduce pediatric asthma morbidity",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "equity",
+    "ai"
+  ],
+  "people": [
+    "Jonathan M Gabbay",
+    "Melissa J Fazzari",
+    "Benjamin V M Bajaj"
+  ],
+  "for_patients": "A study of children with asthma in New York State found that those living in neighbourhoods with more opportunity had fewer emergency visits and hospital stays for asthma. The size of the difference varied by area and by group of children.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-27T05:09:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242746/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43242746",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242746/",
+    "title": "Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State.",
+    "author_name": "Jonathan M Gabbay, Melissa J Fazzari, Benjamin V M Bajaj et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "extra": {
+      "journal": "Annals of the American Thoracic Society",
+      "doi": "10.1093/annalsats/aaoag393",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jonathan M Gabbay",
+      "authors": [
+        {
+          "name": "Jonathan M Gabbay",
+          "affil": "Division of Pediatric Hospital Medicine, Children's Hospital at Montefiore Einstein, Albert Einstein College of Medicine, Bronx, NY"
+        },
+        {
+          "name": "Melissa J Fazzari",
+          "affil": "Department of Epidemiology and Population Health, Albert Einstein College of Medicine, Bronx, NY"
+        },
+        {
+          "name": "Benjamin V M Bajaj",
+          "affil": "Department of Radiation Oncology, Massachusetts General Hospital, Boston, MA"
+        },
+        {
+          "name": "Samantha R Levano",
+          "affil": "Division of Community and Population Health, Department of Pediatrics, Albert Einstein College of Medicine, Bronx, NY"
+        },
+        {
+          "name": "Andrew F Beck",
+          "affil": "Department of Pediatrics, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio"
+        },
+        {
+          "name": "Jordan N Tyris",
+          "affil": "Division of Hospital Medicine, Children's National Hospital, George Washington University School of Medicine and Health Sciences, Washington, D.C"
+        },
+        {
+          "name": "Florinda Islamovic",
+          "affil": "Division of Pediatric Hospital Medicine, Children's Hospital at Montefiore Einstein, Albert Einstein College of Medicine, Bronx, NY"
+        },
+        {
+          "name": "Deepa Rastogi",
+          "affil": "Division of Respiratory and Sleep Medicine, Children's Hospital at Montefiore Einstein, Albert Einstein College of Medicine, Bronx, NY"
+        },
+        {
+          "name": "Kevin P Fiori",
+          "affil": "Division of Community and Population Health, Department of Pediatrics, Albert Einstein College of Medicine, Bronx, NY"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
