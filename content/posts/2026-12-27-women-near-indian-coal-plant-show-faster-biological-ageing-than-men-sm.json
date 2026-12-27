@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-27-women-near-indian-coal-plant-show-faster-biological-ageing-than-men-sm",
+  "headline": "Women near Indian coal plant show faster biological ageing than men, small study finds",
+  "dek": "Swedish and Indian researchers found women living downwind of a coal-fired plant in Farakka showed clearer signs of accelerated biological ageing than men, though the study was small and cannot show causation.",
+  "body": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological ageing than men, according to a study by Swedish and Indian researchers published in Communications Earth & Environment.\n\nThe researchers studied two sites in 2021–2022, one downwind of the plant in the prevailing wind direction and one upwind. They measured air quality, collected participants' answers on health and socioeconomic status, and analysed blood samples to compare gene activity in 23 people downwind and 26 upwind. Fine particle concentrations were broadly similar at both sites, but their chemical composition differed. The downwind site had higher concentrations of metals such as vanadium, iron, thallium and selenium, and of organic pollutants including polycyclic aromatic hydrocarbons. Some of these substances can trigger oxidative stress, which can damage cells and tissues.\n\nBlood samples showed clear differences in gene activity between the sites, with changes linked to inflammation and altered metabolism among downwind residents. Using gene activity, the team estimated biological age. Downwind, it was typically 7.6 years higher than chronological age; upwind, the gap was 2.1 years. The difference between the two sites was not statistically significant. Women showed clearer signs of faster biological ageing than men at both sites, but the gap between women and men was statistically significant only downwind.\n\n\"We observed substantial differences in health status between men and women. We were surprised that women were in general more affected,\" said Joyanto Routh, professor at the Department of Thematic Studies—Environmental Change at Linköping University, Sweden.\n\nThe researchers suggest women may be more affected because they do all the household cooking, burning wood, charcoal or dried cow dung in traditional stoves, and so face pollution both indoors and outdoors. Another possibility is that men and women respond differently to air pollution. Because the study was small, further research is needed to establish whether air pollution caused the changes, for example by following the same people over a longer period.",
+  "key_quote": "We observed substantial differences in health status between men and women. We were surprised that women were in general more affected,",
+  "tags": [
+    "air-pollution",
+    "equity",
+    "global-health"
+  ],
+  "people": [
+    "Joyanto Routh"
+  ],
+  "for_patients": "A small study near a coal-fired power plant in India found women showed clearer signs of faster biological ageing than men. It could not show that air pollution caused this, and more research is needed.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-27T11:31:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-89c2ee57cd6cedc5",
+    "source": "rss",
+    "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+    "title": "Air pollution linked to faster biological aging in women",
+    "author_name": "Phys.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-21T14:00:09-0500",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
