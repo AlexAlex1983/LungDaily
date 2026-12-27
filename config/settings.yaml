@@ -88,6 +88,8 @@ selection:                        # how the best items are chosen each run
   voice_min_score: 6              # X posts from any voices.yaml account need only score 6 (21 Nov 2026: X items had dried up)
   digest_boost: 1.5               # picks from the editor's 08:00/15:00 digest rank well up
   digest_min_score: 5             # ...and need only score 5 (they were already hand-picked by topic)
+  digest_quiet_max_age_hours: 240 # quiet days: digest picks up to 10 days old are still written (normal limit 72 h)
+  digest_quiet_ready_below: 2     # "quiet day" = fewer than this many articles waiting in the ready queue
   awareness_boost: 1.0            # items about an awareness day in its window (config/awareness.yaml)
   lived_experience_boost: 1.0     # voices.yaml lived_experience: true (patient advocates, people living with a lung condition)
   category_boost:                 # help under-served sections

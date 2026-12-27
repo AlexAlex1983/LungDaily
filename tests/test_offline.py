@@ -54,6 +54,16 @@ added = collect.add_items(items)
 print("added:", added)
 assert added == len(items) - 1, added  # opted-out author excluded (LinkedIn repost already dropped by normalise)
 assert collect.add_items(items) == 0, "dedupe failed"
+# quiet day (no ready articles): editor digest picks up to 10 days old are kept; other old items are not
+_old = dict(published_at="2026-11-01T08:00:00+00:00", text="Catch-up item about COPD biologics. " * 5, author_name="hcplive.com")
+_dg = make_item("rss", "dg-old-1", url="https://example.com/digest-old", title="Digest catch-up", extra={"feed": "Editor digest"}, **_old)
+_rs = make_item("rss", "rss-old-1", url="https://example.com/rss-old", title="Old feed item", extra={"feed": "Test feed"}, **_old)
+_dg2 = make_item("rss", "dg-old-2", url="https://example.com/digest-too-old", title="Too old", extra={"feed": "Editor digest"},
+                 **dict(_old, published_at="2026-10-25T08:00:00+00:00"))
+assert collect.add_items([_dg, _rs, _dg2]) == 1, "quiet-day digest age window"
+_ib = read_json(collect.INBOX, [])
+assert any(i["url"] == "https://example.com/digest-old" for i in _ib)
+write_json(collect.INBOX, [i for i in _ib if i["url"] != "https://example.com/digest-old"])   # keep later counts unchanged
 # quality gate: headline-only / teaser sources are not written up (default thresholds)
 assert process.too_thin({"source": "rss", "text": "WHO releases guidance."})
 assert not process.too_thin({"source": "x", "text": "New ERS statement on COPD case-finding in primary care: spirometry for adults over 40."})

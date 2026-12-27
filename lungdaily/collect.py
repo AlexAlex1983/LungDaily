@@ -21,6 +21,16 @@ def _opted_out(item: dict, opt: dict) -> bool:
     )
 
 
+def _quiet_day(cfg: dict) -> bool:
+    """Quiet day: the ready queue is (nearly) empty, so slots would go unfilled."""
+    below = int((cfg.get("selection") or {}).get("digest_quiet_ready_below", 0))
+    if below <= 0:
+        return False
+    from .util import POSTS
+    ready = sum(1 for p in POSTS.glob("*.json") if read_json(p, {}).get("status") == "ready")
+    return ready < below
+
+
 def add_items(new: list[dict]) -> int:
     cfg = settings()
     opt = load_yaml("optout.yaml")
@@ -28,12 +38,19 @@ def add_items(new: list[dict]) -> int:
     inbox: list = read_json(INBOX, [])
     seen_urls = {i["url"] for i in inbox}
     cutoff = now() - dt.timedelta(hours=cfg["limits"]["max_item_age_hours"])
+    # Editor's digest picks (hand-chosen catch-up items) may be older on quiet days (27 Dec 2026 decision)
+    digest_cutoff = cutoff
+    quiet_hours = float((cfg.get("selection") or {}).get("digest_quiet_max_age_hours", 0))
+    if quiet_hours and any((i.get("extra") or {}).get("feed") == "Editor digest" for i in new) and _quiet_day(cfg):
+        digest_cutoff = now() - dt.timedelta(hours=quiet_hours)
+        log.info("Quiet day: digest picks accepted up to %.0f h old", quiet_hours)
     added = 0
     for it in new:
         if it["id"] in seen or it["url"] in seen_urls or _opted_out(it, opt):
             continue
         pub = parse_date(it.get("published_at"))
-        if pub and pub < cutoff and it["source"] != "pubmed":
+        lim_cut = digest_cutoff if (it.get("extra") or {}).get("feed") == "Editor digest" else cutoff
+        if pub and pub < lim_cut and it["source"] != "pubmed":
             continue
         it["collected_at"] = now().isoformat(timespec="seconds")
         inbox.append(it)
