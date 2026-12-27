@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Sunday, 27 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Biologics Win as Add-On Against Asthma Exacerbations",
+      "url": "https://www.medscape.com/viewarticle/biologics-win-add-against-asthma-exacerbations-2026a1001ds4",
+      "publisher": "Medscape",
+      "published_date": "2026-12-23",
+      "topic": "asthma",
+      "summary": "Data presented at the ACAAI 2026 Annual Meeting showed biologics produced the largest relative reduction in asthma exacerbations when added after ICS/LABA, compared with add-on LAMA or azithromycin. The authors favour phenotype- and eligibility-based escalation rather than a universal treatment ranking."
+    },
+    {
+      "title": "Air pollution linked to faster biological aging in women",
+      "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "publisher": "Phys.org",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "A small Swedish-Indian study in Communications Earth & Environment linked combustion-derived particulate matter near coal-fired power plants in India with inflammation and accelerated biological aging in women. The study could not establish causation; higher exposure from cooking indoors is one possible explanation."
+    },
+    {
+      "title": "The Year COPD Biologics Stopped Being Simple",
+      "url": "https://www.hcplive.com/view/the-year-copd-biologics-stopped-being-simple",
+      "publisher": "HCPLive",
+      "published_date": "2026-12-16",
+      "topic": "copd",
+      "summary": "A 2026 year-in-review: a second COPD biologic, payer disputes over eosinophil thresholds and a wave of non-type 2 agents have pushed COPD towards precision medicine."
+    }
+  ]
+}
