@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-27-martin-dietrich-pd-1-vegf-bispecifics-targeted-therapy-and-protein-bio",
+  "headline": "Martin Dietrich: PD-1/VEGF bispecifics, targeted therapy and protein biomarkers shaped lung cancer in 2026",
+  "dek": "The University of Central Florida oncologist said bispecific antibodies, wider targeted therapy use and a return to protein-based testing were among the year's most significant developments.",
+  "body": "Martin Dietrich, MD, PhD, a medical oncologist and assistant professor of internal medicine at the University of Central Florida College of Medicine, has outlined what he considers the most important developments in lung cancer in 2026, according to Targeted Oncology.\n\nDietrich described PD-1/VEGF bispecific antibodies as an emerging frontier in immunotherapy. He called the progress movement in the right direction, but said longer follow-up and maturation of the Western cohorts in China-based clinical trials are still needed. He cited the global phase 3 HARMONi trial (NCT06396065) of ivonescimab as an example and said the field is watching these agents very closely.\n\nOn targeted therapy, Dietrich pointed to combination approaches with EGFR inhibitors, the introduction of targeted therapies in the adjuvant, curative-intent setting, and newer targeted inhibitors in non-small cell lung cancer. He said guidelines now place greater emphasis on targeted agents in the first line. They also support an earlier switch strategy that moves patients to targeted therapy without waiting for progression or chemotherapy-related complications. In his view, this lets clinicians choose the best agents and get patients onto optimal treatment as quickly as possible.\n\nDietrich said biomarker testing has become richer but more complex. Testing is shifting back from a purely genetic focus to include targeted proteins, with immunohistochemistry (IHC) making a comeback. He pointed to the tumour-agnostic approval for HER2 that applies in thoracic cancers, and to telisotuzumab vedotin for populations enriched for c-MET protein overexpression.\n\nHe said the protein-based approach is extending into small cell lung cancer, where genetic testing remains standard for many cancers. DLL3 is emerging as a marker for selecting patients for bispecific antibody therapy, he said, though he acknowledged the area is poorly understood and not widely implemented. He expects protein biomarkers such as DLL3 to carry significant weight in matching patients with therapy.",
+  "key_quote": "",
+  "tags": [
+    "lung-cancer",
+    "therapeutics",
+    "diagnostics",
+    "trial"
+  ],
+  "people": [
+    "Martin Dietrich"
+  ],
+  "for_patients": "",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2026-12-27T14:29:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.targetedonc.com/view/dietrich-targeting-biomarkers-lung-cancer-2026"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:8777761d289cccf3",
+    "source": "rss",
+    "url": "https://www.targetedonc.com/view/dietrich-targeting-biomarkers-lung-cancer-2026",
+    "title": "Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer",
+    "author_name": "Targeted Oncology",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "UCF oncologist Martin Dietrich reviews the main lung cancer advances of 2026: PD-1/VEGF bispecific antibodies (pending longer follow-up of trials such as HARMONi), wider first-line and adjuvant use of targeted therapy, and a return to protein-based (IHC) biomarker testing. He flags DLL3 as an emerging marker for selecting small cell lung cancer patients for bispecific therapy.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

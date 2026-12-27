@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Sunday, 27 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer",
+      "url": "https://www.targetedonc.com/view/dietrich-targeting-biomarkers-lung-cancer-2026",
+      "publisher": "Targeted Oncology",
+      "published_date": "2026-12-26",
+      "topic": "lung_cancer",
+      "summary": "UCF oncologist Martin Dietrich reviews the main lung cancer advances of 2026: PD-1/VEGF bispecific antibodies (pending longer follow-up of trials such as HARMONi), wider first-line and adjuvant use of targeted therapy, and a return to protein-based (IHC) biomarker testing. He flags DLL3 as an emerging marker for selecting small cell lung cancer patients for bispecific therapy."
+    },
+    {
+      "title": "Top 5 lung cancer articles of 2026",
+      "url": "https://www.managedhealthcareexecutive.com/view/top-5-lung-cancer-articles-of-2026",
+      "publisher": "Managed Healthcare Executive",
+      "published_date": "2026-12-25",
+      "topic": "lung_cancer",
+      "summary": "Year-end roundup of the outlet's most-read lung cancer stories, including interim Can-Prevent-Lung data in which an anti-inflammatory drug shrank some high-risk nodules (10 of 15 patients, no partial responses), team-based reassessment helping borderline resectable patients reach surgery after immunotherapy, and an AI 'face age' tool predicting survival in older patients. It notes the ACS projection of about 124,990 US lung cancer deaths in 2026."
+    }
+  ]
+}
