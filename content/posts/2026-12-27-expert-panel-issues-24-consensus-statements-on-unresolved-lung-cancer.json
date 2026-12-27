@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-27-expert-panel-issues-24-consensus-statements-on-unresolved-lung-cancer",
+  "headline": "Expert panel issues 24 consensus statements on unresolved lung cancer treatment questions",
+  "dek": "A 26-member international panel used a modified Delphi process to address clinical scenarios that prospective trials have not yet definitively answered, according to a report in the Journal of Thoracic Oncology.",
+  "body": "An international panel of 26 experts has published 24 consensus statements on lung cancer questions that prospective trials have not yet settled. The report appeared online in the Journal of Thoracic Oncology on 17 December 2026 (Mok et al., 2026). The statements were developed through a modified Delphi process.\n\nThe work follows the first Bridging the Gaps Global Lung Cancer Consensus Conference (BTG GLCCC), held in Berlin on 15-16 October 2025 under the leadership of Tony S.K. Mok and Solange Peters. The multidisciplinary panel focused on six areas: surveillance and subsequent treatment in small cell lung cancer, immunotherapy in resectable non-small cell lung cancer (NSCLC), EGFR-directed treatment, other actionable genomic alterations, immunotherapy in advanced NSCLC, and emerging applications of artificial intelligence.\n\nOncodaily's report highlights how newer data bear on the resectable NSCLC discussion. In the final overall survival analysis of CheckMate 816, five-year overall survival was 65.4% with neoadjuvant nivolumab plus chemotherapy versus 55.0% with chemotherapy alone (HR 0.72, 95% CI 0.523-0.998) at a median follow-up of 68.4 months. In an exploratory analysis, five-year survival was 95.3% in patients with a pathological complete response versus 55.7% in those with residual viable disease.\n\nIn CheckMate 77T, 18-month event-free survival was 70.2% with perioperative nivolumab versus 50.0% with chemotherapy and placebo (HR 0.58). The report notes that the trial design prevents investigators from isolating the independent contribution of postoperative nivolumab.",
+  "key_quote": "Addressing these uncertainties was the central objective of the first Bridging the Gaps Global Lung Cancer Consensus Conference",
+  "tags": [
+    "lung-cancer",
+    "guidelines",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Tony S.K. Mok",
+    "Solange Peters"
+  ],
+  "for_patients": "International lung cancer experts have agreed 24 shared statements on treatment questions that clinical trials have not yet fully answered. The statements cover areas including small cell and non-small cell lung cancer.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-27T17:14:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://oncodaily.com/lung-oncology/lung-cancer-24-consensus"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b8d6d20c96ca1e87",
+    "source": "rss",
+    "url": "https://oncodaily.com/lung-oncology/lung-cancer-24-consensus",
+    "title": "Global Lung Cancer Experts Issue 24 Consensus Statements on Unresolved Clinical Questions",
+    "author_name": "Oncodaily",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T14:29:02+00:00",
+    "extra": {
+      "feed": "Google News — respiratory trial results",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
