@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-27-fda-roundup-new-nsclc-companion-diagnostics-and-first-multi-cancer-blo",
+  "headline": "FDA roundup: new NSCLC companion diagnostics and first multi-cancer blood test approved",
+  "dek": "Targeted Oncology's December 2026 roundup lists FDA diagnostic actions for ROS1- and ALK-positive non-small cell lung cancer, alongside approval of the Galleri blood test.",
+  "body": "The FDA's December 2026 oncology actions included four diagnostic approvals or expansions, according to a roundup from Targeted Oncology. Two relate to non-small cell lung cancer (NSCLC).\n\nFoundationOne CDx is the first FDA-approved companion diagnostic for taletrectinib (Ibtrozi). It identifies adults with locally advanced or metastatic ROS1-positive NSCLC. Separately, a new companion diagnostic indication allows MI Cancer Seek to detect defined ALK fusion transcripts in patients with NSCLC who may be eligible for alectinib (Alecensa), lorlatinib (Lorbrena), crizotinib (Xalkori) or ceritinib (Zykadia).\n\nThe roundup also reports that Galleri is the first FDA-approved blood-based multi-cancer detection test, indicated for adults aged 50 years and older. In the FDA's review of the PATHFINDER 2 study (NCT05155605), 12-month episode sensitivity was 35.0% (95% CI, 29.8%-40.5%) and specificity was 99.85% (95% CI, 99.75%-99.91%).\n\nOther diagnostic news was the expansion of TruSight Oncology Comprehensive as a companion diagnostic to identify RET alterations in patients with thyroid cancer, including medullary thyroid cancer, who may be eligible for selpercatinib (Retevmo).\n\nAccording to the roundup, December has so far brought four FDA drug approvals in haematological malignancies, including two accelerated approvals, and new designations for 10 investigational agents.",
+  "key_quote": "FoundationOne CDx is the first FDA-approved companion diagnostic for taletrectinib (Ibtrozi)",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [],
+  "for_patients": "The FDA has approved tests that identify ROS1 or ALK changes in non-small cell lung cancer, to find people who may be eligible for specific targeted drugs. A separate blood test for multiple cancers was also approved for adults aged 50 and over.",
+  "category": "approvals",
+  "score": 6.0,
+  "created_at": "2026-12-27T20:12:55+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.targetedonc.com/view/fda-oncology-roundup-december-2026"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:a452b32a23e9d89d",
+    "source": "rss",
+    "url": "https://www.targetedonc.com/view/fda-oncology-roundup-december-2026",
+    "title": "FDA Oncology Roundup: December 2026 Approvals and Submissions",
+    "author_name": "Targeted Oncology",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T19:07:48+00:00",
+    "extra": {
+      "feed": "Google News — respiratory approvals",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
