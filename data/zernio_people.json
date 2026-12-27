@@ -157,5 +157,11 @@
   "urn:li:person:jFi7BAds1a": {
     "linkedin_name": "Misako Nagasaka",
     "affils": []
+  },
+  "urn:li:person:XBVuW2tbdQ": {
+    "linkedin_name": "Andrew Beck",
+    "affils": [
+      "Department of Pediatrics, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio"
+    ]
   }
 }
