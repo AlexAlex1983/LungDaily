@@ -816,5 +816,10 @@
   },
   "urn:li:person:CRa4jfUHC-": {
     "checked": true
+  },
+  "urn:li:person:awjeqljVSc": {
+    "affils": [
+      "Department of Pediatrics, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio"
+    ]
   }
 }
