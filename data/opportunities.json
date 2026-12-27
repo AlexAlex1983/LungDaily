@@ -446,10 +446,7 @@
       "items": [
         "f5aacd3bbe",
         "70f45949dc",
-        "d6a07bbdec",
-        "8c54bde437",
         "885f35ad3c",
-        "4a7ce4b508",
         "5ed489c17f",
         "22d3c8ea17",
         "9bfd46a17f",
@@ -460,9 +457,13 @@
         "618ab66aa8",
         "29ed311e7e"
       ],
-      "status": "review",
+      "status": "approved",
       "created_at": "2026-12-25T21:34:47+00:00",
-      "posted": {}
+      "posted": {
+        "x": "2137149263691788706",
+        "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5njmdm2kt27"
+      },
+      "approved_at": "2026-12-27T11:31:05+00:00"
     },
     "sc9afc7b4c6": {
       "id": "sc9afc7b4c6",
