@@ -457,7 +457,8 @@
     "2026-12-26-fda-rejects-ivonescimab-application-in-egfr-mutant-nsclc-citing-lack-o": "pharma/pharma-22.jpg",
     "2026-12-26-toripalimab-plus-chemotherapy-extends-overall-survival-in-nasopharynge": "pharma/pharma-07.jpg",
     "2026-12-26-blessina-kumar-receives-first-union-community-champion-award-for-tb-el": "events/events-08.jpg",
-    "2026-12-27-higher-neighbourhood-opportunity-linked-to-fewer-asthma-ed-visits-and": "asthma/asthma-05.jpg"
+    "2026-12-27-higher-neighbourhood-opportunity-linked-to-fewer-asthma-ed-visits-and": "asthma/asthma-05.jpg",
+    "2026-12-27-jose-luis-castro-the-right-to-breathe-must-not-depend-on-where-someone": "lungs/lungs-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -688,7 +689,8 @@
     "cells/cells-09.jpg": 420,
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446,
-    "events/events-08.jpg": 457
+    "events/events-08.jpg": 457,
+    "lungs/lungs-01.jpg": 459
   },
-  "counter": 458
+  "counter": 459
 }
