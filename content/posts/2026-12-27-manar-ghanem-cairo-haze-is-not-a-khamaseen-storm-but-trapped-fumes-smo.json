@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-27-manar-ghanem-cairo-haze-is-not-a-khamaseen-storm-but-trapped-fumes-smo",
+  "headline": "Manar Ghanem: Cairo haze is not a khamaseen storm but trapped fumes, smoke and dust",
+  "dek": "An Egyptian Meteorological Authority forecaster explained the cause of the haze as IQAir ranked Cairo the most polluted major city for a second consecutive day.",
+  "body": "Manar Ghanem, a forecaster at the Egyptian Meteorological Authority (EMA), said the haze over Cairo was not a khamaseen storm, the hot, dusty wind that usually reaches Egypt in spring. She said a high-pressure system was trapping exhaust fumes, smoke and light dust, while desert air from the south was adding more.\n\nCairo was the most polluted major city in the world on Thursday, 24 December, for a second consecutive day, according to the live ranking of the Swiss company IQAir. Africanews and Agence France-Presse, citing IQAir data, reported that PM2.5 levels on Thursday morning were more than 82 times the World Health Organization's annual guideline value, up from 63 times on Wednesday evening. IQAir's Cairo page showed an air quality index of 483, in the \"hazardous\" category, at 10 PM on Wednesday. The WHO guideline is a yearly average, so a reading over a few hours is not a direct measure of long-term exposure.\n\nGhanem told Youm7 that conditions should improve gradually from Friday, 25 December. The EMA described the episode as a known winter pattern and listed similar cases in earlier years, including 20 December 2019, when visibility fell to 100 metres. It said visibility could drop below 2,000 metres in some areas on Thursday.\n\nAccording to IQAir, Cairo's average PM2.5 concentration in 2025 was 40.8 micrograms per cubic metre, about eight times the WHO guideline of five. A World Bank study published in 2019 estimated that PM2.5 pollution caused about 12,600 premature deaths in Greater Cairo in 2017.",
+  "key_quote": "I can barely breathe. The air is choking with dust,",
+  "tags": [
+    "air-pollution",
+    "global-health",
+    "who"
+  ],
+  "people": [
+    "Manar Ghanem",
+    "Mahmoud Mohamed"
+  ],
+  "for_patients": "Air in Cairo reached IQAir's \"hazardous\" level this week. PM2.5 particles, which are very small, can travel deep into the lungs. Forecasters expect conditions to improve gradually from Friday.",
+  "category": "voices",
+  "score": 9.5,
+  "created_at": "2026-12-27T12:41:05+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://egyptianstreets.com/2026/12/24/cairo-most-polluted-major-city-iqair-december-2026/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-ec12ead932167e23",
+    "source": "rss",
+    "url": "https://egyptianstreets.com/2026/12/24/cairo-most-polluted-major-city-iqair-december-2026/",
+    "title": "Cairo Ranked World’s Most Polluted Major City for Second Day",
+    "author_name": "egyptianstreets.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T12:40:48.318221+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
