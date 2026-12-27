@@ -121,6 +121,7 @@ _KINDS = [("univ", "university"), ("hospi", "hospital"), ("hopita", "hospital"),
 _KIND_WORDS = {k for _, k in _KINDS} | {"mc", "umc", "trust", "nhs"}
 _SMALL = set("the of and for de la le du des di da do del der und fuer et at in on a an el los las".split())
 _TAIL = {"nhs", "trust", "foundation", "health", "healthcare", "system", "medicine", "medical", "inc", "ltd", "llc", "plc", "gmbh"}
+_FIELDS = {"medicine", "medical", "health", "public", "nursing", "pharmacy", "dentistry"}
 _UNIT = {"department", "dept", "departments", "division", "section", "unit", "service", "school", "faculty", "program", "programme"}
 _ROLES = set("""professor prof assistant associate senior chief lead head director deputy chair president ceo cmo founder physician
 doctor dr md phd consultant pulmonologist researcher scientist fellow lecturer student candidate manager officer editor
@@ -148,6 +149,8 @@ def _institution(seg: str) -> list[str]:
         if i and x in _UNIT and set(w[:i]) & _KIND_WORDS:
             w = w[:i]
             break
+    if w[0] == "university" and w[-2:] == ["college", "medicine"] and len(w) > 3:      # University of Cincinnati College of Medicine
+        w = w[:-2]
     while len(w) > 2 and w[-1] in _TAIL and w[-2] != "school" and set(w[:-1]) & (_KIND_WORDS - _TAIL):
         w.pop()
     return w if set(w) & _KIND_WORDS and place_words(" ".join(w)) - _KIND_WORDS else []
@@ -235,8 +238,9 @@ def has_institution(affil: str, text: str) -> bool:
                 before = words[i - 1] if i else None      # 'New' York University, 'Chinese' University of ...
                 turned = inst[0] in _KIND_WORDS or [x[2] for x in part] != inst      # 'Neurology Yale University' is fine
                 longer = turned and before and before[0] >= part[0][0] - 1 and before[1][0].isupper() and before[2] not in _ROLES
-                after = raw[part[-1][0] + 1:part[-1][0] + 2]     # Hong Kong University 'of' Science
-                if not longer and not (after and after[0].lower() == "of" and part[-1][2] in _KIND_WORDS):
+                rest = [w.lower() for w in raw[part[-1][0] + 1:part[-1][0] + 3]]     # Hong Kong University 'of Science', not College 'of Medicine'
+                other = rest[:1] == ["of"] and rest[1:] and rest[1] not in _FIELDS and part[-1][2] in _KIND_WORDS
+                if not longer and not other:
                     return True
     return False
 
