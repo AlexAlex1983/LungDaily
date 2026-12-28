@@ -485,6 +485,28 @@
       "status": "review",
       "created_at": "2026-12-27T13:55:51+00:00",
       "posted": {}
+    },
+    "w202653": {
+      "id": "w202653",
+      "type": "weekly",
+      "items": [
+        "52c5107a29",
+        "9fda7ace1e",
+        "c9afc7b4c6",
+        "82f7ec3307",
+        "d9f6a5623a",
+        "5ea119ec62",
+        "8c6af18712",
+        "0c06920b16",
+        "8fd2a27fae",
+        "c4ca2013d4",
+        "60d680cc1b",
+        "18e5301c6f",
+        "3122c447cf"
+      ],
+      "status": "review",
+      "created_at": "2026-12-28T17:13:35+00:00",
+      "posted": {}
     }
   },
   "seen": {
@@ -519,6 +541,17 @@
     "https://euraxess.ec.europa.eu/jobs/490456": "2026-12-27",
     "https://euraxess.ec.europa.eu/jobs/490457": "2026-12-27",
     "https://euraxess.ec.europa.eu/jobs/490458": "2026-12-27",
-    "https://euraxess.ec.europa.eu/jobs/490459": "2026-12-27"
-  }
+    "https://euraxess.ec.europa.eu/jobs/490459": "2026-12-27",
+    "https://euraxess.ec.europa.eu/jobs/490541": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490540": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490539": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490537": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490536": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490535": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490534": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490533": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490531": "2026-12-28",
+    "https://euraxess.ec.europa.eu/jobs/490530": "2026-12-28"
+  },
+  "scout_date": "2026-12-28"
 }
