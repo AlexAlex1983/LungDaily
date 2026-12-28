@@ -10,7 +10,7 @@
   "accpchest": {
     "id": "34827666",
     "username": "accpchest",
-    "seen": 108,
+    "seen": 109,
     "name": "CHEST",
     "bio": "Official account of the American College of Chest Physicians®\nAdvancing lung health through education, advocacy & research since 1935. @journal_CHEST",
     "followers": 47486
@@ -18,10 +18,10 @@
   "erspublications": {
     "id": "424241621",
     "username": "ERSpublications",
-    "seen": 88,
+    "seen": 89,
     "name": "ERS publications",
     "bio": "European Respiratory Journal, European Respiratory Review, ERJ Open Research, Breathe, the ERS Monograph and ERS Handbooks, and European Lung White Book",
-    "followers": 33626
+    "followers": 33627
   },
   "iaslc": {
     "id": "61241883",
@@ -50,10 +50,10 @@
   "atscommunity": {
     "id": "50076632",
     "username": "atscommunity",
-    "seen": 62,
+    "seen": 63,
     "name": "American Thoracic Society (ATS)",
     "bio": "The ATS is a leading medical association dedicated to advancing pulmonary, critical care and sleep medicine globally, with more than 22,000 members.",
-    "followers": 42234
+    "followers": 42235
   },
   "eurorespsoc": {
     "id": "121685027",
@@ -146,10 +146,10 @@
   "pulmcrit": {
     "id": "873314053",
     "username": "PulmCrit",
-    "seen": 49,
+    "seen": 50,
     "name": "Josh Farkas MD 💊",
     "bio": "Author of the Internet Book of Critical Care (100% free, link below) 🖋️ Board certified in critical care, pulmonology, and neurocritical care 🤓 No COI💰",
-    "followers": 65686
+    "followers": 65703
   },
   "copddoc": {
     "id": "356203202",
@@ -1070,5 +1070,13 @@
     "name": "Jake Lockett, MY LIFE AS AN ASTHMANAUT Out Now!",
     "bio": "Picture book author of MY LIFE AS AN ASTHMANAUT, illustrated by #1 New York Times Bestselling Illustrator Adriana Predoi (@FreeSpiritBooks, 2026)",
     "followers": 5495
+  },
+  "lungsask": {
+    "id": "84342613",
+    "username": "LungSask",
+    "seen": 1,
+    "name": "Lung Sask",
+    "bio": "Improving lung health in Saskatchewan, one breath at a time.",
+    "followers": 2286
   }
 }

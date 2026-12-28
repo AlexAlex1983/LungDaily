@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-14T14:29:33+00:00",
-    "id": "rss:f0387c1b24d16b66",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "International Journal of COPD (Dove Medical Press)",
-    "title": "Type 2 Inflammation is Associated with Severe COPD Exacerbations of Infectious Origin",
-    "url": "https://www.dovepress.com/international-journal-of-chronic-obstructive-pulmonary-disease-journal",
-    "why": "writer: Only a journal page and title; no study findings are stated."
-  },
-  {
-    "at": "2026-12-14T14:30:02+00:00",
-    "id": "rss:8d487ebe83aeed36",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "rss",
-    "author": "Simply Wall St",
-    "title": "How Investors May Respond To Summit Therapeutics (SMMT) Phase III Lung Cancer Win",
-    "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-smmt/summit-therapeutics/news/how-investors-may-respond-to-summit-therapeutics-smmt-phase",
-    "why": "writer: Investor commentary with no trial results or regulatory decision stated."
-  },
-  {
-    "at": "2026-12-14T17:10:05+00:00",
-    "id": "rss:8ff75a76ec758dc5",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "GenomeWeb",
-    "title": "CStone Pharma to Begin Frontline Phase III Trials of Trispecific Immunotherapy in Lung Cancer",
-    "url": "https://www.genomeweb.com/cancer/lung/non-small-cell/gnw-cstone-fda-meeting-phase-iii-trial-20261214/",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-14T17:10:24+00:00",
-    "id": "x:2132505903970570598",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "A CHEST How I Do It reviews emerging evidence supporting prostacyclin de-escalation in carefully selected patients treated with sotatercept, discusses safety co",
-    "url": "https://x.com/accpchest/status/2132505903970570598",
-    "why": "writer: Teaser post describing an article's scope, with no findings or data."
-  },
-  {
     "at": "2026-12-14T20:12:24+00:00",
     "id": "rss:677169c1cf6539a4",
     "kind": "thin",
@@ -790,5 +746,16 @@
     "title": "European Respiratory Review: The priorities identified by SHARP National Leads form the foundation for a Severe Asthma Roadmap. https://t.co/dupwp112kB https://",
     "url": "https://x.com/ERSpublications/status/2137035802316026107",
     "why": "writer: Teaser post with one sentence and links; no findings or details."
+  },
+  {
+    "at": "2026-12-28T17:15:34+00:00",
+    "id": "x:2137580639771566083",
+    "kind": "writer",
+    "score": 8.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERJ: In adults with OSA, CPAP is conditionally recommended based on demonstrated benefits in critical outcomes. Specific recommendations apply to moderate-to-se",
+    "url": "https://x.com/ERSpublications/status/2137580639771566083",
+    "why": "writer: Teaser post with one-line recommendation; no study details, authors or methods"
   }
 ]
