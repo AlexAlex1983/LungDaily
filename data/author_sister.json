@@ -1855,6 +1855,46 @@
       "linkedin_name": "Marco Bardus",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:yRdHtaqM3_": {
+      "linkedin_name": "Theodora Psaltopoulou",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Uy0_HAeQ7f": {
+      "linkedin_name": "Richard Piper",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:jBshKJ52mX": {
+      "linkedin_name": "Dr Lauren Quinn   MBChB, BMedSci, MRCP",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:9otT37UjFo": {
+      "linkedin_name": "Dr.Fatima Zakia",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:v0qGfkfP8v": {
+      "linkedin_name": "Aylin Gunay",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Z3AcR0JZYC": {
+      "linkedin_name": "Shuang Li",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:4tnf1gH82h": {
+      "linkedin_name": "Jingfei Liu",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:rfmANepj3q": {
+      "linkedin_name": "Yun Shi",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -2065,6 +2105,52 @@
       "affils": [
         "Yale Collaboration for Regulatory Rigor, Integrity, and Transparency, Yale School of Medicine, New Haven, Connecticut"
       ]
+    },
+    "urn:li:person:xIrFTlj4we": {
+      "linkedin_name": "Theodora Psaltopoulou",
+      "affils": [
+        "Endocrine Unit and Diabetes Centre, Department of Clinical Therapeutics, Alexandra Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+      ]
+    },
+    "urn:li:person:71pMcpr6ad": {
+      "linkedin_name": "Shuang Li",
+      "affils": [
+        "The First Affiliated Hospital with Nanjing Medical University, Nanjing, China"
+      ]
+    },
+    "urn:li:person:mbJgcvCgEj": {
+      "linkedin_name": "Jingfei Liu",
+      "affils": [
+        "The First Affiliated Hospital with Nanjing Medical University, Nanjing, China"
+      ]
+    },
+    "urn:li:person:0KsSssWb_r": {
+      "linkedin_name": "Yun Shi",
+      "affils": [
+        "The First Affiliated Hospital with Nanjing Medical University, Nanjing, China"
+      ]
+    },
+    "urn:li:person:CXfupwfuar": {
+      "linkedin_name": "Aylin Gunay",
+      "affils": [
+        "Department of Paediatric Endocrinology and Diabetes, School of Medicine, Marmara University, Istanbul, Turkiye"
+      ]
+    },
+    "urn:li:person:PqAiZgGFmp": {
+      "linkedin_name": "Dr Lauren Quinn   MBChB, BMedSci, MRCP",
+      "affils": [
+        "Department of Immunology and Immunotherapy, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+      ]
+    },
+    "urn:li:person:PH2f6GnHq0": {
+      "linkedin_name": "Dr.Fatima Zakia",
+      "affils": [
+        "Community Connexions, Birmingham Community Healthcare NHS Foundation Trust, Birmingham, UK"
+      ]
+    },
+    "urn:li:person:7wWCTmzvsC": {
+      "linkedin_name": "Richard Piper",
+      "affils": []
     }
   }
 }
