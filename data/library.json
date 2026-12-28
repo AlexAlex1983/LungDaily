@@ -460,7 +460,8 @@
     "2026-12-27-higher-neighbourhood-opportunity-linked-to-fewer-asthma-ed-visits-and": "asthma/asthma-05.jpg",
     "2026-12-27-jose-luis-castro-the-right-to-breathe-must-not-depend-on-where-someone": "lungs/lungs-01.jpg",
     "2026-12-28-dupilumab-added-to-augmentation-therapy-linked-to-fewer-exacerbations": "pharma/pharma-03.jpg",
-    "2026-12-28-laryngeal-mask-had-fewer-respiratory-events-than-tube-in-children-s-to": "research/research-10.jpg"
+    "2026-12-28-laryngeal-mask-had-fewer-respiratory-events-than-tube-in-children-s-to": "research/research-10.jpg",
+    "2026-12-28-alexey-kulikov-finance-ministries-and-food-regulators-drove-key-ncd-st": "tobacco/tobacco-02.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -575,7 +576,7 @@
     "globe/globe-20.jpg": 110,
     "research/research-17.jpg": 406,
     "pharma/pharma-21.jpg": 390,
-    "tobacco/tobacco-02.jpg": 113,
+    "tobacco/tobacco-02.jpg": 462,
     "tobacco/tobacco-01.jpg": 114,
     "ctscan/ctscan-07.jpg": 315,
     "airways/airways-16.jpg": 338,
@@ -694,5 +695,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 461
+  "counter": 462
 }
