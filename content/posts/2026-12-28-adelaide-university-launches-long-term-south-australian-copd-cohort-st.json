@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28-adelaide-university-launches-long-term-south-australian-copd-cohort-st",
+  "headline": "Adelaide University launches long-term South Australian COPD cohort study of 4,500 people",
+  "dek": "The South Australian COPD Cohort Study will follow 4,500 participants for three years to examine why COPD progresses differently between patients, according to Adelaide University.",
+  "body": "Adelaide University has launched the South Australian COPD Cohort Study (SACCS), described by the university as the first major long-term study of COPD of its kind in Australia. It is led by the university's School of Public Health, in partnership with SA Health's three metropolitan Local Health Networks and the biopharmaceutical company GSK.\n\nThe study will follow 4,500 South Australians over three years to examine why COPD progresses differently across patients and how clinical therapies could be better tailored. Researchers will combine up to 30 years of historical health records, from consenting participants, with new clinical assessments, artificial intelligence, and genetic sequencing data.\n\nRecruitment is scheduled to begin in April 2027 at respiratory clinics in Adelaide's northern, central and southern metropolitan health networks, targeting adults aged 35 to 80 with a confirmed COPD diagnosis. Participants will complete lung function testing, blood analysis, genetic sequencing and health questionnaires, with periodic follow-up. Investigators may also use advanced lung imaging, airway sampling and wearable monitoring technology.\n\nAccording to Adelaide University, COPD is the third leading cause of death globally and contributes to more than one in 20 deaths in Australia. An estimated 47,300 people live with the condition in South Australia. Nationwide, it accounted for more than 53,000 hospitalisations among people aged 45 and older in 2020–2021, at an estimated annual healthcare cost approaching $1 billion.\n\nLyle Palmer, lead researcher and professor at the School of Public Health and the Australian Institute for Machine Learning (AIML), said some patients experience gradual lung function decline while others have sudden, severe flare-ups. \"The challenge is that we can't always predict who will deteriorate, how quickly their condition will worsen, or which treatments will work best,\" he said.\n\nBy pairing epidemiological datasets with machine learning at AIML, the team plans to identify novel biomarkers, map distinct clinical subtypes of COPD, and identify high-risk patients before acute decompensation. Palmer said the study would provide the information needed to move towards precision medicine. Chris Picton, minister for artificial intelligence and digital economy, described the study in a news release as an example of how South Australian AI expertise can be translated into healthcare advances.",
+  "key_quote": "For the first time in Australia, this study will provide the detailed, long-term information needed to move towards precision medicine",
+  "tags": [
+    "copd",
+    "ai",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Lyle Palmer",
+    "Chris Picton"
+  ],
+  "for_patients": "A new study in South Australia will follow 4,500 adults with COPD for three years to understand why the disease progresses differently between people. Recruitment is scheduled to begin in April 2027 for adults aged 35 to 80 with a confirmed diagnosis.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-28T11:50:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://respiratory-therapy.com/disorders-diseases/chronic-pulmonary-disorders/copd/australia-launches-long-term-copd-study/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-694ead97ee4830cf",
+    "source": "rss",
+    "url": "https://respiratory-therapy.com/disorders-diseases/chronic-pulmonary-disorders/copd/australia-launches-long-term-copd-study/",
+    "title": "Australia Launches Long-term COPD Study",
+    "author_name": "Respiratory Therapy",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-15T22:30:00+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
