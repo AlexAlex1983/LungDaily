@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-14T20:12:24+00:00",
-    "id": "rss:677169c1cf6539a4",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "GenomeWeb",
-    "title": "FoundationOne CDx Gets FDA OK for Use With Nuvation’s Ibtrozi in Non-Small Cell Lung Cancer",
-    "url": "https://www.genomeweb.com/business-news/regulatory/fda/approval/gnw-foundationone-fda-approval-ibtrozi-20261214/",
-    "why": "source too thin (18 words of text)"
-  },
-  {
     "at": "2026-12-15T05:11:41+00:00",
     "id": "x:2132687093738639381",
     "kind": "writer",
@@ -757,5 +746,16 @@
     "title": "ERJ: In adults with OSA, CPAP is conditionally recommended based on demonstrated benefits in critical outcomes. Specific recommendations apply to moderate-to-se",
     "url": "https://x.com/ERSpublications/status/2137580639771566083",
     "why": "writer: Teaser post with one-line recommendation; no study details, authors or methods"
+  },
+  {
+    "at": "2026-12-28T20:13:51+00:00",
+    "id": "rss:58f139c40d261af3",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "The New York Times",
+    "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
+    "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+    "why": "source too thin (15 words of text)"
   }
 ]
