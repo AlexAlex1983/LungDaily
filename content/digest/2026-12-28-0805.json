@@ -1,0 +1,53 @@
+{
+  "edition": "Health news digest – Monday, 28 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "New study maps global nitrogen dioxide exposure and its health impacts",
+      "url": "https://essic.umd.edu/new-study-maps-global-air-pollution-exposure-and-its-health-impacts/",
+      "publisher": "University of Maryland ESSIC",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "A new all-weather satellite approach raises daily NO2 data coverage by more than 50%. Only 19% of inhabited land exceeds the WHO daily NO2 guideline at least once a year, but these areas hold over 62% of the world's population; Bahrain exceeds it on 97% of days."
+    },
+    {
+      "title": "Combinations of air pollutants linked to worse lung function in middle-aged and older adults",
+      "url": "https://medicalxpress.com/news/2026-12-combinations-air-pollutants-linked-worse.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-09",
+      "topic": "air_pollution",
+      "summary": "An analysis of the Canadian Longitudinal Study on Aging in PLOS Global Public Health found that mixtures of air pollutants, even at relatively low levels, were associated with poorer lung function, especially in men. Authors call for multipollutant air quality standards."
+    },
+    {
+      "title": "First days of life may determine a child's risk for asthma and allergies",
+      "url": "https://www.wpr.org/news/study-first-days-of-life-may-determine-child-risk-asthma-allergies",
+      "publisher": "WPR",
+      "published_date": "2026-12-15",
+      "topic": "asthma",
+      "summary": "A JAMA Pediatrics study following more than 400 infants in four US cities found airway gene-expression signals linked to later asthma and allergies within the first weeks and months of life. Prematurity, C-section delivery and family history of allergy were associated with airway inflammation."
+    },
+    {
+      "title": "Study identifies new asthma profiles in children linked to viral triggers",
+      "url": "https://www.eurekalert.org/news-releases/1155499",
+      "publisher": "University of Pittsburgh (EurekAlert)",
+      "published_date": "2026-12-14",
+      "topic": "asthma",
+      "summary": "Researchers identified two new T2-low pediatric asthma profiles (T1-high and T1-high/T17-high) from nasal swabs, linked to respiratory viral abundance. T2-low asthma, which has no targeted therapies, was more common than T2-high across the four cohorts studied."
+    },
+    {
+      "title": "Lung Cancer at the ESMO Congress 2026: Standout Data From Phase 1 to Phase 3",
+      "url": "https://www.cancernetwork.com/view/lung-cancer-at-the-esmo-congress-2026-standout-data-from-phase-1-to-phase-3",
+      "publisher": "CancerNetwork",
+      "published_date": "2026-12-23",
+      "topic": "lung_cancer",
+      "summary": "Roundup of key lung cancer data from ESMO 2026, including phase 1 BG-C477 in CEA-high advanced NSCLC (confirmed ORR 60% in the CEA-high subgroup), phase 2 pumitamig plus docetaxel after chemoimmunotherapy, and the phase 3 DeLLphi-305 trial in extensive-stage SCLC."
+    },
+    {
+      "title": "The Top Lung Cancer News of 2026",
+      "url": "https://targetedonc.com/view/top-lung-cancer-news-2026",
+      "publisher": "Targeted Oncology",
+      "published_date": "2026-12-25",
+      "topic": "lung_cancer",
+      "summary": "Year-end review of lung cancer developments, including the phase 3 LAGOON trial failing to confirm a survival benefit for lurbinectedin in relapsed SCLC and the December FDA approval of MI Cancer Seek as an RNA-based ALK fusion companion diagnostic in NSCLC."
+    }
+  ]
+}
