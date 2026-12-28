@@ -6831,5 +6831,56 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-28-new-york-bans-copays-for-follow-up-lung-cancer-tests-from-1-january-20",
+    "headline": "New York bans copays for follow-up lung cancer tests from 1 January 2027",
+    "dek": "State-regulated health insurance policies must cover medically recommended follow-up lung cancer screening and diagnostic tests with no copays, deductibles or coinsurance, under a law signed by Governor Hochul.",
+    "body": "Starting 1 January 2027, health insurance policies regulated by New York State must cover medically recommended follow-up lung cancer screening and diagnostic tests with no copays, deductibles or coinsurance, according to Bushwick Daily.\n\nThe requirement stems from a law sponsored by State Senator Joseph P. Addabbo Jr. and signed by Governor Kathy Hochul. Addabbo announced the effective date this month, the report said.\n\nThe law, S2000A, amends the state's insurance law. According to the report, it covers follow-up screening and diagnostic services for lung cancer that a patient's health care provider recommends.\n\nThe report was published on 27 December 2026. It applies to insurance policies regulated by New York State, and the cost-sharing ban takes effect at the start of 2027.",
+    "key_quote": "must cover medically recommended follow-up lung cancer screening and diagnostic tests with no copays, deductibles or coinsurance",
+    "tags": [
+      "lung-cancer",
+      "screening",
+      "policy",
+      "diagnostics"
+    ],
+    "people": [
+      "Joseph P. Addabbo Jr.",
+      "Kathy Hochul"
+    ],
+    "for_patients": "From 1 January 2027, health insurance regulated by New York State must cover follow-up lung cancer screening and diagnostic tests recommended by a provider, without copays, deductibles or coinsurance.",
+    "category": "policy",
+    "score": 7.0,
+    "created_at": "2026-12-28T05:10:15+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Thin: the body only restates the headline and dek. It repeats the effective date and the no-cost-sharing rule three times, and the final paragraph adds only the publication date and a repeat of the effective date. A reader learns nothing beyond the headline except the bill number and the sponsor's name.",
+        "The source text is truncated at a paywall, and the article does not say so. It says the law covers services a provider recommends, but the source sentence continues ('and that nationally recognized clinical…'). The article drops that qualifier and so may overstate the scope of coverage. The headline, dek, body and for_patients all share this problem.",
+        "The key_quote is presented as verbatim, but it is a paraphrase assembled from the source. The source reads 'must cover medically recommended follow-up lung cancer screening and diagnostic tests with no copays, deductibles or coinsurance' in the reporter's own voice, so this part matches. However, the article never mentions that the law is limited by clinical guidelines, which the source states.",
+        "Unsupported framing: the body says Addabbo announced the effective date 'this month, the report said'. The source says this, but the date of the report (27 December) makes 'this month' ambiguous for readers. The article also says the law applies to 'insurance policies regulated by New York State' without noting any limits, which the source does not specify.",
+        "for_patients: the box repeats the headline claim without the 'nationally recognized clinical' guideline condition, so it may overstate who is covered. It also does not say that self-insured plans and other plans not regulated by New York State are outside the law."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://bushwickdaily.com/news/new-york-bans-copays-for-follow-up-lung-cancer-tests-starting-january-1/"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:d3f0b7ce232231f9",
+      "source": "rss",
+      "url": "https://bushwickdaily.com/news/new-york-bans-copays-for-follow-up-lung-cancer-tests-starting-january-1/",
+      "title": "New York bans copays for follow-up lung cancer tests starting January 1",
+      "author_name": "Bushwick Daily",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-28T03:25:58+00:00",
+      "extra": {
+        "feed": "Google News — lung cancer screening",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
