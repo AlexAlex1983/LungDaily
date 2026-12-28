@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-28-delhi-air-quality-very-poor-on-sunday-morning-with-aqi-of-312",
+  "headline": "Delhi air quality 'very poor' on Sunday morning with AQI of 312",
+  "dek": "According to the Sameer app, 35 of Delhi's 54 monitoring stations recorded 'very poor' air at 9 am, with Sonia Vihar highest at 391.",
+  "body": "Delhi's air quality was in the 'very poor' category on Sunday morning, with an Air Quality Index (AQI) of 312 recorded at 9 am, according to the Sameer app.\n\nOf the 54 monitoring stations, 35 recorded 'very poor' air quality. Sonia Vihar recorded the highest AQI, at 391.\n\nModerate fog was reported at Indira Gandhi International Airport, Delhi and at Safdarjung, Delhi, with visibility of 400-500 metres. The weather office, in a post on X, also forecast light rainfall for the day because of western disturbances. The minimum and maximum temperatures had not been uploaded to the website.\n\nUnder the Central Pollution Control Board (CPCB) categories, an AQI between zero and 50 is considered 'good', 51 to 100 'satisfactory', 101 to 200 'moderate', 201 to 300 'poor', 301 to 400 'very poor', and 401 to 500 'severe'.",
+  "key_quote": "Of the 54 monitoring stations, 35 recorded \"very poor\" air quality.",
+  "tags": [
+    "air-pollution"
+  ],
+  "people": [],
+  "for_patients": "Delhi's air was rated 'very poor' on Sunday morning, with an AQI of 312. Most of the city's monitoring stations recorded this level.",
+  "category": "policy",
+  "score": 9.5,
+  "created_at": "2026-12-28T12:24:09+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.millenniumpost.in/big-stories/delhi-records-very-poor-quality-with-312-aqi-688487"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-358f859f2f81ad9d",
+    "source": "rss",
+    "url": "https://www.millenniumpost.in/big-stories/delhi-records-very-poor-quality-with-312-aqi-688487",
+    "title": "Delhi records",
+    "author_name": "millenniumpost.in",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-27T11:30:47+05:30",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
