@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-28-laryngeal-mask-had-fewer-respiratory-events-than-tube-in-children-s-to",
+  "headline": "Laryngeal mask had fewer respiratory events than tube in children's tonsil surgery, trial finds",
+  "dek": "A multicentre BMJ trial of 400 children found respiratory adverse events in 22.5% with a laryngeal mask versus 57.5% with an endotracheal tube, Emrah Aydın wrote on X.",
+  "body": "A multicentre randomised trial published in the BMJ in 2026 found fewer perioperative respiratory adverse events with a laryngeal mask airway than with an endotracheal tube in children undergoing adenotonsillectomy, according to a summary posted on X by Emrah Aydın. The paper is cited as Han et al., PMID 42982504.\n\nThe trial enrolled 400 children aged 2 to 7, with 200 assigned to each device. The primary outcome was any perioperative respiratory adverse event. At least one occurred in 22.5% of children in the laryngeal mask group (45 of 200) and 57.5% in the tube group (115 of 200), an absolute difference of 35 percentage points.\n\nAydın wrote that the gap appeared during surgery (9.0% versus 17.5%) and in the recovery room (16.5% versus 49.5%). Severe coughing fell from 42.0% to 10.5% and oxygen desaturation from 28.0% to 15.0%. Rescue manoeuvres after removal of the device were needed in 12.0% versus 37.0%. Only three masks were changed to a tube because of inadequate ventilation, and neither group had serious adverse events.\n\nAydın also noted several limitations. The trial ran in high-volume centres, each performing more than 1,800 of these operations a year, with anaesthetists very experienced in using the mask. Children younger than 2 were excluded, as were those with severe sleep apnoea, a respiratory infection in the previous week, or significant heart, neurological or lung disease. Some assessors knew which device was used, and recruitment stopped early at two of the four centres.",
+  "key_quote": "Only 3 masks were changed to a tube because of inadequate ventilation, and neither group had serious adverse events.",
+  "tags": [
+    "paediatrics",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Emrah Aydın"
+  ],
+  "for_patients": "A trial in children aged 2 to 7 having tonsil and adenoid removal found fewer breathing problems with a mask above the vocal cords than with a breathing tube. Children with certain health conditions were not included.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-28T11:09:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2137501312422228211",
+    "url": "https://x.com/emrahaydin/status/2137501312422228211"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2137501312422228211",
+    "source": "x",
+    "url": "https://x.com/emrahaydin/status/2137501312422228211",
+    "title": "",
+    "author_name": "Emrah Aydın",
+    "author_handle": "emrahaydin",
+    "author_url": "https://x.com/emrahaydin",
+    "published_at": "2026-12-28T10:50:00+00:00",
+    "extra": {
+      "tweet_id": "2137501312422228211",
+      "query_kind": "keywords",
+      "links": [],
+      "author_followers": 4560,
+      "author_id": "3092230720"
+    }
+  },
+  "status": "ready"
+}

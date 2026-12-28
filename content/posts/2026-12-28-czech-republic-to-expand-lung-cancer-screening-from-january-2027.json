@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-28-czech-republic-to-expand-lung-cancer-screening-from-january-2027",
+  "headline": "Czech Republic to expand lung cancer screening from January 2027",
+  "dek": "The programme will target heavy and former smokers aged 50 to 79, with referral rules widening and the process simplified from July 2027, according to Prague Daily News.",
+  "body": "The Czech Republic is set to expand its lung cancer screening programme from January 2027, Prague Daily News reported. The programme will be aimed at heavy smokers and former smokers aged 50 to 79, with the aim of detecting the disease earlier and improving the chances of successful treatment.\n\nAccording to the report, more than 6,000 people are diagnosed with lung cancer in the country each year, and around 5,000 patients die from it annually. In about two-thirds of cases, the disease is diagnosed at an advanced stage, when surgery is often no longer an option. If a tumour is found early, it can be surgically removed in certain cases.\n\nA pilot programme was launched in 2022, but only around five per cent of people in the at-risk group have taken part so far. At the General University Hospital in Prague (VFN), up to 500 patients undergo screening each year, and around 20 of them are subsequently suspected of having a tumour, according to Czech Television (ČT).\n\nFrom July 2027, doctors of all specialities, including cardiologists, will be able to refer patients for screening. The process is also set to be simplified, so that patients can have a low-dose computed tomography (CT) scan directly, without first undergoing several other examinations.\n\nMedical professionals warn that growing interest in screening could lead to longer waiting times. The Czech Ministry of Health therefore plans to expand the network of radiology facilities offering these examinations.",
+  "key_quote": "Patients will then be able to undergo a low-dose computed tomography (CT) scan directly, without first having to undergo several other examinations.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "policy",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "From January 2027, the Czech lung cancer screening programme is due to expand for heavy and former smokers aged 50 to 79. From July 2027, doctors of any speciality will be able to refer people for a low-dose CT scan.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2026-12-28T11:10:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.praguedaily.news/2026/12/28/czech-republic-to-expand-lung-cancer-screening-from-january-2027/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b6109802fbe3db53",
+    "source": "rss",
+    "url": "https://www.praguedaily.news/2026/12/28/czech-republic-to-expand-lung-cancer-screening-from-january-2027/",
+    "title": "Czech Republic to Expand Lung Cancer Screening from January 2027",
+    "author_name": "Prague Daily News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T08:41:00+00:00",
+    "extra": {
+      "feed": "Google News — lung cancer screening",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
