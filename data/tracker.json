@@ -1651,5 +1651,17 @@
     "date_basis": "reported",
     "v": 1,
     "at": "2026-12-27T21:39:09+00:00"
+  },
+  "2026-12-28-kathmandu-ranks-third-worldwide-for-air-pollution-as-ministry-issues-s": {
+    "kind": "air",
+    "body": "Nepal's Ministry of Health and Food Safety",
+    "subject": "smog health notice",
+    "condition": "air pollution",
+    "country": "Nepal",
+    "outcome": "announced",
+    "date": "2026-12-27",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2026-12-28T13:45:23+00:00"
   }
 }
