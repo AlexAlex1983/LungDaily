@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-28-dupilumab-added-to-augmentation-therapy-linked-to-fewer-exacerbations",
+  "headline": "Dupilumab added to augmentation therapy linked to fewer exacerbations in three AATD-COPD patients",
+  "dek": "A case series in the International Journal of Chronic Obstructive Pulmonary Disease reports fewer exacerbations in three patients with AATD-associated COPD after dupilumab was added to existing treatment.",
+  "body": "Adding dupilumab to alpha-1 antitrypsin (AAT) augmentation therapy appeared to be associated with fewer exacerbations and improved patient-reported outcomes in three patients with AATD-associated COPD, according to a case series published in the International Journal of Chronic Obstructive Pulmonary Disease.\n\nThe authors, Gabriella Guarnieri and Andrea Vianello of the University of Padova, Italy, described patients who remained symptomatic and had recurrent exacerbations despite long-term augmentation therapy and triple inhaled therapy. Dupilumab, which blocks interleukin-4 and interleukin-13 signalling, was added at 300 mg every 2 weeks. The authors noted that augmentation is the only disease-specific treatment for AATD-associated COPD, and that the efficacy of dupilumab alongside it had not been established.\n\nOver follow-up periods of 9, 9 and 15 months after starting dupilumab, moderate-to-severe exacerbations fell from 4 to 0, 6 to 1, and 3 to 1 in patients 1, 2 and 3 respectively. CAT scores improved from 22 to 14 in patient 1 and from 22 to 10 in patient 2, while they were largely unchanged in patient 3 (21 to 22). Dyspnoea, measured by mMRC score, improved from 3 to 2 in patient 2 and from 3 to 1 in patient 3, and remained stable in patient 1.\n\nNo consistent improvement in FEV1 was observed, and no treatment-related adverse events were reported. The authors said the findings support the potential complementary targeting of type 2 inflammation and protease-mediated lung injury, and that these preliminary results warrant prospective investigation.",
+  "key_quote": "Adding dupilumab to AAT augmentation therapy appeared to be associated with fewer exacerbations and improved patient-reported outcomes",
+  "tags": [
+    "copd",
+    "therapeutics",
+    "trial"
+  ],
+  "people": [
+    "Gabriella Guarnieri",
+    "Andrea Vianello"
+  ],
+  "for_patients": "A small report of three people with alpha-1 antitrypsin deficiency-related COPD found fewer flare-ups after the drug dupilumab was added to their usual treatment. The authors say larger studies are needed to confirm this.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2026-12-28T11:20:33+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.dovepress.com/complementary-effects-of-dupilumab-in-aatd-copd-patients-receiving-aug-peer-reviewed-fulltext-article-COPD"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-11440308d5011585",
+    "source": "rss",
+    "url": "https://www.dovepress.com/complementary-effects-of-dupilumab-in-aatd-copd-patients-receiving-aug-peer-reviewed-fulltext-article-COPD",
+    "title": "Complementary effects of dupilumab in AATD-COPD patients receiving aug | COPD | Dove Medical Press",
+    "author_name": "dovepress.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T11:20:22.258977+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
