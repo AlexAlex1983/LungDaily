@@ -43,5 +43,7 @@
       "author_id": "3092230720"
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2026-12-28T15:05:42+00:00",
+  "shared": {}
 }
