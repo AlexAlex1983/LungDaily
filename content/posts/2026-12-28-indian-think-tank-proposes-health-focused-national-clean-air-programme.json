@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-28-indian-think-tank-proposes-health-focused-national-clean-air-programme",
+  "headline": "Indian think-tank proposes health-focused National Clean Air Programme 2.0",
+  "dek": "The Sustainable Futures Collective says India's next clean air plan should treat air pollution as a health crisis and be judged on air quality, illness and premature deaths.",
+  "body": "A think-tank has proposed a second edition of India's National Clean Air Programme (NCAP 2.0) that would reposition air pollution as a health crisis, according to Health Policy Watch. The proposal, from the Sustainable Futures Collective (SFC), says success should be measured by the quality of air people actually breathe, fewer cases of illnesses such as acute respiratory infection, and fewer premature deaths.\n\nThe study analyses where the first NCAP, which ran from 2019 to March 2026, fell short. It identifies three problems. First, the programme focused solely on PM10 concentrations in about 130 cities, even as evidence pointed to PM2.5 as more harmful to health. The study says 67% of NCAP funding went on containing road dust, which contributed only a fifth of average urban PM2.5 concentrations in an analysis of about 50 cities.\n\nSecond, city action plans were approved before source apportionment studies were finalised and were not updated once data existed. Third, almost all responsibility fell on urban local bodies, which the study says lacked the staff, expertise and jurisdiction to act on sources inside and beyond their boundaries.\n\nFor NCAP 2.0, the study proposes prioritising sources by toxicity and by how many people are exposed. It says toxic sources close to people, including household solid fuel, transport, waste burning and diesel generator sets, should be tackled first by city and state agencies.\n\nLead author Bhargav Krishna said the proposal's most radical ideas come from existing government documents.",
+  "key_quote": "The most radical ideas in this proposal actually come from government documents, so they’re not new",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "global-health"
+  ],
+  "people": [
+    "Bhargav Krishna"
+  ],
+  "for_patients": "A think-tank has proposed that India's next clean air programme be judged on the air people breathe, fewer illnesses such as acute respiratory infections, and fewer early deaths from air pollution.",
+  "category": "policy",
+  "score": 7.0,
+  "created_at": "2026-12-28T14:53:39+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://healthpolicy-watch.news/new-proposal-puts-health-at-the-heart-of-indias-national-clean-air-programme/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:fa8c31959a961c2e",
+    "source": "rss",
+    "url": "https://healthpolicy-watch.news/new-proposal-puts-health-at-the-heart-of-indias-national-clean-air-programme/",
+    "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme",
+    "author_name": "Health Policy Watch",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T14:33:49+00:00",
+    "extra": {
+      "feed": "Google News — air pollution studies",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
