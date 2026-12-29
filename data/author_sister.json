@@ -1895,6 +1895,51 @@
       "linkedin_name": "Yun Shi",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:YReBdLBht9": {
+      "linkedin_name": "Alaina Vidmar, MD",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:-xoyjLSnYZ": {
+      "linkedin_name": "Hila Zelicha",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:-s8mwEO6Ps": {
+      "linkedin_name": "Teerin Liewluck",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Cafo9dX4aO": {
+      "linkedin_name": "Resthie Rachmanta Putri",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:UTGKSoK4r_": {
+      "linkedin_name": "Claude Marcus",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:ShAz3i1gHo": {
+      "linkedin_name": "Simon Couillard",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:LisK6jfner": {
+      "linkedin_name": "Lena Uller",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:SJXoaHMCgi": {
+      "linkedin_name": "Hamlet Gasoyan",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Ehca9xrp3B": {
+      "linkedin_name": "Phuc Le",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -2150,6 +2195,56 @@
     },
     "urn:li:person:7wWCTmzvsC": {
       "linkedin_name": "Richard Piper",
+      "affils": []
+    },
+    "urn:li:person:H_GXN7xLwr": {
+      "linkedin_name": "Alaina Vidmar, MD",
+      "affils": []
+    },
+    "urn:li:person:r-HQ5FEgtc": {
+      "linkedin_name": "Hila Zelicha",
+      "affils": [
+        "Division of Clinical Nutrition, UCLA School of Medicine, USA"
+      ]
+    },
+    "urn:li:person:Ke0wp2WV3g": {
+      "linkedin_name": "Hamlet Gasoyan",
+      "affils": [
+        "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+      ]
+    },
+    "urn:li:person:rZo5ey0age": {
+      "linkedin_name": "Phuc Le",
+      "affils": [
+        "Center for Value-based Care Research, Department of Internal Medicine and Geriatrics, Primary Care Institute, Cleveland Clinic, Cleveland, OH USA"
+      ]
+    },
+    "urn:li:person:tmCmC57bs5": {
+      "linkedin_name": "Simon Couillard",
+      "affils": []
+    },
+    "urn:li:person:pjYWBd6HzI": {
+      "linkedin_name": "Lena Uller",
+      "affils": []
+    },
+    "urn:li:person:wpY5_ZqVIp": {
+      "linkedin_name": "Resthie Rachmanta Putri",
+      "affils": [
+        "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+      ]
+    },
+    "urn:li:person:y7DRmZ3t3d": {
+      "linkedin_name": "Claude Marcus",
+      "affils": [
+        "Division of Pediatrics, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden"
+      ]
+    },
+    "urn:li:person:kqrijbwpxc": {
+      "linkedin_name": "Teerin Liewluck",
+      "affils": []
+    },
+    "urn:li:person:PDO1rDirbU": {
+      "linkedin_name": "John Chen, CSP®, CPE®",
       "affils": []
     }
   }

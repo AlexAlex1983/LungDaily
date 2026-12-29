@@ -821,5 +821,40 @@
     "affils": [
       "Department of Pediatrics, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio"
     ]
+  },
+  "urn:li:person:4XRDtyRCRK": {
+    "affils": [
+      "University of Edinburgh, Edinburgh, UK"
+    ]
+  },
+  "urn:li:person:i-OS9XJCBr": {
+    "affils": [
+      "Department of Radiology and Nuclear Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+    ]
+  },
+  "urn:li:person:hurNiGDQ_Y": {
+    "affils": [
+      "Department of Gastroenterology, Abdominal Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland"
+    ]
+  },
+  "urn:li:person:GzBek9XdvC": {
+    "affils": [
+      "South Danish Center for Interstitial Lung Diseases (SCILS), Department of Respiratory Medicine, Odense University Hospital, Odense, Denmark"
+    ]
+  },
+  "urn:li:person:ru4SNNZomZ": {
+    "checked": true
+  },
+  "urn:li:person:xFR-uDyMtb": {
+    "checked": true
+  },
+  "urn:li:person:aOimTXSd-4": {
+    "checked": true
+  },
+  "urn:li:person:AG-nO7mMxO": {
+    "checked": true
+  },
+  "urn:li:person:sTR82usLPU": {
+    "checked": true
   }
 }
