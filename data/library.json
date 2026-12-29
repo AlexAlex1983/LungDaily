@@ -468,7 +468,8 @@
     "2026-12-29-meta-analysis-19-5-of-ssc-ild-patients-show-ppf-and-36-5-pf-ild-with-w": "cells/cells-01.jpg",
     "2026-12-29-who-highlights-fall-in-tobacco-use-and-cervical-cancer-measures-among": "globe/globe-16.jpg",
     "2026-12-29-lagoon-lurbinectedin-does-not-improve-overall-survival-in-relapsed-sma": "ctscan/ctscan-01.jpg",
-    "2026-12-29-lung-growth-failure-seen-in-4-4-of-children-and-1-7-of-young-adults-in": "research/research-05.jpg"
+    "2026-12-29-lung-growth-failure-seen-in-4-4-of-children-and-1-7-of-young-adults-in": "research/research-05.jpg",
+    "2026-12-29-report-warns-indoor-cooking-smoke-and-other-pollutants-raise-lung-canc": "tobacco/tobacco-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -584,7 +585,7 @@
     "research/research-17.jpg": 406,
     "pharma/pharma-21.jpg": 390,
     "tobacco/tobacco-02.jpg": 462,
-    "tobacco/tobacco-01.jpg": 114,
+    "tobacco/tobacco-01.jpg": 470,
     "ctscan/ctscan-07.jpg": 315,
     "airways/airways-16.jpg": 338,
     "pollution/pollution-01.jpg": 427,
@@ -702,5 +703,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 469
+  "counter": 470
 }
