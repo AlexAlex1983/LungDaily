@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-15T08:56:35+00:00",
-    "id": "rss:ef4576df22bf4d74",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "The Mirror",
-    "title": "Asthma and COPD medication pulled from use over seizure risk",
-    "url": "https://www.mirror.co.uk/news/health/asthma-copd-medication-pulled-use-37976631",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-15T11:08:51+00:00",
-    "id": "x:2132777764243554508",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "Eur Respir J: GLP-1-based therapies show promise as multi-system therapies in chronic lung disease, with anti-inflammatory, metabolic and vascular effects. Earl",
-    "url": "https://x.com/ERSpublications/status/2132777764243554508",
-    "why": "writer: Single-sentence teaser with no study details; too thin for an article"
-  },
-  {
     "at": "2026-12-15T14:30:08+00:00",
     "id": "x:2132807995025129657",
     "kind": "writer",
@@ -735,5 +713,16 @@
     "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
     "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
     "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-29T11:09:35+00:00",
+    "id": "rss:7c6a5968703dfdf9",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medscape",
+    "title": "Airway Profiles Tied to Severity of Asthma Flares in Kids",
+    "url": "https://www.medscape.com/viewarticle/nasal-transcriptomics-link-type-2-epithelial-signature-2026a1001e8y",
+    "why": "source too thin (11 words of text)"
   }
 ]
