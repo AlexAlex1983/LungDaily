@@ -467,7 +467,8 @@
     "2026-12-29-review-finds-all-27-models-predicting-incident-copd-at-high-risk-of-bi": "data/data-13.jpg",
     "2026-12-29-meta-analysis-19-5-of-ssc-ild-patients-show-ppf-and-36-5-pf-ild-with-w": "cells/cells-01.jpg",
     "2026-12-29-who-highlights-fall-in-tobacco-use-and-cervical-cancer-measures-among": "globe/globe-16.jpg",
-    "2026-12-29-lagoon-lurbinectedin-does-not-improve-overall-survival-in-relapsed-sma": "ctscan/ctscan-01.jpg"
+    "2026-12-29-lagoon-lurbinectedin-does-not-improve-overall-survival-in-relapsed-sma": "ctscan/ctscan-01.jpg",
+    "2026-12-29-lung-growth-failure-seen-in-4-4-of-children-and-1-7-of-young-adults-in": "research/research-05.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -632,7 +633,7 @@
     "asthma/asthma-01.jpg": 361,
     "asthma/asthma-18.jpg": 363,
     "pollution/pollution-09.jpg": 310,
-    "research/research-05.jpg": 330,
+    "research/research-05.jpg": 469,
     "research/research-18.jpg": 346,
     "pharma/pharma-22.jpg": 455,
     "pollution/pollution-13.jpg": 318,
@@ -701,5 +702,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 468
+  "counter": 469
 }
