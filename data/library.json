@@ -466,7 +466,8 @@
     "2026-12-29-pilot-trial-finds-no-clear-difference-in-sputum-bacterial-load-with-tr": "airways/airways-32.jpg",
     "2026-12-29-review-finds-all-27-models-predicting-incident-copd-at-high-risk-of-bi": "data/data-13.jpg",
     "2026-12-29-meta-analysis-19-5-of-ssc-ild-patients-show-ppf-and-36-5-pf-ild-with-w": "cells/cells-01.jpg",
-    "2026-12-29-who-highlights-fall-in-tobacco-use-and-cervical-cancer-measures-among": "globe/globe-16.jpg"
+    "2026-12-29-who-highlights-fall-in-tobacco-use-and-cervical-cancer-measures-among": "globe/globe-16.jpg",
+    "2026-12-29-lagoon-lurbinectedin-does-not-improve-overall-survival-in-relapsed-sma": "ctscan/ctscan-01.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -559,7 +560,7 @@
     "cells/cells-02.jpg": 453,
     "events/events-05.jpg": 89,
     "asthma/asthma-20.jpg": 300,
-    "ctscan/ctscan-01.jpg": 307,
+    "ctscan/ctscan-01.jpg": 468,
     "pollution/pollution-04.jpg": 358,
     "cells/cells-15.jpg": 463,
     "pollution/pollution-07.jpg": 395,
@@ -700,5 +701,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 467
+  "counter": 468
 }
