@@ -463,7 +463,8 @@
     "2026-12-28-laryngeal-mask-had-fewer-respiratory-events-than-tube-in-children-s-to": "research/research-10.jpg",
     "2026-12-28-alexey-kulikov-finance-ministries-and-food-regulators-drove-key-ncd-st": "tobacco/tobacco-02.jpg",
     "2026-12-29-circulating-t-cell-activation-proteins-raised-in-cvid-patients-with-gr": "cells/cells-15.jpg",
-    "2026-12-29-pilot-trial-finds-no-clear-difference-in-sputum-bacterial-load-with-tr": "airways/airways-32.jpg"
+    "2026-12-29-pilot-trial-finds-no-clear-difference-in-sputum-bacterial-load-with-tr": "airways/airways-32.jpg",
+    "2026-12-29-review-finds-all-27-models-predicting-incident-copd-at-high-risk-of-bi": "data/data-13.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -595,7 +596,7 @@
     "pharma/pharma-23.jpg": 418,
     "pharma/pharma-09.jpg": 423,
     "airways/airways-19.jpg": 360,
-    "data/data-13.jpg": 130,
+    "data/data-13.jpg": 465,
     "airways/airways-18.jpg": 370,
     "pharma/pharma-20.jpg": 428,
     "pollution/pollution-08.jpg": 297,
@@ -697,5 +698,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 464
+  "counter": 465
 }
