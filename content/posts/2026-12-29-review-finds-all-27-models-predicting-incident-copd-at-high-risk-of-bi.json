@@ -76,5 +76,9 @@
   },
   "status": "published",
   "published_at": "2026-12-29T09:00:21+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-29T09:10:52+00:00"
+  },
+  "bluesky_attempts": 1
 }
