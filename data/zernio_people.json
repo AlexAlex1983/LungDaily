@@ -207,5 +207,11 @@
   "urn:li:person:eKM8LvsNDg": {
     "linkedin_name": "Julian Marshall",
     "affils": []
+  },
+  "urn:li:person:1cr8QiLvw3": {
+    "linkedin_name": "Alvar Agustí",
+    "affils": [
+      "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+    ]
   }
 }
