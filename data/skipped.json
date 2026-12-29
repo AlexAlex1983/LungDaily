@@ -724,5 +724,27 @@
     "title": "Airway Profiles Tied to Severity of Asthma Flares in Kids",
     "url": "https://www.medscape.com/viewarticle/nasal-transcriptomics-link-type-2-epithelial-signature-2026a1001e8y",
     "why": "source too thin (11 words of text)"
+  },
+  {
+    "at": "2026-12-29T14:28:58+00:00",
+    "id": "rss:7c5a6b43175b9327",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "AllSci",
+    "title": "Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial",
+    "url": "https://allsci.com/news/first-in-human-trials/amg-883-amgen-registers-first-in-human-trial-of/",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-29T14:29:00+00:00",
+    "id": "x:2137902751686291747",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "ERR: Most studies on spacers and valved holding chambers lack repeated independent evaluation and have methodological shortcomings. Harmonised and clinically re",
+    "url": "https://x.com/ERSpublications/status/2137902751686291747",
+    "why": "writer: Only a short teaser post; too little detail for a full article"
   }
 ]

@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-29-lagoon-lurbinectedin-does-not-improve-overall-survival-in-relapsed-sma",
+  "headline": "LAGOON: lurbinectedin does not improve overall survival in relapsed small cell lung cancer",
+  "dek": "The phase III trial found no overall survival gain for lurbinectedin alone or with irinotecan versus topotecan or irinotecan, though the combination improved progression-free survival and response rate.",
+  "body": "The phase III LAGOON trial did not meet its primary endpoint of overall survival (OS) in patients with relapsed small cell lung cancer (SCLC), according to results presented by Benjamin Besse, MD, PhD, at the 2026 IASLC | ASCO North American Conference on Lung Cancer (NACLC). Besse is Director of Clinical Research at Gustave Roussy in Villejuif, France, and Professor of Medical Oncology at Paris-Saclay University.\n\nThe multicentre, open-label study enrolled patients who had received one prior platinum-containing regimen and had a chemotherapy-free interval of at least 30 days. Participants were randomised 1:1:1 to lurbinectedin alone, lurbinectedin plus irinotecan, or the investigator's choice of topotecan or irinotecan. Median OS was 8.7 months with lurbinectedin alone, 10.9 months with the combination and 10.7 months in the control group. Neither experimental arm significantly improved OS in the intention-to-treat population.\n\nThe combination did show a statistically significant progression-free survival benefit over control by independent review, with a median of 5.5 months. Lurbinectedin monotherapy was inferior to control on this measure, at 3.4 months versus 4.2 months. Objective response rate was 49.6% with the combination, 27.5% with monotherapy and 30.6% for control. Disease control rates were 78.9%, 67.5% and 62.8% respectively, and median duration of response was 6.9, 3 and 5.8 months.\n\nBesse said the progression-free survival and response gains with the combination did not translate into longer survival. “Historical control and CNS subgroup comparisons are exploratory,” he said, adding that any treatment recommendation should reflect the relevant local indication and the totality of evidence. He also noted a higher proportion of men in the control arm.",
+  "key_quote": "Lurbinectedin demonstrated antitumor activity, but these LAGOON results alone do not establish an OS benefit versus the randomized control",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Benjamin Besse"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T14:29:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2137896509962178743",
+    "url": "https://x.com/IASLC/status/2137896509962178743"
+  },
+  "mentions": [
+    "BenjaminBesseMD"
+  ],
+  "source": {
+    "id": "x:2137896509962178743",
+    "source": "x",
+    "url": "https://x.com/IASLC/status/2137896509962178743",
+    "title": "",
+    "author_name": "IASLC",
+    "author_handle": "IASLC",
+    "author_url": "https://x.com/IASLC",
+    "published_at": "2026-12-29T13:00:22+00:00",
+    "extra": {
+      "tweet_id": "2137896509962178743",
+      "query_kind": "voices",
+      "links": [
+        "https://bit.ly/4ATrLj3"
+      ],
+      "author_followers": 21365,
+      "author_id": "61241883",
+      "page_fetched": true,
+      "linked_url": "https://www.ilcn.org/lagoon-trial-fails-to-meet-primary-os-endpoint-in-relapsed-sclc/?utm_source=twitter&utm_medium=social&utm_campaign=IASLC-ILCN-2026-Bi-weekly-assoc-twitter-share&utm_content=link-share"
+    }
+  },
+  "status": "ready"
+}

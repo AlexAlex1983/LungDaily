@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Tuesday, 29 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "New proposal puts health at the heart of India's National Clean Air Programme",
+      "url": "https://healthpolicy-watch.news/new-proposal-puts-health-at-the-heart-of-indias-national-clean-air-programme/",
+      "publisher": "Health Policy Watch",
+      "published_date": "2026-12-28",
+      "topic": "air_pollution",
+      "summary": "Think-tank Sustainable Futures Collective proposes an 'NCAP 2.0' for India that would judge success by population-weighted PM2.5 exposure, respiratory illness and premature deaths. It finds two-thirds of first-phase NCAP funds went to road dust, which contributes about a fifth of urban PM2.5, and calls for prioritising household fuel, transport, waste burning and diesel generators, plus regional airshed commissions."
+    },
+    {
+      "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+      "url": "https://euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+      "publisher": "Euronews",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "Euronews highlights risks from cooking smoke, solid fuels, poor ventilation, radon and second-hand smoke, citing WHO estimates of about 2.9 million premature deaths from household air pollution in 2021 and its contribution to around 11% of adult lung cancer deaths."
+    },
+    {
+      "title": "Global lung cancer experts issue 24 consensus statements on unresolved clinical questions",
+      "url": "https://oncodaily.com/lung-oncology/lung-cancer-24-consensus",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-27",
+      "topic": "lung_cancer",
+      "summary": "A report by 26 international experts, published online in the Journal of Thoracic Oncology on 17 December 2026, sets out 24 Delphi-based consensus statements on immunotherapy, targeted therapy, SCLC surveillance, treatment sequencing and AI."
+    }
+  ]
+}
