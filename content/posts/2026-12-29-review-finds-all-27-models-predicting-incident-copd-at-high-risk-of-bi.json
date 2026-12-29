@@ -78,7 +78,8 @@
   "published_at": "2026-12-29T09:00:21+00:00",
   "shared": {
     "linkedin": "make",
-    "linkedin_at": "2026-12-29T09:10:52+00:00"
+    "linkedin_at": "2026-12-29T09:10:52+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5seir2wkn2k"
   },
   "bluesky_attempts": 1
 }
