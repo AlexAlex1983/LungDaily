@@ -163,5 +163,23 @@
     "affils": [
       "Department of Pediatrics, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio"
     ]
+  },
+  "urn:li:person:N1_EoN_D0x": {
+    "linkedin_name": "Natasha Moe",
+    "affils": [
+      "Department of Radiology and Nuclear Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+    ]
+  },
+  "urn:li:person:S6oAfFwT1C": {
+    "linkedin_name": "Sampsa Pikkarainen",
+    "affils": [
+      "Department of Gastroenterology, Abdominal Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland"
+    ]
+  },
+  "urn:li:person:V2WoRGGO0m": {
+    "linkedin_name": "Jesper Rømhild Davidsen",
+    "affils": [
+      "South Danish Center for Interstitial Lung Diseases (SCILS), Department of Respiratory Medicine, Odense University Hospital, Odense, Denmark"
+    ]
   }
 }

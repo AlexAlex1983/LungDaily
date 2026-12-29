@@ -149,5 +149,9 @@
   },
   "status": "published",
   "published_at": "2026-12-29T06:00:24+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "zernio",
+    "linkedin_at": "2026-12-29T06:13:10+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5ryrqm42c2i"
+  }
 }
