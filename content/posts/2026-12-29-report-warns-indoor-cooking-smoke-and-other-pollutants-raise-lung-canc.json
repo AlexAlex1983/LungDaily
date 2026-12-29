@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-29-report-warns-indoor-cooking-smoke-and-other-pollutants-raise-lung-canc",
+  "headline": "Report warns indoor cooking smoke and other pollutants raise lung cancer risk, including in never-smokers",
+  "dek": "A report on the Health and Me website says wood and charcoal fuels, poor ventilation, radon and second-hand smoke can contribute to lung cancer, citing WHO and IARC data.",
+  "body": "A health report published on the website \"Health and Me\" has warned about repeated exposure to cooking smoke and other indoor pollutants, Euronews reported. It said that using wood, charcoal and traditional fuels, combined with poor ventilation and second-hand smoke, can lead to lung cancer, even in people who have never smoked.\n\nAccording to the report, burning wood and charcoal in enclosed or poorly ventilated kitchens releases fine particles, carbon monoxide and chemical compounds that may be carcinogenic. These particles can penetrate deep into the lungs, and repeated exposure may lead to inflammation, cell damage and harm to DNA. The International Agency for Research on Cancer has classified emissions from household biomass combustion as possibly carcinogenic to humans, with evidence of a link to lung cancer.\n\nThe report cited World Health Organization figures indicating that around 2.1 billion people worldwide still rely on open fires and use wood, charcoal and other traditional fuels. The WHO estimates that household air pollution caused around 2.9 million premature deaths in 2021, including more than 309,000 among children under five. Carcinogenic substances in household air pollution also contribute to around 11 per cent of adult lung cancer deaths, according to the organisation's data. The report said women are exposed to higher levels of cooking smoke because they spend more time preparing food, and that children may inhale pollutants while their lungs are developing.\n\nThe report also pointed to radon, a naturally occurring radioactive gas that can accumulate in enclosed spaces and is colourless and odourless, describing exposure as one of the main causes of lung cancer. It further named second-hand smoke, fumes from burning coal and kerosene, and heating cooking oils to high temperatures as sources of indoor pollution.\n\nAmong measures to reduce emissions, the report listed switching to clean energy sources such as electricity, biogas, liquefied petroleum gas and solar power. Where traditional stoves remain in use, it said chimneys, smoke extraction and better ventilation can help reduce exposure.",
+  "key_quote": "Carcinogenic substances in household air pollution also contribute to around 11 per cent of lung cancer deaths in adults",
+  "tags": [
+    "lung-cancer",
+    "air-pollution",
+    "tobacco",
+    "who",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "A report says smoke from cooking with wood or charcoal, radon gas and second-hand smoke can raise lung cancer risk, including in people who have never smoked. It cites WHO figures on the global scale of household air pollution.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T17:13:21+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.euronews.com:443/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:5015b6fe2b996d16",
+    "source": "rss",
+    "url": "https://www.euronews.com:443/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+    "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+    "author_name": "Euronews",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Euronews highlights risks from cooking smoke, solid fuels, poor ventilation, radon and second-hand smoke, citing WHO estimates of about 2.9 million premature deaths from household air pollution in 2021 and its contribution to around 11% of adult lung cancer deaths.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

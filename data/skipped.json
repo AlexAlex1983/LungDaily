@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-15T14:30:08+00:00",
-    "id": "x:2132807995025129657",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Research: IOS offers a simple, quick, low-effort assessment of small airway disease in muco-obstructive lung diseases, correlating well with N2MBW, ple",
-    "url": "https://x.com/ERSpublications/status/2132807995025129657",
-    "why": "writer: Single-sentence post with no study details, numbers or methods to build an article."
-  },
-  {
-    "at": "2026-12-15T14:30:11+00:00",
-    "id": "rss:d8be5934525a15eb",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Clean Air Fund",
-    "title": "The Value of Cleaner Air: The health and economic benefits of progress and further action in the UK",
-    "url": "https://www.cleanairfund.org/resource/benefits-of-clean-air-uk/",
-    "why": "writer: Describes study scope only; no findings or figures reported."
-  },
-  {
-    "at": "2026-12-15T17:10:30+00:00",
-    "id": "rss:ceee21b4f6ef1ce7",
-    "kind": "thin",
-    "score": 6.0,
-    "source": "rss",
-    "author": "scanx.trade",
-    "title": "IDEAYA reaches FDA deal on IDE849 Phase 3 lung cancer trial plan",
-    "url": "https://scanx.trade/stock-market-news/companies/ideaya-reaches-fda-deal-ide849-phase-3-lung-cancer-trial-plan/49717026",
-    "why": "source too thin (14 words of text)"
-  },
-  {
     "at": "2026-12-16T14:30:38+00:00",
     "id": "rss:1d0f53968bc50673",
     "kind": "thin",
@@ -746,5 +713,16 @@
     "title": "ERR: Most studies on spacers and valved holding chambers lack repeated independent evaluation and have methodological shortcomings. Harmonised and clinically re",
     "url": "https://x.com/ERSpublications/status/2137902751686291747",
     "why": "writer: Only a short teaser post; too little detail for a full article"
+  },
+  {
+    "at": "2026-12-29T17:13:35+00:00",
+    "id": "x:2137926701795393632",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "A #Journal_CHESTPulm research letter evaluated two different quality measures to determine the time and tests to address positive findings on lung cancer screen",
+    "url": "https://x.com/accpchest/status/2137926701795393632",
+    "why": "writer: Teaser post with no findings, numbers or study details."
   }
 ]

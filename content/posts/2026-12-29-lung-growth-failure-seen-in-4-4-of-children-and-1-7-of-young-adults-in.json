@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-29-lung-growth-failure-seen-in-4-4-of-children-and-1-7-of-young-adults-in",
+  "headline": "Lung growth failure seen in 4.4% of children and 1.7% of young adults in Austrian LEAD cohort",
+  "dek": "A Respirology study followed lung function over 4.4 years and linked growth failure to smoking initiation, body composition and previous pneumonia, while some participants showed catch-up.",
+  "body": "A study in Respirology has examined growth failure, or early decline, in lung function and catch-up in children, adolescents and young adults from the Austrian LEAD general population cohort. Growth failure/early decline was defined as FEV1 moving from at or above the lower limit of normal (LLN) to below it. Catch-up was defined as the reverse.\n\nThe analysis included 1,073 children aged 6 to under 15 years and 1,741 adolescents/young adults aged 15 to 30 years. Spirometry before and after bronchodilator, and body plethysmography, were performed at baseline and again after 4.4 years. Participants were assigned to one of four longitudinal states: stable normal, catch-up, growth failure/early decline, or stable low.\n\nAmong children, 1.9% had stable low lung function, 2.6% experienced catch-up and 4.4% developed growth failure. In adolescents/young adults, 92.0% remained stable normal, 2.9% had stable low function, 3.4% showed catch-up and 1.7% showed early decline.\n\nIn children, growth failure was associated with lower lean mass and height, reduced total lung capacity (TLC) at baseline, smoking initiation and previous pneumonia. In adolescents/young adults, early decline was associated with greater baseline height, elevated residual volume (RV) at baseline and an RV increase during follow-up. A healthy lifestyle and higher baseline TLC were linked to lower odds.\n\nRegardless of age, catch-up was associated with higher baseline TLC and increasing TLC over time. In children, persistent asthma and prematurity were inversely associated with catch-up.\n\nThe authors concluded that growth failure/early decline reflects interactions between impaired somatic growth and airway dysfunction, and potentially modifiable factors such as smoking initiation, body composition and childhood respiratory infections.",
+  "key_quote": "Catch-up highlights the potential for functional recovery under favourable conditions.",
+  "tags": [
+    "paediatrics",
+    "tobacco",
+    "asthma",
+    "diagnostics"
+  ],
+  "people": [
+    "Marie Therese Grasl",
+    "Ahmad Karimi",
+    "Emiel F M Wouters"
+  ],
+  "for_patients": "An Austrian study followed children and young people for about four years. A small share saw their lung function fall below the normal range, and some recovered into it. Smoking, previous pneumonia and body build were linked to the decline.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T17:13:33+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252854/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43252854",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252854/",
+    "title": "Growth Failure and Catch-Up in Children, Adolescents/Young Adults in the Lead General Population Cohort.",
+    "author_name": "Marie Therese Grasl, Ahmad Karimi, Emiel F M Wouters et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "journal": "Respirology (Carlton, Vic.)",
+      "doi": "10.1002/resp.70359",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Marie Therese Grasl",
+      "authors": [
+        {
+          "name": "Marie Therese Grasl",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Ahmad Karimi",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Emiel F M Wouters",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Mohammad Azizzadeh",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Marie-Kathrin Breyer",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Tobias Lorenz Mraz",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Charmaine J M Lim",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        },
+        {
+          "name": "Frits M E Franssen",
+          "affil": "NUTRIM, Institute for Nutrition and Translational Research in Metabolism, Maastricht, the Netherlands"
+        },
+        {
+          "name": "Alvar Agusti",
+          "affil": "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+        },
+        {
+          "name": "Rosa Faner",
+          "affil": "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+        },
+        {
+          "name": "Robab Breyer-Kohansal",
+          "affil": "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
