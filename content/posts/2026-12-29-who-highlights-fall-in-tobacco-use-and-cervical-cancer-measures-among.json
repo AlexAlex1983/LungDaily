@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-29-who-highlights-fall-in-tobacco-use-and-cervical-cancer-measures-among",
+  "headline": "WHO highlights fall in tobacco use and cervical cancer measures among 2026 global health positives",
+  "dek": "In a post on X, the World Health Organization listed cancer prevention as the eighth of 12 reasons to be positive about global health in 2026.",
+  "body": "The World Health Organization (WHO) published a post on X on cancer prevention as part of a list titled \"12 reasons to be positive about global health in 2026\". Item eight on the list states that cancer prevention is saving more lives.\n\nAccording to WHO, tobacco use has fallen by 27% since 2010, contributing to fewer lung cancer cases and deaths in some regions. The post also says infection-related cancers are declining as vaccination, water, sanitation and hygiene improve.\n\nThe post cited several national developments on cervical cancer. WHO said Brazil reported that it will extend human papillomavirus (HPV) DNA testing to 26 of its 27 federal units. New Zealand announced a Cervical Cancer Elimination Plan 2026–2040, with free screening for all eligible women from March 2027.\n\nWHO added that Australia and Sweden are approaching the historic milestone of eliminating cervical cancer as a public health problem.",
+  "key_quote": "Tobacco use has fallen by 27% since 2010, contributing to fewer lung cancer cases and deaths in some regions",
+  "tags": [
+    "tobacco",
+    "lung-cancer",
+    "screening",
+    "who",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "WHO says tobacco use has fallen by 27% since 2010, which has contributed to fewer lung cancer cases and deaths in some regions.",
+  "category": "policy",
+  "score": 6.0,
+  "created_at": "2026-12-29T05:10:08+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2137760579712434452",
+    "url": "https://x.com/WHO/status/2137760579712434452"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2137760579712434452",
+    "source": "x",
+    "url": "https://x.com/WHO/status/2137760579712434452",
+    "title": "",
+    "author_name": "World Health Organization (WHO)",
+    "author_handle": "WHO",
+    "author_url": "https://x.com/WHO",
+    "published_at": "2026-12-29T04:00:14+00:00",
+    "extra": {
+      "tweet_id": "2137760579712434452",
+      "query_kind": "voices",
+      "links": [
+        "https://x.com/WHO/status/2137760579712434452/photo/1"
+      ],
+      "author_followers": 12660891,
+      "author_id": "14499829"
+    }
+  },
+  "status": "ready"
+}

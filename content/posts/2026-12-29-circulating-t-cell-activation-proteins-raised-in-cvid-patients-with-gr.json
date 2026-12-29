@@ -1,0 +1,151 @@
+{
+  "slug": "2026-12-29-circulating-t-cell-activation-proteins-raised-in-cvid-patients-with-gr",
+  "headline": "Circulating T-cell activation proteins raised in CVID patients with granulomatous lung disease, Nordic study finds",
+  "dek": "A proteomic study in two CVID cohorts found elevated T-cell-related proteins in GLILD, with CXCL13 emerging as a possible prognostic biomarker.",
+  "body": "Researchers have identified a set of circulating proteins that are higher in people with common variable immunodeficiency (CVID) who have granulomatous lymphocytic interstitial lung disease (GLILD), according to a Nordic cross-sectional multicentre study published in ERJ Open Research.\n\nGLILD is a non-infectious complication of CVID that carries increased risks of morbidity and mortality. The authors state that its pathogenesis remains unclear and that optimal treatment strategies are lacking. They aimed to shed light on how the disease develops and to identify biomarkers, using proteomics and immunoassays in two independent CVID cohorts.\n\nThe discovery cohort, from Norway, included 68 CVID patients (23 with GLILD, 24 with other complications and 21 with infection only) and 20 healthy controls. The validation cohort included 189 patients (32 with GLILD, 82 with other complications and 75 with infection only). Plasma proteomics measured 183 proteins in the discovery cohort, and 57 of these were significantly higher in the GLILD group than in the other groups. These proteins were functionally linked to T-cell activation, and the proteomic signature of GLILD was distinct from that of other CVID-related organ complications.\n\nOf 23 proteins selected for further measurement by enzyme immunoassay or Meso Scale analysis, CXCL13, soluble CD27, interleukin-10, CD25, IL18BPa, CD5, PD-1, and granzymes A and B were confirmed as elevated in GLILD in both cohorts, compared with other complications and infection only. Eight of nine proteins correlated with CT score, and CXCL13 was higher in patients who subsequently needed treatment.\n\nThe authors concluded that circulating proteins in GLILD reflect T-cell activation, and that CXCL13, a marker of germinal centre activity, shows promise as a prognostic biomarker.",
+  "key_quote": "Circulating proteins in GLILD reflect T-cell activation, and the germinal centre activity marker CXCL13 shows promise as a prognostic biomarker.",
+  "tags": [
+    "ild",
+    "diagnostics",
+    "trial"
+  ],
+  "people": [
+    "Mai Sasaki Aanensen Fraz",
+    "Annika Elisabet Michelsen",
+    "Haakon Hol"
+  ],
+  "for_patients": "A study of people with common variable immunodeficiency found that those with a lung complication called GLILD had higher blood levels of certain immune-related proteins. One of them, CXCL13, may help indicate who will later need treatment.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T05:09:35+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249968/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43249968",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249968/",
+    "title": "Circulating proteins in common variable immunodeficiency with granulomatous lymphocytic interstitial lung disease: a Nordic cross-sectional multicentre study.",
+    "author_name": "Mai Sasaki Aanensen Fraz, Annika Elisabet Michelsen, Haakon Hol et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.00984-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Mai Sasaki Aanensen Fraz",
+      "authors": [
+        {
+          "name": "Mai Sasaki Aanensen Fraz",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Annika Elisabet Michelsen",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Haakon Hol",
+          "affil": "Department of Radiology and Nuclear Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Line Dahlerup Rasmussen",
+          "affil": "Department of Infectious Diseases, Odense University Hospital, Odense, Denmark"
+        },
+        {
+          "name": "Anna-Carin Norlin",
+          "affil": "Department of Clinical Immunology and Transfusion Medicine, Karolinska University Hospital, Stockholm, Sweden"
+        },
+        {
+          "name": "Camilla Heldbjerg Drabe",
+          "affil": "Department of Infectious Diseases, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark"
+        },
+        {
+          "name": "Jesper Waldenström",
+          "affil": "Department of Infectious Diseases, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden"
+        },
+        {
+          "name": "Natasha Moe",
+          "affil": "Department of Radiology and Nuclear Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Kim Rasmussen",
+          "affil": "Department of Infectious Diseases, Odense University Hospital, Odense, Denmark"
+        },
+        {
+          "name": "Vegard Myhre",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Liv Toril Nygård Osnes",
+          "affil": "Department of Immunology, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Sampsa Pikkarainen",
+          "affil": "Department of Gastroenterology, Abdominal Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland"
+        },
+        {
+          "name": "Ingvild Nordøy",
+          "affil": "Unit of Clinical Immunology and Infectious Diseases, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Silje Fjellgård Jørgensen",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Phuong Phuong Diep",
+          "affil": "Institute of Clinical Medicine, University of Oslo, Oslo, Norway"
+        },
+        {
+          "name": "Trond Mogens Aaløkken",
+          "affil": "Institute of Clinical Medicine, University of Oslo, Oslo, Norway"
+        },
+        {
+          "name": "Pål Aukrust",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Jesper Rømhild Davidsen",
+          "affil": "South Danish Center for Interstitial Lung Diseases (SCILS), Department of Respiratory Medicine, Odense University Hospital, Odense, Denmark"
+        },
+        {
+          "name": "Kristian Assing",
+          "affil": "Department of Clinical Immunology, Odense University Hospital, Odense, Denmark"
+        },
+        {
+          "name": "Peter Bergman",
+          "affil": "Department of Clinical Immunology and Transfusion Medicine, Karolinska University Hospital, Stockholm, Sweden"
+        },
+        {
+          "name": "Terese L Katzenstein",
+          "affil": "Department of Infectious Diseases, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark"
+        },
+        {
+          "name": "Vanda Friman",
+          "affil": "Department of Infectious Diseases, Institute of Biomedicine, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden"
+        },
+        {
+          "name": "Timi Martelius",
+          "affil": "Inflammation Center, Infectious Diseases, Helsinki University Hospital, Helsinki, Finland"
+        },
+        {
+          "name": "Thor Ueland",
+          "affil": "Research Institute of Internal Medicine, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        },
+        {
+          "name": "Børre Fevang",
+          "affil": "Unit of Clinical Immunology and Infectious Diseases, Oslo University Hospital, Rikshospitalet, Oslo, Norway"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-29-meta-analysis-19-5-of-ssc-ild-patients-show-ppf-and-36-5-pf-ild-with-w",
+  "headline": "Meta-analysis: 19.5% of SSc-ILD patients show PPF and 36.5% PF-ILD, with wide variation between studies",
+  "dek": "A systematic review of 24 cohort studies found substantial pulmonary fibrotic progression in systemic sclerosis-related interstitial lung disease, though definitions and follow-up periods differed widely.",
+  "body": "A systematic review and meta-analysis published in Frontiers in immunology has estimated how often progressive pulmonary fibrosis (PPF) and progressive fibrosing interstitial lung disease (PF-ILD) occur in patients with interstitial lung disease associated with systemic sclerosis (SSc-ILD).\n\nThe authors searched PubMed, Embase, the Cochrane Library and Web of Science from inception to 30 September 2026. Two reviewers independently selected studies, extracted data and assessed quality. Study-level proportions within the reported follow-up or assessment windows were pooled with 95% confidence intervals, and heterogeneity was explored through subgroup analyses and meta-regression.\n\nTwenty-four cohort studies involving 5,821 patients were included. The pooled progression proportion was 19.5% (95% CI: 11.7%-28.6%) for PPF and 36.5% (95% CI: 27.7%-45.7%) for PF-ILD. Heterogeneity was high, with I2 values of 91.40% and 97.29% respectively. Follow-up duration contributed to heterogeneity in both analyses, and PF-ILD proportions also varied by progression definition.\n\nThe authors stressed that the estimates came from different cohorts using heterogeneous definitions and observation periods, so they do not allow a direct comparison between the two frameworks. Diffuse cutaneous systemic sclerosis (dcSSc) was associated with PF-ILD (HR = 2.55, 95% CI: 1.21-5.38), but this was based on only two studies. Evidence for other associated factors remained inconclusive.\n\nThe authors concluded that pulmonary fibrotic progression was reported in a substantial proportion of patients with SSc-ILD, but that estimates varied with the operational definition, observation period and cohort characteristics. They called for standardised definitions and within-cohort comparisons to improve comparability and clarify prognostic relevance. The review is registered in PROSPERO (CRD420261528275).",
+  "key_quote": "The PPF and PF-ILD estimates should not be directly compared because they were derived from different cohorts.",
+  "tags": [
+    "ild",
+    "diagnostics",
+    "guidelines"
+  ],
+  "people": [
+    "Mingyang Yi",
+    "Minghao Li",
+    "Haixia Li"
+  ],
+  "for_patients": "A review of 24 studies found that lung scarring got worse in a substantial share of people with lung disease linked to systemic sclerosis. The figures varied widely between studies because of differing definitions and follow-up times.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T05:10:01+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249634/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43249634",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249634/",
+    "title": "Progression proportions and associated factors of PPF and PF-ILD in SSc-ILD: a systematic review and meta-analysis.",
+    "author_name": "Mingyang Yi, Minghao Li, Haixia Li et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "extra": {
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2018473",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "first_author": "Mingyang Yi",
+      "authors": [
+        {
+          "name": "Mingyang Yi",
+          "affil": "Department of Respiratory Medicine, Henan Province Hospital of Traditional Chinese Medicine (the Second Affiliated Hospital of Henan University of Chinese Medicine), Zhengzhou, China"
+        },
+        {
+          "name": "Minghao Li",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        },
+        {
+          "name": "Haixia Li",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        },
+        {
+          "name": "Junting Sai",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        },
+        {
+          "name": "Zhen Zhang",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        },
+        {
+          "name": "Yinzhe Gui",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        },
+        {
+          "name": "Zhiwan Wang",
+          "affil": "Lung Disease Diagnosis and Treatment Center, National Medical Center, The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

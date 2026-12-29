@@ -1,0 +1,112 @@
+{
+  "slug": "2026-12-29-pilot-trial-finds-no-clear-difference-in-sputum-bacterial-load-with-tr",
+  "headline": "Pilot trial finds no clear difference in sputum bacterial load with triple versus dual inhaled therapy in COPD-bronchiectasis",
+  "dek": "The underpowered TEMPESTAS trial enrolled 23 of a planned 80 patients and found no significant difference in microbial load after one year of inhaled corticosteroid-containing therapy.",
+  "body": "An exploratory pilot randomised trial has found no significant difference in sputum bacterial load between inhaled corticosteroid (ICS)-containing triple therapy and dual bronchodilator therapy in people with COPD and bronchiectasis overlap. The results were published in ERJ Open Research.\n\nThe TEMPESTAS study was multicentre and open-label. Participants completed a 4-week dual-therapy washout, then received either dual or triple inhaled therapy for one year. The primary outcome was change in sputum bacterial load (CFU·mL-1) at one year. Secondary outcomes included clinical measures and analysis of microbiota composition. The authors noted that bronchiectasis overlap in high-risk COPD predicts mortality, but that the effect of ICS in this group remains unclear.\n\nOf a planned 80 participants, 23 were enrolled: 11 to dual therapy and 12 to triple therapy. Recruitment challenges reduced the sample, with 16 participants providing evaluable data (6 dual, 10 triple). The authors said this limited statistical power and made the findings exploratory.\n\nAt one year, the mean difference in microbial load between groups was -0.32 log CFU·mL-1 (95% CI -1.12 to 0.49; p=0.42). Secondary outcomes were largely unchanged. Time to first exacerbation was numerically longer in one group (169.4 versus 109.5 days; p=0.83), and the triple therapy group showed an improvement in the activity domain of the St. George's Respiratory Questionnaire (SGRQ-C) (p=0.02). Given the small sample and the lack of adjustment for multiple comparisons, the authors said these findings should be considered hypothesis-generating.\n\nTwo hospitalisations for pneumonia occurred in the triple therapy group. Both patients had a high baseline sputum abundance of Streptococcus spp. and Rothia spp.\n\nThe authors concluded that, despite being underpowered, the study offers feasibility and methodological insights that will inform future trials of the microbial effects of ICS in this high-risk population.",
+  "key_quote": "these findings should be considered hypothesis-generating",
+  "tags": [
+    "copd",
+    "bronchiectasis",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Angela Andreinski",
+    "Paula Lusarreta Parga",
+    "Mari-Lee Odendaal"
+  ],
+  "for_patients": "A small trial in people with both COPD and bronchiectasis found no clear difference in sputum bacteria after a year on inhaled steroid-containing treatment versus treatment without steroids. Too few people took part to draw firm conclusions.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-29T05:09:44+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249943/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43249943",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249943/",
+    "title": "The microbial effect of inhaled steroids in severe COPD patients with associated bronchiectasis (TEMPESTAS): an exploratory pilot randomised controlled trial.",
+    "author_name": "Angela Andreinski, Paula Lusarreta Parga, Mari-Lee Odendaal et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-28T00:00:00+00:00",
+    "extra": {
+      "journal": "ERJ open research",
+      "doi": "10.1183/23120541.01039-2026",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Angela Andreinski",
+      "authors": [
+        {
+          "name": "Angela Andreinski",
+          "affil": "Royal Infirmary of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Paula Lusarreta Parga",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Mari-Lee Odendaal",
+          "affil": "University Medical Centre Utrecht, Utrecht, The Netherlands"
+        },
+        {
+          "name": "Timme Dijkstra",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Lorna Dewar",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Priyanka Prabhu",
+          "affil": "Royal Infirmary of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Manish Patel",
+          "affil": "University Hospital Lanarkshire, Lanarkshire, UK"
+        },
+        {
+          "name": "Devesh Dhasmana",
+          "affil": "Victoria Hospital Kirkcaldy, Fife, UK"
+        },
+        {
+          "name": "Hannah Bayes",
+          "affil": "Glasgow Royal Infirmary, Glasgow, UK"
+        },
+        {
+          "name": "Amy McLaren",
+          "affil": "Royal Infirmary of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Catriona Graham",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Katherine Oatey",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Adam T Hill",
+          "affil": "Royal Infirmary of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Debby Bogaert",
+          "affil": "University of Edinburgh, Edinburgh, UK"
+        },
+        {
+          "name": "Gourab Choudhury",
+          "affil": "Royal Infirmary of Edinburgh, Edinburgh, UK"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
