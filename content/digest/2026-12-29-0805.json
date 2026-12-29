@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Tuesday, 29 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Tackling air pollution on a human scale, in West Oakland and beyond",
+      "url": "http://news.berkeley.edu/2026/12/28/tackling-air-pollution-on-a-human-scale-in-west-oakland-and-beyond/",
+      "publisher": "Berkeley News (UC Berkeley)",
+      "published_date": "2026-12-28",
+      "topic": "air_pollution",
+      "summary": "UC Berkeley researchers have refined a method to map hyperlocal air pollution and trace its sources, using mobile sensing plus a network of 100 fixed black-carbon monitors in West Oakland over 100 days. The researchers note the US averages about one monitor per million people, so street-level exposure gradients linked to cancer, heart disease and stroke are usually missed."
+    },
+    {
+      "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+      "url": "https://euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+      "publisher": "Euronews",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "Euronews highlights the lung cancer risk from cooking with wood, charcoal and other traditional fuels in poorly ventilated homes, along with radon and second-hand smoke, including in never-smokers. It cites WHO estimates of about 2.9 million premature deaths from household air pollution in 2021."
+    },
+    {
+      "title": "Biologics Win as Add-On Against Asthma Exacerbations",
+      "url": "https://www.medscape.com/viewarticle/biologics-win-add-against-asthma-exacerbations-2026a1001ds4",
+      "publisher": "Medscape",
+      "published_date": "2026-12-23",
+      "topic": "asthma",
+      "summary": "Data presented at the ACAAI 2026 Annual Meeting found biologics gave the largest relative reduction in exacerbations as add-on therapy after ICS/LABA, compared with LAMA or azithromycin. The authors support phenotype- and eligibility-based escalation rather than a single treatment ranking. May require a free Medscape login."
+    },
+    {
+      "title": "Global Lung Cancer Experts Issue 24 Consensus Statements on Unresolved Clinical Questions",
+      "url": "https://oncodaily.com/lung-oncology/lung-cancer-24-consensus",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-27",
+      "topic": "lung_cancer",
+      "summary": "A consensus report by 26 international experts, published online in the Journal of Thoracic Oncology on 17 December 2026, sets out 24 statements developed by modified Delphi on open questions in lung cancer care. Topics include immunotherapy, targeted therapy such as adjuvant osimertinib duration, SCLC brain MRI surveillance versus prophylactic cranial irradiation, treatment sequencing and AI."
+    }
+  ]
+}

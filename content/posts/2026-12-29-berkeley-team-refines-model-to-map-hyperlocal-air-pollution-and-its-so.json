@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-29-berkeley-team-refines-model-to-map-hyperlocal-air-pollution-and-its-so",
+  "headline": "Berkeley team refines model to map hyperlocal air pollution and its sources in West Oakland",
+  "dek": "Researchers combined mobile and fixed monitors, weather data and local knowledge to estimate pollution concentrations and their sources in 150-metre grid cells, according to a study in Science Advances.",
+  "body": "UC Berkeley researchers have refined a way to measure hyperlocal air pollution and identify its sources, according to Berkeley News. The findings were published in Science Advances in October.\n\nJoshua Apte, an associate professor of civil and environmental engineering and public health at UC Berkeley, said there is on average about one air pollution monitor per million people. \"We know that air pollution (exposure) probably varies a lot... and yet we can't really capture those gradients,\" he said.\n\nThe model combines mobile monitors, fixed monitors, meteorological information such as wind direction, geographic information such as transport routes, and local knowledge about polluting sources. Built on 2017 data from West Oakland, it divides the area into 150-metre-by-150-metre cells forming an \"emissions grid\". It then estimates pollution concentrations in each cell and the sources contributing to them.\n\nLead author Chirag Manchanda said the approach shifts the perspective from emissions to concentrations. Concentration in a single cell is affected by a mix of sources, he said, including a factory, a highway, nearby industries, neighbourhood sources or the port. The model also estimates hourly emissions: it picked up a sharp drop in black carbon emissions on 4 July, which Manchanda said was consistent with reduced freight and industrial activity on the holiday.\n\nThe article says the information could help identify smaller, more local sources that can be addressed. Manchanda said the aim was to demonstrate the framework, and the goal is for the model to separate pollution sources and sinks in other places too.\n\nManchanda developed the model during doctoral research at Berkeley and is now a postdoctoral scholar at Stanford University. Co-authors come from Berkeley, the Environmental Defense Fund and the University of Washington.",
+  "key_quote": "We know that air pollution (exposure) probably varies a lot",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "diagnostics"
+  ],
+  "people": [
+    "Joshua Apte",
+    "Chirag Manchanda",
+    "Ronald C. Cohen",
+    "Robert A. Harley",
+    "Ramon A. Alvarez",
+    "Tammy M. Thompson",
+    "Maria H. Harris",
+    "Alexander J. Turner",
+    "Julian D. Marshall"
+  ],
+  "for_patients": "Researchers have developed a way to map air pollution street by street and trace where it comes from, tested using data from West Oakland. It aims to help identify local pollution sources that could be addressed.",
+  "category": "research",
+  "score": 6.0,
+  "created_at": "2026-12-29T08:34:15+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "http://news.berkeley.edu/2026/12/28/tackling-air-pollution-on-a-human-scale-in-west-oakland-and-beyond/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:724ef3ded5a3f0c5",
+    "source": "rss",
+    "url": "http://news.berkeley.edu/2026/12/28/tackling-air-pollution-on-a-human-scale-in-west-oakland-and-beyond/",
+    "title": "Tackling air pollution on a human scale, in West Oakland and beyond",
+    "author_name": "Berkeley News (UC Berkeley)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "UC Berkeley researchers have refined a method to map hyperlocal air pollution and trace its sources, using mobile sensing plus a network of 100 fixed black-carbon monitors in West Oakland over 100 days. The researchers note the US averages about one monitor per million people, so street-level exposure gradients linked to cancer, heart disease and stroke are usually missed.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

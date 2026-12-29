@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-15T05:11:41+00:00",
-    "id": "x:2132687093738639381",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "Bio99",
-    "title": "An AI-designed pill for lung fibrosis, tested in 71 patients for 12 weeks. Top dose: FVC +98.4 mL vs -20.3 mL on placebo. The main goal was safety. What the pap",
-    "url": "https://x.com/BIO99_BIO99/status/2132687093738639381",
-    "why": "writer: Teaser post; drug unnamed, no approval, too thin for a body"
-  },
-  {
-    "at": "2026-12-15T08:12:38+00:00",
-    "id": "rss:60754707a1024e9e",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "EurekAlert!",
-    "title": "Study finds asthma, allergy-related immune patterns may begin in first weeks of life",
-    "url": "https://www.eurekalert.org/news-releases/1155979",
-    "why": "source too thin (15 words of text)"
-  },
-  {
-    "at": "2026-12-15T08:13:07+00:00",
-    "id": "rss:9af2500858e2556d",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Centre for Research on Energy and Clean Air",
-    "title": "Ready to fire: The health and economic costs of the planned Hsieh-Ho gas power units in Taiwan",
-    "url": "https://energyandcleanair.org/publication/the-health-and-economic-costs-of-the-planned-hsieh-ho-gas-power-units-in-taiwan/",
-    "why": "writer: Source describes study scope only; no findings or figures reported."
-  },
-  {
     "at": "2026-12-15T08:56:35+00:00",
     "id": "rss:ef4576df22bf4d74",
     "kind": "thin",
@@ -756,6 +723,17 @@
     "author": "The New York Times",
     "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
     "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+    "why": "source too thin (15 words of text)"
+  },
+  {
+    "at": "2026-12-29T08:34:04+00:00",
+    "id": "rss:c9a8ffb67a4ad002",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Euronews.com",
+    "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+    "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
     "why": "source too thin (15 words of text)"
   }
 ]
