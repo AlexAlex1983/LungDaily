@@ -1,0 +1,45 @@
+{
+  "edition": "Health news digest – Wednesday, 30 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "Complementary Effects of Dupilumab in AATD-COPD Patients Receiving Augmentation Therapy",
+      "url": "https://www.dovepress.com/international-journal-of-chronic-obstructive-pulmonary-disease-journal",
+      "publisher": "International Journal of Chronic Obstructive Pulmonary Disease (Dove Medical Press)",
+      "published_date": "2026-12-28",
+      "topic": "copd",
+      "summary": "Guarnieri and Vianello report on adding the biologic dupilumab in patients with alpha-1 antitrypsin deficiency-related COPD who are already on augmentation therapy. URL is the journal's latest-articles page, where the paper is listed."
+    },
+    {
+      "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+      "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+      "publisher": "Euronews",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "Euronews highlights the health risks of cooking smoke, solid-fuel burning and radon indoors. Citing WHO, it notes household air pollution caused about 2.9 million premature deaths in 2021 and contributes to roughly 11% of adult lung cancer deaths."
+    },
+    {
+      "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+      "url": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+      "publisher": "Phys.org",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "A Science Advances study combined hyperlocal sensors with inverse modelling to trace where urban pollutant emissions originate and which communities bear the burden. The model was developed in West Oakland, a historically Black neighbourhood heavily affected by air pollution."
+    },
+    {
+      "title": "Top 5 Lung Cancer Articles of 2026",
+      "url": "https://www.curetoday.com/view/top-5-lung-cancer-articles-of-2026",
+      "publisher": "CURE",
+      "published_date": "2026-12-29",
+      "topic": "lung_cancer",
+      "summary": "CURE's year-end roundup covers the first-line approval of zongertinib for HER2-mutant NSCLC, six-year EMPOWER-Lung 1 survival data for cemiplimab (23% vs 13% alive), early pumitamig results, and a JAMA Network Open study finding about 1 in 8 US lung cancer patients diagnosed in 2023 had never smoked."
+    },
+    {
+      "title": "Global Lung Cancer Experts Issue 24 Consensus Statements on Unresolved Clinical Questions",
+      "url": "https://oncodaily.com/lung-oncology/lung-cancer-24-consensus",
+      "publisher": "OncoDaily",
+      "published_date": "2026-12-28",
+      "topic": "lung_cancer",
+      "summary": "An international expert panel issued 24 consensus statements on open questions in lung cancer care, drawing on trials such as CheckMate 816, ADAURA (eight-year update) and ADRIATIC."
+    }
+  ]
+}
