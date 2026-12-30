@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-30-early-life-air-pollution-linked-to-airway-dna-methylation-changes-in-c",
+  "headline": "Early-life air pollution linked to airway DNA methylation changes in childhood asthma",
+  "dek": "A study of 239 children in the New York area found that prenatal and infant exposure to four outdoor pollutants was associated with methylation changes in an immune-related gene region in asthma.",
+  "body": "Early-life exposure to outdoor air pollution was associated with changes in airway DNA methylation linked to childhood asthma, according to a study published in JACI (Chun Y et al.).\n\nThe researchers recruited 239 children aged 6–12 years from the New York metropolitan area, with and without asthma. Of these, 183 (77%) had asthma. The cohort was 43.5% female, with a mean age of 9.8 years (standard deviation: 1.8 years). Exposure to outdoor pollutants from the prenatal period through infancy was assessed using US Environmental Protection Agency data. Nasal samples were then collected and genome-wide DNA methylation profiling was performed to identify differentially methylated regions associated with asthma and pollutant exposure.\n\nFour pollutants were assessed: particulate matter below 2.5 μm in diameter, ozone, sulfur dioxide and nitrogen dioxide. Exposure varied considerably, with particulate matter concentrations ranging from 0 to 86 μg/m³ and ozone from 0 to 0.095 ppm.\n\nA differentially methylated region on chromosome 6 showed increased methylation in nasal epithelial samples from children with asthma in mid-childhood (regional Δβ=0.023; family-wise error rate=0.016). The region mapped to the promoter of HLA-DPA1 and an exon of HLA-DPB1, both involved in immune-related processes. Among children with asthma, all four pollutants were associated with methylation changes at CpG sites within this region across multiple time points.\n\nThe findings suggest a potential relationship between early environmental exposures and epigenetic changes associated with childhood asthma. Increased methylation in this region of nasal epithelial cells may affect antigen presentation and contribute to immune dysregulation. The findings do not establish a causal relationship between air pollution, DNA methylation changes and asthma development, but point to a potential epigenetic mechanism warranting further investigation.",
+  "key_quote": "",
+  "tags": [
+    "asthma",
+    "air-pollution",
+    "paediatrics"
+  ],
+  "people": [
+    "Chun Y"
+  ],
+  "for_patients": "A study of children in the New York area found that exposure to air pollution before and just after birth was linked to chemical changes in airway cells in children with asthma. It does not show that pollution causes asthma.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T17:17:25+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.emjreviews.com/allergy-immunology/news/early-air-pollution-linked-to-childhood-asthma-dna-changes/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:ebf5a0ab3edbe716",
+    "source": "rss",
+    "url": "https://www.emjreviews.com/allergy-immunology/news/early-air-pollution-linked-to-childhood-asthma-dna-changes/",
+    "title": "Early Air Pollution Linked to Childhood Asthma DNA Changes",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T15:05:06+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

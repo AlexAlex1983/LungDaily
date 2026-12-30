@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-16T14:30:38+00:00",
-    "id": "rss:1d0f53968bc50673",
-    "kind": "thin",
-    "score": 8.0,
-    "source": "rss",
-    "author": "UNECE",
-    "title": "UNECE Air Convention Parties adopt updated guidance to cut air pollution from transport",
-    "url": "https://unece.org/environment/press/unece-air-convention-parties-adopt-updated-guidance-cut-air-pollution-transport",
-    "why": "source too thin (14 words of text)"
-  },
-  {
-    "at": "2026-12-16T14:31:35+00:00",
-    "id": "x:2133200617111765388",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "European Respiratory Journal: Neonatal pulmonary hypertension is not a single diagnosis but a time-dependent spectrum of evolving physiological phenotypes; clas",
-    "url": "https://x.com/ERSpublications/status/2133200617111765388",
-    "why": "writer: Single-sentence teaser with no study details, data or methods."
-  },
-  {
-    "at": "2026-12-16T17:11:24+00:00",
-    "id": "rss:b77e8ddf37bc4f29",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "News-Medical",
-    "title": "Study reveals shifting asthma burden across China over three decades",
-    "url": "https://www.news-medical.net/news/20261216/Study-reveals-shifting-asthma-burden-across-China-over-three-decades.aspx",
-    "why": "source too thin (12 words of text)"
-  },
-  {
-    "at": "2026-12-16T17:11:28+00:00",
-    "id": "x:2133230835998302707",
-    "kind": "writer",
-    "score": 6.0,
-    "source": "x",
-    "author": "ERS publications",
-    "title": "ERJ Open Res: Physiological quotients showed prognostic performance comparable to GLI-based metrics for mortality and modestly improved prediction of respirator",
-    "url": "https://x.com/ERSpublications/status/2133230835998302707",
-    "why": "writer: Single-sentence teaser; no methods, population or figures for an article"
-  },
-  {
     "at": "2026-12-16T20:13:37+00:00",
     "id": "x:2133253322773614843",
     "kind": "writer",
@@ -768,5 +724,27 @@
     "title": "ERR: Biologics increased the likelihood of achieving clinical remission in asthma compared with placebo. However, remission rates varied by remission definition",
     "url": "https://x.com/ERSpublications/status/2138274010379014359",
     "why": "writer: Tweet gives only three general findings; too thin for an article"
+  },
+  {
+    "at": "2026-12-30T17:17:16+00:00",
+    "id": "x:2138304213264338966",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "Data from a multicentre sleep clinic cohort suggest that combining sleep apnoea-specific hypoxic burden with event-related heart rate response from sleep studie",
+    "url": "https://x.com/ERSpublications/status/2138304213264338966",
+    "why": "writer: Single-sentence teaser with no data, journal or study details."
+  },
+  {
+    "at": "2026-12-30T17:17:19+00:00",
+    "id": "x:2138289045859905875",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "x",
+    "author": "CHEST",
+    "title": "Original research shows that shape-sensing robotic-assisted bronchoscopy may provide a diagnostic yield for biomarker identification comparable with CT scan-gui",
+    "url": "https://x.com/accpchest/status/2138289045859905875",
+    "why": "writer: Single-sentence journal teaser with no data, design or authors"
   }
 ]

@@ -6983,5 +6983,57 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-gold-releases-2027-pocket-guide-with-updates-on-early-copd-biologics-m",
+    "headline": "GOLD releases 2027 Pocket Guide with updates on early COPD, biologics, multimorbidity and AI",
+    "dek": "The Global Initiative for Chronic Obstructive Lung Disease has published its updated pocket guide, drawing on the GOLD 2027 Report, with revised treatment recommendations and expanded spirometry guidance.",
+    "body": "The Global Initiative for Chronic Obstructive Lung Disease (GOLD) has released its 2027 Pocket Guide to COPD Diagnosis, Management, and Prevention, developed from the GOLD 2027 Report. According to the guide, COPD is now one of the top three causes of death worldwide, with nearly 90% of deaths occurring in low- and middle-income countries.\n\nGOLD's summary of changes states that the 2027 report incorporates 150 new references and 12 additional figures. The edition refines definitions of early COPD, mild COPD, COPD in young people and pre-COPD, with greater emphasis on identifying people at risk before significant airflow limitation becomes established. GOLD recommends considering COPD in people with breathlessness, chronic cough, sputum production, recurrent lower respiratory tract infections or relevant risk-factor exposure. Post-bronchodilator spirometry showing an FEV1/FVC ratio below 0.70 remains mandatory to establish the diagnosis, while pre-bronchodilator spirometry may be used to help exclude COPD. The report also expands its discussion of spirometric criteria, wider use of spirometry and the role of computed tomography.\n\nThe report adds information on emerging biologic treatments, including trials of therapies targeting the interleukin-33 (IL-33) pathway, which have drawn attention for their potential to reduce moderate-to-severe exacerbations. GOLD stresses that trial evidence should be distinguished from established recommendations, and that biologics not yet approved for COPD are not included as routine options in its pharmacological treatment algorithm.\n\nThe guide also gives greater weight to multimorbidity. It lists cardiovascular disease, osteoporosis, sarcopenia, depression, anxiety and lung cancer among common associated conditions, and notes they can independently affect health status, hospital admissions and mortality. It highlights an increased risk of major cardiovascular events during, and for up to one year after, a moderate or severe exacerbation.",
+    "key_quote": "post-bronchodilator spirometry demonstrating an FEV1/FVC ratio below 0.70 remains mandatory to establish the diagnosis",
+    "tags": [
+      "copd",
+      "guidelines",
+      "therapeutics",
+      "diagnostics",
+      "ai"
+    ],
+    "people": [],
+    "for_patients": "An updated international COPD guide for clinicians has been published. It covers identifying COPD earlier, treatment options, and managing other conditions, such as heart disease, that often occur alongside COPD.",
+    "category": "research",
+    "score": 9.0,
+    "created_at": "2026-12-30T17:17:14+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Attribution: the article says \"GOLD stresses that trial evidence should be distinguished from established recommendations.\" In the source this sentence (\"However, emerging trial evidence should be distinguished...\") is not attributed to GOLD. It reads as the outlet's own commentary, so the article credits GOLD with words the source does not give it.",
+        "The headline and the \"ai\" tag promise updates on AI, but the body says nothing about AI. A reader learns nothing about what the guide says on it, so the headline overstates what the article delivers."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://medicaldialogues.in/pulmonology/news/gold-2027-pocket-guide-released-key-clinical-updates-in-copd-diagnosis-biologics-multimorbidity-and-ai-186273"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:4245ae242a87ba0e",
+      "source": "rss",
+      "url": "https://medicaldialogues.in/pulmonology/news/gold-2027-pocket-guide-released-key-clinical-updates-in-copd-diagnosis-biologics-multimorbidity-and-ai-186273",
+      "title": "GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and...",
+      "author_name": "Medical Dialogues",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-30T15:00:44+00:00",
+      "extra": {
+        "feed": "Google News — COPD",
+        "page_fetched": true,
+        "authors": [
+          {
+            "name": "Dr. Kamal Kant Kohli",
+            "affil": ""
+          }
+        ]
+      }
+    },
+    "status": "held"
   }
 ]

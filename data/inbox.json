@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "rss:5fef91fff8ae8916",
+    "source": "rss",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaSENuWTZ6a2dRUDVvZmctWGVQY3JEamNMa1JIQWMxMGtjTmNGYjBQNjZmWk9qdEtSOTMtc0RvcFFVQ0ZZVWw3WFJ6ZkJCdWh5QVB5S0FEUWhjNkhqY1MzeXB1MEI0ZHNEOUtmdW15NFB2T2k4NFpjX2dhTkJfWDFCSjdvT09LeDJzbVJQQXhnWm9GTkVpclJINjJLV0V1SjhIUUk?oc=5",
+    "title": "Antiviral Response Linked to Milder Asthma Attacks in Children",
+    "text": "Antiviral Response Linked to Milder Asthma Attacks in Children EMJ",
+    "author_name": "EMJ",
+    "author_handle": "",
+    "author_url": "",
+    "author_headline": "",
+    "published_at": "2026-12-30T15:35:29+00:00",
+    "metrics": {
+      "likes": 0,
+      "reposts": 0,
+      "comments": 0
+    },
+    "extra": {
+      "feed": "Google News — asthma"
+    },
+    "collected_at": "2026-12-30T17:16:33+00:00",
+    "triage": {
+      "score": 7.0,
+      "category": "research",
+      "author_type": "media",
+      "duplicate": false,
+      "reason": "Study linking antiviral response to milder childhood asthma attacks",
+      "at": "2026-12-30T17:16:49+00:00"
+    }
+  }
+]
