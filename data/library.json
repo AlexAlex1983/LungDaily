@@ -472,7 +472,8 @@
     "2026-12-29-report-warns-indoor-cooking-smoke-and-other-pollutants-raise-lung-canc": "tobacco/tobacco-01.jpg",
     "2026-12-30-ensartinib-extends-progression-free-survival-over-crizotinib-in-final": "ctscan/ctscan-04.jpg",
     "2026-12-30-targeted-physiotherapy-for-breathing-pattern-disorder-is-feasible-in-d": "research/research-18.jpg",
-    "2026-12-30-pulmonary-fibrosis-foundation-group-proposes-wider-definition-of-famil": "cells/cells-04.jpg"
+    "2026-12-30-pulmonary-fibrosis-foundation-group-proposes-wider-definition-of-famil": "cells/cells-04.jpg",
+    "2026-12-30-european-lung-foundation-publishes-recording-of-2026-antimicrobial-res": "events/events-14.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -704,7 +705,8 @@
     "cells/cells-13.jpg": 421,
     "xray/xray-07.jpg": 446,
     "events/events-08.jpg": 457,
-    "lungs/lungs-01.jpg": 459
+    "lungs/lungs-01.jpg": 459,
+    "events/events-14.jpg": 474
   },
-  "counter": 473
+  "counter": 474
 }
