@@ -6935,5 +6935,53 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-yael-bensoussan-usf-laryngologist-develops-ai-app-to-screen-for-strido",
+    "headline": "Yael Bensoussan: USF laryngologist develops AI app to screen for stridor",
+    "dek": "The USF Health physician created the Stridor App, which analyses a short voice and breathing recording, after a patient's long path to diagnosis, WUSF reported.",
+    "body": "Dr Yael Bensoussan, a laryngologist at the University of South Florida, has developed an AI-powered app that screens for stridor, according to WUSF. She is associate professor of otolaryngology at the USF Health Morsani College of Medicine and directs the USF Health Voice Center and the Institute for Voice and Hearing Innovation.\n\nThe Stridor App asks a person to read a sentence and take a few breaths. An algorithm then determines whether stridor, a high-pitched breathing sound caused by an airway obstruction, is present. USF Health said the app could help diagnose airway abnormalities sooner.\n\nBensoussan was inspired by her patient Jennifer Murphy, who was told for years that she had allergies or asthma. After about a 10-month wait, Murphy saw Bensoussan, who diagnosed idiopathic subglottic stenosis, a rare airway-narrowing disease. Murphy had surgery within a month of her first appointment.\n\nBensoussan said people with the condition are often misdiagnosed, sometimes being told it is anxiety, reflux or asthma. She said patients have often been misdiagnosed for two to five years by the time they reach her.",
+    "key_quote": "We call it the Darth Vader breathing for people who don't know the medical words",
+    "tags": [
+      "ai",
+      "diagnostics",
+      "primary-care"
+    ],
+    "people": [
+      "Yael Bensoussan",
+      "Jennifer Murphy",
+      "Shrramana Ganesh Sudhakar"
+    ],
+    "for_patients": "Researchers at the University of South Florida have built an app that listens to a short recording of a person's voice and breathing to check for stridor, a high-pitched breathing sound linked to a blocked airway. It is intended to help find airway problems sooner.",
+    "category": "voices",
+    "score": 9.5,
+    "created_at": "2026-12-30T15:57:28+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The body says \"USF Health said the app could help diagnose airway abnormalities sooner.\" In the source, that is WUSF's own framing in the lede, and no USF Health statement is quoted. The claim is attributed to the wrong party."
+      ]
+    },
+    "embed": {
+      "type": "link",
+      "url": "https://wusf.org/health-news-florida/2026-12-30/new-ai-powered-app-usf-helps-detect-breathing-disorders"
+    },
+    "mentions": [],
+    "source": {
+      "id": "rss:submitted-e98ae1cec5c6ec10",
+      "source": "rss",
+      "url": "https://wusf.org/health-news-florida/2026-12-30/new-ai-powered-app-usf-helps-detect-breathing-disorders",
+      "title": "New AI-powered app from USF helps detect breathing disorders",
+      "author_name": "WUSF",
+      "author_handle": "",
+      "author_url": "",
+      "published_at": "2026-12-30T10:00:00",
+      "extra": {
+        "feed": "Submitted",
+        "submitted": true,
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
