@@ -474,11 +474,12 @@
     "2026-12-30-targeted-physiotherapy-for-breathing-pattern-disorder-is-feasible-in-d": "research/research-18.jpg",
     "2026-12-30-pulmonary-fibrosis-foundation-group-proposes-wider-definition-of-famil": "cells/cells-04.jpg",
     "2026-12-30-european-lung-foundation-publishes-recording-of-2026-antimicrobial-res": "events/events-14.jpg",
-    "2026-12-30-early-life-air-pollution-linked-to-airway-dna-methylation-changes-in-c": "asthma/asthma-13.jpg"
+    "2026-12-30-early-life-air-pollution-linked-to-airway-dna-methylation-changes-in-c": "asthma/asthma-13.jpg",
+    "2026-12-30-josh-farkas-cdt-trials-mostly-test-tpa-against-heparin-not-catheter-de": "research/research-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
-    "research/research-08.jpg": 348,
+    "research/research-08.jpg": 476,
     "globe/globe-06.jpg": 381,
     "cells/cells-08.jpg": 434,
     "globe/globe-13.jpg": 383,
@@ -709,5 +710,5 @@
     "lungs/lungs-01.jpg": 459,
     "events/events-14.jpg": 474
   },
-  "counter": 475
+  "counter": 476
 }
