@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T02:10:03+00:00",
+  "fetched_at": "2026-12-30T00:51:58+00:00",
   "groups": [
     {
       "slug": "copd",
@@ -359,6 +359,20 @@
       "label": "Lung cancer",
       "rows": [
         {
+          "nct": "NCT08017828",
+          "title": "Combined Pulmonary Fibrosis and Emphysema (CPFE) and Lung Cancer",
+          "phase": "—",
+          "sponsor": "Dan Liu",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-29",
+          "status": "RECRUITING",
+          "enrollment": 240,
+          "url": "https://clinicaltrials.gov/study/NCT08017828"
+        },
+        {
           "nct": "NCT08013499",
           "title": "A Study of KT-300 in Adults With Advanced Solid Tumors That Have a RAS Mutation",
           "phase": "Phase 1",
@@ -371,20 +385,6 @@
           "status": "RECRUITING",
           "enrollment": 60,
           "url": "https://clinicaltrials.gov/study/NCT08013499"
-        },
-        {
-          "nct": "NCT08013265",
-          "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
-          "phase": "—",
-          "sponsor": "R3 Stem Cell",
-          "countries": [
-            "United States"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-28",
-          "status": "RECRUITING",
-          "enrollment": 12000,
-          "url": "https://clinicaltrials.gov/study/NCT08013265"
         },
         {
           "nct": "NCT08010418",
@@ -401,6 +401,20 @@
           "url": "https://clinicaltrials.gov/study/NCT08010418"
         },
         {
+          "nct": "NCT08013265",
+          "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
+          "phase": "—",
+          "sponsor": "R3 Stem Cell",
+          "countries": [
+            "United States"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-28",
+          "status": "RECRUITING",
+          "enrollment": 12000,
+          "url": "https://clinicaltrials.gov/study/NCT08013265"
+        },
+        {
           "nct": "NCT08008468",
           "title": "Non-Pharmacological Management of Episodic Dyspnea in Patients With Advanced Lung Cancer",
           "phase": "N/A",
@@ -413,34 +427,6 @@
           "status": "RECRUITING",
           "enrollment": 110,
           "url": "https://clinicaltrials.gov/study/NCT08008468"
-        },
-        {
-          "nct": "NCT08001994",
-          "title": "Fast Analysis and Surgical Treatment - Thorax",
-          "phase": "N/A",
-          "sponsor": "University Hospital, Strasbourg, France",
-          "countries": [
-            "France"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-18",
-          "status": "RECRUITING",
-          "enrollment": 20,
-          "url": "https://clinicaltrials.gov/study/NCT08001994"
-        },
-        {
-          "nct": "NCT08003970",
-          "title": "Efficacy and Safety of LK101 Injection in Advanced Solid Tumors",
-          "phase": "Phase 2",
-          "sponsor": "Beijing Likang Life Science and Tech Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-18",
-          "status": "RECRUITING",
-          "enrollment": 276,
-          "url": "https://clinicaltrials.gov/study/NCT08003970"
         },
         {
           "nct": "NCT08002371",
@@ -460,6 +446,48 @@
           "status": "RECRUITING",
           "enrollment": 506,
           "url": "https://clinicaltrials.gov/study/NCT08002371"
+        },
+        {
+          "nct": "NCT08003970",
+          "title": "Efficacy and Safety of LK101 Injection in Advanced Solid Tumors",
+          "phase": "Phase 2",
+          "sponsor": "Beijing Likang Life Science and Tech Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-18",
+          "status": "RECRUITING",
+          "enrollment": 276,
+          "url": "https://clinicaltrials.gov/study/NCT08003970"
+        },
+        {
+          "nct": "NCT08001994",
+          "title": "Fast Analysis and Surgical Treatment - Thorax",
+          "phase": "N/A",
+          "sponsor": "University Hospital, Strasbourg, France",
+          "countries": [
+            "France"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-18",
+          "status": "RECRUITING",
+          "enrollment": 20,
+          "url": "https://clinicaltrials.gov/study/NCT08001994"
+        },
+        {
+          "nct": "NCT07994324",
+          "title": "A Study on the Efficacy of Chlorella and Turmeric Drink Combination in Improving Pulmonary Function and Nodules",
+          "phase": "N/A",
+          "sponsor": "Second Affiliated Hospital of Wenzhou Medical University",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-15",
+          "status": "RECRUITING",
+          "enrollment": 100,
+          "url": "https://clinicaltrials.gov/study/NCT07994324"
         },
         {
           "nct": "NCT07994740",
@@ -490,20 +518,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07994727"
         },
         {
-          "nct": "NCT07994324",
-          "title": "A Study on the Efficacy of Chlorella and Turmeric Drink Combination in Improving Pulmonary Function and Nodules",
-          "phase": "N/A",
-          "sponsor": "Second Affiliated Hospital of Wenzhou Medical University",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-15",
-          "status": "RECRUITING",
-          "enrollment": 100,
-          "url": "https://clinicaltrials.gov/study/NCT07994324"
-        },
-        {
           "nct": "NCT07989917",
           "title": "Perioperative Continuous Glucose Monitoring During Major Thoracic Surgery",
           "phase": "—",
@@ -516,20 +530,6 @@
           "status": "RECRUITING",
           "enrollment": 200,
           "url": "https://clinicaltrials.gov/study/NCT07989917"
-        },
-        {
-          "nct": "NCT07984470",
-          "title": "PRISM: Predicting Outcomes After Surgery for Bile Duct Cancer in the Liver",
-          "phase": "—",
-          "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-12-09",
-          "status": "RECRUITING",
-          "enrollment": 4000,
-          "url": "https://clinicaltrials.gov/study/NCT07984470"
         }
       ]
     },
@@ -537,6 +537,20 @@
       "slug": "ild",
       "label": "ILD & pulmonary fibrosis",
       "rows": [
+        {
+          "nct": "NCT08017828",
+          "title": "Combined Pulmonary Fibrosis and Emphysema (CPFE) and Lung Cancer",
+          "phase": "—",
+          "sponsor": "Dan Liu",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-29",
+          "status": "RECRUITING",
+          "enrollment": 240,
+          "url": "https://clinicaltrials.gov/study/NCT08017828"
+        },
         {
           "nct": "NCT08013265",
           "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
@@ -650,20 +664,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07930221"
         },
         {
-          "nct": "NCT07924462",
-          "title": "Chronic Respiratory Disease Participant Engagement Study",
-          "phase": "—",
-          "sponsor": "Richmond Research Institute",
-          "countries": [
-            "United Kingdom"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-09",
-          "status": "RECRUITING",
-          "enrollment": 500,
-          "url": "https://clinicaltrials.gov/study/NCT07924462"
-        },
-        {
           "nct": "NCT07926321",
           "title": "A Study to Test Whether BI 3810477 Helps People With Idiopathic Pulmonary Fibrosis When Taken With or Without Standard Treatment",
           "phase": "Phase 2",
@@ -683,6 +683,20 @@
           "url": "https://clinicaltrials.gov/study/NCT07926321"
         },
         {
+          "nct": "NCT07924462",
+          "title": "Chronic Respiratory Disease Participant Engagement Study",
+          "phase": "—",
+          "sponsor": "Richmond Research Institute",
+          "countries": [
+            "United Kingdom"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-09",
+          "status": "RECRUITING",
+          "enrollment": 500,
+          "url": "https://clinicaltrials.gov/study/NCT07924462"
+        },
+        {
           "nct": "NCT07919015",
           "title": "Real-world Study of Nerandomilast in Patients With Idiopathic Pulmonary Fibrosis and Progressive Pulmonary Fibrosis",
           "phase": "—",
@@ -695,20 +709,6 @@
           "status": "RECRUITING",
           "enrollment": 70,
           "url": "https://clinicaltrials.gov/study/NCT07919015"
-        },
-        {
-          "nct": "NCT07903792",
-          "title": "Diagnostic Value of Oropharyngeal Suction and Effect of Respiratory Physiotherapy on the Detection of Microorganisms in the Pediatric Patient",
-          "phase": "N/A",
-          "sponsor": "Corporacion Parc Tauli",
-          "countries": [
-            "Spain"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-10-29",
-          "status": "RECRUITING",
-          "enrollment": 196,
-          "url": "https://clinicaltrials.gov/study/NCT07903792"
         }
       ]
     },
@@ -787,20 +787,6 @@
           "url": "https://clinicaltrials.gov/study/NCT07924462"
         },
         {
-          "nct": "NCT07915024",
-          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
-          "phase": "Phase 1",
-          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-11-04",
-          "status": "RECRUITING",
-          "enrollment": 47,
-          "url": "https://clinicaltrials.gov/study/NCT07915024"
-        },
-        {
           "nct": "NCT07915011",
           "title": "Investigation of Pharmacokinetics, Safety of HSK31858 in Subjects With Renal Impairment",
           "phase": "Phase 1",
@@ -813,6 +799,20 @@
           "status": "RECRUITING",
           "enrollment": 24,
           "url": "https://clinicaltrials.gov/study/NCT07915011"
+        },
+        {
+          "nct": "NCT07915024",
+          "title": "Phase 1 Study to Assess the Effects of HSK31858 on the QT/QTc Interval in Healthy Chinese Participants",
+          "phase": "Phase 1",
+          "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+          "countries": [
+            "China"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-11-04",
+          "status": "RECRUITING",
+          "enrollment": 47,
+          "url": "https://clinicaltrials.gov/study/NCT07915024"
         },
         {
           "nct": "NCT07913009",
@@ -890,6 +890,20 @@
       "slug": "tb",
       "label": "Tuberculosis",
       "rows": [
+        {
+          "nct": "NCT08017750",
+          "title": "Comparison of Three Bronchoscopic Sampling Techniques in Suspected Pulmonary Tuberculosis",
+          "phase": "N/A",
+          "sponsor": "Central TB Research Institute",
+          "countries": [
+            "Russia"
+          ],
+          "n_countries": 1,
+          "first_posted": "2026-12-29",
+          "status": "RECRUITING",
+          "enrollment": 107,
+          "url": "https://clinicaltrials.gov/study/NCT08017750"
+        },
         {
           "nct": "NCT08014071",
           "title": "Bronchial Washing Versus Mini-BAL Versus BAL in Suspected Pulmonary Tuberculosis",
@@ -1043,20 +1057,6 @@
           "status": "RECRUITING",
           "enrollment": 10,
           "url": "https://clinicaltrials.gov/study/NCT07830771"
-        },
-        {
-          "nct": "NCT07811518",
-          "title": "Latent Infection Freshmen Tracking for Tuberculosis",
-          "phase": "Phase 4",
-          "sponsor": "Affiliated Hospital of Nantong University",
-          "countries": [
-            "China"
-          ],
-          "n_countries": 1,
-          "first_posted": "2026-09-10",
-          "status": "RECRUITING",
-          "enrollment": 3000,
-          "url": "https://clinicaltrials.gov/study/NCT07811518"
         }
       ]
     }
