@@ -1683,5 +1683,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-29T10:00:26+00:00"
+  },
+  "2026-12-30-ensartinib-extends-progression-free-survival-over-crizotinib-in-final": {
+    "kind": "readout",
+    "body": "",
+    "subject": "eXalt3",
+    "condition": "ALK-positive non-small cell lung cancer",
+    "country": "",
+    "outcome": "results reported",
+    "date": "2026-12-30",
+    "date_basis": "reported",
+    "v": 1,
+    "at": "2026-12-30T06:00:27+00:00"
   }
 }
