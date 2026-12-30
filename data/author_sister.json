@@ -1940,6 +1940,106 @@
       "linkedin_name": "Phuc Le",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:pPWg2bRbSP": {
+      "linkedin_name": "Irl Hirsch",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:-0UQALNKkB": {
+      "linkedin_name": "Ramzi Ajjan",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:O1nWlt9DP_": {
+      "linkedin_name": "Elena Gamarra",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:c34zjZxIzw": {
+      "linkedin_name": "Antonio Bellasi",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:twjAoFPK-r": {
+      "linkedin_name": "John Chen, CSP®, CPE®",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:B79vGu6NK5": {
+      "linkedin_name": "Dr. Suyog Mehta",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:j1Yxfb5vgW": {
+      "linkedin_name": "Richa Giri",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:hATti61h1j": {
+      "linkedin_name": "ADITYA BARI",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:-vNkE3qo5w": {
+      "linkedin_name": "Lauren Oshman",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:_vjyJHgCOQ": {
+      "linkedin_name": "Mark Fendrick",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:kAnxxcdi0N": {
+      "linkedin_name": "Lynn Sutfin",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:2pl6Tr3ceq": {
+      "linkedin_name": "Ramu Vathenen",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:x4VyMj5eu2": {
+      "linkedin_name": "Parizad Avari",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:hdkAfEo3tB": {
+      "linkedin_name": "Monika Reddy",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:ZJ94i5R17w": {
+      "linkedin_name": "Lalantha Leelarathna",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:NFrI_K5_Ps": {
+      "linkedin_name": "Pantelis Georgiou",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:2nYCRju5sI": {
+      "linkedin_name": "Manan  Pancholy",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:b9FICdiMwG": {
+      "linkedin_name": "Shylaja Srinivasan",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:emIpi616NY": {
+      "linkedin_name": "Saher Daredia",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:FfwLgtRQj5": {
+      "linkedin_name": "Cindy Huang",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -2246,6 +2346,114 @@
     "urn:li:person:PDO1rDirbU": {
       "linkedin_name": "John Chen, CSP®, CPE®",
       "affils": []
+    },
+    "urn:li:person:yJVvdZ9CKY": {
+      "linkedin_name": "Elena Gamarra",
+      "affils": [
+        "Servizio di Endocrinologia e Diabetologia, Dipartimento di Medicina, Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland"
+      ]
+    },
+    "urn:li:person:n5OVyIVBR_": {
+      "linkedin_name": "Antonio Bellasi",
+      "affils": [
+        "Facoltà di Scienze Biomediche, Università della Svizzera Italiana (USI), Lugano, Switzerland"
+      ]
+    },
+    "urn:li:person:KagAry0777": {
+      "linkedin_name": "Irl Hirsch",
+      "affils": [
+        "University of Washington School of Medicine, Seattle, Washington, USA"
+      ]
+    },
+    "urn:li:person:7FfIHniZLl": {
+      "linkedin_name": "Ramzi Ajjan",
+      "affils": [
+        "University of Leeds, Leeds, United Kingdom"
+      ]
+    },
+    "urn:li:person:E7KmZ43Tjb": {
+      "linkedin_name": "Shylaja Srinivasan",
+      "affils": [
+        "Division of Pediatric Endocrinology, Department of Pediatrics, University of California, San Francisco, San Francisco, CA"
+      ]
+    },
+    "urn:li:person:Pb89IdzaML": {
+      "linkedin_name": "Saher Daredia",
+      "affils": [
+        "School of Public Health, University of California, Berkeley, Berkeley, CA"
+      ]
+    },
+    "urn:li:person:zgU0CI-2Ap": {
+      "linkedin_name": "Cindy Huang",
+      "affils": [
+        "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA"
+      ]
+    },
+    "urn:li:person:iwtaAhMtBA": {
+      "linkedin_name": "Manan  Pancholy",
+      "affils": [
+        "Brown University, Providence, Rhode Island"
+      ]
+    },
+    "urn:li:person:vPpZ8WaNKu": {
+      "linkedin_name": "Ramu Vathenen",
+      "affils": [
+        "Department of Metabolism, Digestion, and Reproduction, Imperial College London, Hammersmith Hospital, London, United Kingdom"
+      ]
+    },
+    "urn:li:person:0C7Gaw5zZl": {
+      "linkedin_name": "Parizad Avari",
+      "affils": [
+        "Department of Metabolism, Digestion, and Reproduction, Imperial College London, Hammersmith Hospital, London, United Kingdom"
+      ]
+    },
+    "urn:li:person:gCxPE1Lt3h": {
+      "linkedin_name": "Monika Reddy",
+      "affils": [
+        "Department of Metabolism, Digestion, and Reproduction, Imperial College London, Hammersmith Hospital, London, United Kingdom"
+      ]
+    },
+    "urn:li:person:mlVhfbrkP2": {
+      "linkedin_name": "Lalantha Leelarathna",
+      "affils": [
+        "Department of Metabolism, Digestion, and Reproduction, Imperial College London, Hammersmith Hospital, London, United Kingdom"
+      ]
+    },
+    "urn:li:person:ihNO8Qbgsb": {
+      "linkedin_name": "Pantelis Georgiou",
+      "affils": [
+        "Department of Electrical and Electronic Engineering, Imperial College London, London, United Kingdom"
+      ]
+    },
+    "urn:li:person:ImFIPhIpGj": {
+      "linkedin_name": "Lauren Oshman",
+      "affils": []
+    },
+    "urn:li:person:_zsDQuuatF": {
+      "linkedin_name": "Mark Fendrick",
+      "affils": []
+    },
+    "urn:li:person:fTpZqPkXr3": {
+      "linkedin_name": "Lynn Sutfin",
+      "affils": []
+    },
+    "urn:li:person:lS0FLbloof": {
+      "linkedin_name": "Dr. Suyog Mehta",
+      "affils": [
+        "Sun Pharma Laboratories Limited, Mumbai, India"
+      ]
+    },
+    "urn:li:person:WLZaI9-wf0": {
+      "linkedin_name": "Richa Giri",
+      "affils": [
+        "Ganesh Shankar Vidyarthi Memorial Medical College, Kanpur, India"
+      ]
+    },
+    "urn:li:person:G3-FOU-bS9": {
+      "linkedin_name": "ADITYA BARI",
+      "affils": [
+        "Pulse Multispeciality Hospital, Pune, India"
+      ]
     }
   }
 }

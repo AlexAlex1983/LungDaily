@@ -856,5 +856,63 @@
   },
   "urn:li:person:sTR82usLPU": {
     "checked": true
+  },
+  "urn:li:person:1tGIBIJHRk": {
+    "affils": [
+      "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+    ]
+  },
+  "urn:li:person:AM_F9W5m5O": {
+    "affils": [
+      "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+    ]
+  },
+  "urn:li:person:2M0Mb5XwrL": {
+    "checked": true
+  },
+  "urn:li:person:zWq7aLe9VP": {
+    "affils": [
+      "NUTRIM, Institute for Nutrition and Translational Research in Metabolism, Maastricht, the Netherlands"
+    ]
+  },
+  "urn:li:person:8RflPHBSxC": {
+    "affils": [
+      "Cátedra de Salud Respiratoria, University of Barcelona, Barcelona, Spain"
+    ]
+  },
+  "urn:li:person:6AJE8fxY-6": {
+    "affils": [
+      "Ludwig Boltzmann Institute for Lung Health, Vienna, Austria"
+    ]
+  },
+  "urn:li:person:hBP6nMcbMA": {
+    "affils": [
+      "Division of Pulmonary, Critical Care & Sleep Medicine, Yale University, New Haven, CT"
+    ]
+  },
+  "urn:li:person:a5MI5Wmy8R": {
+    "affils": [
+      "University of South Florida, Tampa General Hospital, Tampa, FL"
+    ]
+  },
+  "urn:li:person:DlUAI0fXt3": {
+    "affils": [
+      "Division of Pulmonary and Critical Care, Loyola University Chicago, Stritch School of Medicine, Maywood, IL"
+    ]
+  },
+  "urn:li:person:Tv66bh7se1": {
+    "affils": [
+      "Division of Allergy, Pulmonary, and Critical Care Medicine, Vanderbilt University Medical Center, Nashville, TN"
+    ]
+  },
+  "urn:li:person:FCAFeQ6FAj": {
+    "affils": [
+      "Pulmonary Fibrosis Foundation, Chicago, IL"
+    ]
+  },
+  "urn:li:person:jNsvDmKDy2": {
+    "affils": [
+      "Pulmonary Fibrosis Foundation, Chicago, IL"
+    ]
   }
 }
