@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Wednesday, 30 December 2026 – Morning edition",
+  "items": [
+    {
+      "title": "Airway profiles tied to severity of asthma flares in kids",
+      "url": "https://www.medscape.com/viewarticle/nasal-transcriptomics-link-type-2-epithelial-signature-2026a1001e8y",
+      "publisher": "Medscape",
+      "published_date": "2026-12-29",
+      "topic": "asthma",
+      "summary": "In children treated in the emergency department for asthma exacerbations, high type 1 antiviral airway activity on nasal-swab transcriptomics was linked to milder episodes, while type 2 activity showed a non-significant association with greater severity. The study, led by Children's Hospital Colorado, was published in JAMA Pediatrics on 14 December 2026."
+    },
+    {
+      "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+      "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+      "publisher": "Euronews",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "Euronews highlights the health risks of indoor air pollution from cooking smoke, solid fuels and radon. Citing WHO data, it notes household air pollution caused about 2.9 million premature deaths in 2021 and contributes to roughly 11% of adult lung cancer deaths."
+    },
+    {
+      "title": "Kathmandu's air turns toxic as winter pollution crisis deepens",
+      "url": "https://kathmandupost.com/valley/2026/12/27/kathmandu-s-air-turns-toxic-as-winter-pollution-crisis-deepens",
+      "publisher": "The Kathmandu Post",
+      "published_date": "2026-12-27",
+      "topic": "air_pollution",
+      "summary": "Air pollution has worsened sharply across the Kathmandu Valley in the dry season, with persistent cloud cover expected to keep it high. Experts say policy reforms are weakly implemented, and doctors warn of both immediate and long-term health effects, including reduced life expectancy."
+    },
+    {
+      "title": "Verastem reaches preliminary FDA agreement on first-line Phase 3 lung cancer trial design for VS-7375",
+      "url": "https://www.biospace.com/press-releases/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program-and-provides-year-end-portfolio-update",
+      "publisher": "BioSpace (Verastem Oncology press release)",
+      "published_date": "2026-12-28",
+      "topic": "lung_cancer",
+      "summary": "Verastem completed target enrollment in Part A of the TARGET-D 202 trial of its KRAS G12D inhibitor VS-7375 in advanced NSCLC. It reached preliminary agreement with the FDA on a first-line Phase 3 lung cancer trial design, pending Phase 2 dose-optimisation results."
+    }
+  ]
+}
