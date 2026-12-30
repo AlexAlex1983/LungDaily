@@ -1,31 +1,23 @@
 [
   {
-    "id": "rss:5fef91fff8ae8916",
+    "id": "rss:d9032d9304c8c5a7",
     "source": "rss",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaSENuWTZ6a2dRUDVvZmctWGVQY3JEamNMa1JIQWMxMGtjTmNGYjBQNjZmWk9qdEtSOTMtc0RvcFFVQ0ZZVWw3WFJ6ZkJCdWh5QVB5S0FEUWhjNkhqY1MzeXB1MEI0ZHNEOUtmdW15NFB2T2k4NFpjX2dhTkJfWDFCSjdvT09LeDJzbVJQQXhnWm9GTkVpclJINjJLV0V1SjhIUUk?oc=5",
-    "title": "Antiviral Response Linked to Milder Asthma Attacks in Children",
-    "text": "Antiviral Response Linked to Milder Asthma Attacks in Children EMJ",
-    "author_name": "EMJ",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUldqRnVuQ1EwV0RURWFOR1Y0MW0yR0ZGWEVXRXRVVG1OYlVVcDdQMEU4ZWtONER0SVNfTllGZmhLWkxwTkF6QVFudEZBSmJJZS1PczUweVhWU1A5ZmpQRUlldncwQWdOWWFKSlB2eGF5NnA1ZWVIY05kMjJNT0NXSXU3UkFPWjFJN2lpYkxxSkRwZEQ2WVQ4bjdkNmNEMk14V0dWVHdqNjRneEVUWUYyU1E5RjU3TGdvbHhaTWFPRXdIS19GcWJmMlN0dWNaWHlvTEhPRVlrNVNUSVlncEJfUXpONVFZRDIxUkQ5NTExbm9VbGFaNDlGNGlCNmxlUQ?oc=5",
+    "title": "UC Berkeley researchers develop hyperlocal air pollution monitoring tool",
+    "text": "UC Berkeley researchers develop hyperlocal air pollution monitoring tool Daily Cal",
+    "author_name": "Daily Cal",
     "author_handle": "",
     "author_url": "",
     "author_headline": "",
-    "published_at": "2026-12-30T15:35:29+00:00",
+    "published_at": "2026-12-30T13:00:00+00:00",
     "metrics": {
       "likes": 0,
       "reposts": 0,
       "comments": 0
     },
     "extra": {
-      "feed": "Google News — asthma"
+      "feed": "Google News — air pollution studies"
     },
-    "collected_at": "2026-12-30T17:16:33+00:00",
-    "triage": {
-      "score": 7.0,
-      "category": "research",
-      "author_type": "media",
-      "duplicate": false,
-      "reason": "Study linking antiviral response to milder childhood asthma attacks",
-      "at": "2026-12-30T17:16:49+00:00"
-    }
+    "collected_at": "2026-12-30T17:47:04+00:00"
   }
 ]

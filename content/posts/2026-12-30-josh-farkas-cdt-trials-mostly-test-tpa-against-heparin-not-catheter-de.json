@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-30-josh-farkas-cdt-trials-mostly-test-tpa-against-heparin-not-catheter-de",
+  "headline": "Josh Farkas: CDT trials mostly test tPA against heparin, not catheter delivery",
+  "dek": "Josh Farkas said on X that most catheter-directed therapy trials compare heparin with catheter-delivered tPA, so any benefit may come from the drug rather than its local delivery.",
+  "body": "Josh Farkas, a clinician who describes himself as board certified in critical care, pulmonology and neurocritical care, wrote on X that nearly every CDT trial is designed as heparin versus catheter-directed tPA.\n\nIn his view, the CDT group does better solely because of the tPA, and not because the drug is delivered locally through a catheter.\n\nFarkas said that, to his knowledge, STRATIFY is the only randomised controlled trial that compared systemic tPA with the same dose of tPA given locally via catheter. He wrote that this trial found no difference between systemic and local tPA at the same dose.\n\nThe post was a reply to another user and reflects Farkas's own reading of the trial evidence.",
+  "key_quote": "There was no difference between systemic vs. local tPA given at the same dose.",
+  "tags": [
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Josh Farkas"
+  ],
+  "for_patients": "",
+  "category": "voices",
+  "score": 6.0,
+  "created_at": "2026-12-30T17:47:50+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2138327326211424753",
+    "url": "https://x.com/PulmCrit/status/2138327326211424753"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2138327326211424753",
+    "source": "x",
+    "url": "https://x.com/PulmCrit/status/2138327326211424753",
+    "title": "",
+    "author_name": "Josh Farkas MD 💊",
+    "author_handle": "PulmCrit",
+    "author_url": "https://x.com/PulmCrit",
+    "published_at": "2026-12-30T17:32:17+00:00",
+    "extra": {
+      "tweet_id": "2138327326211424753",
+      "query_kind": "voices",
+      "links": [],
+      "author_followers": 65715,
+      "author_id": "873314053"
+    }
+  },
+  "status": "ready"
+}

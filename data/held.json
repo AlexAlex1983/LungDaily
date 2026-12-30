@@ -7035,5 +7035,60 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-copd-patients-with-nasal-symptom-dominant-phenotype-more-likely-to-rep",
+    "headline": "COPD patients with nasal symptom-dominant phenotype more likely to report a recent exacerbation",
+    "dek": "A post by pulmonologist Carlos Andrés Celis-Preciado reports exacerbations in 27.5% of a nasal symptom–dominant group versus 4.9% of a low-burden group.",
+    "body": "Sinonasal symptoms may be linked to exacerbations in people with chronic obstructive pulmonary disease (COPD), according to results shared on X by pulmonologist Carlos Andrés Celis-Preciado.\n\nThe post compared a nasal symptom–dominant phenotype with a low-burden phenotype. In the nasal symptom–dominant group, 27.5% had an exacerbation in the previous year, against 4.9% in the low-burden group. The adjusted odds ratio was 4.81.\n\nCelis-Preciado framed the work as a question: whether sinonasal symptoms are linked to exacerbations in patients with COPD. His post tagged the Respirology account and included a link to the work.\n\nThe figures come from the post alone, which reports the headline comparison and the adjusted odds ratio.",
+    "key_quote": "A nasal symptom–dominant phenotype vs low-burden: 27.5% vs 4.9% had an exacerbation in the previous year (adjusted OR 4.81).",
+    "tags": [
+      "copd",
+      "diagnostics"
+    ],
+    "people": [
+      "Carlos Andrés Celis-Preciado"
+    ],
+    "for_patients": "A study reported that people with COPD whose main symptoms were nasal were more likely to have had a flare-up in the previous year than those with few symptoms: 27.5% versus 4.9%.",
+    "category": "research",
+    "score": 7.0,
+    "created_at": "2026-12-30T17:47:37+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "Thin: the article only restates the single X post. Its figures (27.5% vs 4.9%, adjusted OR 4.81) are all in the headline, dek and key quote. The rest is padding about the post itself: Celis-Preciado 'framed the work as a question', the post 'tagged the Respirology account and included a link', and 'the figures come from the post alone'. A reader learns nothing beyond the headline, such as study design, population or what the phenotypes mean.",
+        "Minor wording: the headline says patients 'report' a recent exacerbation, but the source only says they 'had' an exacerbation in the previous year, with no mention of self-report. The tag 'diagnostics' is also not supported by the source."
+      ]
+    },
+    "embed": {
+      "type": "x",
+      "tweet_id": "2138330240170828040",
+      "url": "https://x.com/pulmonology101/status/2138330240170828040"
+    },
+    "mentions": [
+      "RespirologyAPSR"
+    ],
+    "source": {
+      "id": "x:2138330240170828040",
+      "source": "x",
+      "url": "https://x.com/pulmonology101/status/2138330240170828040",
+      "title": "",
+      "author_name": "Carlos Andrés Celis-Preciado",
+      "author_handle": "pulmonology101",
+      "author_url": "https://x.com/pulmonology101",
+      "published_at": "2026-12-30T17:43:52+00:00",
+      "extra": {
+        "tweet_id": "2138330240170828040",
+        "query_kind": "keywords",
+        "links": [
+          "https://doi.org/10.1002/resp.70341",
+          "https://x.com/pulmonology101/status/2138330240170828040/photo/1"
+        ],
+        "author_followers": 4318,
+        "author_id": "771841009",
+        "page_fetched": true
+      }
+    },
+    "status": "held"
   }
 ]
