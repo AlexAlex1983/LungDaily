@@ -471,7 +471,8 @@
     "2026-12-29-lung-growth-failure-seen-in-4-4-of-children-and-1-7-of-young-adults-in": "research/research-05.jpg",
     "2026-12-29-report-warns-indoor-cooking-smoke-and-other-pollutants-raise-lung-canc": "tobacco/tobacco-01.jpg",
     "2026-12-30-ensartinib-extends-progression-free-survival-over-crizotinib-in-final": "ctscan/ctscan-04.jpg",
-    "2026-12-30-targeted-physiotherapy-for-breathing-pattern-disorder-is-feasible-in-d": "research/research-18.jpg"
+    "2026-12-30-targeted-physiotherapy-for-breathing-pattern-disorder-is-feasible-in-d": "research/research-18.jpg",
+    "2026-12-30-pulmonary-fibrosis-foundation-group-proposes-wider-definition-of-famil": "cells/cells-04.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -666,7 +667,7 @@
     "tobacco/tobacco-07.jpg": 220,
     "lungs/lungs-02.jpg": 222,
     "city/city-04.jpg": 223,
-    "cells/cells-04.jpg": 227,
+    "cells/cells-04.jpg": 473,
     "globe/globe-22.jpg": 231,
     "tobacco/tobacco-03.jpg": 236,
     "cells/cells-10.jpg": 237,
@@ -705,5 +706,5 @@
     "events/events-08.jpg": 457,
     "lungs/lungs-01.jpg": 459
   },
-  "counter": 472
+  "counter": 473
 }
