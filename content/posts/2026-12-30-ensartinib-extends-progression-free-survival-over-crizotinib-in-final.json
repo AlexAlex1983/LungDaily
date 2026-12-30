@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-30-ensartinib-extends-progression-free-survival-over-crizotinib-in-final",
+  "headline": "Ensartinib extends progression-free survival over crizotinib in final eXalt3 results",
+  "dek": "Final phase III data in ALK-positive NSCLC show longer progression-free survival and response duration with ensartinib; the overall survival difference was not significant, according to Stephen V Liu.",
+  "body": "Final results from the phase III eXalt3 study, which compared first-line ensartinib with crizotinib in ALK-positive non-small cell lung cancer (NSCLC), have been published in JTO, according to a post on X by thoracic oncologist Stephen V Liu.\n\nLiu wrote that progression-free survival (PFS) favoured ensartinib, at 29.7 months versus 12.9 months with crizotinib (hazard ratio 0.47). Duration of response (DOR) also favoured ensartinib, at 37.5 months versus 13.1 months.\n\nWith follow-up of 77 months, overall survival (OS) was 74 months with ensartinib and 56 months with crizotinib. Liu reported a hazard ratio of 0.89 for OS and marked the difference as not significant.\n\nLiu is chief of Haematology and Oncology at Georgetown and MedStar Georgetown University Hospital, according to his profile.",
+  "key_quote": "PFS favors ensartinib (29.7 vs 12.9m, HR 0.47) as does DOR (37.5 vs 13.1m).",
+  "tags": [
+    "lung-cancer",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "Stephen V Liu"
+  ],
+  "for_patients": "Final results of a trial in ALK-positive non-small cell lung cancer found that people given ensartinib first went longer without their cancer progressing than those given crizotinib. The difference in overall survival was not statistically significant.",
+  "category": "approvals",
+  "score": 8.0,
+  "created_at": "2026-12-30T05:10:23+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2138033804006576452",
+    "url": "https://x.com/StephenVLiu/status/2138033804006576452"
+  },
+  "mentions": [
+    "JTOonline"
+  ],
+  "source": {
+    "id": "x:2138033804006576452",
+    "source": "x",
+    "url": "https://x.com/StephenVLiu/status/2138033804006576452",
+    "title": "",
+    "author_name": "Stephen V Liu, MD",
+    "author_handle": "StephenVLiu",
+    "author_url": "https://x.com/StephenVLiu",
+    "published_at": "2026-12-29T22:05:56+00:00",
+    "extra": {
+      "tweet_id": "2138033804006576452",
+      "query_kind": "voices",
+      "links": [
+        "https://www.jto.org/article/S1556-0864(26)02920-5/abstract"
+      ],
+      "author_followers": 30995,
+      "author_id": "377425889",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

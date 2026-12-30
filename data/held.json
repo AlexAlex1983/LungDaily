@@ -6882,5 +6882,58 @@
       }
     },
     "status": "held"
+  },
+  {
+    "slug": "2026-12-30-european-lung-foundation-publishes-report-from-amr-patient-conference",
+    "headline": "European Lung Foundation publishes report from AMR Patient Conference 2026",
+    "dek": "The European Lung Foundation said 175 patients, researchers and healthcare professionals took part in a conference on antimicrobial resistance and long-term lung conditions.",
+    "body": "The European Lung Foundation (ELF) has published a report and a recording from its AMR Patient Conference 2026, which it said brought together 175 patients, researchers and healthcare professionals.\n\nIn a LinkedIn post, ELF said the event explored what antimicrobial resistance (AMR) means for people living with long-term lung conditions. According to the organisation, the programme ranged from personal experiences of resistant infections to new research and practical advice on antibiotic use.\n\nELF said the conference highlighted the challenges of AMR and potential solutions.\n\nThe foundation thanked five speakers for sharing their experiences and helping bring patient perspectives into the discussion: Tom Bermingham, Sumit Chakrabarty, Justine Hamaïde, Dimitris Kontopidis and Myriam Van De Velde.\n\nThe conference report and recording are available through a link in the post.",
+    "key_quote": "From personal experiences of resistant infections to new research and practical advice on antibiotic use",
+    "tags": [
+      "global-health",
+      "policy",
+      "equity"
+    ],
+    "people": [
+      "Tom Bermingham",
+      "Sumit Chakrabarty",
+      "Justine Hamaïde",
+      "Dimitris Kontopidis",
+      "Myriam Van De Velde"
+    ],
+    "for_patients": "The European Lung Foundation has published a report and recording from a conference on antimicrobial resistance, where patients shared experiences of resistant infections alongside researchers and healthcare professionals.",
+    "category": "events",
+    "score": 7.0,
+    "created_at": "2026-12-30T05:10:47+00:00",
+    "checker": {
+      "pass": false,
+      "issues": [
+        "The article is thin. It restates a promotional LinkedIn post and adds nothing beyond the headline: the attendance figure, a generic description of the programme (\"personal experiences... new research and practical advice\"), and a list of thanked speakers. It gives no findings, specific advice, session content or speaker roles, so a reader learns almost nothing about AMR in lung conditions.",
+        "The body repeats the same point twice (\"explored what AMR means\" and \"highlighted the challenges of AMR and potential solutions\"), which pads the piece.",
+        "for_patients: it says \"patients shared experiences of resistant infections\", but the source only says the programme included \"personal experiences of resistant infections\" and thanks speakers for bringing patient perspectives. It does not say that patients shared those experiences."
+      ]
+    },
+    "embed": {
+      "type": "linkedin",
+      "embed_url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7543828227799011328",
+      "url": "https://www.linkedin.com/posts/european-lung-foundation_amr-antimicrobialresistance-lunghealth-activity-7543828229279645696-nnDR"
+    },
+    "mentions": [],
+    "source": {
+      "id": "linkedin:7543828229279645696",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/posts/european-lung-foundation_amr-antimicrobialresistance-lunghealth-activity-7543828229279645696-nnDR",
+      "title": "",
+      "author_name": "European Lung Foundation",
+      "author_handle": "",
+      "author_url": "https://www.linkedin.com/company/european-lung-foundation/posts",
+      "published_at": "2026-12-30T00:00:07+00:00",
+      "extra": {
+        "urn": "urn:li:share:7543828227799011328",
+        "embed_url": "",
+        "via": "profiles"
+      }
+    },
+    "status": "held"
   }
 ]

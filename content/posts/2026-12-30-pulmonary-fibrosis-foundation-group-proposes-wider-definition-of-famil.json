@@ -1,0 +1,165 @@
+{
+  "slug": "2026-12-30-pulmonary-fibrosis-foundation-group-proposes-wider-definition-of-famil",
+  "headline": "Pulmonary Fibrosis Foundation group proposes wider definition of familial pulmonary fibrosis",
+  "dek": "A Pulmonary Fibrosis Foundation working group review in Chest argues that interstitial lung abnormalities in relatives should be considered when recognising familial pulmonary fibrosis.",
+  "body": "A Pulmonary Fibrosis Foundation working group has published a narrative review in Chest on familial pulmonary fibrosis (FPF), which it describes as an important but underrecognised subset of fibrotic interstitial lung disease marked by shared genetic susceptibility within families.\n\nFPF has historically been defined by pulmonary fibrosis in two or more biologically related individuals. The authors, including Chad A Newton, Danielle Antin-Ozerkis and Carolyn D Applegate, note that emerging evidence shows interstitial lung abnormalities (ILA) are also common among relatives of people with pulmonary fibrosis. These abnormalities may represent early or preclinical fibrotic lung disease. According to the review, defining FPF only by symptomatic pulmonary fibrosis may therefore underestimate the true spectrum of disease.\n\nThe authors say that incorporating ILA detected in relatives could provide a more biologically and clinically meaningful framework for recognising familial disease. They acknowledge that this broader concept of FPF is still evolving.\n\nThe review summarises current knowledge on the epidemiology, genetic architecture, clinical evaluation and management of FPF. It highlights the importance of systematic family history ascertainment and active clinical and genetic screening of at-risk relatives. The group proposes a practical diagnostic and management framework that combines family history, genetic counselling and testing, and screening for ILA among relatives.\n\nThe authors suggest that viewing FPF as a spectrum, from genetic susceptibility through ILA to clinically manifest pulmonary fibrosis, may improve identification of affected families, enable earlier detection and support more personalised monitoring and treatment for patients and their at-risk relatives.",
+  "key_quote": "Recognizing FPF as a disease spectrum, from genetic susceptibility to ILA to clinically manifest pulmonary fibrosis, may improve identification of affected families",
+  "tags": [
+    "ild",
+    "guidelines",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Chad A Newton",
+    "Danielle Antin-Ozerkis",
+    "Carolyn D Applegate"
+  ],
+  "for_patients": "A review by a pulmonary fibrosis expert group suggests that relatives of people with pulmonary fibrosis may also show early lung changes. The authors propose looking at family history and screening relatives so the disease can be recognised earlier.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T05:10:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254300/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43254300",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254300/",
+    "title": "Updates in Familial Pulmonary Fibrosis: A Pulmonary Fibrosis Foundation Working Group Document.",
+    "author_name": "Chad A Newton, Danielle Antin-Ozerkis, Carolyn D Applegate et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.12.033",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "first_author": "Chad A Newton",
+      "authors": [
+        {
+          "name": "Chad A Newton",
+          "affil": "Division of Pulmonary & Critical Care Medicine, University of Texas Southwestern Medical Center, Dallas, TX"
+        },
+        {
+          "name": "Danielle Antin-Ozerkis",
+          "affil": "Division of Pulmonary, Critical Care & Sleep Medicine, Yale University, New Haven, CT"
+        },
+        {
+          "name": "Carolyn D Applegate",
+          "affil": "Department of Genetic Medicine, Johns Hopkins University School of Medicine, Baltimore, MD"
+        },
+        {
+          "name": "Hayley Barnes",
+          "affil": "Division of Pulmonary, Critical care, Allergy and Sleep Medicine, University of California San Francisco, San Francisco, CA"
+        },
+        {
+          "name": "Elizabeth A Belloli",
+          "affil": "Division of Pulmonary and Critical Care Medicine, University of Michigan, Ann Arbor, MI"
+        },
+        {
+          "name": "Bradford C Bemiss",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Northwestern University, Chicago, IL"
+        },
+        {
+          "name": "Nitin Bhatt",
+          "affil": "Division of Sleep Medicine, Pulmonary Disease, and Critical Care Medicine, The Ohio State University Wexner Medical Center, Columbus, OH"
+        },
+        {
+          "name": "Nicole Davis",
+          "affil": "University of South Florida, Tampa General Hospital, Tampa, FL"
+        },
+        {
+          "name": "Daniel F Dilling",
+          "affil": "Division of Pulmonary and Critical Care, Loyola University Chicago, Stritch School of Medicine, Maywood, IL"
+        },
+        {
+          "name": "Bess Flashner",
+          "affil": "Division of Pulmonary, Critical Care, and Sleep Medicine, Beth Israel Deaconess Medical Center, Boston, MA"
+        },
+        {
+          "name": "Nabeel Hamzeh",
+          "affil": "Division of Pulmonary, Critical Care and Occupational Medicine, University of Iowa Carver College of Medicine, Iowa City, IA"
+        },
+        {
+          "name": "Gary M Hunninghake",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA"
+        },
+        {
+          "name": "Jonathan A Kropski",
+          "affil": "Division of Allergy, Pulmonary, and Critical Care Medicine, Vanderbilt University Medical Center, Nashville, TN"
+        },
+        {
+          "name": "Jamie Lederer",
+          "affil": "Pulmonary Fibrosis Foundation, Chicago, IL"
+        },
+        {
+          "name": "Namrata Patel",
+          "affil": "Division of Pulmonary and Critical Care Medicine, University of Pennsylvania School of Medicine, Philadelphia, PA"
+        },
+        {
+          "name": "Tessy K Paul",
+          "affil": "Division of Pulmonary and Critical Care Medicine, University of Virginia, Charlottesville, VA"
+        },
+        {
+          "name": "Rachana Krishna",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Medical University of South Carolina, Charlston, SC"
+        },
+        {
+          "name": "Ganesh Raghu",
+          "affil": "Center for Interstitial Lung Disease, Division of Pulmonary, Critical Care and Sleep Medicine, Department of Medicine, University of Washington, Seattle, WA"
+        },
+        {
+          "name": "Zeenat Safdar",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Houston Methodist Hospital Lung Center, Houston, TX"
+        },
+        {
+          "name": "Shelley L Schmidt",
+          "affil": "Division of Pulmonary, Critical Care and Sleep Medicine, Corewell Health West, Grand Rapids, MI"
+        },
+        {
+          "name": "Kristen E Schratz",
+          "affil": "Department of Oncology, Johns Hopkins University School of Medicine, Baltimore, MD"
+        },
+        {
+          "name": "Mary Beth Scholand",
+          "affil": "Division of Pulmonary Medicine, University of Utah, Salt Lake City, UT"
+        },
+        {
+          "name": "Jennifer Simokaitis",
+          "affil": "Pulmonary Fibrosis Foundation, Chicago, IL"
+        },
+        {
+          "name": "Janet Talbert",
+          "affil": "Division of Medical Genetics and Genomic Medicine, Vanderbilt University Medical Center, Nashville, TN"
+        },
+        {
+          "name": "Krishna Thavarajah",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Henry Ford Hospital, Detroit, MI"
+        },
+        {
+          "name": "Jennie Vagher",
+          "affil": "Huntsman Cancer Institute, University of Utah, Salt Lake City, UT"
+        },
+        {
+          "name": "David Zhang",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Columbia University, New York, NY"
+        },
+        {
+          "name": "Joyce S Lee",
+          "affil": "Division of Pulmonary, Allergy, and Critical Care Medicine, University of Colorado Denver, Anschutz Medical Campus, Aurora, CO"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-30-targeted-physiotherapy-for-breathing-pattern-disorder-is-feasible-in-d",
+  "headline": "Targeted physiotherapy for breathing pattern disorder is feasible in difficult asthma, feasibility trial finds",
+  "dek": "A randomised feasibility study in Thorax reported high recruitment and completion, with improvements in quality of life and breathlessness measures versus standard care in 30 people with difficult asthma.",
+  "body": "A single-blinded, randomised controlled feasibility trial has assessed a targeted intervention for breathing pattern disorder (BrPD) in people with difficult-to-treat asthma, according to a study published in Thorax. The authors note that BrPD is common in difficult asthma and is associated with worse outcomes, while evidence for its treatment is limited.\n\nParticipants completed 12 weeks of either an individualised physiotherapy intervention or standard care. The primary outcome was feasibility. Secondary outcomes included asthma quality of life (AQLQ), the Nijmegen questionnaire (NQ), the Breathing Pattern Assessment Tool (BPAT), the Dyspnoea-12 questionnaire (D12), the Multidimensional Breathlessness Profile (MDP), anxiety and depression, breathing vigilance, six-minute walk distance and respiratory rate (RR), measured at baseline and at the end of the intervention.\n\nOf 35 eligible individuals, 30 were recruited and randomised, an uptake of 86%, and all completed the final assessment. Participants found the intervention positive and acceptable.\n\nThe authors reported significant improvements favouring the intervention for AQLQ (mean difference 0.83, 95% CI 0.4 to 1.6, p=0.041), NQ (12.9, 95% CI 8.1 to 17.6, p<0.001), BPAT (3.4, 95% CI 1.8 to 5.0, p<0.001), D12 (12.5, 95% CI 6.8 to 18.2, p<0.001), MDP (3, 95% CI 1.3 to 4.8, p=0.002) and respiratory rate (2.8, 95% CI 0.2 to 5.4, p=0.035). No differences were found for the other secondary outcomes.\n\nThe authors concluded that targeted treatment for BrPD is feasible and acceptable to people with difficult asthma, and that it improves quality of life, signs and symptoms of BrPD and breathlessness compared with usual care. They said the findings can inform the design of future research. The trial is registered as ACTRN12624001285549.",
+  "key_quote": "Targeted treatment for BrPD is feasible and acceptable to people with difficult asthma.",
+  "tags": [
+    "asthma",
+    "trial",
+    "rehab",
+    "therapeutics"
+  ],
+  "people": [
+    "Janet Bondarenko",
+    "Melissa Chong",
+    "Sarah Rawlings"
+  ],
+  "for_patients": "In a small trial of 30 people with difficult-to-treat asthma, a 12-week personalised physiotherapy programme for breathing pattern problems was acceptable to participants and was linked to better quality of life and less breathlessness than usual care. Larger studies are still needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-30T05:10:30+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254601/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43254601",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254601/",
+    "title": "Targeted treatment for people with breathing pattern disorder and difficult-to-treat asthma: a randomised controlled feasibility study.",
+    "author_name": "Janet Bondarenko, Melissa Chong, Sarah Rawlings et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-226094",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Janet Bondarenko",
+      "authors": [
+        {
+          "name": "Janet Bondarenko",
+          "affil": "Physiotherapy, Alfred Health, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Melissa Chong",
+          "affil": "Physiotherapy, Alfred Health, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Sarah Rawlings",
+          "affil": "Respiratory Monash University, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Eve Denton",
+          "affil": "School of Public Health and Preventive Medicine, Monash University, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Jean Bremner",
+          "affil": "Respiratory Monash University, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Brenda M Button",
+          "affil": "Physiotherapy, Alfred Health, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Mark Hew",
+          "affil": "Respiratory Monash University, Melbourne, Victoria, Australia"
+        },
+        {
+          "name": "Anne E Holland",
+          "affil": "Physiotherapy, Alfred Health, Melbourne, Victoria, Australia"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

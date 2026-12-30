@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-30-european-lung-foundation-publishes-recording-of-2026-antimicrobial-res",
+  "headline": "European Lung Foundation publishes recording of 2026 antimicrobial resistance patient conference",
+  "dek": "The 18 November event brought together 175 patients, researchers and healthcare professionals to discuss what antimicrobial resistance means for people with long-term lung conditions.",
+  "body": "The European Lung Foundation (ELF) has published the recording and a report of its Antimicrobial Resistance (AMR) Patient Conference, held on 18 November 2026. The event was organised with the AMR-Lung clinical research collaboration of the European Respiratory Society (ERS) and drew 175 participants from around the world.\n\nAccording to ELF, AMR was directly responsible for 1.14 million deaths worldwide in 2021, with lung infections accounting for more AMR-related deaths than any other type. Speakers noted that resistance has now been observed against every antibiotic currently in use, and discussed prevention, vaccination and appropriate prescribing.\n\nData from an international registry of almost 4,000 patients across 33 countries were presented. The most commonly identified pathogens were Pseudomonas aeruginosa, Staphylococcus aureus and Haemophilus influenzae. Efthymia Papadopoulou presented survey findings from more than 2,000 people with long-term lung conditions and almost 280 healthcare professionals across 60 countries. Nearly one-third of patients recalled an AMR-related infection, 18% reported using antibiotics without a prescription, and more than one-quarter had not heard of AMR before the survey. Healthcare professionals named better diagnostics and stronger surveillance systems as priorities.\n\nPatients also shared personal accounts. Tom Bermingham from Ireland, who lives with aspergillosis, bronchiectasis, severe asthma and chronic sinusitis, described the effect of recurrent infections and limited treatment options. Sumit Chakrabarty from India spoke about more than 25 years with severe bronchiectasis, and Justine Hamaïde from France described bronchiectasis and non-tuberculous mycobacterial disease, including an 18-month course of triple antibiotic therapy that failed.\n\nThe conference was opened by Efthymia Papadopoulou, Adam Thomson and ELF Chair Phil Taverner, who spoke about living with asthma.",
+  "key_quote": "Antimicrobial resistance is not just something I read about in reports. It’s something that has a very real impact on my life.",
+  "tags": [
+    "global-health",
+    "bronchiectasis",
+    "asthma",
+    "diagnostics"
+  ],
+  "people": [
+    "Efthymia Papadopoulou",
+    "Adam Thomson",
+    "Phil Taverner",
+    "Anand Shah",
+    "Sanja Stanojevic",
+    "Eva Van Braeckel",
+    "Christina Thornton",
+    "Frederick Frost",
+    "Chiara Premuda",
+    "Katherine Pates",
+    "Tom Bermingham",
+    "Sumit Chakrabarty",
+    "Justine Hamaïde"
+  ],
+  "for_patients": "A recording of a conference on antibiotic-resistant infections in people with long-term lung conditions is now available to watch. A survey presented there found nearly one-third of patients recalled having an infection linked to antimicrobial resistance.",
+  "category": "events",
+  "score": 6.0,
+  "created_at": "2026-12-30T05:11:14+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "x",
+    "tweet_id": "2138062536939286977",
+    "url": "https://x.com/EuropeanLung/status/2138062536939286977"
+  },
+  "mentions": [],
+  "source": {
+    "id": "x:2138062536939286977",
+    "source": "x",
+    "url": "https://x.com/EuropeanLung/status/2138062536939286977",
+    "title": "",
+    "author_name": "European Lung Foundation",
+    "author_handle": "EuropeanLung",
+    "author_url": "https://x.com/EuropeanLung",
+    "published_at": "2026-12-30T00:00:06+00:00",
+    "extra": {
+      "tweet_id": "2138062536939286977",
+      "query_kind": "voices",
+      "links": [
+        "https://europeanlung.org/en/news-and-blog/watch-the-recording-antimicrobial-resistance-patient-conference-2026/",
+        "https://x.com/EuropeanLung/status/2138062536939286977/photo/1"
+      ],
+      "author_followers": 13817,
+      "author_id": "121759520",
+      "page_fetched": true,
+      "linked_url": "https://europeanlung.org/en/news-and-blog/watch-the-recording-antimicrobial-resistance-patient-conference-2026/"
+    }
+  },
+  "status": "ready"
+}
