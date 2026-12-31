@@ -419,6 +419,21 @@
       "status": "new",
       "listed": false,
       "featured": true
+    },
+    "c7f3f8bfe4": {
+      "id": "c7f3f8bfe4",
+      "url": "https://www.asthmaandlung.org.uk/information-researchers/current-funding-opportunities",
+      "title": "Asthma + Lung UK's annual funding call",
+      "org": "Asthma + Lung UK",
+      "location": "UK",
+      "kind": "grant",
+      "closes": "2027-01-25",
+      "senior": false,
+      "source": "web search",
+      "found_at": "2026-12-31T14:52:49+00:00",
+      "status": "new",
+      "listed": false,
+      "featured": true
     }
   },
   "drafts": {
@@ -571,7 +586,17 @@
     "https://euraxess.ec.europa.eu/jobs/490682": "2026-12-30",
     "https://euraxess.ec.europa.eu/jobs/490683": "2026-12-30",
     "https://euraxess.ec.europa.eu/jobs/490684": "2026-12-30",
-    "https://euraxess.ec.europa.eu/jobs/490687": "2026-12-30"
+    "https://euraxess.ec.europa.eu/jobs/490687": "2026-12-30",
+    "https://euraxess.ec.europa.eu/jobs/490839": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490838": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490837": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490836": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490835": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490832": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490833": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490831": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490830": "2026-12-31",
+    "https://euraxess.ec.europa.eu/jobs/490779": "2026-12-31"
   },
-  "scout_date": "2026-12-28"
+  "scout_date": "2026-12-31"
 }
