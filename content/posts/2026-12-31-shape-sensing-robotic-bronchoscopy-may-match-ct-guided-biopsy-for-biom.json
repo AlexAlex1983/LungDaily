@@ -47,5 +47,13 @@
   },
   "status": "published",
   "published_at": "2026-12-31T18:53:46+00:00",
-  "shared": {}
+  "shared": {
+    "linkedin": "make",
+    "linkedin_at": "2026-12-31T19:09:24+00:00",
+    "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n5yf3kxm362f",
+    "featured_email": {
+      "to": "media@chestnet.org",
+      "at": "2026-12-31T19:09:28+00:00"
+    }
+  }
 }
