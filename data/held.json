@@ -7099,11 +7099,10 @@
     "key_quote": "may allow for concomitant mediastinal staging and biopsy of synchronous pulmonary nodules, with a favorable safety profile",
     "tags": [
       "lung-cancer",
-      "diagnostics",
-      "trial"
+      "diagnostics"
     ],
     "people": [],
-    "for_patients": "A study reports that a robot-assisted method of taking lung samples through the airways may give results comparable with a CT-guided needle biopsy through the chest wall, with a favourable safety profile.",
+    "for_patients": "",
     "category": "research",
     "score": 7.0,
     "created_at": "2026-12-31T05:20:26+00:00",
@@ -7114,7 +7113,8 @@
         "for_patients: It says the robotic method \"may give results comparable with a CT-guided needle biopsy\". The source limits the comparison to diagnostic yield for biomarker identification. The unqualified \"results\" suggests broader equivalence, which overstates the finding. It also adds procedural detail the source lacks (\"through the airways\", \"through the chest wall\").",
         "The \"trial\" tag is not supported. The source only says \"original research\" and does not describe a trial.",
         "The body mostly restates the one-sentence LinkedIn post and gives no study design, sample size, or results. A reader learns little beyond the headline."
-      ]
+      ],
+      "note": "On-call release 2026-12-31 (low-activity day): removed for_patients box (flagged as overstating) and unsupported 'trial' tag; body unchanged, no sentences flagged as unsupported."
     },
     "embed": {
       "type": "linkedin",
