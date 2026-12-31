@@ -456,6 +456,7 @@ _p2 = _at.plan(dict(_r5, slug="r5b"), *_args[:1], _args[2], 5, {**json.loads(_at
 assert "Ada First" not in _seen and not _seen, _seen     # tagged before, or searched without a sure match: no new search
 _at.search = _rs
 # saved for Make but without a Zernio id: searched only with search_saved_people
+_sd["author_tags"]["search_saved_people"] = False; _sp.write_text(_y.safe_dump(_sd))
 _at.write_json(_at.ZPEOPLE, {}); _at.AUTO.unlink(missing_ok=True); _seen.clear(); _at.search = lambda p, s: (_seen.append(p["name"]), _rs(p, s))[1]
 _at.write_json(_at.AFFILS, {"urn:li:person:Js_1": {"affils": ["Ghent University, Belgium"]}})
 _at.plan(dict(_r5, slug="r5c"), *_args[:1], _args[2], 5, {"role": "auto"})
