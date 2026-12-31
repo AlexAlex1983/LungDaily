@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Thursday, 31 December 2026 – Afternoon edition",
+  "items": [
+    {
+      "title": "IMVARIA gains FDA clearance for lung nodule detection tool",
+      "url": "https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool",
+      "publisher": "MobiHealthNews",
+      "published_date": "2026-12-30",
+      "topic": "lung_cancer",
+      "summary": "IMVARIA received FDA 510(k) clearance for Bronchosolve, AI software that uses chest CT to assess pulmonary nodules and classify them as likely benign or likely malignant. It was cleared as computer-assisted diagnostic software for lesions suspicious for cancer, with an authorized predetermined change control plan."
+    },
+    {
+      "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+      "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+      "publisher": "Euronews",
+      "published_date": "2026-12-29",
+      "topic": "air_pollution",
+      "summary": "A report highlights the lung cancer risk from repeated exposure to cooking smoke, solid-fuel burning and radon indoors. Citing WHO data, household air pollution caused around 2.9 million premature deaths in 2021 and contributes to about 11% of adult lung cancer deaths."
+    }
+  ]
+}
