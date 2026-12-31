@@ -735,5 +735,16 @@
     "title": "NIV is more effective at decreasing work of breathing than NHF. NHF optimises mucociliary clearance through heated humidified flow. Research is needed to identi",
     "url": "https://x.com/ERSpublications/status/2138545764074713378",
     "why": "writer: Three-sentence teaser with no study details, journal or data."
+  },
+  {
+    "at": "2026-12-31T11:09:10+00:00",
+    "id": "rss:0bfff830476ac291",
+    "kind": "thin",
+    "score": 8.0,
+    "source": "rss",
+    "author": "New England Journal of Medicine",
+    "title": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511031?af=R&rss=currentIssue",
+    "why": "source too thin (14 words of text)"
   }
 ]
