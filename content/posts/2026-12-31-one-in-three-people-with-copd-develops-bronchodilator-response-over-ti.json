@@ -1,0 +1,75 @@
+{
+  "slug": "2026-12-31-one-in-three-people-with-copd-develops-bronchodilator-response-over-ti",
+  "headline": "One in three people with COPD develops bronchodilator response over time, linked to lower mortality",
+  "dek": "A Thorax study of 420 people with COPD found 30% developed bronchodilator response during follow-up, which was associated with lower all-cause mortality but not with exacerbation risk.",
+  "body": "A study published in Thorax has examined whether bronchodilator response (BDR) develops over time in people with chronic obstructive pulmonary disease (COPD) and how it relates to disease course. The authors, led by Yunus Çolak, Shoaib Afzal and Anders Lundquist, tested the hypothesis that BDR emerges over time and is associated with a lower risk of exacerbations and all-cause mortality.\n\nThe researchers identified 420 individuals with COPD but without BDR at baseline from the Obstructive Lung Disease in Northern Sweden cohort. COPD was defined as a post-bronchodilator FEV1/vital capacity ratio below 0.70. Incident BDR was defined as an FEV1 increase of at least 200 mL and at least 12% from pre- to post-bronchodilator measurement during annual examinations from 2002 to 2014. Exacerbations and mortality were followed for up to 15 years.\n\nOf the 420 participants, 124 (30%) developed BDR. The proportion with BDR was 13% after 2 years, 26% after 6 years and 30% after 11 years. During follow-up, 215 individuals died. Among those without BDR, 2-year, 5-year and 10-year mortality risks were 1.0%, 7.8% and 27%, compared with 0%, 1.6% and 15% among those who developed BDR. The adjusted hazard ratio for all-cause mortality was 0.69 (95% CI 0.51-0.95) for those who developed BDR versus those who did not.\n\nNo association was observed between BDR development and exacerbation risk. When a broader definition that also included forced vital capacity was used, 42% developed BDR during follow-up, with a similarly reduced mortality risk. The authors concluded that one in three individuals with COPD developed BDR during follow-up, and that BDR was associated with lower mortality but not with future exacerbation risk.",
+  "key_quote": "One in three individuals with COPD developed BDR during follow-up. BDR was associated with lower mortality but not with future risk of exacerbations.",
+  "tags": [
+    "copd",
+    "diagnostics",
+    "trial"
+  ],
+  "people": [
+    "Yunus Çolak",
+    "Shoaib Afzal",
+    "Anders Lundquist"
+  ],
+  "for_patients": "A Swedish study of 420 people with COPD found about one in three developed a better airflow response to reliever medicine over time. This was linked to lower risk of death, but not to fewer flare-ups.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-31T05:20:07+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258990/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43258990",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258990/",
+    "title": "Natural history of bronchodilator response in COPD and its association with exacerbations and mortality.",
+    "author_name": "Yunus Çolak, Shoaib Afzal, Anders Lundquist et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225508",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Yunus Çolak",
+      "authors": [
+        {
+          "name": "Yunus Çolak",
+          "affil": "Department of Respiratory Medicine and the Copenhagen General Population Study, Copenhagen University Hospital - Herlev and Gentofte, Copenhagen, Denmark"
+        },
+        {
+          "name": "Shoaib Afzal",
+          "affil": "Department of Clinical Biochemistry, Copenhagen University Hospital - Herlev and Gentofte, and Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark"
+        },
+        {
+          "name": "Anders Lundquist",
+          "affil": "Department of Statistics, Umeå School of Business, Economics and Statistics, Umeå University, Umeå, Sweden"
+        },
+        {
+          "name": "Eva Rönmark",
+          "affil": "Department of Public Health and Clinical Medicine, The OLIN and Sunderby Research unit, Umeå University, Umeå, Sweden"
+        },
+        {
+          "name": "Anne Lindberg",
+          "affil": "Department of Public Health and Clinical Medicine, The OLIN and Sunderby Research unit, Umeå University, Umeå, Sweden"
+        },
+        {
+          "name": "Helena Backman",
+          "affil": "Department of Public Health and Clinical Medicine, The OLIN and Sunderby Research unit, Umeå University, Umeå, Sweden"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}
