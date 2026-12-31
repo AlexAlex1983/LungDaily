@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-17T14:29:14+00:00",
-    "id": "rss:24957df375a73cfa",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Fierce Biotech",
-    "title": "J&J-backed Airfield Bio lands $285M series A ahead of phase 2 flight for COPD bispecific",
-    "url": "https://www.fiercebiotech.com/biotech/airfield-bio-lands-285m-series-pursuit-early-stage-copd-bispecific",
-    "why": "source too thin (19 words of text)"
-  },
-  {
     "at": "2026-12-17T17:11:00+00:00",
     "id": "rss:6aec4db2ce89df0f",
     "kind": "thin",
@@ -713,5 +702,16 @@
     "title": "Korea expands Ofev coverage to idiopathic pulmonary fibrosis; adds two cancer drugs",
     "url": "https://thepharmanews.net/en/article/fruzaqla-tecvayli-ofev-myb2l9s8",
     "why": "source too thin (13 words of text)"
+  },
+  {
+    "at": "2026-12-31T17:10:53+00:00",
+    "id": "rss:cc749a60dff67572",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "scanx.trade",
+    "title": "FDA accepts United Therapeutics sNDA for nebulized Tyvaso IPF treatment",
+    "url": "https://scanx.trade/stock-market-news/companies/fda-accepts-united-therapeutics-snda-nebulized-tyvaso-ipf-treatment/49894297",
+    "why": "source too thin (12 words of text)"
   }
 ]
