@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-31-sequencing-free-blood-test-detects-stage-24-lung-cancer-with-93-1-sens",
+  "headline": "Sequencing-free blood test detects stage 2–4 lung cancer with 93.1% sensitivity in Tel Aviv study",
+  "dek": "Researchers report a cfDNA methylation test using a DNA chip and optical scanner that distinguished lung cancer patients from healthy individuals with 93.1% sensitivity and 90.3% specificity.",
+  "body": "A blood test developed at Tel Aviv University could offer a faster and cheaper way to detect lung cancer without DNA sequencing, according to a study published in Nature Precision Oncology. The work was led by Prof. Yuval Ebenstein, with contributions from scientists at JaxBio Technologies, Bnai Zion Medical Center and Sheba Medical Center.\n\nThe method extracts cell-free DNA from a blood sample, attaches a fluorescent marker and binds it to a specially designed DNA chip. An optical scanner captures the light patterns emitted, which are analysed to recognise a chemical signature linked to lung cancer. In patients with stage 2 to 4 disease, the test achieved a sensitivity of 93.1% and a specificity of 90.3% when distinguishing them from healthy individuals.\n\nThe study involved 103 participants: 51 people with lung cancer and 52 healthy individuals. After training the analytical model, the researchers identified a signature spanning 170 genomic regions and evaluated it in a separate group using blinded analysis. The test also distinguished adenocarcinoma from squamous cell carcinoma, each of which produced a distinct DNA signature.\n\nThe researchers also examined treatment monitoring. Changes in DNA chemical patterns closely reflected imaging findings among the patients evaluated: in those who responded to treatment, the fingerprints became more similar to those of healthy individuals, while non-responders showed no significant change. The team cautioned that these results are preliminary and that larger studies are needed.\n\nThe test currently takes two to three days and costs approximately $60 per sample. The researchers envisage using it alongside medical imaging. Prof. Ebenstein said the aim is to make cancer blood tests \"more accessible, simpler, and less expensive without compromising accuracy\".",
+  "key_quote": "Our goal is to make blood tests for cancer diagnosis more accessible, simpler, and less expensive without compromising accuracy.",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "screening"
+  ],
+  "people": [
+    "Yuval Ebenstein"
+  ],
+  "for_patients": "Researchers have developed a blood test that picks up a chemical pattern in DNA shed by lung cancer cells. In a small study of 103 people it separated patients from healthy volunteers; larger studies are still needed.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-31T08:11:22+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:dc6c39c720fdd28b",
+    "source": "rss",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+    "title": "Low-cost blood test detects lung cancer from cfDNA methylation patterns",
+    "author_name": "ScienceDaily (Tel Aviv University release)",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "Tel Aviv University researchers report a sequencing-free on-chip blood test, costing about $60, that profiles cfDNA methylation to identify lung cancer. In a study of 103 participants (51 with lung cancer) it also distinguished adenocarcinoma from squamous cell carcinoma; it is envisioned as a complement to imaging.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

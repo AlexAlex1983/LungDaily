@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-31-screen-sim-microsimulation-generates-ten-year-ct-lung-cancer-screening",
+  "headline": "Screen-Sim microsimulation generates ten-year CT lung cancer screening cohorts with nodule-level data",
+  "dek": "A preprint describes a microsimulation producing simulated participant- and nodule-level screening data for the United States, Europe and Asia, meeting four of five NLST agreement targets.",
+  "body": "A preprint posted on medRxiv describes Screen-Sim, a microsimulation that generates participant- and nodule-level data for ten-year low-dose CT lung cancer screening in the United States, Europe and Asia. The authors say such data are often needed to plan screening programmes and studies but are difficult to obtain. The work has not yet been peer reviewed.\n\nThe nodule model was calibrated to published National Lung Screening Trial (NLST) data, then locked and used to generate cohorts for the three regions. Measured nodule size was adjusted to match published baseline rates of positive screening examinations (Lung-RADS 3 or higher in the United States). The simulation includes missed nodules, size-measurement errors, Lung-RADS v2022 categories, short-interval follow-up CT, PET/CT, biopsy, surgery, adherence to annual screening and follow-up, and symptomatic cancers diagnosed outside screening. Each region was simulated 50 times with 10,000 participants to quantify random variation.\n\nIn testing against five prespecified NLST endpoints, four met agreement limits and one failed narrowly: Lung-RADS sensitivity for cancer at annual rounds, at 83.9% versus 78.6%. In the simulated US cohorts, 9.7% of annual screening examinations were positive, compared with 10% in the American College of Radiology registry. Median ten-year lung cancer diagnosis rates were 585, 471 and 447 per 100,000 person-years in the United States, Europe and Asia, respectively.\n\nThe authors conclude that Screen-Sim produces transparent, reproducible and adjustable cohorts. They state the cohorts do not replace real-world data but may help test data systems, plan studies and explore nodule management strategies.\n\nThe simulated main cohorts, sensitivity analysis results and data dictionary for version 1.0.0 are available on Zenodo under a CC BY 4.0 licence. The source code will be made public once the article is accepted by a peer-reviewed journal and is available from the authors on reasonable request. The authors declared no competing interests.",
+  "key_quote": "These cohorts do not replace real-world data but may help test data systems, plan studies, and explore nodule management strategies.",
+  "tags": [
+    "lung-cancer",
+    "screening",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "",
+  "category": "research",
+  "score": 5.0,
+  "created_at": "2026-12-31T08:11:34+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371587v1"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:34d02f022b35e6e1",
+    "source": "rss",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371587v1",
+    "title": "Screen-Sim: simulated ten-year CT lung cancer screening cohorts with nodule-level data (preprint)",
+    "author_name": "medRxiv",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A preprint describes a nodule-level simulation model calibrated to NLST data that generates ten-year CT screening cohorts for the US, Europe and Asia. Simulated US positivity (9.7%) closely matched the ACR registry (10%); median ten-year diagnosis rates were 585, 471 and 447 per 100,000 person-years in the US, Europe and Asia. Not yet peer reviewed.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-17T08:10:53+00:00",
-    "id": "rss:9cbbff11749fdf3a",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "The Lancet (2026)",
-    "title": "[Articles] Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
-    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext?rss=yes",
-    "why": "source too thin (21 words of text)"
-  },
-  {
     "at": "2026-12-17T11:09:45+00:00",
     "id": "rss:3474e3ee54996693",
     "kind": "thin",
@@ -713,5 +702,38 @@
     "title": "IMVARIA gains FDA clearance for lung nodule detection tool",
     "url": "https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool",
     "why": "source too thin (10 words of text)"
+  },
+  {
+    "at": "2026-12-31T08:10:53+00:00",
+    "id": "rss:90502f3926b72fef",
+    "kind": "thin",
+    "score": 6.0,
+    "source": "rss",
+    "author": "www.marketscreener.com",
+    "title": "CSPC Pharmaceutical Secures China Clinical Trial Approval for COPD Inhalation Drug",
+    "url": "https://www.marketscreener.com/news/cspc-pharmaceutical-secures-china-clinical-trial-approval-for-copd-inhalation-drug-ce7959d9d88cf72d",
+    "why": "source too thin (14 words of text)"
+  },
+  {
+    "at": "2026-12-31T08:11:27+00:00",
+    "id": "rss:8b27202224a12453",
+    "kind": "writer",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Medical Daily",
+    "title": "New York Ends Copays for Two Asthma Inhaler Types January 1, but Many Employer Plans Are Exempt",
+    "url": "https://www.medicaldaily.com/new-york-asthma-inhaler-copay-law-coverage-483022",
+    "why": "writer: Only a headline; the page text is unrelated teasers with no article facts."
+  },
+  {
+    "at": "2026-12-31T08:11:37+00:00",
+    "id": "x:2138545764074713378",
+    "kind": "writer",
+    "score": 6.0,
+    "source": "x",
+    "author": "ERS publications",
+    "title": "NIV is more effective at decreasing work of breathing than NHF. NHF optimises mucociliary clearance through heated humidified flow. Research is needed to identi",
+    "url": "https://x.com/ERSpublications/status/2138545764074713378",
+    "why": "writer: Three-sentence teaser with no study details, journal or data."
   }
 ]

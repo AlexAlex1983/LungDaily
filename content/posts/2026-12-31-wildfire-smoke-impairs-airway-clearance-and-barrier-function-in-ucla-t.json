@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-31-wildfire-smoke-impairs-airway-clearance-and-barrier-function-in-ucla-t",
+  "headline": "Wildfire smoke impairs airway clearance and barrier function in UCLA tissue study",
+  "dek": "UCLA researchers report that smoke damaged airway tissue from Los Angeles residents and lab-grown models, and that an MEK inhibitor given beforehand protected cilia function in the models.",
+  "body": "Wildfire smoke damages the airway's main defences by impairing clearance mechanisms and breaking cellular barriers, according to a study in Environmental Health Perspectives by UCLA researchers. They also report that blocking a specific cellular pathway protected tissue from harm in laboratory experiments.\n\nThe team examined nasal and sinus tissue from 14 Los Angeles residents who had sinus surgery before, during or in the two weeks after the Palisades and Eaton wildfires in January 2025. Samples taken during active fires showed sloughing, patchy epithelial layers, fragmented intercellular protein seals and dense particle-like structures within and between cells. Tissue examined two weeks after the fires showed partial recovery, but the epithelial lining remained thinner than pre-exposure baselines.\n\nAll tissue donors had chronic sinus conditions, so the researchers also used three-dimensional human airway tissue grown from stem cells from healthy donor lungs. The tissue was exposed to pine bark smoke for three minutes daily over five consecutive days. Coordinated ciliary movement covered about 71% of the surface in unexposed controls and 25% after five days of smoke. After five days of clean-air recovery it reached only 46%, and the intercellular barrier remained compromised.\n\nAnalysis of protein phosphorylation, with Dr Mehdi Bouhaddou's laboratory, pointed to activation of the MEK/ERK signalling pathway. Tissue pretreated with the MEK inhibitor pimasertib 30 minutes before smoke retained 41% ciliary movement at the highest dose, compared with 14% in untreated smoke-exposed tissue and a 48% baseline in unexposed controls. The investigators noted that this is a protective strategy rather than tissue repair. The team envisions an inhaled medication or nasal spray used before entering smoky environments.\n\n\"It's concerning in terms of general public health, because that's quite some time for the particles to be sitting in our lungs,\" said Dr Caroline Cherry, a postdoctoral scholar in the Gomperts lab.",
+  "key_quote": "People talk about the lung as a gateway",
+  "tags": [
+    "air-pollution",
+    "therapeutics"
+  ],
+  "people": [
+    "Brigitte Gomperts",
+    "Caroline Cherry",
+    "Mehdi Bouhaddou"
+  ],
+  "for_patients": "In lab-grown airway tissue, wildfire smoke reduced the movement of the tiny hairs that sweep mucus out of the airways. A drug given beforehand protected this movement in the tissue models.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2026-12-31T08:11:10+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://respiratory-therapy.com/public-health/healthcare-policy/environmental-news/wildfire-smoke-paralyzes-airway-clearance/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:31b0c9c66ac4a1d6",
+    "source": "rss",
+    "url": "https://respiratory-therapy.com/public-health/healthcare-policy/environmental-news/wildfire-smoke-paralyzes-airway-clearance/",
+    "title": "Wildfire smoke paralyzes airway clearance and weakens airway barrier, UCLA study finds",
+    "author_name": "Respiratory Therapy",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "A UCLA study in Environmental Health Perspectives found wildfire smoke both stops cilia from clearing mucus and loosens the seals between airway cells, via activation of the MEK/ERK pathway. Pretreating lab-grown human airway tissue with the MEK inhibitor pimasertib preserved clearance and barrier function, and the team plans to develop an inhaled formulation.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
