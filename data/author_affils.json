@@ -914,5 +914,21 @@
     "affils": [
       "Pulmonary Fibrosis Foundation, Chicago, IL"
     ]
+  },
+  "urn:li:person:bAYmjtwqoQ": {
+    "checked": true
+  },
+  "urn:li:person:nbaFewjJjG": {
+    "checked": true
+  },
+  "urn:li:person:_XSwhKVRWn": {
+    "affils": [
+      "Department of Clinical Biochemistry, Copenhagen University Hospital - Herlev and Gentofte, and Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark"
+    ]
+  },
+  "urn:li:person:0sBJvxaFzS": {
+    "affils": [
+      "Department of Statistics, Umeå School of Business, Economics and Statistics, Umeå University, Umeå, Sweden"
+    ]
   }
 }
