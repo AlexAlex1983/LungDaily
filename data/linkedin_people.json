@@ -910,5 +910,21 @@
   "urn:li:person:0sBJvxaFzS": {
     "linkedin_name": "Anders Lundquist",
     "learned_at": "2026-12-31T11:20:49+00:00"
+  },
+  "urn:li:person:KdTk_oFmGz": {
+    "linkedin_name": "Atul Malhotra",
+    "learned_at": "2027-01-01T10:12:27+00:00"
+  },
+  "urn:li:person:leZt3cjGhs": {
+    "linkedin_name": "Peter Cistulli",
+    "learned_at": "2027-01-01T10:12:27+00:00"
+  },
+  "urn:li:person:-fDEXZhIRz": {
+    "linkedin_name": "William Checkley",
+    "learned_at": "2027-01-01T10:12:27+00:00"
+  },
+  "urn:li:person:RlIi4pf7Pu": {
+    "linkedin_name": "Kirsten Koehler",
+    "learned_at": "2027-01-01T10:12:27+00:00"
   }
 }

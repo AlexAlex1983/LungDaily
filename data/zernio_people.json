@@ -13,7 +13,9 @@
   },
   "urn:li:person:RelJWsVmnC": {
     "linkedin_name": "Surya Bhatt",
-    "affils": []
+    "affils": [
+      "Division of Pulmonary, Allergy, and Critical Care Medicine, University of Alabama at Birmingham, Birmingham, AL, USA"
+    ]
   },
   "urn:li:person:eaPzexYlPV": {
     "linkedin_name": "Alberto Papi",
@@ -69,7 +71,8 @@
   "urn:li:person:Smvw6sZuK5": {
     "linkedin_name": "Claus Vogelmeier",
     "affils": [
-      "Department of Medicine, Pulmonary and Critical Care Medicine, University Medical Centre Giessen and Marburg, Philipps-University Marburg, German Center for Lung Research (DZL), Marburg, Germany"
+      "Department of Medicine, Pulmonary and Critical Care Medicine, University Medical Centre Giessen and Marburg, Philipps-University Marburg, German Center for Lung Research (DZL), Marburg, Germany",
+      "Department of Medicine, Pulmonary and Critical Care Medicine, University of Marburg, German Center for Lung Research (DZL), Marburg, Germany"
     ]
   },
   "urn:li:person:F8XevqOuRX": {
@@ -292,6 +295,12 @@
     "linkedin_name": "Peter Cistulli",
     "affils": [
       "Respiratory and Sleep Medicine, University of Sydney, Sydney, New South Wales, Australia"
+    ]
+  },
+  "urn:li:person:A9fmP5cmMM": {
+    "linkedin_name": "Professor John Hurst",
+    "affils": [
+      "From UCL Respiratory, University College London, London, UK"
     ]
   }
 }

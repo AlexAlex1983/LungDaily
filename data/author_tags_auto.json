@@ -313,7 +313,14 @@
     "384515245cedfdcd",
     "12a0eed95ac7eb48",
     "3c5653fbc13a6bad",
-    "6ac7a4c7b40ae549"
+    "6ac7a4c7b40ae549",
+    "5859e8e2f66ca944",
+    "c183a7df51ed0f93",
+    "5a5ef8e05a1dc6bd",
+    "7f090a63537a0327",
+    "d8c08c0cb721b3fa",
+    "80eb97b68b0c3a26",
+    "f7fe821555be0257"
   ],
   "month": "2026-12",
   "searches": 93,
@@ -546,6 +553,6 @@
     "1b5bb3091570c9bd": "2027-01-01T09:53:41+00:00"
   },
   "brave_month": "2027-01",
-  "brave": 19,
+  "brave": 20,
   "brave_paused": false
 }
