@@ -269,5 +269,17 @@
   "urn:li:person:yxSA4D37nv": {
     "linkedin_name": "Yuval Ebenstein",
     "affils": []
+  },
+  "urn:li:person:AGZjPkN76f": {
+    "linkedin_name": "William Checkley",
+    "affils": [
+      "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+    ]
+  },
+  "urn:li:person:8QBkxrxTsv": {
+    "linkedin_name": "Kirsten Koehler",
+    "affils": [
+      "Department of Environmental Health and Engineering, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, Maryland, USA"
+    ]
   }
 }
