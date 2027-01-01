@@ -478,7 +478,8 @@
     "2026-12-30-josh-farkas-cdt-trials-mostly-test-tpa-against-heparin-not-catheter-de": "research/research-08.jpg",
     "2026-12-31-one-in-three-people-with-copd-develops-bronchodilator-response-over-ti": "airways/airways-17.jpg",
     "2026-12-31-screen-sim-microsimulation-generates-ten-year-ct-lung-cancer-screening": "ctscan/ctscan-07.jpg",
-    "2026-12-31-shape-sensing-robotic-bronchoscopy-may-match-ct-guided-biopsy-for-biom": "research/research-11.jpg"
+    "2026-12-31-shape-sensing-robotic-bronchoscopy-may-match-ct-guided-biopsy-for-biom": "research/research-11.jpg",
+    "2027-01-01-lpg-stove-intervention-linked-to-better-prebronchodilator-lung-functio": "research/research-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -505,7 +506,7 @@
     "ctscan/ctscan-10.jpg": 339,
     "ctscan/ctscan-05.jpg": 356,
     "asthma/asthma-04.jpg": 397,
-    "research/research-12.jpg": 350,
+    "research/research-12.jpg": 480,
     "airways/airways-02.jpg": 255,
     "research/research-14.jpg": 355,
     "research/research-07.jpg": 359,
@@ -713,5 +714,5 @@
     "lungs/lungs-01.jpg": 459,
     "events/events-14.jpg": 474
   },
-  "counter": 479
+  "counter": 480
 }
