@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Friday, 1 January 2027 – Morning edition",
+  "items": [
+    {
+      "title": "GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and AI",
+      "url": "https://medicaldialogues.in/pulmonology/news/gold-2027-pocket-guide-released-key-clinical-updates-in-copd-diagnosis-biologics-multimorbidity-and-ai-186273",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-31",
+      "topic": "copd",
+      "summary": "GOLD has released its 2027 Pocket Guide, derived from the GOLD 2027 Report. It covers life-course lung trajectories, updated pharmacotherapy pathways including newly approved biologics and PDE inhibitors, a person-centred approach to multimorbidity, and the emerging role of AI in respiratory care."
+    },
+    {
+      "title": "Mortality burdens from long-term exposure to PM2.5 and NO2 in major European cities: what does updated evidence suggest?",
+      "url": "https://zenodo.org/records/25482489",
+      "publisher": "Zenodo (open-access journal article record)",
+      "published_date": "2026-12-21",
+      "topic": "air_pollution",
+      "summary": "The study estimated deaths attributable to long-term PM2.5 and NO2 exposure in major European cities and found comparable attributable all-cause mortality for the two pollutants, with circulatory disease the leading contributor. NO2 carried a larger burden for all-cause mortality and lung cancer in most cities, while PM2.5 dominated for circulatory and respiratory deaths."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2027-01-01-cpap-termination-in-first-year-linked-to-higher-mortality-in-pulmonary",
+  "headline": "CPAP termination in first year linked to higher mortality in pulmonary fibrosis with sleep apnoea",
+  "dek": "A French nationwide database analysis found the adjusted risk of death was nearly four times higher in people with pulmonary fibrosis and OSA who terminated CPAP within a year.",
+  "body": "People with pulmonary fibrosis and obstructive sleep apnoea (OSA) who stopped continuous positive airway pressure (CPAP) therapy in the first year had a substantially higher risk of death than those who continued, according to a study published in Thorax.\n\nThe researchers, led by Jean Louis Pépin, Thomas Gille and Lucile Sesé, analysed French national health insurance reimbursement data. They included all CPAP-naïve adults who started CPAP between January 2015 and December 2018 and who had a claims diagnosis of idiopathic pulmonary fibrosis (based on disease codes and an expert algorithm) and of OSA (based on disease codes). CPAP termination was defined as the cessation of CPAP reimbursements triggered by the physician in charge of follow-up.\n\nOf 756,326 individuals starting CPAP, 547 had both pulmonary fibrosis and OSA. At one year, 372 of the 547 (68%) were still using CPAP and 175 (32%) had terminated it.\n\nBoth unadjusted and adjusted all-cause mortality rates were significantly higher in the termination group than in the continuation group. The adjusted risk of death was nearly four times higher with termination (HR 3.94, 95% CI 1.80 to 8.61).\n\nThe authors concluded that the findings show an association between termination of CPAP reimbursement in the first year and markedly higher mortality in this population. They said the results point to a need to personalise strategies for these individuals, with a focus on ensuring good CPAP adherence. The study reports an association; the abstract notes that the effect of CPAP treatment of OSA on all-cause mortality in pulmonary fibrosis was previously unknown.",
+  "key_quote": "The adjusted risk of death was nearly four times higher in the CPAP termination versus continuation group",
+  "tags": [
+    "ild",
+    "trial",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Jean Louis Pépin",
+    "Thomas Gille",
+    "Lucile Sesé"
+  ],
+  "for_patients": "A French study of people with pulmonary fibrosis and sleep apnoea found that those who stopped CPAP treatment within the first year had a higher risk of death than those who kept using it. The study shows a link, not proof of cause.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T08:13:20+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263634/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43263634",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263634/",
+    "title": "CPAP termination and mortality in pulmonary fibrosis and OSA: a French nationwide database analysis.",
+    "author_name": "Jean Louis Pépin, Thomas Gille, Lucile Sesé et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225226",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Jean Louis Pépin",
+      "authors": [
+        {
+          "name": "Jean Louis Pépin",
+          "affil": "HP2,Inserm, University Grenoble Alpes, CHU Grenoble Alpes, Grenoble, France"
+        },
+        {
+          "name": "Thomas Gille",
+          "affil": "Hôpitaux Universitaires de Paris Seine-Saint-Denis Bobigny - Université Sorbonne Paris Nord Bobigny, Bobigny, France"
+        },
+        {
+          "name": "Lucile Sesé",
+          "affil": "Hôpitaux Universitaires de Paris Seine-Saint-Denis Bobigny - Université Sorbonne Paris Nord Bobigny, Bobigny, France"
+        },
+        {
+          "name": "Elise Comte",
+          "affil": "HP2,Inserm, University Grenoble Alpes, CHU Grenoble Alpes, Grenoble, France"
+        },
+        {
+          "name": "Atul Malhotra",
+          "affil": "Pulmonary and Critical Care, UCSD, La Jolla, California, USA"
+        },
+        {
+          "name": "Peter Cistulli",
+          "affil": "Respiratory and Sleep Medicine, University of Sydney, Sydney, New South Wales, Australia"
+        },
+        {
+          "name": "Anne Josseran",
+          "affil": "ResMed, Saint Priest, France"
+        },
+        {
+          "name": "Florent Lavergne",
+          "affil": "ResMed Science Center, Saint Priest, France"
+        },
+        {
+          "name": "Renaud Tamisier",
+          "affil": "HP2,Inserm, University Grenoble Alpes, CHU Grenoble Alpes, Grenoble, France"
+        },
+        {
+          "name": "Carole Planès",
+          "affil": "Hôpitaux Universitaires de Paris Seine-Saint-Denis Bobigny - Université Sorbonne Paris Nord Bobigny, Bobigny, France"
+        },
+        {
+          "name": "Sebastien Bailly",
+          "affil": "HP2,Inserm, University Grenoble Alpes, CHU Grenoble Alpes, Grenoble, France"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "2027-01-01-lpg-stove-intervention-linked-to-better-prebronchodilator-lung-functio",
+  "headline": "LPG stove intervention linked to better prebronchodilator lung function in Peruvian women in 12-month trial",
+  "dek": "A randomised trial of 180 women found higher prebronchodilator FEV1 Z-scores and lower bronchodilator reversibility after 12 months with an LPG stove and fuel, versus continued biomass cooking.",
+  "body": "A 12-month randomised controlled trial in adult Peruvian women has reported improvements in some lung function measures among those given a liquefied petroleum gas (LPG) stove and fuel, compared with those who kept cooking with biomass. The study was published in Thorax.\n\nThe researchers enrolled 180 women aged 25-64 years. Participants were assigned either to receive an LPG stove-and-fuel intervention with education and behavioural support, or to continue usual cooking practices with biomass fuels. Personal fine particulate matter (PM2.5) exposure was measured, and spirometry, a prespecified trial outcome, was performed at enrolment and at 3, 6 and 12 months.\n\nAt 12 months, mean prebronchodilator forced expiratory volume in 1 second (FEV1) Z-scores were 0.32 in the intervention arm and -0.04 in the control arm (mean difference 0.35, 95% CI 0.02 to 0.68; p=0.036). Postbronchodilator FEV1 Z-scores were 0.68 and 0.56 respectively (mean difference 0.13, 95% CI -0.22 to 0.47; p=0.48). Bronchodilator reversibility occurred in 12.5% of intervention participants and 33.7% of controls (difference -21.2 percentage points, 95% CI -34.3 to -8.07; p=0.0015).\n\nLower cumulative-average PM2.5 exposure at 12 months was associated with modest improvements in lung function. A reduction from 100 to 35 µg/m3 corresponded to a 0.11 higher prebronchodilator FEV1 Z-score (95% percentile-bootstrap CI -0.06 to 0.27) and lower bronchodilator reversibility (OR=0.86; 95% percentile-bootstrap CI 0.53 to 1.29).\n\nThe authors concluded that the findings are compatible with less airflow impairment in the intervention group. They described the association between lower PM2.5 and better lung function as directional, noting that exposure-response estimates were imprecise. The trial is registered as NCT02994680.",
+  "key_quote": "Participants assigned to the intervention had lower bronchodilator reversibility and higher prebronchodilator lung function than controls, findings compatible with less airflow impairment.",
+  "tags": [
+    "air-pollution",
+    "trial",
+    "global-health",
+    "therapeutics"
+  ],
+  "people": [
+    "Sophia A Emetu",
+    "Mingling Yang",
+    "Laura Nicolaou"
+  ],
+  "for_patients": "",
+  "category": "research",
+  "score": 8.0,
+  "created_at": "2027-01-01T08:13:08+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263636/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43263636",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263636/",
+    "title": "Effects of cooking with liquefied petroleum gas or biomass on lung function in adult Peruvian women: a randomised controlled trial.",
+    "author_name": "Sophia A Emetu, Mingling Yang, Laura Nicolaou et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Thorax",
+      "doi": "10.1136/thorax-2026-225313",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Sophia A Emetu",
+      "authors": [
+        {
+          "name": "Sophia A Emetu",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Mingling Yang",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Laura Nicolaou",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Josiah L Kephart",
+          "affil": "Center for Global Non-Communicable Disease Research and Training, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Magdalena Fandiño-Del-Río",
+          "affil": "Department of Environmental Health and Engineering, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Robert A Wise",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Kendra N Williams",
+          "affil": "Department of International Health, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "Kyle Steenland",
+          "affil": "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, Georgia, USA"
+        },
+        {
+          "name": "Kirsten Koehler",
+          "affil": "Department of Environmental Health and Engineering, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, Maryland, USA"
+        },
+        {
+          "name": "William Checkley",
+          "affil": "Division of Pulmonary and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

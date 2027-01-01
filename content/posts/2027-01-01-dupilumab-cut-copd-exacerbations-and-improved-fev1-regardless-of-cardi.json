@@ -1,0 +1,91 @@
+{
+  "slug": "2027-01-01-dupilumab-cut-copd-exacerbations-and-improved-fev1-regardless-of-cardi",
+  "headline": "Dupilumab cut COPD exacerbations and improved FEV1 regardless of cardiovascular or metabolic comorbidity",
+  "dek": "A pooled post hoc analysis of BOREAS and NOTUS found consistent benefits of dupilumab in COPD with type 2 inflammation across comorbidity subgroups.",
+  "body": "Dupilumab reduced moderate or severe exacerbations and improved lung function in patients with COPD and type 2 inflammation, whether or not they had cardiovascular or metabolic comorbidities, according to a pooled post hoc analysis published in Chest.\n\nThe analysis combined data from BOREAS and NOTUS, two phase 3, randomised, placebo-controlled trials. Both enrolled patients with COPD and type 2 inflammation, defined by screening blood eosinophils of 300 cells/μL or more, who were receiving inhaled triple therapy. Participants received dupilumab 300 mg every two weeks or placebo for 52 weeks.\n\nThe authors stratified patients by cardiovascular disease (hypertension, ischaemic heart disease, atrial fibrillation, heart failure or stroke), metabolic disease (diabetes and obesity-related disorders, with a body mass index of 30 kg/m² or higher), or both. Outcomes were moderate or severe exacerbation rates and pre-bronchodilator forced expiratory volume in one second (FEV1).\n\nOf 1,874 patients, 1,253 had cardiovascular disease, 758 had metabolic disease and 619 had both. Compared with placebo, dupilumab reduced moderate or severe exacerbation rates by more than 30% across all subgroups (all P < .01). It improved pre-bronchodilator FEV1 by at least 55 mL, with improvements of up to 114 mL, across all subgroups (all P < .05).\n\nSafety profiles were similar across subgroups and consistent with the known safety profile of dupilumab, the authors reported. The paper is by John R Hurst, Paola Rogliani, Nathaniel M Hawkins and colleagues. The trials are registered on ClinicalTrials.gov as NCT03930732 and NCT04456673.",
+  "key_quote": "dupilumab reduced moderate or severe exacerbations and improved lung function in patients with COPD and type 2 inflammation, regardless of comorbid CVD or MetD status",
+  "tags": [
+    "copd",
+    "trial",
+    "therapeutics"
+  ],
+  "people": [
+    "John R Hurst",
+    "Paola Rogliani",
+    "Nathaniel M Hawkins"
+  ],
+  "for_patients": "In a combined analysis of two trials, the medicine dupilumab reduced flare-ups and improved lung function in people with COPD and type 2 inflammation, including those who also had heart or metabolic conditions.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T08:13:38+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263305/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43263305",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263305/",
+    "title": "Dupilumab Efficacy and Safety in COPD With Cardiovascular and Metabolic Comorbidities: A Pooled Analysis of the BOREAS and NOTUS Trials.",
+    "author_name": "John R Hurst, Paola Rogliani, Nathaniel M Hawkins et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.10.049",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "John R Hurst",
+      "authors": [
+        {
+          "name": "John R Hurst",
+          "affil": "From UCL Respiratory, University College London, London, UK"
+        },
+        {
+          "name": "Paola Rogliani",
+          "affil": "Unit of Respiratory Medicine, Department of Experimental Medicine, University of Rome Tor Vergata, Rome, Italy"
+        },
+        {
+          "name": "Nathaniel M Hawkins",
+          "affil": "Centre for Cardiovascular Innovation, The University of British Columbia, Vancouver, BC, Canada"
+        },
+        {
+          "name": "Nadia N Hansel",
+          "affil": "Department of Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA"
+        },
+        {
+          "name": "Claus F Vogelmeier",
+          "affil": "Department of Medicine, Pulmonary and Critical Care Medicine, University of Marburg, German Center for Lung Research (DZL), Marburg, Germany"
+        },
+        {
+          "name": "Surya P Bhatt",
+          "affil": "Division of Pulmonary, Allergy, and Critical Care Medicine, University of Alabama at Birmingham, Birmingham, AL, USA"
+        },
+        {
+          "name": "Changming Xia",
+          "affil": "Regeneron Pharmaceuticals Inc., Tarrytown, NY, USA"
+        },
+        {
+          "name": "Jigna Heble",
+          "affil": "Sanofi, Morristown, NJ, USA"
+        },
+        {
+          "name": "Mena Soliman",
+          "affil": "Regeneron Pharmaceuticals Inc., Tarrytown, NY, USA"
+        },
+        {
+          "name": "Klaus F Rabe",
+          "affil": "LungenClinic Grosshansdorf (member of the German Center for Lung Research [DZL]), Airway Research Center North (ARCN), Grosshansdorf, Germany; Christian-Albrechts University (member of the DZL), ARCN, Kiel, Germany"
+        }
+      ]
+    }
+  },
+  "status": "ready"
+}

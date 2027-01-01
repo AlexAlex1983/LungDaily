@@ -1,0 +1,42 @@
+{
+  "slug": "2027-01-01-chile-approves-tighter-limits-in-updated-pm2-5-air-quality-standard",
+  "headline": "Chile approves tighter limits in updated PM2.5 air-quality standard",
+  "dek": "Chile's Council of Ministers for Sustainability and Climate Change has approved lower annual and 24-hour limits for fine particulate matter, according to London Daily News.",
+  "body": "Chile's Council of Ministers for Sustainability and Climate Change has approved an updated primary air-quality standard for fine particulate matter (PM2.5), according to London Daily News. The decision was announced on 29 December.\n\nIn the approved text, the annual concentration limit falls from 20 to 15 micrograms per cubic metre, and the 24-hour limit falls from 50 to 38 micrograms per cubic metre. The environment ministry describes these as reductions of 25 per cent and 24 per cent respectively, compared with the standard in force since 2011. The annual figure is aligned with the World Health Organization's third interim target. The revised standard is also compared with values used in Japan, South Korea, Colombia and Costa Rica.\n\nThe review found weaknesses in the evidence behind the earlier version, including emissions inventories that did not reflect current conditions, underestimated costs of measures and outdated supporting information. The revision updated emissions data, assessed the contributions of different pollution sources, and refined estimates of costs, benefits and implementation periods. The council kept the limits proposed in the original version and added updated technical and economic material to support the subsequent process.\n\nThe report stresses that approval is a procedural step within the regulatory process. It does not mean measured concentrations will fall immediately or that every locality already meets the new limits. Implementation details are still to be settled through the remaining process.",
+  "key_quote": "The annual concentration limit in the approved text falls from 20 to 15 micrograms per cubic metre.",
+  "tags": [
+    "air-pollution",
+    "policy",
+    "who",
+    "global-health"
+  ],
+  "people": [],
+  "for_patients": "Chile has approved tighter legal limits for PM2.5, fine particles in the air small enough to be inhaled deeply into the lungs. The rules still have to go through the remaining regulatory process.",
+  "category": "policy",
+  "score": 8.0,
+  "created_at": "2027-01-01T08:13:48+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.londondaily.news/chile-approves-tighter-limits-in-updated-fine-particle-air-quality-standard/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b564be03223fe286",
+    "source": "rss",
+    "url": "https://www.londondaily.news/chile-approves-tighter-limits-in-updated-fine-particle-air-quality-standard/",
+    "title": "Chile approves tighter limits in updated fine-particle air-quality standard",
+    "author_name": "London Daily News",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T09:25:24+00:00",
+    "extra": {
+      "feed": "Google News — WHO air quality and respiratory",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
