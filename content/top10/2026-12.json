@@ -1,0 +1,142 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "title": "Top 10 in Respiratory Medicine",
+  "status": "review",
+  "created_at": "2027-01-01T15:23:00+00:00",
+  "reviewed_by": "",
+  "issues": [
+    "1. no 'why it matters' line — add one when reviewing, or leave it out",
+    "2. no 'why it matters' line — add one when reviewing, or leave it out",
+    "3. no 'why it matters' line — add one when reviewing, or leave it out",
+    "4. no 'why it matters' line — add one when reviewing, or leave it out",
+    "5. no 'why it matters' line — add one when reviewing, or leave it out",
+    "6. no 'why it matters' line — add one when reviewing, or leave it out",
+    "7. no 'why it matters' line — add one when reviewing, or leave it out",
+    "8. no 'why it matters' line — add one when reviewing, or leave it out",
+    "9. no 'why it matters' line — add one when reviewing, or leave it out",
+    "10. no 'why it matters' line — add one when reviewing, or leave it out"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "slug": "2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality",
+      "headline": "Asymptomatic airflow obstruction linked to higher all-cause mortality in NHANES III analysis",
+      "summary": "Adults with airflow obstruction but no chronic cough, sputum or breathlessness had a higher adjusted risk of death than those with normal spirometry, according to a cohort analysis.",
+      "why": "",
+      "source": "Chronic Obstructive Pulmonary Diseases",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138555/",
+      "category": "research",
+      "date": "2026-12-06",
+      "url": "https://lungdaily.org/news/2026-12-06-asymptomatic-airflow-obstruction-linked-to-higher-all-cause-mortality/"
+    },
+    {
+      "n": 2,
+      "slug": "2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a",
+      "headline": "GINA 2026 strategy report expands anti-inflammatory reliever options and updates severe and acute asthma guidance",
+      "summary": "The annual Global Initiative for Asthma report restates ICS-containing treatment for nearly all patients and updates guidance on reliever therapy, biologics and acute care.",
+      "why": "",
+      "source": "American Journal of Respiratory and Critical Care Medicine",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42847657/",
+      "category": "research",
+      "date": "2026-12-06",
+      "url": "https://lungdaily.org/news/2026-12-06-gina-2026-strategy-report-expands-anti-inflammatory-reliever-options-a/"
+    },
+    {
+      "n": 3,
+      "slug": "2026-12-13-peripheral-airway-measures-improve-after-12-week-exercise-programme-in",
+      "headline": "Peripheral airway measures improve after 12-week exercise programme in COPD",
+      "summary": "A single-arm study of 62 patients found improvements in four impulse oscillometry measures after supervised exercise, while FEV1 and FEV1/FVC z scores did not change significantly.",
+      "why": "",
+      "source": "healio.com",
+      "source_url": "https://www.healio.com/news/pulmonology/20261210/peripheral-airway-function-in-copd-improves-after-exercise-program",
+      "category": "research",
+      "date": "2026-12-13",
+      "url": "https://lungdaily.org/news/2026-12-13-peripheral-airway-measures-improve-after-12-week-exercise-programme-in/"
+    },
+    {
+      "n": 4,
+      "slug": "2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o",
+      "headline": "GLP-1 therapy linked to fewer asthma exacerbations in overweight and obese patients, review finds",
+      "summary": "A systematic review of five retrospective cohort studies reported associations between GLP-1 drugs and lower exacerbation risk, though the authors said randomised trials are needed.",
+      "why": "",
+      "source": "epocrates.com",
+      "source_url": "https://www.epocrates.com/online/article/acaai-2026-could-glp-1-drugs-help-curb-asthma-flares",
+      "category": "research",
+      "date": "2026-12-13",
+      "url": "https://lungdaily.org/news/2026-12-13-glp-1-therapy-linked-to-fewer-asthma-exacerbations-in-overweight-and-o/"
+    },
+    {
+      "n": 5,
+      "slug": "2026-12-20-gap-in-air-pollution-exposure-between-world-s-dirtiest-and-cleanest-ai",
+      "headline": "Gap in air pollution exposure between world's dirtiest and cleanest air widened from 4.2 to 6.7 times since 1998",
+      "summary": "A GALA Health analysis of 27 years of satellite-based data finds the most-exposed tenth of people breathe air 6.7 times dirtier than the least-exposed tenth.",
+      "why": "",
+      "source": "GALA Health",
+      "source_url": "https://galahealth.org/article.html?p=the-breathing-gap",
+      "category": "research",
+      "date": "2026-12-20",
+      "url": "https://lungdaily.org/news/2026-12-20-gap-in-air-pollution-exposure-between-world-s-dirtiest-and-cleanest-ai/"
+    },
+    {
+      "n": 6,
+      "slug": "2026-12-27-women-near-indian-coal-plant-show-faster-biological-ageing-than-men-sm",
+      "headline": "Women near Indian coal plant show faster biological ageing than men, small study finds",
+      "summary": "Swedish and Indian researchers found women living downwind of a coal-fired plant in Farakka showed clearer signs of accelerated biological ageing than men, though the study was small and cannot show causation.",
+      "why": "",
+      "source": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "category": "research",
+      "date": "2026-12-27",
+      "url": "https://lungdaily.org/news/2026-12-27-women-near-indian-coal-plant-show-faster-biological-ageing-than-men-sm/"
+    },
+    {
+      "n": 7,
+      "slug": "2026-12-28-adelaide-university-launches-long-term-south-australian-copd-cohort-st",
+      "headline": "Adelaide University launches long-term South Australian COPD cohort study of 4,500 people",
+      "summary": "The South Australian COPD Cohort Study will follow 4,500 participants for three years to examine why COPD progresses differently between patients, according to Adelaide University.",
+      "why": "",
+      "source": "Respiratory Therapy",
+      "source_url": "https://respiratory-therapy.com/disorders-diseases/chronic-pulmonary-disorders/copd/australia-launches-long-term-copd-study/",
+      "category": "research",
+      "date": "2026-12-28",
+      "url": "https://lungdaily.org/news/2026-12-28-adelaide-university-launches-long-term-south-australian-copd-cohort-st/"
+    },
+    {
+      "n": 8,
+      "slug": "2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma",
+      "headline": "MHRA approves taletrectinib (Taldroz) for advanced ROS1-positive non-small cell lung cancer",
+      "summary": "The UK regulator has approved the once-daily capsule for adults with advanced ROS1-positive NSCLC, including those previously treated with a targeted therapy.",
+      "why": "",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "category": "approvals",
+      "date": "2026-12-10",
+      "url": "https://lungdaily.org/news/2026-12-10-mhra-approves-taletrectinib-taldroz-for-advanced-ros1-positive-non-sma/"
+    },
+    {
+      "n": 9,
+      "slug": "2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive",
+      "headline": "ERS/ESRS guideline generally suggests CPAP for adults with obstructive sleep apnoea",
+      "summary": "A joint European Respiratory Society and European Sleep Research Society guideline recommends CPAP for patients with excessive daytime sleepiness and makes conditional recommendations for other subgroups.",
+      "why": "",
+      "source": "European Respiratory Society",
+      "source_url": "https://www.linkedin.com/posts/european-respiratory-society_out-now-new-ersesrs-clinical-practice-activity-7538294293338320898-09ma",
+      "category": "research",
+      "date": "2026-12-15",
+      "url": "https://lungdaily.org/news/2026-12-15-ers-esrs-guideline-generally-suggests-cpap-for-adults-with-obstructive/"
+    },
+    {
+      "n": 10,
+      "slug": "2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with",
+      "headline": "ERS guideline issues 11 conditional recommendations for patients with IPF and lung cancer",
+      "summary": "The European Respiratory Society has published a clinical practice guideline on managing lung cancer in people with idiopathic pulmonary fibrosis, weighing oncological benefit against treatment toxicity.",
+      "why": "",
+      "source": "ERS",
+      "source_url": "https://x.com/EuroRespSoc/status/2132890974783173088",
+      "category": "research",
+      "date": "2026-12-15",
+      "url": "https://lungdaily.org/news/2026-12-15-ers-guideline-issues-11-conditional-recommendations-for-patients-with/"
+    }
+  ]
+}
