@@ -1712,5 +1712,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2027-01-01T09:00:20+00:00"
+  },
+  "2027-01-01-medicare-negotiated-prices-for-15-drugs-including-copd-medicines-take": {
+    "kind": "policy",
+    "body": "Medicare",
+    "subject": "",
+    "condition": "COPD",
+    "country": "United States",
+    "outcome": "adopted / enacted",
+    "date": "2027-01-01",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2027-01-01T15:20:56+00:00"
   }
 }
