@@ -480,7 +480,8 @@
     "2026-12-31-screen-sim-microsimulation-generates-ten-year-ct-lung-cancer-screening": "ctscan/ctscan-07.jpg",
     "2026-12-31-shape-sensing-robotic-bronchoscopy-may-match-ct-guided-biopsy-for-biom": "research/research-11.jpg",
     "2027-01-01-lpg-stove-intervention-linked-to-better-prebronchodilator-lung-functio": "research/research-12.jpg",
-    "2027-01-01-cpap-termination-in-first-year-linked-to-higher-mortality-in-pulmonary": "cells/cells-10.jpg"
+    "2027-01-01-cpap-termination-in-first-year-linked-to-higher-mortality-in-pulmonary": "cells/cells-10.jpg",
+    "2027-01-01-uk-national-cohort-of-844-children-with-bronchiectasis-shows-worse-lun": "cells/cells-12.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -688,7 +689,7 @@
     "city/city-05.jpg": 312,
     "events/events-13.jpg": 325,
     "lungs/lungs-14.jpg": 328,
-    "cells/cells-12.jpg": 329,
+    "cells/cells-12.jpg": 482,
     "cells/cells-03.jpg": 332,
     "data/data-10.jpg": 333,
     "cells/cells-11.jpg": 336,
@@ -715,5 +716,5 @@
     "lungs/lungs-01.jpg": 459,
     "events/events-14.jpg": 474
   },
-  "counter": 481
+  "counter": 482
 }
