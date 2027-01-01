@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-01-adjuvant-chemotherapy-above-4-cm-tumour-size-threshold-shows-no-clear",
+  "headline": "Adjuvant chemotherapy above 4-cm tumour size threshold shows no clear survival gain in node-negative NSCLC",
+  "dek": "A study in Annals of Internal Medicine found chemotherapy use jumped at 4.0 cm in resected node-negative NSCLC, but survival did not show a matching jump.",
+  "body": "Use of adjuvant chemotherapy rises above the 4.0-cm tumour size threshold in surgically resected, node-negative non-small cell lung cancer (NSCLC) without a meaningful survival difference, according to a study published in the Annals of Internal Medicine.\n\nMaximilian Schuessler, M.D., from Stanford University in California, and colleagues examined chemotherapy use and its survival impact at the 4.0-cm threshold. They studied postsurgical patients aged 20 to 70 years with stage I to II NSCLC (N0M0), using 2009 to 2023 data from the Surveillance, Epidemiology, and End Results Program. The analysis included 44,837 patients.\n\nDocumented use of adjuvant chemotherapy increased with tumour size: 4.2% for tumours smaller than 3 cm, 12.7% for 3 to less than 4 cm, 36.2% for 4 to less than 5 cm and 47.1% for 5 to 7 cm. The researchers saw a clear discontinuity in chemotherapy use at the threshold, but no corresponding discontinuity in survival.\n\nAmong patients marginally crossing the threshold, the estimated increase in absolute five-year overall survival ranged from 1 to 4 percentage points depending on the method used. At 10 years, the absolute difference in overall survival ranged from −3 to 1 percentage point.\n\n\"Although the moderate increase in chemotherapy uptake may have been insufficient to produce a significant survival improvement in this large data set, this suggests that other clinical and tumor factors may be incorporated into the decision to offer chemotherapy both above and below this traditional 4.0-cm limit,\" the authors write.",
+  "key_quote": "this suggests that other clinical and tumor factors may be incorporated into the decision to offer chemotherapy both above and below this traditional 4.0-cm limit",
+  "tags": [
+    "lung-cancer",
+    "therapeutics"
+  ],
+  "people": [
+    "Maximilian Schuessler"
+  ],
+  "for_patients": "A large US database study of people who had surgery for early-stage lung cancer that had not spread to lymph nodes found that chemotherapy use rose sharply for tumours above 4 cm, but survival did not jump in the same way.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T14:28:45+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:15ef0dae02e4f3f7",
+    "source": "rss",
+    "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html",
+    "title": "Adjuvant chemotherapy above 4-cm threshold does not improve survival in early-stage node-negative NSCLC",
+    "author_name": "Medical Xpress",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "An Annals of Internal Medicine analysis of 44,837 patients with resected node-negative NSCLC found adjuvant chemotherapy use jumped at the 4.0-cm tumour-size threshold without a corresponding jump in survival.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

@@ -1,0 +1,37 @@
+{
+  "edition": "Health news digest – Friday, 1 January 2027 – Afternoon edition",
+  "items": [
+    {
+      "title": "GOLD 2027 Pocket Guide released: updates on COPD diagnosis, biologics, multimorbidity and AI",
+      "url": "https://medicaldialogues.in/pulmonology/news/gold-2027-pocket-guide-released-key-clinical-updates-in-copd-diagnosis-biologics-multimorbidity-and-ai-186273",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-31",
+      "topic": "copd",
+      "summary": "GOLD has published its 2027 Pocket Guide, derived from the GOLD 2027 Report. It covers life-course lung trajectories, early COPD, pharmacotherapy pathways including newly approved biologics and PDE inhibitors, a person-centred approach to multimorbidity, and the emerging role of AI in respiratory care."
+    },
+    {
+      "title": "New year brings lower Medicare prices for drugs including COPD medicines",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
+      "publisher": "Al Jazeera",
+      "published_date": "2027-01-01",
+      "topic": "copd",
+      "summary": "From 1 January 2027, negotiated Medicare prices take effect in the US for a set of drugs, including medicines used to manage COPD and diabetes as well as GLP-1 drugs."
+    },
+    {
+      "title": "Excess belly fat may weaken lung immune defences and raise lung cancer risk",
+      "url": "https://tribuneonlineng.com/excess-belly-fat-may-weaken-lung-defences-increase-cancer-risk-study",
+      "publisher": "Nigerian Tribune",
+      "published_date": "2026-12-31",
+      "topic": "lung_cancer",
+      "summary": "A study combining CT data from 1,170 people at high risk of lung cancer with mouse experiments found more abdominal fat among patients with early-stage lung cancer than among those without it, independent of age, sex and smoking. The authors suggest obesity-related immune dysfunction may contribute, though causation is not proven."
+    },
+    {
+      "title": "Adjuvant chemotherapy above 4-cm threshold does not improve survival in early-stage node-negative NSCLC",
+      "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html",
+      "publisher": "Medical Xpress",
+      "published_date": "2026-12-30",
+      "topic": "lung_cancer",
+      "summary": "An Annals of Internal Medicine analysis of 44,837 patients with resected node-negative NSCLC found adjuvant chemotherapy use jumped at the 4.0-cm tumour-size threshold without a corresponding jump in survival."
+    }
+  ]
+}

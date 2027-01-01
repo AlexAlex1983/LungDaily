@@ -1,0 +1,47 @@
+{
+  "slug": "2027-01-01-abdominal-fat-linked-to-lung-cancer-and-weaker-lung-immune-defences-st",
+  "headline": "Abdominal fat linked to lung cancer and weaker lung immune defences, study suggests",
+  "dek": "A study in the Journal of Thoracic Oncology found greater abdominal fat in patients with early-stage lung cancer than in those without, despite near-identical BMI.",
+  "body": "Excess belly fat may raise the risk of lung cancer by weakening the immune system's ability to detect and destroy abnormal cells, according to a study published in the Journal of Thoracic Oncology. The findings suggest that where body fat is distributed, particularly around the abdomen, may influence lung cancer development even in people whose body mass index (BMI) does not classify them as obese.\n\nThe study combined clinical data from 1,170 individuals at high risk of lung cancer with laboratory experiments in mice. It was led by Joseph Barbi, PhD, and Sai Yendamuri, MD, MBA, FACS, of Roswell Park Comprehensive Cancer Centre in Buffalo, New York. Researchers used CT scans to measure abdominal fat in 594 patients with early-stage lung cancer and 576 people without the disease. Median abdominal fat area was 300.7 square centimetres in patients with lung cancer and 267 square centimetres in those without. Median BMI was nearly identical, at 26.9 and 26.4. The association remained significant after accounting for age, sex and smoking history.\n\nIn obese mice, the researchers found more regulatory T cells and potentially immunosuppressive myeloid cells in the lungs, while effector T cells, which help destroy abnormal and cancerous cells, showed signs of impaired activity. Regulatory T cells from obese mice were more effective at suppressing the multiplication of other immune cells than those from normal-weight animals. In two lung cancer models, involving genetic alterations and chemical exposure, obesity significantly increased tumour development. Analysis of airway fluid from 109 patients showed immune changes resembling those in obese mice, several of them associated with greater body fat.\n\nAccording to Dr Barbi, the findings link central adiposity with increased lung cancer risk, potentially through heightened immune suppression in the airways. The results do not prove that abdominal fat directly causes lung cancer. The researchers noted that BMI cannot distinguish muscle from fat or show where fat accumulates, which may help explain the \"obesity paradox\" seen in some earlier studies. They are investigating whether existing or new treatments could reverse the immune-suppressing changes. Further studies are needed to establish whether reducing abdominal fat lowers lung cancer risk.",
+  "key_quote": "Excess belly fat may increase the risk of lung cancer by weakening the immune system’s ability to detect and destroy abnormal cells",
+  "tags": [
+    "lung-cancer",
+    "diagnostics",
+    "therapeutics"
+  ],
+  "people": [
+    "Joseph Barbi",
+    "Sai Yendamuri"
+  ],
+  "for_patients": "A study found people with early-stage lung cancer had more belly fat than those without, even when their BMI was similar. It suggests fat may weaken immune defences in the lungs, but does not prove belly fat causes lung cancer.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T14:28:36+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://tribuneonlineng.com/excess-belly-fat-may-weaken-lung-defences-increase-cancer-risk-study/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:c5ef0a14f79eba3c",
+    "source": "rss",
+    "url": "https://tribuneonlineng.com/excess-belly-fat-may-weaken-lung-defences-increase-cancer-risk-study/",
+    "title": "Excess belly fat may weaken lung immune defences and raise lung cancer risk",
+    "author_name": "Nigerian Tribune",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "lung_cancer",
+      "scout_summary": "A study combining CT data from 1,170 people at high risk of lung cancer with mouse experiments found more abdominal fat among patients with early-stage lung cancer than among those without it, independent of age, sex and smoking. The authors suggest obesity-related immune dysfunction may contribute, though causation is not proven.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

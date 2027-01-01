@@ -1,0 +1,48 @@
+{
+  "slug": "2027-01-01-medicare-negotiated-prices-for-15-drugs-including-copd-medicines-take",
+  "headline": "Medicare negotiated prices for 15 drugs, including COPD medicines, take effect on 1 January",
+  "dek": "Al Jazeera reports that lower Medicare prices for 15 widely used prescription drugs begin with the new year, with COPD and diabetes treatments among those affected.",
+  "body": "Lower negotiated Medicare prices for 15 widely used prescription drugs are set to take effect on 1 January, according to Al Jazeera's roundup of economic changes arriving in the United States with the new year.\n\nThe report says the drugs include the GLP-1 medications Ozempic and Wegovy, often prescribed for diabetes and obesity respectively. The negotiated price of Pomalyst, used to treat certain blood cancers, will be 60 percent below its list price. Medications used to manage chronic obstructive pulmonary disease (COPD) and diabetes will also see price reductions, it says.\n\nAccording to Al Jazeera, the lower prices stem from a provision of the Inflation Reduction Act of 2022, signed into law by former President Joe Biden, which gave Medicare the authority to negotiate drug prices directly with pharmaceutical companies. The latest round of negotiations was completed under the Trump administration, the report adds.\n\nThe article notes that millions of people on low incomes could find it harder to access healthcare as provisions of President Donald Trump's 2025 tax and spending legislation take effect. Under the new rules, many adults aged 19 to 64 will have to show that they spend at least 80 hours a month working, studying or volunteering, or qualify for an exemption, to keep their Medicaid coverage. Medicaid expansion recipients will also have their eligibility reassessed every six months rather than annually.",
+  "key_quote": "Medications used to manage chronic obstructive pulmonary disease (COPD) and diabetes will also see price reductions.",
+  "tags": [
+    "copd",
+    "policy",
+    "therapeutics",
+    "equity"
+  ],
+  "people": [
+    "Joe Biden",
+    "Donald Trump"
+  ],
+  "for_patients": "From 1 January, Medicare's negotiated prices are lower for 15 widely used drugs, including some medicines used to manage COPD. This concerns people enrolled in Medicare in the United States.",
+  "category": "policy",
+  "score": 5.0,
+  "created_at": "2027-01-01T14:28:59+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:b2feaad5013cd56a",
+    "source": "rss",
+    "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
+    "title": "New year brings lower Medicare prices for drugs including COPD medicines",
+    "author_name": "Al Jazeera",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "copd",
+      "scout_summary": "From 1 January 2027, negotiated Medicare prices take effect in the US for a set of drugs, including medicines used to manage COPD and diabetes as well as GLP-1 drugs.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
