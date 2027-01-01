@@ -1,0 +1,42 @@
+{
+  "slug": "2027-01-01-expert-panel-agrees-consensus-definition-of-remission-in-paediatric-as",
+  "headline": "Expert panel agrees consensus definition of remission in paediatric asthma",
+  "dek": "A two-round eDelphi study under the World Allergy Organization defines clinical remission in children and separates it from complete remission and remission on maintenance treatment.",
+  "body": "An international expert panel has agreed a consensus definition of remission in paediatric asthma. It describes remission as a sustained absence of asthma symptoms and related events, including exacerbations and rescue medication use. The framework sets a minimum observation period of one year and specifies how treatment status should be named.\n\nThe definition distinguishes this clinical remission from \"complete remission\", which adds normal or near-normal lung function, and from remission achieved while maintenance treatment continues. The authors say earlier working definitions focused largely on adults with severe asthma, often receiving biologic therapies, a group they describe as 10% or less of the asthma population. They argue that children need a framework reflecting how asthma changes through development, as symptoms may disappear with growth, some children relapse, and others have persistent lung-function deficits despite feeling well.\n\nThe study used a modified electronic Delphi process and ran from January to March 2026 under the World Allergy Organization. Of 115 experts invited from 41 countries, 86 took part in Round 1 (74.8%) and 63 in Round 2 (73.3%). Participants included specialists, generalists and patient representatives.\n\nIn Round 1, four of five statements met the prespecified 75% threshold, with agreement of 89.5% to 94.2%. The statement on remission during maintenance treatment reached 68.6%. After it was revised, all five items passed in Round 2, with agreement between 82.5% and 98.4%. The authors note that the revised statement also added a distinction from asthma control, so the higher agreement cannot be attributed to greater acceptance of the original proposition alone.\n\nThe authors say this was a consensus exercise and the framework still needs prospective evaluation for validity and clinical utility. Demographic data were not collected, which limits comparison of views across participant subgroups.",
+  "key_quote": "a sustained absence of asthma symptoms and related events, including exacerbations and rescue medication use",
+  "tags": [
+    "asthma",
+    "paediatrics",
+    "guidelines",
+    "diagnostics"
+  ],
+  "people": [],
+  "for_patients": "An international expert group has agreed a definition of when childhood asthma can be considered in remission, meaning a lasting period without symptoms or related events. The authors say it still needs to be tested in further studies.",
+  "category": "research",
+  "score": 7.0,
+  "created_at": "2027-01-01T20:13:40+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://bioengineer.org/international-panel-defines-remission-criteria-for-childhood-asthma/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:d20c921c98de82c1",
+    "source": "rss",
+    "url": "https://bioengineer.org/international-panel-defines-remission-criteria-for-childhood-asthma/",
+    "title": "International Panel Defines Remission Criteria for Childhood Asthma",
+    "author_name": "Bioengineer.org",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T18:33:45+00:00",
+    "extra": {
+      "feed": "Google News — asthma",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
