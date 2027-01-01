@@ -1700,5 +1700,17 @@
     "kind": "none",
     "v": 1,
     "at": "2026-12-30T16:40:15+00:00"
+  },
+  "2027-01-01-chile-approves-tighter-limits-in-updated-pm2-5-air-quality-standard": {
+    "kind": "air",
+    "body": "Council of Ministers for Sustainability and Climate Change",
+    "subject": "updated primary air-quality standard for fine particulate matter (PM2.5)",
+    "condition": "",
+    "country": "Chile",
+    "outcome": "adopted / enacted",
+    "date": "2026-12-29",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2027-01-01T09:00:20+00:00"
   }
 }
