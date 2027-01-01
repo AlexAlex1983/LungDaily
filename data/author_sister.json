@@ -2130,6 +2130,36 @@
       "linkedin_name": "Tomoki Okuno",
       "aliases": [],
       "affils": []
+    },
+    "urn:li:person:6cYFvORpm4": {
+      "linkedin_name": "CARLOS MARTIN",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:J5Vl3Y-Z1g": {
+      "linkedin_name": "Ricardo Silvariño",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:9HxbXJLiQo": {
+      "linkedin_name": "Christine Slyne",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Khb7ECwTBR": {
+      "linkedin_name": "Zohra Tayebali",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:pgU-6DW_vS": {
+      "linkedin_name": "Katharine Jenner",
+      "aliases": [],
+      "affils": []
+    },
+    "urn:li:person:Ot3lSnrvsr": {
+      "linkedin_name": "michael joubert",
+      "aliases": [],
+      "affils": []
     }
   },
   "zernio": {
@@ -2630,6 +2660,34 @@
     },
     "urn:li:person:M-NQ1g_a93": {
       "linkedin_name": "Eleanor Shaw",
+      "affils": []
+    },
+    "urn:li:person:D_33X2alb0": {
+      "linkedin_name": "CARLOS MARTIN",
+      "affils": [
+        "Facultad de Medicina, Universidad Católica de la Santísima Concepción, Concepción, Chile"
+      ]
+    },
+    "urn:li:person:3mYOLliB0F": {
+      "linkedin_name": "Ricardo Silvariño",
+      "affils": [
+        "Unidad Académica de Nefrología, Hospital de Clínicas, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay"
+      ]
+    },
+    "urn:li:person:fvNhQCtMO8": {
+      "linkedin_name": "Christine Slyne",
+      "affils": [
+        "Adult Diabetes, Joslin Diabetes Center, Boston, Massachusetts, USA"
+      ]
+    },
+    "urn:li:person:KRrwoc4wRA": {
+      "linkedin_name": "Zohra Tayebali",
+      "affils": [
+        "RTI International, Durham, North Carolina, USA"
+      ]
+    },
+    "urn:li:person:FAdMFpneBK": {
+      "linkedin_name": "Katharine Jenner",
       "affils": []
     }
   }
