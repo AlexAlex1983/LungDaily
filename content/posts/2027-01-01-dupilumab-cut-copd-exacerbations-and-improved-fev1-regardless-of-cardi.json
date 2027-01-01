@@ -87,5 +87,7 @@
       ]
     }
   },
-  "status": "ready"
+  "status": "published",
+  "published_at": "2027-01-01T10:00:18+00:00",
+  "shared": {}
 }

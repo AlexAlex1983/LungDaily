@@ -481,7 +481,8 @@
     "2026-12-31-shape-sensing-robotic-bronchoscopy-may-match-ct-guided-biopsy-for-biom": "research/research-11.jpg",
     "2027-01-01-lpg-stove-intervention-linked-to-better-prebronchodilator-lung-functio": "research/research-12.jpg",
     "2027-01-01-cpap-termination-in-first-year-linked-to-higher-mortality-in-pulmonary": "cells/cells-10.jpg",
-    "2027-01-01-uk-national-cohort-of-844-children-with-bronchiectasis-shows-worse-lun": "cells/cells-12.jpg"
+    "2027-01-01-uk-national-cohort-of-844-children-with-bronchiectasis-shows-worse-lun": "cells/cells-12.jpg",
+    "2027-01-01-dupilumab-cut-copd-exacerbations-and-improved-fev1-regardless-of-cardi": "airways/airways-31.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -659,7 +660,7 @@
     "globe/globe-18.jpg": 178,
     "asthma/asthma-06.jpg": 380,
     "data/data-04.jpg": 181,
-    "airways/airways-31.jpg": 182,
+    "airways/airways-31.jpg": 483,
     "pharma/pharma-03.jpg": 460,
     "tobacco/tobacco-15.jpg": 188,
     "data/data-01.jpg": 190,
@@ -716,5 +717,5 @@
     "lungs/lungs-01.jpg": 459,
     "events/events-14.jpg": 474
   },
-  "counter": 482
+  "counter": 483
 }
