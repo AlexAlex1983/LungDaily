@@ -482,7 +482,8 @@
     "2027-01-01-lpg-stove-intervention-linked-to-better-prebronchodilator-lung-functio": "research/research-12.jpg",
     "2027-01-01-cpap-termination-in-first-year-linked-to-higher-mortality-in-pulmonary": "cells/cells-10.jpg",
     "2027-01-01-uk-national-cohort-of-844-children-with-bronchiectasis-shows-worse-lun": "cells/cells-12.jpg",
-    "2027-01-01-dupilumab-cut-copd-exacerbations-and-improved-fev1-regardless-of-cardi": "airways/airways-31.jpg"
+    "2027-01-01-dupilumab-cut-copd-exacerbations-and-improved-fev1-regardless-of-cardi": "airways/airways-31.jpg",
+    "2027-01-02-air-pollution-related-metabolic-signatures-linked-to-higher-cardiovasc": "pollution/pollution-08.jpg"
   },
   "last_used": {
     "asthma/asthma-02.jpg": 389,
@@ -617,7 +618,7 @@
     "data/data-13.jpg": 465,
     "airways/airways-18.jpg": 370,
     "pharma/pharma-20.jpg": 428,
-    "pollution/pollution-08.jpg": 297,
+    "pollution/pollution-08.jpg": 484,
     "pharma/pharma-04.jpg": 430,
     "data/data-08.jpg": 135,
     "ctscan/ctscan-15.jpg": 316,
@@ -717,5 +718,5 @@
     "lungs/lungs-01.jpg": 459,
     "events/events-14.jpg": 474
   },
-  "counter": 483
+  "counter": 484
 }
