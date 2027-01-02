@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-17T17:11:00+00:00",
-    "id": "rss:6aec4db2ce89df0f",
-    "kind": "thin",
-    "score": 7.0,
-    "source": "rss",
-    "author": "Pharmaceutical Technology",
-    "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
-    "url": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/",
-    "why": "source too thin (13 words of text)"
-  },
-  {
-    "at": "2026-12-17T17:11:26+00:00",
-    "id": "x:2133608181876031791",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "Original research suggests that a single moderate exacerbation identifies patients at increased risk of future exacerbations and mortality, supporting their cla",
-    "url": "https://x.com/accpchest/status/2133608181876031791",
-    "why": "writer: Single-sentence teaser with no study design, data or authors"
-  },
-  {
-    "at": "2026-12-18T17:13:37+00:00",
-    "id": "x:2133955468124905944",
-    "kind": "writer",
-    "score": 7.0,
-    "source": "x",
-    "author": "CHEST",
-    "title": "Original research found that among adults hospitalized with acute hypoxemia, peripheral oxygen saturation values measured simultaneously by two pulse oximeters ",
-    "url": "https://x.com/accpchest/status/2133955468124905944",
-    "why": "writer: Single-sentence teaser; no sample size, methods, authors or journal detail for an article."
-  },
-  {
     "at": "2026-12-19T12:32:14+00:00",
     "id": "rss:60856e445563209c",
     "kind": "thin",
@@ -713,5 +680,16 @@
     "title": "FDA accepts United Therapeutics sNDA for nebulized Tyvaso IPF treatment",
     "url": "https://scanx.trade/stock-market-news/companies/fda-accepts-united-therapeutics-snda-nebulized-tyvaso-ipf-treatment/49894297",
     "why": "source too thin (12 words of text)"
+  },
+  {
+    "at": "2027-01-02T11:08:39+00:00",
+    "id": "rss:7af8010dcbce1398",
+    "kind": "thin",
+    "score": 7.0,
+    "source": "rss",
+    "author": "Democrat and Chronicle",
+    "title": "Free asthma inhalers in NY? What the new 2027 law covers",
+    "url": "https://www.democratandchronicle.com/story/news/2027/01/02/ny-asthma-inhaler-law-2027-free-coverage/93453237007/",
+    "why": "source too thin (14 words of text)"
   }
 ]
