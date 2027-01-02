@@ -1246,9 +1246,34 @@ def check_llm_errors() -> None:
     print("ok: LLM 400 errors show the API message and are not retried")
 
 
+def check_single_item_triage() -> None:
+    """One new item in a run must get its score (2 Jan 2027: the parser turned a one-item list into a
+    bare object, so single items and every from-url article were left unscored)."""
+    sys.path.insert(0, str(PROJECT))
+    from lungdaily import llm, process
+
+    def item(n):
+        return {"id": f"rss:t{n}", "source": "rss", "url": "https://example.org", "title": f"Item {n}",
+                "text": "COPD news", "author_name": "Example", "author_handle": "", "extra": {}}
+
+    def row(n):
+        return '{"id": "rss:t%d", "score": 8, "category": "policy", "duplicate": false, "reason": "ok"}' % n
+    old = process.ask_json
+    try:
+        for reply, n in ((f"[{row(1)}]", 1), (f"```json\n[{row(1)}]\n```", 1), (row(1), 1), (f"[{row(1)}, {row(2)}]", 2)):
+            process.ask_json = lambda *a, **k: llm._extract_json(reply)
+            items = [item(i + 1) for i in range(n)]
+            process.triage(items)
+            assert all(i.get("triage", {}).get("score") == 8 for i in items), (reply, items)
+    finally:
+        process.ask_json = old
+    print("ok: a single item in a batch gets its triage score")
+
+
 def main() -> int:
     check_workflows()
     check_llm_errors()
+    check_single_item_triage()
     tmp = Path(tempfile.mkdtemp(prefix="lungdaily-test-"))
     dst = tmp / "proj"
     shutil.copytree(PROJECT, dst, ignore=shutil.ignore_patterns("site", "__pycache__", ".git"))

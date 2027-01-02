@@ -249,7 +249,14 @@ def triage(items: list[dict]) -> None:
         except LLMError as e:
             log.error("Triage failed: %s", e)
             continue
+        # A batch of one comes back as a single object (the parser unwraps a one-item list), not a list.
+        if isinstance(res, dict):
+            res = [res]
         by_id = {r.get("id"): r for r in res if isinstance(r, dict)}
+        missing = [i["id"] for i in batch if i["id"] not in by_id]
+        if missing:
+            log.warning("Triage: no score returned for %d of %d item(s): %s", len(missing), len(batch),
+                        ", ".join(missing[:5]))
         for i in batch:
             r = by_id.get(i["id"])
             if r:
