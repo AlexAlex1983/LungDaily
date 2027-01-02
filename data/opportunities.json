@@ -522,6 +522,16 @@
       "status": "review",
       "created_at": "2026-12-28T17:13:35+00:00",
       "posted": {}
+    },
+    "sc7f3f8bfe4": {
+      "id": "sc7f3f8bfe4",
+      "type": "single",
+      "items": [
+        "c7f3f8bfe4"
+      ],
+      "status": "review",
+      "created_at": "2027-01-02T14:00:27+00:00",
+      "posted": {}
     }
   },
   "seen": {
@@ -606,7 +616,9 @@
     "https://euraxess.ec.europa.eu/jobs/490850": "2027-01-01",
     "https://euraxess.ec.europa.eu/jobs/490851": "2027-01-01",
     "https://euraxess.ec.europa.eu/jobs/490852": "2027-01-01",
-    "https://euraxess.ec.europa.eu/jobs/490853": "2027-01-01"
+    "https://euraxess.ec.europa.eu/jobs/490853": "2027-01-01",
+    "https://euraxess.ec.europa.eu/jobs/490863": "2027-01-02",
+    "https://euraxess.ec.europa.eu/jobs/490860": "2027-01-02"
   },
   "scout_date": "2026-12-31"
 }
