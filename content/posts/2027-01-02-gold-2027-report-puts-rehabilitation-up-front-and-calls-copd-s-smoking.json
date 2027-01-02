@@ -1,0 +1,48 @@
+{
+  "slug": "2027-01-02-gold-2027-report-puts-rehabilitation-up-front-and-calls-copd-s-smoking",
+  "headline": "GOLD 2027 report puts rehabilitation up front and calls COPD's smoking-only image outdated",
+  "dek": "Presenters of the 2027 GOLD update said non-drug care is central to COPD management, with one change to drug recommendations: a LAMA for group A.",
+  "body": "Presenters of the 2027 Global Initiative for Chronic Obstructive Lung Disease (GOLD) report described the traditional smoking-centred story of COPD as outdated. The full report will be released on World COPD Day, 18 November 2026.\n\nClaus Vogelmeier, MD, chair of the GOLD Science Committee and professor of medicine at Philipps University of Marburg, said non-drug treatments complement drug therapy and together form comprehensive management. The revised guide recommends evaluating patients in group B (no exacerbations but breathless walking on flat surfaces) and group E (with exacerbations) for pulmonary rehabilitation at diagnosis. Vogelmeier said only a small number of patients currently undergo it.\n\nThe only change to drug recommendations is that newly diagnosed group A patients should start on a long-acting muscarinic antagonist (LAMA). This is based on a systematic analysis that included a Chinese trial of about 800 patients with mild to moderate disease given tiotropium or placebo. Vogelmeier said the least expensive LAMA costs about $80 in the US without insurance, and the committee recognised the drug class is out of reach in some countries.\n\nThe report also adds a section with the Global Initiative for Asthma and updates definitions of early, mild, young-person and pre-COPD. Early COPD should not be used to describe patients in clinical settings, mild COPD should describe only airflow limitation severity, and young people are defined as those under 50. The CT section now covers mucus plugging, which Vogelmeier called a \"new frontier\".\n\nÀlvar Agustí, MD, PhD, chair of the GOLD Board of Directors and professor of medicine at the University of Barcelona, said smoking remains the main risk factor. He said infections, prematurity, low birth weight and low socioeconomic status also contribute, and that COPD occurs in women and young people.",
+  "key_quote": "One without the other is useless, and unfortunately, nonpharmacological management is neglected and more or less not done in most individuals with the disease",
+  "tags": [
+    "copd",
+    "guidelines",
+    "rehab",
+    "therapeutics",
+    "policy"
+  ],
+  "people": [
+    "Claus Vogelmeier",
+    "Àlvar Agustí"
+  ],
+  "for_patients": "",
+  "category": "policy",
+  "score": 9.5,
+  "created_at": "2027-01-02T13:44:27+00:00",
+  "checker": {
+    "pass": true,
+    "issues": [],
+    "note": "patient box removed by fact-check"
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.ajmc.com/view/copd-s-old-narrative-is-outdated-gold-leaders-say-in-2027-update"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-c16ada37775a0326",
+    "source": "rss",
+    "url": "https://www.ajmc.com/view/copd-s-old-narrative-is-outdated-gold-leaders-say-in-2027-update",
+    "title": "COPD’s Old Narrative Is Outdated, GOLD Leaders Say in 2027 Update | AJMC",
+    "author_name": "ajmc.com",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-11-07T00:15:39.411Z",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
