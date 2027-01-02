@@ -431,8 +431,8 @@
       "senior": false,
       "source": "web search",
       "found_at": "2026-12-31T14:52:49+00:00",
-      "status": "new",
-      "listed": false,
+      "status": "listed",
+      "listed": true,
       "featured": true
     }
   },
@@ -529,9 +529,12 @@
       "items": [
         "c7f3f8bfe4"
       ],
-      "status": "review",
+      "status": "approved",
       "created_at": "2027-01-02T14:00:27+00:00",
-      "posted": {}
+      "posted": {
+        "bluesky": "at://did:plc:i3txwv6fsdxxgwqbua4lzcd5/app.bsky.feed.post/3n64v7rkobb2b"
+      },
+      "approved_at": "2027-01-02T14:08:44+00:00"
     }
   },
   "seen": {
