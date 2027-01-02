@@ -1,0 +1,89 @@
+{
+  "slug": "2027-01-02-air-pollution-related-metabolic-signatures-linked-to-higher-cardiovasc",
+  "headline": "Air pollution-related metabolic signatures linked to higher cardiovascular disease risk in UK Biobank cohort",
+  "dek": "A study of 218,464 UK Biobank participants found that blood metabolite signatures tied to air pollution were associated with incident cardiovascular disease and may partly explain the link.",
+  "body": "Researchers led by Zhi Lv, Kexin Li and Yuan Wang have reported that circulating metabolic signatures related to air pollution were associated with incident cardiovascular disease (CVD). The findings were published in Ecotoxicology and Environmental Safety.\n\nThe prospective cohort study included 218,464 UK Biobank participants without CVD at baseline. CVD was defined as a composite of coronary heart disease and cerebrovascular disease, including ischaemic and haemorrhagic stroke. Residential exposure to nitrogen dioxide (NO₂), nitrogen oxides (NOx), fine particulate matter (PM₂.₅) and PM₂.₅ absorbance was estimated using land-use regression models. Pollutant-related signatures were derived using elastic net regression.\n\nThe team identified 68, 51, 41 and 36 metabolites related to NO₂, NOx, PM₂.₅ and PM₂.₅ absorbance, respectively. The corresponding signatures were associated with higher CVD risk, with hazard ratios of 1.08, 1.10, 1.12 and 1.04 per standard deviation. Exposure to the pollutants themselves was also associated with CVD, with hazard ratios of 1.02 to 1.06.\n\nThe estimated proportions of the association mediated by the signatures were 8.13%, 9.38%, 12.56% and 6.01%, respectively. Potential mediators included lipoprotein subclasses, albumin, and metabolites involved in fatty acid and energy metabolism.\n\nThe associations between pollution and CVD, and the estimated indirect effects, were generally stronger at lower income levels. Evidence of effect modification by genetic susceptibility was limited. According to the authors, air pollution-related metabolic signatures were associated with incident CVD and may partially account for the pollution-CVD association.",
+  "key_quote": "Air pollution-related metabolic signatures were associated with incident CVD and may partially account for the pollution-CVD association.",
+  "tags": [
+    "air-pollution",
+    "equity",
+    "ncds"
+  ],
+  "people": [
+    "Zhi Lv",
+    "Kexin Li",
+    "Yuan Wang"
+  ],
+  "for_patients": "A large UK study found that higher air pollution exposure was linked to more heart and circulation disease, with changes in blood chemicals possibly explaining part of the link. The association appeared stronger among people on lower incomes.",
+  "category": "research",
+  "score": 9.5,
+  "created_at": "2027-01-02T13:37:52+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263118/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "pubmed:43263118",
+    "source": "pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263118/",
+    "title": "Air pollution exposure, circulating metabolic signatures, and incident cardiovascular disease: A prospective cohort study.",
+    "author_name": "Zhi Lv, Kexin Li, Yuan Wang et al.",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "extra": {
+      "journal": "Ecotoxicology and environmental safety",
+      "doi": "10.1016/j.ecoenv.2026.121239",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "first_author": "Zhi Lv",
+      "authors": [
+        {
+          "name": "Zhi Lv",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Kexin Li",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Yuan Wang",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Peiqi Liu",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Chang Liu",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Yanjing Feng",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Wenqian Zhang",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Mingjuan Zhang",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        },
+        {
+          "name": "Dengfeng Gao",
+          "affil": "Department of Cardiology, Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West 5th Road, Xi'an, Shaanxi 710004, China"
+        }
+      ],
+      "feed": "Submitted",
+      "submitted": true
+    }
+  },
+  "status": "ready"
+}
