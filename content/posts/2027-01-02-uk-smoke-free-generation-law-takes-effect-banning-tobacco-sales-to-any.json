@@ -1,0 +1,46 @@
+{
+  "slug": "2027-01-02-uk-smoke-free-generation-law-takes-effect-banning-tobacco-sales-to-any",
+  "headline": "UK smoke-free generation law takes effect, banning tobacco sales to anyone born from 2009",
+  "dek": "From 1 January 2027 it is illegal to sell tobacco products to anyone born on or after 1 January 2009, the UK government announced.",
+  "body": "A law to create the country's first smoke-free generation came into force on 1 January 2027, according to a GOV.UK announcement. From that date it is illegal to sell cigarettes and other tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009. The rule applies in shops and online, and the cut-off date stays the same as people get older.\n\nIt is also an offence for anyone aged 18 or over to buy, or try to buy, these products on behalf of someone born on or after that date. Trading Standards will enforce the rules in England, Wales and Scotland, with district councils responsible in Northern Ireland. In England and Wales, fines start with £200 fixed penalty notices, and penalties through prosecution could rise to £2,500.\n\nThe government said fewer than one in 10 adults in the UK now smoke cigarettes for the first time, though smoking remains the single biggest cause of preventable death, disability and disease, and rates are higher in more deprived communities. It said smoking kills 75,000 people in the UK every year and that around five million people still smoke.\n\nThe government has committed up to £30 million a year until 2028/29 for enforcement agencies including Trading Standards, Border Force and HMRC, to tackle illicit and underage sales of tobacco and vapes. This includes up to £10 million a year for Trading Standards, supporting the recruitment of 120 specialist apprentices in England.\n\nHealth and Social Care Secretary Yvette Cooper said the change means \"stopping addiction before it starts for a new generation\". Professor Sanjay Agrawal, NHS England National Speciality Advisor for Tobacco Dependency and Royal College of Physicians Special Advisor on Tobacco, described the legislation as \"a major advance\". The government said it will develop a roadmap to bring smoking rates down further in England.",
+  "key_quote": "Ending the sale of tobacco to anyone born after the end of 2008 means stopping addiction before it starts for a new generation",
+  "tags": [
+    "tobacco",
+    "policy",
+    "ncds",
+    "equity"
+  ],
+  "people": [
+    "Yvette Cooper",
+    "Sanjay Agrawal"
+  ],
+  "for_patients": "A new UK law means tobacco products can no longer be sold to anyone born on or after 1 January 2009. The government also said it will keep supporting current smokers who want to quit.",
+  "category": "policy",
+  "score": 9.5,
+  "created_at": "2027-01-02T13:25:11+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:submitted-07381aa8348f9a53",
+    "source": "rss",
+    "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+    "title": "Historic day in fight against harms of smoking",
+    "author_name": "GOV.UK",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-02T13:25:00.949085+00:00",
+    "extra": {
+      "feed": "Submitted",
+      "submitted": true,
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}
