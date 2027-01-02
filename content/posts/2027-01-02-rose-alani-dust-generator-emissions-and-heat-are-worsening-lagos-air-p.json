@@ -1,0 +1,49 @@
+{
+  "slug": "2027-01-02-rose-alani-dust-generator-emissions-and-heat-are-worsening-lagos-air-p",
+  "headline": "Rose Alani: dust, generator emissions and heat are worsening Lagos air pollution",
+  "dek": "The University of Lagos professor said harmattan dust, night-time generator fumes and rising temperatures are combining into a serious public health concern, as residents described respiratory symptoms.",
+  "body": "Rose Alani, a Professor of Environmental and Analytical Chemistry at the University of Lagos, said seasonal dust, generator emissions and rising temperatures were worsening air pollution in Lagos. She spoke in an interview on Friday, 1 January 2027.\n\nAlani said the absence of rainfall allowed airborne particles to accumulate, while northerly winds carried dust towards southern Nigeria. Rain, she explained, helps wash particulates from the atmosphere and lowers their concentration. She added that household generators, particularly at night, compounded the pollution from dust, and she described the combination with heat as a serious environmental and public health concern.\n\nAlani said the Lagos State Government had deployed more than 50 real-time air-quality monitoring devices to identify hotspots and guide interventions. Officials investigated locations with dangerous readings and continued monitoring to assess corrective measures, she said. She also said the University of Lagos Air Quality Monitoring Research Group had deployed more than 50 devices across Lagos and some other states, and that the Lagos State Environmental Protection Agency was better placed to release current readings because of its collaboration with the group.\n\nResidents described sneezing, throat irritation and coughing. Peculiar Amen, who lives with asthma, said dust sometimes triggered persistent coughing and chest discomfort. A study published in the journal Climate on 3 December 2026 found average daily fine particulate matter concentrations in Lagos were approximately 64 per cent higher during harmattan.",
+  "key_quote": "The harmattan season makes breathing uncomfortable for me, particularly when dust levels are high",
+  "tags": [
+    "air-pollution",
+    "asthma",
+    "global-health"
+  ],
+  "people": [
+    "Rose Alani",
+    "Esther Nwabuife",
+    "Mohjeed Abdulkareem",
+    "Peculiar Amen"
+  ],
+  "for_patients": "A Lagos environmental expert said dust, generator fumes and heat are worsening air pollution in the harmattan season. One resident with asthma said the dust sometimes triggers coughing and chest discomfort.",
+  "category": "voices",
+  "score": 7.0,
+  "created_at": "2027-01-02T08:13:04+00:00",
+  "checker": {
+    "pass": true,
+    "issues": []
+  },
+  "embed": {
+    "type": "link",
+    "url": "https://www.environewsnigeria.com/harmattan-dust-heightens-air-pollution-health-concerns-in-lagos/"
+  },
+  "mentions": [],
+  "source": {
+    "id": "rss:4eafdc93adec0b32",
+    "source": "rss",
+    "url": "https://www.environewsnigeria.com/harmattan-dust-heightens-air-pollution-health-concerns-in-lagos/",
+    "title": "Harmattan dust heightens air pollution, health concerns in Lagos",
+    "author_name": "EnviroNews Nigeria",
+    "author_handle": "",
+    "author_url": "",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "extra": {
+      "feed": "Editor digest",
+      "web_search": true,
+      "topic": "air_pollution",
+      "scout_summary": "Harmattan dust is raising particulate pollution and respiratory health concerns in Lagos, with residents reporting coughing and throat irritation. Children, older people, pregnant women, outdoor workers and people with respiratory or cardiovascular conditions are described as most vulnerable.",
+      "page_fetched": true
+    }
+  },
+  "status": "ready"
+}

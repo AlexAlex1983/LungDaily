@@ -1,0 +1,21 @@
+{
+  "edition": "Health news digest – Saturday, 2 January 2027 – Morning edition",
+  "items": [
+    {
+      "title": "Air pollution exposure, circulating metabolic signatures, and incident cardiovascular disease: a prospective cohort study",
+      "url": "https://doi.org/10.1016/j.ecoenv.2026.121239",
+      "publisher": "Ecotoxicology and Environmental Safety (Elsevier)",
+      "published_date": "2026-12-31",
+      "topic": "air_pollution",
+      "summary": "Cohort study identified blood metabolite signatures linked to NO2, NOx and PM2.5 exposure; these signatures were associated with higher incident cardiovascular disease risk and may partly explain the pollution-CVD link. Associations were generally stronger in lower-income groups."
+    },
+    {
+      "title": "Harmattan dust heightens air pollution, health concerns in Lagos",
+      "url": "https://www.environewsnigeria.com/harmattan-dust-heightens-air-pollution-health-concerns-in-lagos/",
+      "publisher": "EnviroNews Nigeria",
+      "published_date": "2027-01-01",
+      "topic": "air_pollution",
+      "summary": "Harmattan dust is raising particulate pollution and respiratory health concerns in Lagos, with residents reporting coughing and throat irritation. Children, older people, pregnant women, outdoor workers and people with respiratory or cardiovascular conditions are described as most vulnerable."
+    }
+  ]
+}
