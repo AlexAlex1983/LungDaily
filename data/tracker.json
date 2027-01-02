@@ -1724,5 +1724,17 @@
     "date_basis": "event",
     "v": 1,
     "at": "2027-01-01T15:20:56+00:00"
+  },
+  "2027-01-02-uk-smoke-free-generation-law-takes-effect-banning-tobacco-sales-to-any": {
+    "kind": "policy",
+    "body": "GOV.UK",
+    "subject": "smoke-free generation law",
+    "condition": "",
+    "country": "UK",
+    "outcome": "adopted / enacted",
+    "date": "2027-01-01",
+    "date_basis": "event",
+    "v": 1,
+    "at": "2027-01-02T13:50:55+00:00"
   }
 }
