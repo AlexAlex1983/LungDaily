@@ -1,0 +1,29 @@
+{
+  "edition": "Health news digest – Saturday, 2 January 2027 – Afternoon edition",
+  "items": [
+    {
+      "title": "GOLD 2027 Pocket Guide released: updates on COPD diagnosis, biologics, multimorbidity and AI",
+      "url": "https://medicaldialogues.in/pulmonology/news/gold-2027-pocket-guide-released-key-clinical-updates-in-copd-diagnosis-biologics-multimorbidity-and-ai-186273",
+      "publisher": "Medical Dialogues",
+      "published_date": "2026-12-31",
+      "topic": "copd",
+      "summary": "GOLD has published its 2027 Pocket Guide, derived from the GOLD 2027 Report. It covers life-course lung trajectories, pharmacotherapy pathways that include newly approved biologics and PDE inhibitors, a person-centred approach to multimorbidity and the emerging role of AI in respiratory care. COPD is described as one of the top three causes of death worldwide, with nearly 90% of deaths in low- and middle-income countries."
+    },
+    {
+      "title": "Early air pollution exposure linked to DNA changes in children with asthma",
+      "url": "https://medicaldialogues.in/mdtv/pediatrics-neonatology/videos/study-explores-how-early-air-pollution-exposure-may-influence-childhood-asthma-186479",
+      "publisher": "Medical Dialogues",
+      "published_date": "2027-01-02",
+      "topic": "asthma",
+      "summary": "A study in the Journal of Allergy and Clinical Immunology examined 239 children aged 6 to 12 from the New York metropolitan area, 183 of whom had asthma. Children with asthma showed changes in a DNA region linked to immune function, which the researchers connect to early-life air pollution exposure."
+    },
+    {
+      "title": "Czechia turns lung cancer screening pilot into a national programme from 1 January 2027",
+      "url": "https://lungcancereurope.eu/news/lung-cancer-screening-programmes-in-europe-in-2026",
+      "publisher": "Lung Cancer Europe",
+      "published_date": "2026-12-06",
+      "topic": "lung_cancer",
+      "summary": "Czechia's lung cancer screening pilot, running since 2022, becomes a national programme on 1 January 2027 for people aged 50 to 79 with at least 20 pack-years of smoking. From 1 July 2027 doctors of any specialty can refer eligible people. The accompanying IHE scorecard found no European country meets all 24 lung cancer targets assessed."
+    }
+  ]
+}
